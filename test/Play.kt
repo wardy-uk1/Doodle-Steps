@@ -16,7 +16,7 @@ class TH : Host {
     override fun getFlag(k: String, d: Boolean) = flags[k] ?: d
     override fun setFlag(k: String, v: Boolean) { flags[k] = v }
     override fun pickPhoto(done: (Bitmap?) -> Unit) = done(photo)
-    override fun copyToPhotos(files: List<File>, done: (Int) -> Unit) { copied = files.size; done(files.size) }
+    val kept = HashMap<String, Bitmap>(); var full = false; var size = 0; override fun keep(id: String, png: File): Boolean { if (full) return false; copied++; val b = BitmapFactory.decodeFile(png.path)!!; size = b.width; kept[id] = Bitmap.createScaledBitmap(b, 90, 67, true); b.recycle(); return true }
     override fun leave() { left = true }
     val said = ArrayList<String>(); override var hasVoice = true; override fun say(text: String) { said.add(text) }
     override fun hush() {}
@@ -77,6 +77,13 @@ object Play {
         tap(W / S - 90, H / S - 111); check("mirror on", fb.mirror); fb.size = 1; fb.tool = Tool.FELT; fb.color = Pal.simple[1]; val m0 = fb.doc.undoDepth; line(circle(bx + 250, by + 480, 90f)); fb.tool = Tool.RAINBOW; line(circle(bx + 250, by + 480, 50f)); fb.tool = Tool.STICKER; tap(bx + 60, by + 560)
         val fl = fb.doc.flatten(900, 675); var same = 0; var ink = 0; for (yy in 380 until 670 step 3) for (xx in 0 until 450 step 3) { val p1 = fl.getPixel(xx, yy); val p2 = fl.getPixel(899 - xx, yy); if (p1 != -1) ink++; if ((p1 != -1) == (p2 != -1)) same++ }; check("mirror is symmetrical", ink > 300 && same > 97 * 150 * .985); check("one undo per mirrored stroke", fb.doc.undoDepth == m0 + 3)
         shot("73"); val pre = fb.doc.flatten(450, 337); fb.doc.undo(); fb.doc.undo(); fb.doc.undo(); fb.doc.redo(); fb.doc.redo(); fb.doc.redo(); check("undo and redo with mirror", fb.doc.flatten(450, 337).sameAs(pre)); fb.mirror = false; a.artist = true; fb.refresh(); shot("74"); a.artist = false; a.go(Home(a)); a.shelf.list().forEach { a.shelf.delete(it) }; h.flags.keys.removeAll { it.startsWith("done_") }; h.run(3000)
+        // --- automatic copies
+        h.kept.clear(); h.copied = 0; a.go(Editor.blank(a)); val ke = a.screen as Editor; h.run(1000); line(wave(400f, 300f, 300f)); val kid = { a.shelf.list().first().id }; a.go(Home(a)); val k1 = kid(); check("a drawing is copied when they leave it", h.copied == 1 && k1 in h.kept && h.size == DW); val was = h.kept[k1]!!
+        a.shelf.open(a.shelf.list().first()) { s -> a.go(s!!) }; h.run(1000); line(wave(400f, 400f, 300f)); a.go(Home(a)); check("same drawing keeps one copy, updated", h.kept.size == 1 && h.copied == 2 && !h.kept[k1]!!.sameAs(was))
+        a.go(Trace(a, a.pics.first { it.id == "cat" })); h.run(500); doStep(a.screen as Trace); h.run(700); a.go(Home(a)); check("unfinished tracing is not copied", h.copied == 2); h.run(1000)
+        h.full = true; a.go(Editor.blank(a)); h.run(1000); line(wave(400f, 300f, 300f)); a.go(Home(a)); check("tablet full is noticed", a.shelf.copyFailed && a.shelf.list().size == 3); a.go(GrownUps(a)); shot("80"); h.full = false; a.shelf.catchUp(); check("tried again later", h.kept.size == 2 && !a.shelf.copyFailed); a.shelf.catchUp(); check("nothing copied twice", h.copied == 3)
+        tap(600f, 330f); check("switch off", !a.keepCopies && h.flags["copies"] == false); shot("81"); a.go(Editor.blank(a)); h.run(1000); line(wave(400f, 300f, 300f)); a.go(Home(a)); check("off means no copy", h.copied == 3); a.go(GrownUps(a)); tap(600f, 330f); check("switching on catches up", h.copied == 4 && a.keepCopies); shot("82")
+        val gone = a.shelf.list().first { !it.unfinished }.id; a.shelf.delete(a.shelf.list().first { it.id == gone }); check("throwing away keeps the Photos copy", gone in h.kept); a.go(Home(a)); a.shelf.list().forEach { a.shelf.delete(it) }; h.run(3000)
         // --- picker
         tap(250f, 400f); check("home opens picker", a.screen is Picker); shot("02picker"); Picker.group = "Fairies and Magic"; a.go(Picker(a)); shot("03fairies"); Picker.group = "Sparkly Things"; a.go(Picker(a)); shot("04b"); Picker.group = "Horses"; a.go(Picker(a)); shot("04c"); Picker.group = "Letters"; a.go(Picker(a)); shot("04letters")
         line((0..20).map { PointF(700f, 700f - it * 25) }, Kind.FINGER); shot("05scrolled"); check("scrolls", (a.screen as Scroller).top > 100)
@@ -119,7 +126,7 @@ object Play {
         d.removeLayer(); check("layer removed", d.layers.size == b4); d.undo(); check("layer removal undone", d.layers.size == b4 + 1); f.touched = true
         val before = d.flatten(450, 337); a.go(Gallery(a)); shot("21gallery"); val it0 = a.shelf.list(); check("two pictures saved", it0.size == 2); tap(180f, 200f); check("reopened drawing is identical", (a.screen as Editor).doc.let { it.layers.size == b4 + 1 && it.flatten(450, 337).sameAs(before) })
         a.go(Gallery(a)); tap(1090f, 50f); tap(180f, 200f); shot("22bin"); tap(700f, 520f); check("thrown away", a.shelf.list().size == 1)
-        a.go(GrownUps(a)); h.run(10); tap(830f, 330f); shot("23grown"); check("copies made", h.copied == 1); tap(600f, 200f); check("finger drawing on", a.fingers); a.go(Editor.blank(a)); f = a.screen as Editor; h.run(1000); line(wave(f.paper.left + 50, 300f, 300f), Kind.FINGER); check("finger draws when allowed", !f.doc.isBlank()); a.fingers = false
+        a.go(GrownUps(a)); h.run(10); shot("23grown"); tap(600f, 200f); check("finger drawing on", a.fingers); a.go(Editor.blank(a)); f = a.screen as Editor; h.run(1000); line(wave(f.paper.left + 50, 300f, 300f), Kind.FINGER); check("finger draws when allowed", !f.doc.isBlank()); a.fingers = false
         a.go(Home(a)); a.go(Editor.blank(a)); a.go(Home(a)); check("blank page is not saved", a.shelf.list().size == 2)
         // letters and an awkward screen shape
         a.go(Trace(a, a.pics.first { it.id == "l_a" })); shot("24letter"); a.go(Trace(a, a.pics.first { it.id == "fairy" })); shot("25fairy")

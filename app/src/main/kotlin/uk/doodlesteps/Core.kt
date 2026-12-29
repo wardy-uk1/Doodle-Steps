@@ -18,7 +18,8 @@ interface Host {
     fun getFlag(k: String, d: Boolean): Boolean
     fun setFlag(k: String, v: Boolean)
     fun pickPhoto(done: (Bitmap?) -> Unit)
-    fun copyToPhotos(files: List<File>, done: (Int) -> Unit)
+    /** Puts a drawing in the tablet's Photos, replacing the last copy of the same one. Call in the background. */
+    fun keep(id: String, png: File): Boolean
     fun leave()
     /** Reads out loud with the tablet's own voice. */
     fun say(text: String)

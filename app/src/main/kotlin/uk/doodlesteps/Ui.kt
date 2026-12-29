@@ -136,6 +136,7 @@ class App(val host: Host) {
     var screen: Screen = Home(this); private set
     var fingers = host.getFlag("fingers", false)
     var artist = host.getFlag("artist", false)
+    var keepCopies = host.getFlag("copies", true)
     private val favs = HashMap<String, Boolean>()
     fun isFav(id: String) = favs.getOrPut(id) { host.getFlag("fav_$id", false) }
     fun setFav(id: String, on: Boolean) { favs[id] = on; host.setFlag("fav_$id", on) }
@@ -337,10 +338,13 @@ class GrownUps(app: App) : Screen(app) {
     override fun shown() { app.host.background { val n = app.shelf.photos().size; app.host.ui { photos = n; refresh() } } }
     override fun layout() {
         btns.add(plate(20f, 20f, 180f, 62f, "back", "Back") { back() }); val x = W / 2 - 380
-        btns.add(Btn(RectF(x, 150f, x + 760, 250f), draw = { c, r, _ -> k.sheet(c, r); k.text(c, "Draw with a finger", r.left + 28, r.top + 34, 27f, Pal.ink, true, Paint.Align.LEFT)
-            k.text(c, "Turn on if the pen is lost or not working. Resting hands will leave marks.", r.left + 28, r.top + 70, 20f, Pal.grey, false, Paint.Align.LEFT, 580f)
-            val s = RectF(r.right - 116, r.centerY() - 26, r.right - 24, r.centerY() + 26); k.box(c, s, 26f, if (app.fingers) Pal.leaf else Color.rgb(0x9A, 0xA8, 0xB8)); c.drawCircle(if (app.fingers) s.right - 26 else s.left + 26, s.centerY(), 21f, k.fill(Color.WHITE)) }) { app.fingers = !app.fingers; app.host.setFlag("fingers", app.fingers); redraw() })
-        btns.add(plate(x + 480, 300f, 256f, 62f, "photo", "Copy to Photos", paper = true) { note = "Copying pictures"; redraw(); app.host.background { val f = app.shelf.exportAll(); app.host.ui { app.host.copyToPhotos(f) { n -> note = if (n == 0) "There were no pictures to copy." else if (n == 1) "Copied 1 picture to Photos." else "Copied $n pictures to Photos."; redraw() } } } })
+        fun switch(y: Float, title: String, about: () -> String, on: () -> Boolean, flip: () -> Unit) = btns.add(Btn(RectF(x, y, x + 760, y + 100), draw = { c, r, _ -> k.sheet(c, r); k.text(c, title, r.left + 28, r.top + 34, 27f, Pal.ink, true, Paint.Align.LEFT)
+            k.text(c, about(), r.left + 28, r.top + 70, 20f, Pal.grey, false, Paint.Align.LEFT, 590f)
+            val s = RectF(r.right - 116, r.centerY() - 26, r.right - 24, r.centerY() + 26); k.box(c, s, 26f, if (on()) Pal.leaf else Color.rgb(0x9A, 0xA8, 0xB8)); c.drawCircle(if (on()) s.right - 26 else s.left + 26, s.centerY(), 21f, k.fill(Color.WHITE)) }, tap = flip))
+        switch(150f, "Draw with a finger", { "Turn on if the pen is lost or not working. Resting hands will leave marks." }, { app.fingers }) { app.fingers = !app.fingers; app.host.setFlag("fingers", app.fingers); redraw() }
+        switch(280f, "Copy drawings to Photos", { if (!app.keepCopies) "Off. Drawings are only kept inside this app." else if (app.shelf.copyFailed) "The last copy didn't work. The tablet may be full." else "Finished drawings are copied by themselves, ready to print or share." }, { app.keepCopies }) {
+            app.keepCopies = !app.keepCopies; app.host.setFlag("copies", app.keepCopies); note = if (app.keepCopies) "Copying drawings to Photos" else ""; redraw()
+            if (app.keepCopies) app.shelf.catchUp { note = if (app.shelf.copyFailed) "" else "Finished drawings are in Photos, in the Doodle Steps folder."; redraw() } }
         btns.add(plate(x + 480, 420f, 256f, 62f, "bin", if (sure) "Yes, remove" else "Remove", photos > 0, hot = sure, paper = true) { if (!sure) { sure = true; note = "Press again to remove them for good."; refresh(); return@plate }; sure = false; app.shelf.deletePhotos(); photos = 0; note = "Photo tracings removed. Finished drawings are still in My Pictures."; refresh() })
         val u = app.update
         btns.add(plate(x + 480, 540f, 256f, 62f, "down", if (got >= 0) "$got%" else if (busy) "Checking" else if (u != null) "Update to ${u.version}" else "Check now", !busy, hot = u != null, paper = true) {
@@ -351,9 +355,8 @@ class GrownUps(app: App) : Screen(app) {
     }
     override fun draw(c: Canvas) {
         k.mat(c, W, H); k.text(c, "Grown-ups", W / 2, 50f, 40f, Color.WHITE, true); val x = W / 2 - 380
-        k.sheet(c, RectF(x, 280f, x + 760, 380f)); k.text(c, "Save copies of every drawing", x + 28, 314f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, "So you can print or share them.", x + 28, 350f, 20f, Pal.grey, false, Paint.Align.LEFT)
         k.sheet(c, RectF(x, 400f, x + 760, 500f)); k.text(c, "Remove photo tracings", x + 28, 434f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, if (photos == 0) "There are none in the Trace list." else if (photos == 1) "There is 1 in the Trace list." else "There are $photos in the Trace list.", x + 28, 470f, 20f, Pal.grey, false, Paint.Align.LEFT)
         k.sheet(c, RectF(x, 520f, x + 760, 620f)); k.text(c, "App version ${app.host.version}", x + 28, 554f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, if (got >= 0) "Downloading the update." else if (state.isNotEmpty() && about === app.update) state else if (app.update != null) "A new version is ready." else "New versions appear here.", x + 28, 590f, 20f, Pal.grey, false, Paint.Align.LEFT, 440f)
-        k.text(c, note, W / 2, 660f, 24f, Color.WHITE, true, maxW = 760f); k.text(c, "Drawings and photos stay on this tablet. The app only goes online to look for updates.", W / 2, H - 60, 21f, Color.WHITE); drawBtns(c)
+        k.text(c, note, W / 2, 660f, 24f, Color.WHITE, true, maxW = 760f); k.text(c, "This app never sends drawings or photos anywhere. It only goes online to look for updates.", W / 2, H - 60, 21f, Color.WHITE); drawBtns(c)
     }
 }

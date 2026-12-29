@@ -38,7 +38,7 @@ class MainActivity : Activity(), Host {
         if (Build.VERSION.SDK_INT >= 30) { window.setDecorFitsSystemWindows(false); window.insetsController?.let { it.hide(WindowInsets.Type.systemBars()); it.systemBarsBehavior = WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE } }
         else window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY or View.SYSTEM_UI_FLAG_FULLSCREEN or View.SYSTEM_UI_FLAG_HIDE_NAVIGATION or View.SYSTEM_UI_FLAG_LAYOUT_STABLE or View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN or View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION
     }
-    override fun onResume() { super.onResume(); app.lookForUpdate(); waiting?.let { w -> waiting = null; if (packageManager.canRequestPackageInstalls()) w() else installDone?.invoke("Android needs your permission first. Press Update to try again.") } }
+    override fun onResume() { super.onResume(); app.lookForUpdate(); app.shelf.catchUp(); waiting?.let { w -> waiting = null; if (packageManager.canRequestPackageInstalls()) w() else installDone?.invoke("Android needs your permission first. Press Update to try again.") } }
     override fun onDestroy() { InstallReceiver.heard = null; ttsReady = false; tts?.shutdown(); super.onDestroy() }
     override fun onPause() { super.onPause(); hush(); app.pause() }
     @Deprecated("Deprecated in Java") override fun onBackPressed() = app.back()
@@ -127,14 +127,19 @@ class MainActivity : Activity(), Host {
             ui { cb(b) }
         }
     }
-    override fun copyToPhotos(files: List<File>, done: (Int) -> Unit) = background {
-        var n = 0
-        for (f in files) try {
-            val v = ContentValues().apply { put(MediaStore.Images.Media.DISPLAY_NAME, f.name); put(MediaStore.Images.Media.MIME_TYPE, "image/png"); put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/Doodle Steps") }
-            val u = contentResolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, v) ?: continue
-            contentResolver.openOutputStream(u)!!.use { o -> f.inputStream().use { it.copyTo(o) } }; n++
-        } catch (e: Exception) { android.util.Log.e("DoodleSteps", "copy failed", e) } finally { f.delete() }
-        ui { done(n) }
+    override fun keep(id: String, png: File): Boolean {
+        val r = contentResolver; val old = prefs.getString("photo_$id", null)?.let { Uri.parse(it) }
+        if (old != null) try {
+            val there = r.query(old, arrayOf(MediaStore.Images.Media._ID), null, null, null)?.use { it.moveToFirst() } == true
+            if (there) { r.openOutputStream(old, "wt")!!.use { o -> png.inputStream().use { it.copyTo(o) } }; return true }
+        } catch (e: Exception) { android.util.Log.w("DoodleSteps", "old copy can't be changed, making a new one", e) }
+        var u: Uri? = null
+        return try {
+            val name = "Doodle " + java.text.SimpleDateFormat("yyyy-MM-dd HH.mm.ss", java.util.Locale.UK).format(java.util.Date(id.toLongOrNull() ?: now())) + ".png"
+            u = r.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, ContentValues().apply { put(MediaStore.Images.Media.DISPLAY_NAME, name); put(MediaStore.Images.Media.MIME_TYPE, "image/png"); put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/Doodle Steps"); put(MediaStore.Images.Media.IS_PENDING, 1) })!!
+            r.openOutputStream(u)!!.use { o -> png.inputStream().use { it.copyTo(o) } }
+            r.update(u, ContentValues().apply { put(MediaStore.Images.Media.IS_PENDING, 0) }, null, null); prefs.edit().putString("photo_$id", u.toString()).apply(); true
+        } catch (e: Exception) { android.util.Log.e("DoodleSteps", "copy to Photos failed", e); u?.let { try { r.delete(it, null, null) } catch (e2: Exception) {} }; false }
     }
 
     inner class Pad : View(this@MainActivity) {

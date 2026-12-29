@@ -7,7 +7,8 @@ A learn-to-draw app for Android tablets with a pen. Trace a picture one step at 
 - Reads each step out loud with the tablet's own voice
 - Ticks for finished pictures, a favourites group, and rainbow, glitter and mirror drawing
 - Only the pen draws, so a resting hand leaves no marks. Two fingers zoom.
-- No adverts or accounts. Drawings and photos stay on the tablet.
+- Finished drawings are copied to the tablet's Photos by themselves (can be turned off)
+- No adverts or accounts. The app never sends drawings or photos anywhere.
 - Updates itself from this repo's releases, under Grown-ups
 
 ## Building
