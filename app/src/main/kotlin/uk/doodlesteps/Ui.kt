@@ -328,7 +328,7 @@ class GrownUps(app: App) : Screen(app) {
     override fun draw(c: Canvas) {
         k.mat(c, W, H); k.text(c, "Grown-ups", W / 2, 50f, 40f, Color.WHITE, true); val x = W / 2 - 380
         k.sheet(c, RectF(x, 280f, x + 760, 380f)); k.text(c, "Save copies of every drawing", x + 28, 314f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, "So you can print or share them.", x + 28, 350f, 20f, Pal.grey, false, Paint.Align.LEFT)
-        k.sheet(c, RectF(x, 400f, x + 760, 500f)); k.text(c, "Remove photo tracings", x + 28, 434f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, if (photos == 1) "There is 1 in the Trace list." else "There are $photos in the Trace list.", x + 28, 470f, 20f, Pal.grey, false, Paint.Align.LEFT)
+        k.sheet(c, RectF(x, 400f, x + 760, 500f)); k.text(c, "Remove photo tracings", x + 28, 434f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, if (photos == 0) "There are none in the Trace list." else if (photos == 1) "There is 1 in the Trace list." else "There are $photos in the Trace list.", x + 28, 470f, 20f, Pal.grey, false, Paint.Align.LEFT)
         k.sheet(c, RectF(x, 520f, x + 760, 620f)); k.text(c, "App version ${app.host.version}", x + 28, 554f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, if (got >= 0) "Downloading the update." else if (state.isNotEmpty() && about === app.update) state else if (app.update != null) "A new version is ready." else "New versions appear here.", x + 28, 590f, 20f, Pal.grey, false, Paint.Align.LEFT, 440f)
         k.text(c, note, W / 2, 660f, 24f, Color.WHITE, true, maxW = 760f); k.text(c, "Drawings and photos stay on this tablet. The app only goes online to look for updates.", W / 2, H - 60, 21f, Color.WHITE); drawBtns(c)
     }

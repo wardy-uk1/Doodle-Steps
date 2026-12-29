@@ -74,7 +74,7 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
     fun drawPaper(c: Canvas) {
         val r = paper; k.sheet(c, r); c.save(); c.clipRect(r); c.translate(r.left + panX, r.top + panY); val s = r.width() / DW * zoom; c.scale(s, s)
         under(c); val p = k.fill(Color.BLACK); for (l in doc.layers) if (l.visible) c.drawBitmap(l.bmp, 0f, 0f, p); over(c); c.restore()
-        if (hint > app.host.now()) { val b = RectF(r.centerX() - 230, r.top + 24, r.centerX() + 230, r.top + 84); k.box(c, b, 30f, Pal.ink); k.text(c, "Use the pen to draw", b.centerX(), b.centerY(), 28f, Color.WHITE, true) }
+        if (hint > app.host.now()) { val b = RectF(r.centerX() - 310, r.top + 24, r.centerX() + 310, r.top + 84); k.box(c, b, 30f, Pal.ink); k.text(c, "Use the pen, or pick finger on the home screen", b.centerX(), b.centerY(), 25f, Color.WHITE, true) }
     }
     fun pens(tools: List<Tool>, pick: (Tool) -> Unit) {
         val h = min(94f, (H - 30) / tools.size); val y0 = (H - h * tools.size) / 2
