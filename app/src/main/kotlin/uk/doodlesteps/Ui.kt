@@ -213,11 +213,11 @@ abstract class Scroller(app: App) : Screen(app) {
 
 class Picker(app: App) : Scroller(app) {
     companion object { var group = "Animals"; val thumbs = HashMap<String, Bitmap>() }
-    private val groups = listOf("Animals", "Horses", "Dinosaurs", "Fairies and Magic", "Sparkly Things", "Nature", "Vehicles", "Buildings", "Shapes", "Letters", "Numbers", "My photos")
+    private val groups = listOf("Animals", "Horses", "Dinosaurs", "Space", "Fairies and Magic", "Sparkly Things", "Nature", "Vehicles", "Buildings", "Shapes", "Letters", "Words", "Numbers", "My photos")
     private var items: List<Pic> = emptyList()
     override val view get() = RectF(290f, 20f, W - 30, H - 10)
     private val cols = 4; private val gap = 20f
-    private val cw get() = (view.width() - gap * (cols - 1)) / cols; private val ch get() = cw * .75f + 52
+    private val cw get() = (view.width() - gap * (cols - 1)) / cols; private val ch get() = cw * .75f + 68
     override fun shown() { load() }
     private fun load() { if (group == "My photos") app.host.background { val l = app.shelf.photos(); app.host.ui { items = l; measure(); redraw() } } else { items = app.pics.filter { it.group == group }; measure(); redraw() } }
     private val extra get() = if (group == "My photos") 1 else 0
@@ -227,7 +227,7 @@ class Picker(app: App) : Scroller(app) {
         val h = (H - 110) / groups.size
         groups.forEachIndexed { i, g -> btns.add(Btn(RectF(0f, 98 + i * h, 256f, 98 + i * h + h - 8), draw = { c, r, d ->
             val on = g == group; val a = RectF(-10f, r.top, if (on) 268f else if (d) 250f else 236f, r.bottom)
-            k.box(c, a, 12f, if (on) Color.WHITE else Pal.matDark); k.text(c, g, 22f, r.centerY(), 25f, if (on) Pal.ink else Color.WHITE, on, Paint.Align.LEFT, 212f) }) { group = g; load() }) }
+            k.box(c, a, 12f, if (on) Color.WHITE else Pal.matDark); k.text(c, g, 22f, r.centerY(), 25f, if (on) Pal.ink else Color.WHITE, on, Paint.Align.LEFT, 212f) }) { if (group != g) { group = g; thumbs.clear() }; load() }) }
     }
     override fun draw(c: Canvas) {
         k.mat(c, W, H); val v = view; c.save(); c.clipRect(v.left - 8, 0f, v.right + 8, H)
@@ -236,8 +236,9 @@ class Picker(app: App) : Scroller(app) {
             val r = RectF(x, y, x + cw, y + ch); k.sheet(c, r)
             if (i < extra) { k.icon(c, "photo", r.centerX(), r.top + ch * .36f, 62f, Pal.leaf); k.text(c, "Use a photo", r.centerX(), r.bottom - 34, 25f, Pal.ink, true); continue }
             val pic = items[i - extra]; val b = thumb(pic); c.drawBitmap(b, null, RectF(x + 6, y + 6, x + cw - 6, y + 6 + (cw - 12) * .75f), k.fill(Color.WHITE))
-            if (pic.group in listOf("Letters", "Numbers", "Shapes", "My photos")) k.text(c, pic.name, r.centerX(), r.bottom - 27, 24f, Pal.ink, true, maxW = cw - 20)
-            else { k.text(c, pic.name, x + 14, r.bottom - 27, 23f, Pal.ink, true, Paint.Align.LEFT, cw - 104); k.text(c, arrayOf("Easy", "Medium", "Tricky")[pic.level - 1], r.right - 12, r.bottom - 27, 17f, Pal.grey, false, Paint.Align.RIGHT) }
+            val y1 = r.top + 6 + (cw - 12) * .75f
+            if (pic.group in listOf("Letters", "Words", "Numbers", "Shapes", "My photos")) k.text(c, pic.name, r.centerX(), (y1 + r.bottom) / 2 - 2, 25f, Pal.ink, true, maxW = cw - 20)
+            else { k.text(c, pic.name, r.centerX(), y1 + 20, 23f, Pal.ink, true, maxW = cw - 20); k.text(c, arrayOf("Easy", "Medium", "Tricky")[pic.level - 1], r.centerX(), y1 + 47, 17f, Pal.grey) }
         }
         c.restore(); bar(c); drawBtns(c)
     }

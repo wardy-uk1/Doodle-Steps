@@ -103,6 +103,9 @@ object Play {
         // letters and an awkward screen shape
         a.go(Trace(a, a.pics.first { it.id == "l_a" })); shot("24letter"); a.go(Trace(a, a.pics.first { it.id == "fairy" })); shot("25fairy")
         a.size(1280, 800); shot("26small", 1280, 800); a.size(1600, 1600); shot("27square", 1600, 1600); a.go(Editor.blank(a)); shot("28square", 1600, 1600); a.size(W, H)
+        val gs = a.pics.groupBy { it.group }; check("13 groups of 24 or more", gs.size == 13 && gs.values.all { it.size >= 24 })
+        check("names read well", listOf("Owl" to "an owl", "Cat" to "a cat", "Unicorn" to "a unicorn", "Cactus" to "a cactus", "Triceratops" to "a triceratops", "Cherries" to "cherries", "The Moon" to "the moon", "Earth" to "Earth", "Princess" to "a princess", "Double Decker Bus" to "a double decker bus", "Ballet Shoes" to "ballet shoes").all { (n, w) -> named(n) == w }); println("PLURALS " + a.pics.map { named(it.name) }.filter { it.endsWith("s") })
+        for ((i, g) in listOf("Space", "Words", "Vehicles").withIndex()) { Picker.group = g; a.go(Picker(a)); shot("5$i") }; a.go(Trace(a, a.pics.first { it.id == "astronaut" })); shot("53"); a.go(Trace(a, a.pics.first { it.id == "w_happy" })); shot("54"); Trace(a, a.pics.first { it.id == "rocketship" }).let { t -> a.go(t); while (!t.done) { doStep(t); h.run(600) }; shot("55") }; a.shelf.list().forEach { a.shelf.delete(it) }
         // every picture can be finished by tracing it
         val bad = a.pics.filter { q -> val s = Trace(a, q); a.go(s); var g = 0; while (!s.done && g++ < 12) { doStep(s); h.run(600) }; a.shelf.list().filter { i -> i.unfinished }.forEach { a.shelf.delete(it) }; if (!s.done) println("stuck ${q.id} step ${s.step}"); val ok = s.done; for (l in s.doc.layers) if (ok) {}; ok.not() }; check("all ${a.pics.size} pictures can be completed", bad.isEmpty())
         println("finished early: ${early.size} $early")

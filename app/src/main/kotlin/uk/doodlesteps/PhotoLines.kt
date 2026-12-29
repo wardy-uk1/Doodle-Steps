@@ -63,7 +63,7 @@ object PhotoLines {
         }
         val per = intArrayOf(3, 5, 8, 12, 16, 16); val steps = ArrayList<Step>(); var at = 0
         val caps = listOf("The biggest shapes", "More big shapes", "Medium lines", "Smaller lines", "Little details", "The last bits")
-        for (n in per) { if (at >= raw.size) break; val r = raw.subList(at, min(raw.size, at + n)); at += n; steps.add(Step(caps[steps.size], r.map { parsePath(it) }, ArrayList(r))) }
+        for (n in per) { if (at >= raw.size) break; val r = raw.subList(at, min(raw.size, at + n)); at += n; steps.add(Step(caps[steps.size], ArrayList(r))) }
         return Pic(id, name, "My photos", detail + 1, steps)
     }
     /** Smooths flat areas but keeps edges. */

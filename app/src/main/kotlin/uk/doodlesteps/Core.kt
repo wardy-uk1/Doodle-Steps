@@ -40,7 +40,7 @@ const val DW = 1800; const val DH = 1350        // drawing size in pixels
 const val PW = 800f; const val PH = 600f         // picture (tracing) units
 const val P2D = DW / PW
 
-class Step(val caption: String, val paths: List<Path>, val raw: List<String>)
+class Step(val caption: String, val raw: List<String>) { val paths by lazy { raw.map { parsePath(it) } } }   // lines are only worked out when needed
 class Pic(val id: String, val name: String, val group: String, val level: Int, val steps: List<Step>)
 
 fun parsePath(s: String): Path {
@@ -60,7 +60,7 @@ fun parsePath(s: String): Path {
 
 fun parsePics(text: String): List<Pic> {
     val out = ArrayList<Pic>(); var head: List<String>? = null; var steps = ArrayList<Step>(); var cap = ""; var raw = ArrayList<String>()
-    fun endStep() { if (raw.isNotEmpty()) steps.add(Step(cap, raw.map { parsePath(it) }, raw)); raw = ArrayList() }
+    fun endStep() { if (raw.isNotEmpty()) steps.add(Step(cap, raw)); raw = ArrayList() }
     fun endPic() { endStep(); head?.let { if (steps.isNotEmpty()) out.add(Pic(it[0], it[1], it[2], it[3].toInt(), steps)) }; steps = ArrayList() }
     for (l in text.lineSequence()) when {
         l.isBlank() -> {}
@@ -69,6 +69,14 @@ fun parsePics(text: String): List<Pic> {
         else -> raw.add(l)
     }
     endPic(); return out
+}
+
+/** "a cat", "an owl", "sunglasses", "Earth" */
+fun named(n: String): String {
+    val w = n.lowercase(); if (n == "Earth" || n == "T-Rex") return if (n == "Earth") n else "a $n"
+    if (n.startsWith("The ") || n == "Sunshine") return if (n == "Sunshine") "some sunshine" else w
+    val many = w.endsWith("s") && !w.endsWith("us") && !w.endsWith("ss") && !w.endsWith("ops")
+    return if (many) w else (if (w[0] in "aeiou" && !w.startsWith("uni")) "an " else "a ") + w
 }
 
 fun picText(p: Pic) = buildString {

@@ -529,23 +529,3 @@ ST=[("Star",[("#FFC93C",star(50,54,48,5,.5))]),("Heart",[("#E8503A",heart(50,50,
 ("Mushroom",[("#F6E3C8",Z(38,55,62,55,66,94,34,94)),("#E8503A",A(50,56,44,46,180,360)+" Z"),("#FFFFFF",O(50,30,9,7)),("#FFFFFF",O(26,44,7,6)),("#FFFFFF",O(74,44,7,6))]),
 ("Fish",[("#FF9F1C",O(42,50,34,24)),("#FF9F1C",Z(68,50,96,28,96,72)),("#FFFFFF",O(26,44,7)),("#1E2A4A",O(25,44,3))]),
 ]
-if __name__=="__main__":
-    import os
-    o=[]
-    for i,n,g,lv,st in P:
-        o.append("#%s|%s|%s|%d"%(i,n,g,lv))
-        for c,ps in st: o.append("="+c); o+=ps
-    open("app/src/main/assets/pictures.txt","w").write("\n".join(o)+"\n")
-    o=[]
-    for n,ps in ST: o.append("#"+n); o+=["%s %s"%x for x in ps]
-    open("app/src/main/assets/stickers.txt","w").write("\n".join(o)+"\n")
-    col=["#d33","#e80","#2a2","#08c","#63c","#c3a","#555","#084","#a60"]
-    def sheet(sel,fn,cols=5):
-        h="<body style='margin:0;font:14px sans-serif;display:grid;grid-template-columns:repeat(%d,1fr)'>"%cols
-        for i,n,g,lv,st in sel: h+="<div style='border:1px solid #ccc'>%s<svg viewBox='0 0 800 600' style='width:100%%;display:block' fill=none stroke-width=6 stroke-linecap=round stroke-linejoin=round>%s</svg></div>"%(n,"".join("<path stroke='%s' d='%s'/>"%(col[k],p) for k,(c,ps) in enumerate(st) for p in ps))
-        open(fn,"w").write(h)
-    sheet([p for p in P if p[2]=="Animals"],"/tmp/a.html"); sheet([p for p in P if p[2] in("Dinosaurs","Vehicles","Buildings")],"/tmp/b.html",4)
-    sheet([p for p in P if p[2] in("Nature","Fairies and Magic")],"/tmp/c.html",4); sheet([p for p in P if p[2] in("Horses","Sparkly Things")],"/tmp/h.html",4); sheet([p for p in P if p[2] in("Letters","Numbers","Shapes")],"/tmp/d.html",8)
-    h="<body style='margin:0;display:grid;grid-template-columns:repeat(8,1fr);background:#eee'>"+"".join("<svg viewBox='0 0 100 100'>%s</svg>"%"".join("<path fill='%s' d='%s'/>"%x for x in ps) for n,ps in ST)
-    open("/tmp/e.html","w").write(h)
-    from collections import Counter; print(Counter(p[2] for p in P),len(P))

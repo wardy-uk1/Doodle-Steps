@@ -105,7 +105,7 @@ class Trace(app: App, val pic: Pic, id: String? = null, d: Doc? = null, start: I
     private class Snap(val step: Int, val hits: List<BooleanArray>)
     private val past = ArrayList<Snap>(); private var before: Snap? = null; private var lx = 0f; private var ly = 0f; private var fresh = true
     private var show = 0L; private var moving = false; private var popAt = 0L; private var pop: List<Guide> = emptyList()
-    val done get() = step >= pic.steps.size; private val letters = pic.group == "Letters" || pic.group == "Numbers"
+    val done get() = step >= pic.steps.size; private val letters = pic.group in listOf("Letters", "Words", "Numbers")
     override val canDraw get() = !done && !moving
 
     init { tool = Tool.FELT; size = if (pic.group == "My photos") 0 else 1; doc.active = 1; loadStep() }
@@ -158,7 +158,7 @@ class Trace(app: App, val pic: Pic, id: String? = null, d: Doc? = null, start: I
     private fun colouring(): Editor { doc.active = 0; return Editor(app, doc, id, true).also { it.tool = Tool.FILL; it.color = Pal.simple[3]; it.touched = true; it.from = from ?: { Picker(app) } } }
     override fun draw(c: Canvas) {
         k.mat(c, W, H); drawPaper(c); val m = paper.centerX()
-        if (done) { val n = pic.name; k.text(c, if (pic.group == "My photos") "You drew your photo!" else if (pic.group == "Letters" || pic.group == "Numbers") "You wrote $n!" else "You drew ${if (n.endsWith("shoes")) "" else if (n[0] in "AEIOU") "an " else "a "}${n.lowercase()}!".replace("t-rex", "T-Rex").replace("a sunshine", "some sunshine"), m, 44f, 40f, Color.WHITE, true) }
+        if (done) { val n = pic.name; k.text(c, if (pic.group == "My photos") "You drew your photo!" else if (letters) "You wrote $n!" else "You drew ${named(n)}!", m, 44f, 40f, Color.WHITE, true) }
         else { k.text(c, pic.steps[step].caption, m, 34f, 34f, Color.WHITE, true, maxW = paper.width() - 20)
             val n = pic.steps.size; for (i in 0 until n) { val x = m + (i - (n - 1) / 2f) * 26; if (i == step) c.drawCircle(x, 68f, 8f, k.fill(Pal.sun)) else if (i < step) c.drawCircle(x, 68f, 6f, k.fill(Color.WHITE)) else { k.line(Color.WHITE, 2f); c.drawCircle(x, 68f, 5f, k.p) } } }
         drawBtns(c)
