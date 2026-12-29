@@ -66,6 +66,17 @@ object Play {
         a.go(Trace(a, a.pics.first { it.id == "house" }, help = 2)); v0 = a.screen as Trace; check("memory starts with a look", v0.peeking && h.said.last() == "Have a good look."); shot("64"); val u0 = v0.doc.undoDepth; h.run(500); line(wave(500f, 400f, 100f)); check("no drawing while peeking", v0.doc.undoDepth == u0); h.run(5000); check("then says the step", !v0.peeking && h.said.last() == "A big square"); shot("65")
         for (z in 0 until v0.pic.steps.size) { check("still step $z", v0.step == z); doStep(v0); h.run(500); if (z == 1) { tap(W / S - 80, 410f); check("peek", v0.peeking); h.run(3000) }; tap(W / S - 80, 526f); h.run(100) }; check("memory finished", v0.done && h.said.last() == "You drew a house from memory!" && h.flags["done_house_2"] == true); shot("66")
         a.go(Home(a)); a.shelf.list().forEach { a.shelf.delete(it) }; h.run(5000)
+        // --- ticks, favourites, fun brushes
+        h.flags.keys.removeAll { it.startsWith("done_") }; Picker.group = "Favourites"; a.go(Picker(a)); shot("70"); Picker.group = "Animals"; a.go(Picker(a))
+        fun cell(i: Int) = PointF(290f + (i % 4) * ((W / S - 320 - 60) / 4 + 20), 20f + (i / 4) * ((W / S - 320 - 60) / 4 * .75f + 88))
+        val cwT = (W / S - 380) / 4
+        cell(1).let { tap(it.x + cwT - 25, it.y + 25) }; cell(5).let { tap(it.x + cwT - 25, it.y + 25) }; check("hearts work and do not open the picture", a.screen is Picker && a.isFav(a.pics[1].id) && a.isFav(a.pics[5].id) && h.flags["fav_dog"] == true)
+        for ((i, l) in listOf(0 to 0, 2 to 0, 2 to 1, 3 to 0, 3 to 1, 3 to 2)) h.flags["done_${a.pics[i].id}_$l"] = true; shot("71"); Picker.group = "Favourites"; a.go(Picker(a)); shot("72"); cell(0).let { tap(it.x + cwT - 25, it.y + 25) }; check("unheart", !a.isFav("dog")); cell(0).let { tap(it.x + 80, it.y + 90) }; check("opens from favourites", (a.screen as Trace).pic.id == a.pics[5].id); tap(board().paper.right - 28, 40f); check("heart on drawing screen", !a.isFav(a.pics[5].id)); Picker.group = "Animals"
+        a.go(Editor.blank(a)); val fb = a.screen as Editor; h.run(1000); val bx = fb.paper.left; val by = fb.paper.top
+        fb.tool = Tool.RAINBOW; fb.size = 1; line(wave(bx + 30, by + 60, 800f)); fb.size = 2; line(wave(bx + 30, by + 130, 800f)); fb.tool = Tool.GLITTER; fb.size = 1; fb.color = Pal.simple[9]; line(wave(bx + 30, by + 210, 800f)); fb.size = 2; fb.color = Pal.simple[7]; line(wave(bx + 30, by + 290, 800f))
+        tap(W / S - 90, H / S - 111); check("mirror on", fb.mirror); fb.size = 1; fb.tool = Tool.FELT; fb.color = Pal.simple[1]; val m0 = fb.doc.undoDepth; line(circle(bx + 250, by + 480, 90f)); fb.tool = Tool.RAINBOW; line(circle(bx + 250, by + 480, 50f)); fb.tool = Tool.STICKER; tap(bx + 60, by + 560)
+        val fl = fb.doc.flatten(900, 675); var same = 0; var ink = 0; for (yy in 380 until 670 step 3) for (xx in 0 until 450 step 3) { val p1 = fl.getPixel(xx, yy); val p2 = fl.getPixel(899 - xx, yy); if (p1 != -1) ink++; if ((p1 != -1) == (p2 != -1)) same++ }; check("mirror is symmetrical", ink > 300 && same > 97 * 150 * .985); check("one undo per mirrored stroke", fb.doc.undoDepth == m0 + 3)
+        shot("73"); val pre = fb.doc.flatten(450, 337); fb.doc.undo(); fb.doc.undo(); fb.doc.undo(); fb.doc.redo(); fb.doc.redo(); fb.doc.redo(); check("undo and redo with mirror", fb.doc.flatten(450, 337).sameAs(pre)); fb.mirror = false; a.artist = true; fb.refresh(); shot("74"); a.artist = false; a.go(Home(a)); a.shelf.list().forEach { a.shelf.delete(it) }; h.flags.keys.removeAll { it.startsWith("done_") }; h.run(3000)
         // --- picker
         tap(250f, 400f); check("home opens picker", a.screen is Picker); shot("02picker"); Picker.group = "Fairies and Magic"; a.go(Picker(a)); shot("03fairies"); Picker.group = "Sparkly Things"; a.go(Picker(a)); shot("04b"); Picker.group = "Horses"; a.go(Picker(a)); shot("04c"); Picker.group = "Letters"; a.go(Picker(a)); shot("04letters")
         line((0..20).map { PointF(700f, 700f - it * 25) }, Kind.FINGER); shot("05scrolled"); check("scrolls", (a.screen as Scroller).top > 100)
@@ -100,7 +111,7 @@ object Play {
         val full = d.flatten(450, 337); var n = 0; while (d.canUndo) { d.undo(); n++ }; check("undo $n steps leaves a blank page", d.isBlank()); while (d.canRedo) d.redo(); check("redo restores exactly", d.flatten(450, 337).sameAs(full))
         // rubber button on pen, clear
         f.tool = Tool.FELT; val a0 = d.flatten(450, 337); line(wave(x0 + 40, y0 + 130, 200f), Kind.ERASER); check("pen's rubber end rubs out", !d.flatten(450, 337).sameAs(a0)); tap(1110f, 210f); shot("17clear"); tap(f.paper.centerX() + 130, 400f + 50); check("rub all out", d.isBlank()); d.undo(); check("rub all out can be undone", !d.isBlank())
-        tap(60f, 635f); f.refresh(); shot("18stickers"); a.back()
+        tap(60f, 740f); f.refresh(); shot("18stickers"); a.back()
         // --- artist
         tap(1170f, H / S - 46); check("artist view on", a.artist); f.tool = Tool.FELT; val b4 = d.layers.size; d.addLayer("Layer 2"); f.refresh(); f.color = Color.rgb(20, 120, 200); f.size = 2; line(wave(x0 + 460, y0 + 330, 300f)); f.color = Pal.simple[3]; line(wave(x0 + 460, y0 + 360, 300f)); f.tool = Tool.BLEND; for (i in 0..5) line((0..20).map { PointF(x0 + 480 + i * 46f, y0 + 300 + it * 5f) }); shot("19artist")
         tap(840f, 752f); shot("20colour")

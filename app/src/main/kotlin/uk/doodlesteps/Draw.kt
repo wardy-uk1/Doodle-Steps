@@ -12,7 +12,8 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
     fun tell(t: String) { hintText = t; hint = app.host.now() + 3500; redraw(); app.host.later(3600) { redraw() } }
     abstract val paper: RectF
     var zoom = 1f; var panX = 0f; var panY = 0f
-    private var stroke: Stroke? = null; private var strokeId = -1; private var strokePen = false
+    var mirror = false                                                           // draws both sides at once
+    private var twin: Stroke? = null; private var stroke: Stroke? = null; private var strokeId = -1; private var strokePen = false
     private val touch = LinkedHashMap<Int, PointF>(); private var pinch = false; private var zooming = false; private var d0 = 1f; private var z0 = 1f; private var c0 = PointF(); private var p0 = PointF(); private var ignore = false
     private var fx = 0f; private var fy = 0f
     val drawing get() = stroke != null
@@ -39,7 +40,7 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
         if (e.id == strokeId) {
             val s = stroke
             when (e.act) {
-                Act.MOVE -> { val q = toDoc(e.x, e.y); s?.add(q.x, q.y, e.pressure); strokeMoved(q.x, q.y); if (!pen) touch[e.id]?.set(e.x, e.y); redraw() }
+                Act.MOVE -> { val q = toDoc(e.x, e.y); s?.add(q.x, q.y, e.pressure); twin?.add(DW - q.x, q.y, e.pressure); strokeMoved(q.x, q.y); if (!pen) touch[e.id]?.set(e.x, e.y); redraw() }
                 Act.UP -> finish()
                 Act.CANCEL -> if (strokePen) finish() else drop()
                 else -> {}
@@ -59,11 +60,13 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
         penDown = pen; hint = 0; if (!canDraw) return
         val q = toDoc(e.x, e.y); val t = if (e.kind == Kind.ERASER) Tool.RUBBER else tool
         if (t == Tool.FILL) { if (Fill.run(doc, target, q.x, q.y, color)) strokeDone(true); refresh(); return }
-        if (t == Tool.STICKER) { val s = 130f + px * 5; doc.begin(target); doc.touch(q.x - s / 2, q.y - s / 2, q.x + s / 2, q.y + s / 2); app.stickers[sticker].draw(target.canvas, q.x, q.y, s, Paint()); strokeDone(doc.commit()); refresh(); return }
-        strokeId = e.id; strokePen = pen; strokeBegan(); stroke = Stroke(doc, target, t, color, px / sqrt(zoom)).also { it.add(q.x, q.y, e.pressure) }; strokeMoved(q.x, q.y); redraw()
+        if (t == Tool.STICKER) { val s = 130f + px * 5; doc.begin(target); doc.touch(q.x - s / 2, q.y - s / 2, q.x + s / 2, q.y + s / 2); app.stickers[sticker].draw(target.canvas, q.x, q.y, s, Paint())
+            if (mirror) { val m = DW - q.x; doc.touch(m - s / 2, q.y - s / 2, m + s / 2, q.y + s / 2); app.stickers[sticker].draw(target.canvas, m, q.y, s, Paint()) }; strokeDone(doc.commit()); refresh(); return }
+        strokeId = e.id; strokePen = pen; strokeBegan(); stroke = Stroke(doc, target, t, color, px / sqrt(zoom)).also { it.add(q.x, q.y, e.pressure) }
+        twin = if (mirror) Stroke(doc, target, t, color, px / sqrt(zoom), true).also { it.add(DW - q.x, q.y, e.pressure) } else null; strokeMoved(q.x, q.y); redraw()
     }
-    private fun finish() { val s = stroke ?: return; stroke = null; strokeId = -1; penDown = false; strokePen = false; strokeDone(s.end()); refresh() }
-    private fun drop() { if (stroke == null) return; stroke = null; strokeId = -1; strokePen = false; doc.rollback(); strokeDropped(); redraw() }
+    private fun finish() { val s = stroke ?: return; stroke = null; strokeId = -1; penDown = false; strokePen = false; twin?.end(); twin = null; strokeDone(s.end()); refresh() }
+    private fun drop() { if (stroke == null) return; stroke = null; twin = null; strokeId = -1; strokePen = false; doc.rollback(); strokeDropped(); redraw() }
     private fun mid(): PointF { val v = touch.values.take(2); return PointF((v[0].x + v[1].x) / 2, (v[0].y + v[1].y) / 2) }
     private fun gap(): Float { val v = touch.values.take(2); return max(20f, hypot(v[0].x - v[1].x, v[0].y - v[1].y)) }
     private fun beginPinch() { pinch = true; zooming = false; d0 = gap(); z0 = zoom; c0 = mid(); p0 = PointF(panX, panY) }
@@ -80,7 +83,7 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
     fun pens(tools: List<Tool>, pick: (Tool) -> Unit) {
         val h = min(94f, (H - 30) / tools.size); val y0 = (H - h * tools.size) / 2
         tools.forEachIndexed { i, t -> btns.add(Btn(RectF(0f, y0 + i * h, 174f, y0 + (i + 1) * h), draw = { c, r, d -> val on = tool == t; val x = if (on) 170f else if (d) 156f else 146f
-            k.pen(c, t, x, r.centerY(), if (t == Tool.FILL || t == Tool.PENCIL || t == Tool.FELT || t == Tool.PAINT) color else Pal.ink, on)
+            k.pen(c, t, x, r.centerY(), if (t == Tool.FILL || t == Tool.PENCIL || t == Tool.FELT || t == Tool.PAINT || t == Tool.GLITTER) color else Pal.ink, on)
             if (t == Tool.STICKER) app.stickers[sticker].draw(c, x - 22, r.centerY(), 40f, Paint()) }) { tool = t; pick(t); refresh() }) }
     }
     fun colours(left: Float, right: Float, y: Float, extra: Boolean, more: () -> Unit) {
@@ -91,7 +94,7 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
                 if (on) c.drawCircle(x, y, rad + 5, k.fill(Color.WHITE)); if (on) c.drawCircle(x, y, rad + 1.5f, k.fill(Pal.mat))
                 if (i < Pal.simple.size) c.drawCircle(x, y, if (on) rad - 2 else if (d) rad - 3 else rad - 1, k.fill(col))
                 else { k.fill(Color.WHITE); k.p.shader = SweepGradient(x, y, intArrayOf(Color.RED, Color.YELLOW, Color.GREEN, Color.CYAN, Color.BLUE, Color.MAGENTA, Color.RED), null); c.drawCircle(x, y, rad - 1, k.p); c.drawCircle(x, y, rad - 10, k.fill(Color.WHITE)); k.icon(c, "plus", x, y, 16f, Pal.ink) }
-            }) { if (i < Pal.simple.size) { color = Pal.simple[i]; if (tool == Tool.RUBBER || tool == Tool.BLEND || tool == Tool.STICKER) tool = Tool.FELT; refresh() } else more() }) }
+            }) { if (i < Pal.simple.size) { color = Pal.simple[i]; if (tool in setOf(Tool.RUBBER, Tool.BLEND, Tool.STICKER, Tool.RAINBOW)) tool = Tool.FELT; refresh() } else more() }) }
         for (i in 0..2) { val x = right - sw + i * 50 + 25
             btns.add(Btn(RectF(x - 25, y - 34, x + 25, y + 34), draw = { c, _, _ -> val on = exact == 0f && size == i; if (on) c.drawCircle(x, y, 24f, k.fill(Color.WHITE)); k.line(if (on) Pal.ink else Color.WHITE, floatArrayOf(4f, 9f, 16f)[i]); c.drawLine(x - 9, y + 5, x + 9, y - 5, k.p) }) { size = i; exact = 0f; refresh() }) }
     }
@@ -169,6 +172,7 @@ class Trace(app: App, val pic: Pic, id: String? = null, d: Doc? = null, start: I
     }
     override fun layout() {
         val rx = W - 148; btns.add(plate(rx, 20f, 60f, 60f, "back", null) { back() }); btns.add(plate(rx + 68, 20f, 60f, 60f, "home", null) { app.go(Home(app)) })
+        val fav = app.isFav(pic.id); btns.add(plate(paper.right - 56, 14f, 56f, 52f, if (fav) "loved" else "heart", null) { app.setFav(pic.id, !fav); refresh() })
         if (done) {
             val y = H - 82; val m = paper.centerX()
             val n = if (help < 2) 4 else 3; val w = 212f; var x = m - (n * w + (n - 1) * 12) / 2
@@ -237,17 +241,19 @@ class Editor(app: App, d: Doc, private val id: String, private val lines: Boolea
     var touched = false; private var panel = ""; private var hsv = floatArrayOf(0f, 1f, 1f); private var drag = ""
     override val paper: RectF get() { val h = H - 24 - 96; val w = min(W - 180 - 170, h * 4 / 3); val hh = w * .75f; val x = 176 + (W - 176 - 166 - w) / 2; return RectF(x, 24 + (h - hh) / 2, x + w, 24 + (h - hh) / 2 + hh) }
     override fun strokeDone(changed: Boolean) { if (changed) touched = true }
+    override fun over(c: Canvas) { if (mirror) { k.line(Color.rgb(0x2B, 0x8F, 0x86), 4f); k.p.pathEffect = DashPathEffect(floatArrayOf(18f, 20f), 0f); c.drawLine(DW / 2f, 0f, DW / 2f, DH.toFloat(), k.p); k.p.pathEffect = null } }
     override val canDraw get() = panel.isEmpty()
     private val rx get() = W - 158
 
     override fun layout() {
         val art = app.artist
         if (!art && (tool == Tool.BLEND)) tool = Tool.FELT; if (!art) exact = 0f
-        pens(if (art) listOf(Tool.PENCIL, Tool.FELT, Tool.PAINT, Tool.BLEND, Tool.RUBBER, Tool.FILL, Tool.STICKER) else listOf(Tool.PENCIL, Tool.FELT, Tool.PAINT, Tool.RUBBER, Tool.FILL, Tool.STICKER)) { panel = if (it == Tool.STICKER) "stickers" else "" }
+        pens(if (art) listOf(Tool.PENCIL, Tool.FELT, Tool.PAINT, Tool.RAINBOW, Tool.GLITTER, Tool.BLEND, Tool.RUBBER, Tool.FILL, Tool.STICKER) else listOf(Tool.PENCIL, Tool.FELT, Tool.PAINT, Tool.RAINBOW, Tool.GLITTER, Tool.RUBBER, Tool.FILL, Tool.STICKER)) { panel = if (it == Tool.STICKER) "stickers" else "" }
         btns.add(plate(rx, 20f, 64f, 64f, "back", null) { back() }); btns.add(plate(rx + 74, 20f, 64f, 64f, "home", null) { app.go(Home(app)) })
         btns.add(plate(rx, 104f, 64f, 58f, "undo", null, doc.canUndo) { doc.undo(); touched = true; refresh() }); btns.add(plate(rx + 74, 104f, 64f, 58f, "redo", null, doc.canRedo) { doc.redo(); touched = true; refresh() })
         btns.add(plate(rx, 176f, 138f, 70f, "bin", "Rub all out") { panel = "clear"; refresh() })
         if (art) layersUi()
+        btns.add(plate(rx, H - 138, 138f, 54f, "mirror", "Mirror", hot = mirror) { mirror = !mirror; refresh() })
         val sy = H - 74; btns.add(Btn(RectF(rx, sy, rx + 138, sy + 54), draw = { c, r, _ -> k.box(c, r, 27f, Pal.matDark); val half = RectF(if (art) r.centerX() + 1 else r.left + 4, r.top + 4, if (art) r.right - 4 else r.centerX() + 4, r.bottom - 4); k.box(c, half, 23f, Color.WHITE)
             k.text(c, "Simple", r.left + 37, r.centerY(), 17f, if (art) Color.WHITE else Pal.ink, true, maxW = 54f); k.text(c, "Artist", r.right - 36, r.centerY(), 18f, if (art) Pal.ink else Color.WHITE, true, maxW = 58f) }) { app.artist = !art; app.host.setFlag("artist", app.artist); panel = ""; refresh() })
         colours(paper.left, paper.right, H - 48, art) { panel = "colour"; Color.colorToHSV(color, hsv); refresh() }
@@ -286,7 +292,7 @@ class Editor(app: App, d: Doc, private val id: String, private val lines: Boolea
             "hue" -> { val r = hue(); hsv[0] = ((e.y - r.top) / r.height()).coerceIn(0f, .999f) * 360 }
             "thick" -> { val r = thick(); val t = ((e.x - r.left) / r.width()).coerceIn(0f, 1f); exact = 3 + 97 * t * t }
         }
-        if (drag == "sv" || drag == "hue") { color = Color.HSVToColor(hsv); if (tool == Tool.RUBBER || tool == Tool.BLEND || tool == Tool.STICKER) tool = Tool.FELT }
+        if (drag == "sv" || drag == "hue") { color = Color.HSVToColor(hsv); if (tool in setOf(Tool.RUBBER, Tool.BLEND, Tool.STICKER, Tool.RAINBOW)) tool = Tool.FELT }
         if (e.act == Act.UP || e.act == Act.CANCEL) drag = ""; redraw()
     }
     override fun draw(c: Canvas) {

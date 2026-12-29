@@ -95,7 +95,7 @@ class Doc {
     }
 }
 
-enum class Tool(val label: String) { PENCIL("Pencil"), FELT("Felt tip"), PAINT("Paint"), RUBBER("Rubber"), FILL("Fill"), STICKER("Stickers"), BLEND("Blend") }
+enum class Tool(val label: String) { PENCIL("Pencil"), FELT("Felt tip"), PAINT("Paint"), RUBBER("Rubber"), FILL("Fill"), STICKER("Stickers"), BLEND("Blend"), RAINBOW("Rainbow"), GLITTER("Glitter") }
 
 /** Soft and grainy textures, made once. */
 object Tex {
@@ -125,7 +125,7 @@ object Tex {
 }
 
 /** One pen stroke being drawn into a layer. Size is in drawing pixels. */
-class Stroke(private val doc: Doc, private val layer: Layer, val tool: Tool, color: Int, private val size: Float) {
+class Stroke(private val doc: Doc, private val layer: Layer, val tool: Tool, private val color: Int, private val size: Float, private val partner: Boolean = false) {   // partner: the mirrored half of another stroke
     private val p = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
     private var n = 0; private var ax = 0f; private var ay = 0f; private var ap = 0f; private var bx = 0f; private var by = 0f; private var bp = 0f
     private var mx = 0f; private var my = 0f; private var mp = 0f
@@ -133,19 +133,21 @@ class Stroke(private val doc: Doc, private val layer: Layer, val tool: Tool, col
     private val dst = RectF()
     private var buf: Bitmap? = null; private var bc: Canvas? = null; private var tmp: Bitmap? = null; private var tc: Canvas? = null
 
+    private var run = 0f; private val hsv = floatArrayOf(0f, .85f, 1f); private val rnd = java.util.Random(7)
+    private val line = tool == Tool.FELT || tool == Tool.RUBBER || tool == Tool.RAINBOW
     init {
-        doc.begin(layer)
+        if (!partner) doc.begin(layer)
         when (tool) {
             Tool.PENCIL -> { p.shader = Tex.grain; p.colorFilter = PorterDuffColorFilter(color, PorterDuff.Mode.SRC_IN) }
             Tool.RUBBER -> { p.xfermode = PorterDuffXfermode(PorterDuff.Mode.CLEAR); p.strokeCap = Paint.Cap.ROUND; p.style = Paint.Style.STROKE }
-            Tool.FELT -> { p.color = color; p.strokeCap = Paint.Cap.ROUND; p.style = Paint.Style.STROKE }
+            Tool.FELT, Tool.RAINBOW -> { p.color = color; p.strokeCap = Paint.Cap.ROUND; p.style = Paint.Style.STROKE }
             else -> p.color = color
         }
     }
     private fun width(pr: Float) = max(2f, when (tool) {
-        Tool.PENCIL -> size * (.5f + .6f * pr); Tool.FELT -> size * (.65f + .7f * pr)
+        Tool.PENCIL -> size * (.5f + .6f * pr); Tool.FELT -> size * (.65f + .7f * pr); Tool.RAINBOW -> size * (1.1f + 1.1f * pr); Tool.GLITTER -> size * (1.4f + 1.6f * pr)
         Tool.PAINT -> size * (.5f + 2.2f * pr); Tool.RUBBER -> size * (1.6f + 1.6f * pr); else -> size * 2.6f })
-    private val gap get() = when (tool) { Tool.PENCIL -> max(1f, lw * .22f); Tool.PAINT -> max(1f, lw * .09f); Tool.BLEND -> max(2f, lw * .1f); else -> max(1.5f, lw * .12f) }
+    private val gap get() = when (tool) { Tool.PENCIL -> max(1f, lw * .22f); Tool.PAINT -> max(1f, lw * .09f); Tool.BLEND -> max(2f, lw * .1f); Tool.GLITTER -> max(2f, lw * .16f); else -> max(1.5f, lw * .12f) }
 
     fun add(x: Float, y: Float, pr0: Float) {
         val pr = if (n == 0) pr0 * .6f else bp * .55f + pr0 * .45f     // calm the pressure so lines don't wobble
@@ -158,12 +160,14 @@ class Stroke(private val doc: Doc, private val layer: Layer, val tool: Tool, col
         for (i in 1..steps) { val t = i / steps.toFloat(); val u = 1 - t; walk(u * u * sx + 2 * u * t * ax + t * t * ex, u * u * sy + 2 * u * t * ay + t * t * ey, lerp(sp, ep, t)) }
         mx = ex; my = ey; mp = ep
     }
-    fun end(): Boolean { if (n > 1) walk(bx, by, bp); return doc.commit() }
+    fun end(): Boolean { if (n > 1) walk(bx, by, bp); return if (partner) true else doc.commit() }
+    private fun hue() { hsv[0] = (run / (320f + size * 9) * 360f) % 360f; p.color = Color.HSVToColor(hsv) }
 
     private fun walk(x: Float, y: Float, pr: Float) {
         val d = hypot(x - lx, y - ly)
-        if (tool == Tool.FELT || tool == Tool.RUBBER) {
+        if (line) {
             if (d < 1f) return
+            run += d; if (tool == Tool.RAINBOW) hue()
             val w = width(pr); val r = max(w, lw) / 2 + 2
             doc.touch(min(x, lx) - r, min(y, ly) - r, max(x, lx) + r, max(y, ly) + r)
             p.strokeWidth = (w + lw) / 2; layer.canvas.drawLine(lx, ly, x, y, p); lw = w; lx = x; ly = y; return
@@ -177,13 +181,25 @@ class Stroke(private val doc: Doc, private val layer: Layer, val tool: Tool, col
     private fun dab(x: Float, y: Float, pr: Float, first: Boolean) {
         val w = width(pr); val r = w / 2 + 2; doc.touch(x - r, y - r, x + r, y + r)
         when (tool) {
-            Tool.FELT, Tool.RUBBER -> { p.strokeWidth = w; layer.canvas.drawLine(x, y, x + .1f, y, p) }
+            Tool.FELT, Tool.RUBBER, Tool.RAINBOW -> { if (tool == Tool.RAINBOW) hue(); p.strokeWidth = w; layer.canvas.drawLine(x, y, x + .1f, y, p) }
             Tool.PENCIL -> { p.alpha = (55 + 150 * pr).toInt().coerceIn(0, 255); layer.canvas.drawCircle(x, y, w / 2, p) }
             Tool.PAINT -> { p.alpha = (45 + 90 * pr).toInt().coerceIn(0, 255); dst.set(x - w / 2, y - w / 2, x + w / 2, y + w / 2); layer.canvas.drawBitmap(Tex.soft, null, dst, p) }
             Tool.BLEND -> smudge(x, y, w, first)
+            Tool.GLITTER -> glitter(x, y, w)
             else -> {}
         }
     }
+    private fun glitter(x: Float, y: Float, w: Float) {
+        val e = w * .72f; doc.touch(x - e, y - e, x + e, y + e); val c = layer.canvas
+        p.color = color; p.alpha = 70; dst.set(x - w / 2, y - w / 2, x + w / 2, y + w / 2); c.drawBitmap(Tex.soft, null, dst, p)
+        fun mix(t: Float) = Color.rgb(lerp(Color.red(color).toFloat(), 255f, t).toInt(), lerp(Color.green(color).toFloat(), 255f, t).toInt(), lerp(Color.blue(color).toFloat(), 255f, t).toInt())
+        repeat(3) { val a = rnd.nextFloat() * 6.283f; val r = sqrt(rnd.nextFloat()) * w * .55f; val s = 1.6f + rnd.nextFloat() * (1.6f + w * .035f)
+            p.color = when (rnd.nextInt(5)) { 0 -> Color.WHITE; 1 -> Color.rgb(0xFF, 0xD9, 0x5A); 2 -> mix(.6f); 3 -> mix(.3f); else -> color }; c.drawCircle(x + r * cos(a), y + r * sin(a), s, p) }
+        if (rnd.nextInt(9) == 0) { val a = rnd.nextFloat() * 6.283f; val r = rnd.nextFloat() * w * .4f; val s = 5f + w * (.09f + .12f * rnd.nextFloat()); val sx = x + r * cos(a); val sy = y + r * sin(a); star.reset()
+            for (i in 0..7) { val q = i * PI.toFloat() / 4; val k = if (i % 2 == 0) s else s * .28f; if (i == 0) star.moveTo(sx + k * cos(q), sy + k * sin(q)) else star.lineTo(sx + k * cos(q), sy + k * sin(q)) }
+            star.close(); p.color = if (rnd.nextBoolean()) Color.WHITE else Color.rgb(0xFF, 0xD9, 0x5A); c.drawPath(star, p) }
+    }
+    private val star = Path()
     private fun smudge(x: Float, y: Float, w: Float, first: Boolean) {
         val s = ceil(w).toInt().coerceAtLeast(8)
         if (first) { buf = Bitmap.createBitmap(s, s, Bitmap.Config.ARGB_8888); bc = Canvas(buf!!); tmp = Bitmap.createBitmap(s, s, Bitmap.Config.ARGB_8888); tc = Canvas(tmp!!) }

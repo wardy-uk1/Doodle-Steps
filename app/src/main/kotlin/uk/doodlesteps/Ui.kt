@@ -42,6 +42,9 @@ class Kit(val host: Host) {
             "finger" -> { path.moveTo(-3f, 3f); path.lineTo(-3f, -8f); path.cubicTo(-3f, -11f, 1f, -11f, 1f, -8f); path.lineTo(1f, -1f); path.lineTo(6f, 0f); path.cubicTo(9f, .6f, 9f, 3f, 8.5f, 5f); path.lineTo(7f, 10f); path.lineTo(-2f, 10f); path.lineTo(-7.5f, 4.5f); path.cubicTo(-9f, 2f, -6.5f, 0f, -5f, 1.4f); path.close() }
             "pen" -> { path.moveTo(-9f, 9f); path.lineTo(-7f, 3f); path.lineTo(5f, -9f); path.lineTo(9f, -5f); path.lineTo(-3f, 7f); path.close(); path.moveTo(2f, -6f); path.lineTo(6f, -2f); path.moveTo(-7f, 3f); path.lineTo(-3f, 7f) }
             "down" -> { path.moveTo(0f, -10f); path.lineTo(0f, 3f); path.moveTo(-6f, -3f); path.lineTo(0f, 3f); path.lineTo(6f, -3f); path.moveTo(-9f, 9f); path.lineTo(9f, 9f) }
+            "heart", "loved" -> { path.moveTo(0f, -4.5f); path.cubicTo(-2.5f, -10f, -10f, -9.5f, -10f, -3f); path.cubicTo(-10f, 2f, -4f, 5.5f, 0f, 9.5f); path.cubicTo(4f, 5.5f, 10f, 2f, 10f, -3f); path.cubicTo(10f, -9.5f, 2.5f, -10f, 0f, -4.5f); path.close(); if (name == "loved") { c.drawPath(path, fill(Pal.tomato)); line(Pal.tomato, 2.4f) } }
+            "star" -> { for (i in 0..9) { val q = -PI.toFloat() / 2 + i * PI.toFloat() / 5; val r0 = if (i % 2 == 0) 10f else 4.6f; if (i == 0) path.moveTo(r0 * cos(q), r0 * sin(q)) else path.lineTo(r0 * cos(q), r0 * sin(q)) }; path.close(); c.drawPath(path, fill(col)); line(col, 1.4f) }
+            "mirror" -> { path.moveTo(0f, -10f); path.lineTo(0f, 10f); path.moveTo(-4f, -7f); path.lineTo(-4f, 7f); path.lineTo(-11f, 7f); path.close(); path.moveTo(4f, -7f); path.lineTo(4f, 7f); path.lineTo(11f, 7f); path.close() }
             "voice", "mute" -> { path.moveTo(-10f, -3.5f); path.lineTo(-6f, -3.5f); path.lineTo(0f, -9f); path.lineTo(0f, 9f); path.lineTo(-6f, 3.5f); path.lineTo(-10f, 3.5f); path.close()
                 if (name == "voice") { path.moveTo(4f, -4f); path.cubicTo(6.5f, -1.5f, 6.5f, 1.5f, 4f, 4f); path.moveTo(7.5f, -7.5f); path.cubicTo(12f, -3f, 12f, 3f, 7.5f, 7.5f) } else { path.moveTo(4.5f, -3.5f); path.lineTo(11f, 3.5f); path.moveTo(11f, -3.5f); path.lineTo(4.5f, 3.5f) } }
             "dots" -> { for ((x, y) in listOf(-9f to 6f, -4f to -4f, 4f to -7f, 9f to 3f)) path.addCircle(x, y, 1.3f, Path.Direction.CW) }
@@ -59,6 +62,8 @@ class Kit(val host: Host) {
             Tool.PENCIL -> { bar(-20f, x - 42, h, Color.rgb(0xF6, 0xB9, 0x2E)); bar(-20f, x - 42, h / 3, Color.rgb(0xFF, 0xD0, 0x5C)); c.drawPath(q(x - 42, y - h, x - 42, y + h, x, y), fill(Color.rgb(0xF0, 0xD2, 0xA8))); c.drawPath(q(x - 16, y - h * .38f, x - 16, y + h * .38f, x, y), fill(col)) }
             Tool.FELT -> { bar(-20f, x - 34, h, Color.WHITE, 5f); bar(x - 58, x - 34, h, col); bar(x - 36, x - 15, h * .6f, Color.rgb(0xD5, 0xDC, 0xE6), 3f); bar(x - 17, x, h * .3f, col, 7f) }
             Tool.PAINT -> { bar(-20f, x - 60, h * .8f, Color.rgb(0xC9, 0x4F, 0x3A), 9f); bar(x - 64, x - 42, h * .92f, Color.rgb(0xB9, 0xC4, 0xD2)); path.reset(); path.moveTo(x - 42, y - h * .92f); path.cubicTo(x - 22, y - h * 1.15f, x - 12, y - 8, x, y); path.cubicTo(x - 12, y + 8, x - 22, y + h * 1.15f, x - 42, y + h * .92f); path.close(); c.drawPath(path, fill(col)) }
+            Tool.RAINBOW -> { bar(-20f, x - 34, h, Color.WHITE, 5f); val cs = intArrayOf(0xE0392B, 0xFF8A1F, 0xFFC93C, 0x4CB05A, 0x39B7E8, 0x8A56C9); for (i in 0..5) c.drawRect(x - 36, y - h + i * h / 3, x - 14, y - h + (i + 1) * h / 3 + .5f, fill(cs[i] or (0xFF shl 24))); r.set(x - 22, y - h * .45f, x, y + h * .45f); c.drawRoundRect(r, 11f, 11f, fill(cs[0] or (0xFF shl 24))); r.set(x - 22, y, x, y + h * .45f); c.drawRoundRect(r, 9f, 9f, fill(cs[4] or (0xFF shl 24))) }
+            Tool.GLITTER -> { bar(-20f, x - 30, h, Color.rgb(0xF9, 0xD3, 0xE6), 5f); bar(x - 48, x - 30, h, col); bar(x - 32, x, h * .5f, col, 12f); val s = Path(); for ((dx, dy, q) in listOf(Triple(-39f, -10f, 7f), Triple(-37f, 13f, 5f), Triple(-14f, 0f, 8f))) { s.reset(); for (i in 0..7) { val a = i * PI.toFloat() / 4; val z = if (i % 2 == 0) q else q * .3f; if (i == 0) s.moveTo(x + dx + z * cos(a), y + dy + z * sin(a)) else s.lineTo(x + dx + z * cos(a), y + dy + z * sin(a)) }; s.close(); c.drawPath(s, fill(if (col == Color.WHITE) Pal.sun else Color.WHITE)) } }
             Tool.RUBBER -> { bar(-20f, x, h, Color.rgb(0xF7, 0xA8, 0xB8), 9f); bar(-20f, x - 26, h + 1, Color.rgb(0x2B, 0x62, 0xC9), 3f) }
             Tool.FILL -> { bar(-20f, x - 30, h, Color.rgb(0x9A, 0xA8, 0xB8), 5f); r.set(x - 46, y - h, x - 14, y + h); c.drawOval(r, fill(Color.rgb(0x6E, 0x7D, 0x90))); r.set(x - 42, y - h + 5, x - 18, y + h - 5); c.drawOval(r, fill(col)); path.reset(); path.moveTo(x - 30, y - 6); path.cubicTo(x - 6, y - 8, x, y, x, y + 14); path.cubicTo(x, y + 24, x - 12, y + 24, x - 12, y + 14); path.cubicTo(x - 13, y + 6, x - 20, y + 6, x - 30, y + 8); path.close(); c.drawPath(path, fill(col)) }
             Tool.STICKER -> { bar(-20f, x, h, Color.rgb(0xFF, 0xF1, 0xC2), 5f) }
@@ -131,6 +136,11 @@ class App(val host: Host) {
     var screen: Screen = Home(this); private set
     var fingers = host.getFlag("fingers", false)
     var artist = host.getFlag("artist", false)
+    private val favs = HashMap<String, Boolean>()
+    fun isFav(id: String) = favs.getOrPut(id) { host.getFlag("fav_$id", false) }
+    fun setFav(id: String, on: Boolean) { favs[id] = on; host.setFlag("fav_$id", on) }
+    /** Which levels of a picture have been finished: traced, dots, memory. */
+    fun finished(id: String, level: Int) = host.getFlag("done_${id}_$level", false)
     var voice = host.getFlag("voice", true)
     fun say(t: String) { if (voice) host.say(t) }
     private var ready = false
@@ -218,13 +228,14 @@ abstract class Scroller(app: App) : Screen(app) {
 
 class Picker(app: App) : Scroller(app) {
     companion object { var group = "Animals"; val thumbs = HashMap<String, Bitmap>() }
-    private val groups = listOf("Animals", "Horses", "Dinosaurs", "Space", "Fairies and Magic", "Sparkly Things", "Nature", "Vehicles", "Buildings", "Shapes", "Letters", "Words", "Numbers", "My photos")
+    private val groups = listOf("Favourites", "Animals", "Horses", "Dinosaurs", "Space", "Fairies and Magic", "Sparkly Things", "Nature", "Vehicles", "Buildings", "Shapes", "Letters", "Words", "Numbers", "My photos")
     private var items: List<Pic> = emptyList()
     override val view get() = RectF(290f, 20f, W - 30, H - 10)
     private val cols = 4; private val gap = 20f
     private val cw get() = (view.width() - gap * (cols - 1)) / cols; private val ch get() = cw * .75f + 68
     override fun shown() { load() }
-    private fun load() { if (group == "My photos") app.host.background { val l = app.shelf.photos(); app.host.ui { items = l; measure(); redraw() } } else { items = app.pics.filter { it.group == group }; measure(); redraw() } }
+    private fun load() { if (group == "Favourites") app.host.background { val l = app.pics.filter { app.isFav(it.id) } + app.shelf.photos().filter { app.isFav(it.id) }; app.host.ui { if (group == "Favourites") { val t = top; items = l; measure(); top = t.coerceIn(0f, max(0f, tall - view.height())); redraw() } } }
+        else if (group == "My photos") app.host.background { val l = app.shelf.photos(); app.host.ui { items = l; measure(); redraw() } } else { items = app.pics.filter { it.group == group }; measure(); redraw() } }
     private val extra get() = if (group == "My photos") 1 else 0
     private fun measure() { tall = ((items.size + extra + cols - 1) / cols) * (ch + gap) + 20; top = 0f }
     override fun layout() {
@@ -240,18 +251,25 @@ class Picker(app: App) : Scroller(app) {
             val x = v.left + (i % cols) * (cw + gap); val y = v.top + (i / cols) * (ch + gap) - top; if (y > H || y + ch < 0) continue
             val r = RectF(x, y, x + cw, y + ch); k.sheet(c, r)
             if (i < extra) { k.icon(c, "photo", r.centerX(), r.top + ch * .36f, 62f, Pal.leaf); k.text(c, "Use a photo", r.centerX(), r.bottom - 34, 25f, Pal.ink, true); continue }
-            val pic = items[i - extra]; val b = thumb(pic); c.drawBitmap(b, null, RectF(x + 6, y + 6, x + cw - 6, y + 6 + (cw - 12) * .75f), k.fill(Color.WHITE))
+            val pic = items[i - extra]; val loved = app.isFav(pic.id); val b = thumb(pic); c.drawBitmap(b, null, RectF(x + 6, y + 6, x + cw - 6, y + 6 + (cw - 12) * .75f), k.fill(Color.WHITE))
             val y1 = r.top + 6 + (cw - 12) * .75f
+            k.icon(c, if (loved) "loved" else "heart", r.right - 25, r.top + 25, 25f, Color.rgb(0xB4, 0xC0, 0xCC))
+            val lv = (0..2).filter { app.finished(pic.id, it) }
+            if (lv.isNotEmpty()) { c.drawCircle(r.left + 23, r.top + 23, 16f, k.fill(Pal.leaf)); k.icon(c, "tick", r.left + 23, r.top + 23, 18f, Color.WHITE); lv.filter { it > 0 }.forEachIndexed { j, _ -> k.icon(c, "star", r.left + 23, r.top + 56 + j * 27, 20f, Pal.sun) } }
             if (pic.group in listOf("Letters", "Words", "Numbers", "Shapes", "My photos")) k.text(c, pic.name, r.centerX(), (y1 + r.bottom) / 2 - 2, 25f, Pal.ink, true, maxW = cw - 20)
             else { k.text(c, pic.name, r.centerX(), y1 + 20, 23f, Pal.ink, true, maxW = cw - 20); k.text(c, arrayOf("Easy", "Medium", "Tricky")[pic.level - 1], r.centerX(), y1 + 47, 17f, Pal.grey) }
         }
-        c.restore(); bar(c); drawBtns(c)
+        c.restore(); bar(c)
+        if (group == "Favourites" && items.isEmpty()) { k.text(c, "No favourites yet", v.centerX(), H / 2 - 30, 40f, Color.WHITE, true); k.text(c, "Press the heart on a picture to keep it here.", v.centerX(), H / 2 + 24, 27f, Color.WHITE) }
+        drawBtns(c)
     }
     private fun thumb(p: Pic) = thumbs.getOrPut(p.id) {
         val b = Bitmap.createBitmap(400, 300, Bitmap.Config.ARGB_8888); val c = Canvas(b); c.drawColor(Color.WHITE); c.scale(.5f, .5f); k.line(Pal.ink, if (p.group == "My photos") 5f else 8f)
         for (s in p.steps) for (q in s.paths) c.drawPath(q, k.p); b }
     override fun tapAt(x: Float, y: Float) {
         val v = view; val cx = ((x - v.left) / (cw + gap)).toInt(); val i = ((y - v.top) / (ch + gap)).toInt() * cols + cx - extra; if (cx !in 0 until cols || i >= items.size) return
+        if (i >= 0) { val lx = (x - v.left) % (cw + gap); val ly = (y - v.top) % (ch + gap); if (lx > cw || ly > ch) return
+            if (lx > cw - 54 && ly < 54) { val p = items[i]; app.setFav(p.id, !app.isFav(p.id)); if (group == "Favourites") load() else redraw(); return } }
         if (i < 0) app.host.pickPhoto { b -> if (b != null) app.go(PhotoScreen(app, b)) } else app.go(Trace(app, items[i]))
     }
 }
