@@ -20,6 +20,11 @@ interface Host {
     fun pickPhoto(done: (Bitmap?) -> Unit)
     fun copyToPhotos(files: List<File>, done: (Int) -> Unit)
     fun leave()
+    /** Reads out loud with the tablet's own voice. */
+    fun say(text: String)
+    fun hush()
+    /** False when the tablet has no voice to use. */
+    val hasVoice: Boolean
     val version: String
     /** Looks for a newer version. The second value says what went wrong, if anything did. */
     fun findUpdate(done: (Update?, String?) -> Unit)

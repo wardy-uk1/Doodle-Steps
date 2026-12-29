@@ -42,6 +42,9 @@ class Kit(val host: Host) {
             "finger" -> { path.moveTo(-3f, 3f); path.lineTo(-3f, -8f); path.cubicTo(-3f, -11f, 1f, -11f, 1f, -8f); path.lineTo(1f, -1f); path.lineTo(6f, 0f); path.cubicTo(9f, .6f, 9f, 3f, 8.5f, 5f); path.lineTo(7f, 10f); path.lineTo(-2f, 10f); path.lineTo(-7.5f, 4.5f); path.cubicTo(-9f, 2f, -6.5f, 0f, -5f, 1.4f); path.close() }
             "pen" -> { path.moveTo(-9f, 9f); path.lineTo(-7f, 3f); path.lineTo(5f, -9f); path.lineTo(9f, -5f); path.lineTo(-3f, 7f); path.close(); path.moveTo(2f, -6f); path.lineTo(6f, -2f); path.moveTo(-7f, 3f); path.lineTo(-3f, 7f) }
             "down" -> { path.moveTo(0f, -10f); path.lineTo(0f, 3f); path.moveTo(-6f, -3f); path.lineTo(0f, 3f); path.lineTo(6f, -3f); path.moveTo(-9f, 9f); path.lineTo(9f, 9f) }
+            "voice", "mute" -> { path.moveTo(-10f, -3.5f); path.lineTo(-6f, -3.5f); path.lineTo(0f, -9f); path.lineTo(0f, 9f); path.lineTo(-6f, 3.5f); path.lineTo(-10f, 3.5f); path.close()
+                if (name == "voice") { path.moveTo(4f, -4f); path.cubicTo(6.5f, -1.5f, 6.5f, 1.5f, 4f, 4f); path.moveTo(7.5f, -7.5f); path.cubicTo(12f, -3f, 12f, 3f, 7.5f, 7.5f) } else { path.moveTo(4.5f, -3.5f); path.lineTo(11f, 3.5f); path.moveTo(11f, -3.5f); path.lineTo(4.5f, 3.5f) } }
+            "dots" -> { for ((x, y) in listOf(-9f to 6f, -4f to -4f, 4f to -7f, 9f to 3f)) path.addCircle(x, y, 1.3f, Path.Direction.CW) }
             "tick" -> { path.moveTo(-9f, 0f); path.lineTo(-3f, 7f); path.lineTo(9f, -7f) }
         }
         c.drawPath(path, p); c.restore()
@@ -128,10 +131,12 @@ class App(val host: Host) {
     var screen: Screen = Home(this); private set
     var fingers = host.getFlag("fingers", false)
     var artist = host.getFlag("artist", false)
+    var voice = host.getFlag("voice", true)
+    fun say(t: String) { if (voice) host.say(t) }
     private var ready = false
 
     fun size(w: Int, h: Int) { if (w <= 0 || h <= 0) return; scale = min(h / 800f, w / 1060f); W = w / scale; H = h / scale; ready = true; screen.refresh() }
-    fun go(s: Screen) { screen.save(true); screen = s; if (ready) s.refresh(); s.shown(); host.invalidate() }
+    fun go(s: Screen) { host.hush(); screen.save(true); screen = s; if (ready) s.refresh(); s.shown(); host.invalidate() }
     fun draw(c: Canvas) { if (!ready) return; c.save(); c.scale(scale, scale); screen.draw(c); c.restore() }
     private var penAt = -9999L; private val palms = HashSet<Int>()
     fun penNear() { penAt = host.now() }

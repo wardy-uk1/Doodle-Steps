@@ -42,7 +42,7 @@ class Shelf(private val app: App) {
     }
     fun open(i: Item, done: (Screen?) -> Unit) = app.host.background {
         val m = meta(i.dir); val doc = read(i.dir); val pic = m["trace"]?.let { t -> app.pics.find { it.id == t } ?: photos().find { it.id == t } }
-        app.host.ui { done(when { doc == null -> null; pic != null -> Trace(app, pic, i.id, doc, m["step"]?.toIntOrNull() ?: 0); else -> Editor(app, doc, i.id, m["lines"] == "1") }) }
+        app.host.ui { done(when { doc == null -> null; pic != null -> Trace(app, pic, i.id, doc, m["step"]?.toIntOrNull() ?: 0, m["help"]?.toIntOrNull() ?: 0); else -> Editor(app, doc, i.id, m["lines"] == "1") }) }
     }
     fun exportAll(): List<File> { val out = File(app.host.dir, "copies").apply { deleteRecursively(); mkdirs() }
         return list().mapNotNull { i -> read(i.dir)?.let { d -> val f = File(out, "Doodle ${i.id}.png"); val b = d.flatten(DW, DH); png(b, f); b.recycle(); d.layers.forEach { l -> l.bmp.recycle() }; f } } }

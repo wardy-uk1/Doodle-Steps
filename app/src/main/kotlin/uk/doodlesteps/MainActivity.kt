@@ -28,7 +28,7 @@ class MainActivity : Activity(), Host {
     private val prefs by lazy { getSharedPreferences("settings", MODE_PRIVATE) }
 
     override fun onCreate(b: Bundle?) {
-        super.onCreate(b)
+        super.onCreate(b); volumeControlStream = android.media.AudioManager.STREAM_MUSIC; startVoice()
         window.attributes = window.attributes.apply { layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES }
         app = App(this); view = Pad(); setContentView(view); view.requestFocus(); app.screen.shown()
     }
@@ -39,8 +39,8 @@ class MainActivity : Activity(), Host {
         else window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY or View.SYSTEM_UI_FLAG_FULLSCREEN or View.SYSTEM_UI_FLAG_HIDE_NAVIGATION or View.SYSTEM_UI_FLAG_LAYOUT_STABLE or View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN or View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION
     }
     override fun onResume() { super.onResume(); app.lookForUpdate(); waiting?.let { w -> waiting = null; if (packageManager.canRequestPackageInstalls()) w() else installDone?.invoke("Android needs your permission first. Press Update to try again.") } }
-    override fun onDestroy() { InstallReceiver.heard = null; super.onDestroy() }
-    override fun onPause() { super.onPause(); app.pause() }
+    override fun onDestroy() { InstallReceiver.heard = null; ttsReady = false; tts?.shutdown(); super.onDestroy() }
+    override fun onPause() { super.onPause(); hush(); app.pause() }
     @Deprecated("Deprecated in Java") override fun onBackPressed() = app.back()
 
     override fun asset(name: String) = assets.open(name).bufferedReader().use { it.readText() }
@@ -95,6 +95,22 @@ class MainActivity : Activity(), Host {
             else -> { android.util.Log.e("DoodleSteps", "install: " + i.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE)); installDone?.invoke("Android couldn't install the update.") }
         }
     }
+    // ---- voice
+    private var tts: android.speech.tts.TextToSpeech? = null; private var ttsReady = false; private var toSay: String? = null
+    override var hasVoice = true; private set
+    private fun startVoice() {
+        tts = android.speech.tts.TextToSpeech(this) { ok ->
+            val t = tts; var fine = ok == android.speech.tts.TextToSpeech.SUCCESS && t != null
+            if (fine && t != null) try {
+                if (t.setLanguage(java.util.Locale.UK) < 0) fine = t.setLanguage(java.util.Locale.ENGLISH) >= 0
+                t.voices?.filter { it.locale.language == "en" && !it.isNetworkConnectionRequired && "notInstalled" !in (it.features ?: emptySet()) }?.sortedWith(compareByDescending<android.speech.tts.Voice> { it.locale.country == "GB" }.thenByDescending { it.quality })?.firstOrNull()?.let { t.voice = it }
+                t.setSpeechRate(.9f)
+            } catch (e: Exception) { android.util.Log.w("DoodleSteps", "voice setup", e) }
+            hasVoice = fine; ttsReady = fine; if (fine) toSay?.let { s -> toSay = null; say(s) }
+        }
+    }
+    override fun say(text: String) { if (!ttsReady) { toSay = text; return }; tts?.speak(text, android.speech.tts.TextToSpeech.QUEUE_FLUSH, null, "step") }
+    override fun hush() { toSay = null; if (ttsReady) tts?.stop() }
     override fun leave() { moveTaskToBack(true) }
 
     override fun pickPhoto(done: (Bitmap?) -> Unit) {

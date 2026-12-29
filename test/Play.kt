@@ -18,6 +18,8 @@ class TH : Host {
     override fun pickPhoto(done: (Bitmap?) -> Unit) = done(photo)
     override fun copyToPhotos(files: List<File>, done: (Int) -> Unit) { copied = files.size; done(files.size) }
     override fun leave() { left = true }
+    val said = ArrayList<String>(); override var hasVoice = true; override fun say(text: String) { said.add(text) }
+    override fun hush() {}
     override val version = "1.2"; var offer: Update? = null; var trouble: String? = null; var installed: Update? = null
     override fun findUpdate(done: (Update?, String?) -> Unit) = done(offer, trouble)
     override fun install(u: Update, progress: (Int) -> Unit, done: (String) -> Unit) { installed = u; progress(45); Play.shot("40down"); done("Press Update when Android asks.") }
@@ -50,12 +52,20 @@ object Play {
         a.go(Picker(a)); backTap(); check("back: picker to home", a.screen is Home); a.go(GrownUps(a)); backTap(); check("back: grown-ups to home", a.screen is Home); a.go(Gallery(a)); backTap(); check("back: gallery to home", a.screen is Home)
         a.go(Trace(a, a.pics.first { it.id == "s_circle" })); backTap(); check("back: trace to picker", a.screen is Picker); a.go(Editor.blank(a)); h.run(1000); line(wave(400f, 300f, 300f)); backTap(); check("back: free draw to home, saved", a.screen is Home && a.shelf.list().size == 1)
         a.go(Gallery(a)); tap(180f, 200f); check("opened from gallery", a.screen is Editor); backTap(); check("back: drawing to gallery", a.screen is Gallery)
-        Trace(a, a.pics.first { it.id == "s_circle" }).let { t -> a.go(t); h.run(1000); doStep(t); h.run(700); tap(board().paper.centerX(), 750f); check("colouring", a.screen is Editor); backTap(); check("back: colouring to picker, saved", a.screen is Picker && a.shelf.list().size == 2) }
+        Trace(a, a.pics.first { it.id == "s_circle" }).let { t -> a.go(t); h.run(1000); doStep(t); h.run(700); tap(board().paper.centerX() - 112, 750f); check("colouring", a.screen is Editor); backTap(); check("back: colouring to picker, saved", a.screen is Picker && a.shelf.list().size == 2) }
         a.go(Trace(a, a.pics.first { it.id == "cat" })); tap(W / S - 50, 50f); check("home button still works", a.screen is Home); File("/tmp/data").deleteRecursively(); a.go(Home(a)); h.run(1000)
         fun rel(tag: String, name: String = "DoodleSteps.apk", host: String = "https://github.com/wardy-uk1/Doodle-Steps/releases/download/", pre: Boolean = false) = """{"tag_name":"$tag","draft":false,"prerelease":$pre,"assets":[{"name":"notes.txt","browser_download_url":"${host}x/notes.txt","size":3},{"name":"$name","browser_download_url":"$host$tag/$name","size":99,"digest":"sha256:ab12"}]}"""
         check("newer release found", Updates.read(rel("v1.10"), "1.9")?.let { it.version == "1.10" && it.sha256 == "ab12" && it.size == 99L } == true); check("same, older, test and foreign ignored", listOf(rel("v1.2"), rel("v1.1.9"), rel("v2.0", pre = true), rel("v2.0", name = "other.apk"), rel("v2.0", host = "https://evil.example/")).all { Updates.read(it, "1.2") == null })
         File("/tmp/assets/real.json").takeIf { it.exists() }?.readText()?.let { j -> check("reads GitHub's real answer", Updates.read(j, "1.1")?.let { it.version == "1.2" && it.size > 1000000 && it.sha256?.length == 64 } == true && Updates.read(j, "1.2") == null) }
         a.go(GrownUps(a)); tap(830f, 570f); check("no update", a.update == null); shot("41none"); h.trouble = "No internet. Check the wifi and try again."; tap(830f, 570f); h.trouble = null; h.offer = Update("1.3", "u", 9, null); a.lookForUpdate(); shot("42ready"); a.go(Home(a)); shot("43dot"); a.go(GrownUps(a)); tap(830f, 570f); check("update installs", h.installed?.version == "1.3"); a.update = null; h.offer = null; a.go(Home(a))
+        // --- voice and levels
+        a.go(Trace(a, a.pics.first { it.id == "cat" })); check("says name and step", h.said.last() == "Cat. A big round head"); var v0 = a.screen as Trace; h.run(500); doStep(v0); h.run(700); check("says next step", h.said.last() == "Two pointy ears"); shot("60")
+        val sn = h.said.size; tap(W / S - 80, 244f); check("voice off", !a.voice && h.flags["voice"] == false); doStep(v0); h.run(700); check("quiet when off", h.said.size == sn); tap(W / S - 80, 244f); check("voice on again speaks", a.voice && h.said.size == sn + 1)
+        tap(60f, 100f); check("dots mode keeps the step", v0.help == 1 && v0.step == 2); shot("61"); while (!v0.done) { doStep(v0); h.run(700) }; check("dots can be finished", h.flags["done_cat_1"] == true); shot("62")
+        a.go(Trace(a, a.pics.first { it.id == "cat" }, help = 1)); shot("63"); v0 = a.screen as Trace; val hl = tracePts(v0.pic.steps[0].paths[0])[0]; line(hl.take(hl.size / 2)); h.run(700); check("half a circle is not enough", v0.step == 0); a.pause(); val sv = a.shelf.list().first { it.unfinished }; a.shelf.open(sv) { s -> check("level is saved", (s as Trace).help == 1) }
+        a.go(Trace(a, a.pics.first { it.id == "house" }, help = 2)); v0 = a.screen as Trace; check("memory starts with a look", v0.peeking && h.said.last() == "Have a good look."); shot("64"); val u0 = v0.doc.undoDepth; h.run(500); line(wave(500f, 400f, 100f)); check("no drawing while peeking", v0.doc.undoDepth == u0); h.run(5000); check("then says the step", !v0.peeking && h.said.last() == "A big square"); shot("65")
+        for (z in 0 until v0.pic.steps.size) { check("still step $z", v0.step == z); doStep(v0); h.run(500); if (z == 1) { tap(W / S - 80, 410f); check("peek", v0.peeking); h.run(3000) }; tap(W / S - 80, 526f); h.run(100) }; check("memory finished", v0.done && h.said.last() == "You drew a house from memory!" && h.flags["done_house_2"] == true); shot("66")
+        a.go(Home(a)); a.shelf.list().forEach { a.shelf.delete(it) }; h.run(5000)
         // --- picker
         tap(250f, 400f); check("home opens picker", a.screen is Picker); shot("02picker"); Picker.group = "Fairies and Magic"; a.go(Picker(a)); shot("03fairies"); Picker.group = "Sparkly Things"; a.go(Picker(a)); shot("04b"); Picker.group = "Horses"; a.go(Picker(a)); shot("04c"); Picker.group = "Letters"; a.go(Picker(a)); shot("04letters")
         line((0..20).map { PointF(700f, 700f - it * 25) }, Kind.FINGER); shot("05scrolled"); check("scrolls", (a.screen as Scroller).top > 100)
@@ -68,7 +78,7 @@ object Play {
         tap(1115f, H / S / 2); h.run(900); shot("09showme"); h.run(9000)
         tap(1115f, H / S / 2 + 120); h.run(700); check("do it for me moves on", t.step == 2)
         a.go(Home(a)); h.run(50); shot("10home_after"); a.go(Gallery(a)); shot("11gallery1"); tap(180f, 200f); h.run(50); check("gallery reopens tracing at same step", a.screen is Trace && (a.screen as Trace).step == 2)
-        t = a.screen as Trace; while (!t.done) { doStep(t); h.run(700) }; shot("12done"); tap(board().paper.centerX(), 750f); check("colour it in opens editor", a.screen is Editor)
+        t = a.screen as Trace; while (!t.done) { doStep(t); h.run(700) }; shot("12done"); tap(board().paper.centerX() - 112, 750f); check("colour it in opens editor", a.screen is Editor)
         val r = board().paper; fun p(x: Float, y: Float) = PointF(r.left + x / PW * r.width(), r.top + y / PH * r.height())
         val e = a.screen as Editor; e.tool = Tool.FILL; e.color = Pal.simple[2]; p(400f, 160f).let { tap(it.x, it.y) }; p(400f, 420f).let { tap(it.x, it.y) }; e.color = Pal.simple[9]; p(302f, 100f).let { tap(it.x, it.y) }; e.color = Pal.simple[6]; p(100f, 100f).let { tap(it.x, it.y) }; shot("13coloured")
         check("fill stays inside the lines", e.doc.flatten(800, 600).let { it.getPixel(400, 160) == Pal.simple[2] && it.getPixel(60, 300) == Pal.simple[6] && it.getPixel(302, 100) == Pal.simple[9] })
@@ -107,6 +117,7 @@ object Play {
         check("names read well", listOf("Owl" to "an owl", "Cat" to "a cat", "Unicorn" to "a unicorn", "Cactus" to "a cactus", "Triceratops" to "a triceratops", "Cherries" to "cherries", "The Moon" to "the moon", "Earth" to "Earth", "Princess" to "a princess", "Double Decker Bus" to "a double decker bus", "Ballet Shoes" to "ballet shoes").all { (n, w) -> named(n) == w }); println("PLURALS " + a.pics.map { named(it.name) }.filter { it.endsWith("s") })
         for ((i, g) in listOf("Space", "Words", "Vehicles").withIndex()) { Picker.group = g; a.go(Picker(a)); shot("5$i") }; a.go(Trace(a, a.pics.first { it.id == "astronaut" })); shot("53"); a.go(Trace(a, a.pics.first { it.id == "w_happy" })); shot("54"); Trace(a, a.pics.first { it.id == "rocketship" }).let { t -> a.go(t); while (!t.done) { doStep(t); h.run(600) }; shot("55") }; a.shelf.list().forEach { a.shelf.delete(it) }
         // every picture can be finished by tracing it
+        val badDots = a.pics.filter { q -> val s = Trace(a, q, help = 1); a.go(s); var g = 0; while (!s.done && g++ < 12) { doStep(s); h.run(600) }; a.shelf.list().forEach { a.shelf.delete(it) }; if (!s.done) println("dots stuck ${q.id} ${s.step}"); !s.done }; check("all can be done with dots", badDots.isEmpty()); early.clear()
         val bad = a.pics.filter { q -> val s = Trace(a, q); a.go(s); var g = 0; while (!s.done && g++ < 12) { doStep(s); h.run(600) }; a.shelf.list().filter { i -> i.unfinished }.forEach { a.shelf.delete(it) }; if (!s.done) println("stuck ${q.id} step ${s.step}"); val ok = s.done; for (l in s.doc.layers) if (ok) {}; ok.not() }; check("all ${a.pics.size} pictures can be completed", bad.isEmpty())
         println("finished early: ${early.size} $early")
         println(if (fails == 0) "ALL GOOD" else "$fails FAILED")
