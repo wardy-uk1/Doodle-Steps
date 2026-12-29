@@ -1,0 +1,335 @@
+package uk.doodlesteps
+
+import android.graphics.*
+import java.io.File
+import kotlin.math.*
+
+/** Small drawing kit shared by every screen. Sizes are in "units": the screen is 800 units tall. */
+class Kit(val host: Host) {
+    val p = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG); private val r = RectF(); private val path = Path()
+    fun fill(col: Int): Paint { p.reset(); p.isAntiAlias = true; p.isFilterBitmap = true; p.color = col; return p }
+    fun line(col: Int, w: Float): Paint { fill(col); p.style = Paint.Style.STROKE; p.strokeWidth = w; p.strokeCap = Paint.Cap.ROUND; p.strokeJoin = Paint.Join.ROUND; return p }
+    fun text(c: Canvas, s: String, x: Float, y: Float, size: Float, col: Int = Pal.ink, bold: Boolean = false, align: Paint.Align = Paint.Align.CENTER, maxW: Float = 9999f) {
+        fill(col); p.typeface = if (bold) host.bold else host.font; p.textSize = size; p.textAlign = align
+        val w = p.measureText(s); if (w > maxW) p.textSize = size * maxW / w
+        c.drawText(s, x, y + p.textSize * .34f, p)
+    }
+    fun wrap(c: Canvas, s: String, x: Float, y: Float, size: Float, w: Float, col: Int = Pal.ink, align: Paint.Align = Paint.Align.CENTER): Float {
+        fill(col); p.typeface = host.font; p.textSize = size; var line = ""; val lines = ArrayList<String>()
+        for (t in s.split(" ")) { val n = if (line.isEmpty()) t else "$line $t"; if (p.measureText(n) > w) { lines.add(line); line = t } else line = n }
+        lines.add(line); var yy = y; for (l in lines) { text(c, l, x, yy, size, col, false, align); yy += size * 1.45f }; return yy
+    }
+    fun box(c: Canvas, a: RectF, rad: Float, col: Int) { c.drawRoundRect(a, rad, rad, fill(col)) }
+    /** A sheet of paper lying on the mat. */
+    fun sheet(c: Canvas, a: RectF, col: Int = Pal.paper) { r.set(a); r.offset(3f, 6f); c.drawRoundRect(r, 5f, 5f, fill(Pal.shade)); c.drawRoundRect(a, 4f, 4f, fill(col)) }
+    fun mat(c: Canvas, w: Float, h: Float) {
+        c.drawColor(Pal.mat); line(Pal.matLine, 1f)
+        var x = 40f; while (x < w) { c.drawLine(x, 0f, x, h, p); x += 40 }; var y = 40f; while (y < h) { c.drawLine(0f, y, w, y, p); y += 40 }
+    }
+    fun icon(c: Canvas, name: String, x: Float, y: Float, s: Float, col: Int) {
+        c.save(); c.translate(x, y); c.scale(s / 24f, s / 24f); line(col, 2.4f); path.reset()
+        when (name) {
+            "home" -> { path.moveTo(-10f, 0f); path.lineTo(0f, -9f); path.lineTo(10f, 0f); path.moveTo(-7f, -2f); path.lineTo(-7f, 9f); path.lineTo(7f, 9f); path.lineTo(7f, -2f); path.moveTo(-2f, 9f); path.lineTo(-2f, 3f); path.lineTo(2f, 3f); path.lineTo(2f, 9f) }
+            "undo", "redo" -> { if (name == "redo") c.scale(-1f, 1f); path.moveTo(-4f, -9f); path.lineTo(-10f, -3f); path.lineTo(-4f, 3f); path.moveTo(-10f, -3f); path.lineTo(3f, -3f); path.cubicTo(12f, -3f, 12f, 9f, 3f, 9f); path.lineTo(-2f, 9f) }
+            "bin" -> { path.moveTo(-9f, -6f); path.lineTo(9f, -6f); path.moveTo(-3f, -6f); path.lineTo(-3f, -9f); path.lineTo(3f, -9f); path.lineTo(3f, -6f); path.moveTo(-7f, -6f); path.lineTo(-6f, 9f); path.lineTo(6f, 9f); path.lineTo(7f, -6f); path.moveTo(-2f, -1f); path.lineTo(-2f, 5f); path.moveTo(2f, -1f); path.lineTo(2f, 5f) }
+            "plus" -> { path.moveTo(-8f, 0f); path.lineTo(8f, 0f); path.moveTo(0f, -8f); path.lineTo(0f, 8f) }
+            "eye", "shut" -> { path.moveTo(-10f, 0f); path.cubicTo(-5f, -8f, 5f, -8f, 10f, 0f); if (name == "eye") { path.cubicTo(5f, 8f, -5f, 8f, -10f, 0f); path.addCircle(0f, 0f, 2.6f, Path.Direction.CW) } else { path.moveTo(-9f, 8f); path.lineTo(9f, -9f) } }
+            "play" -> { path.moveTo(-6f, -8f); path.lineTo(8f, 0f); path.lineTo(-6f, 8f); path.close() }
+            "next" -> { path.moveTo(-9f, 0f); path.lineTo(9f, 0f); path.moveTo(2f, -7f); path.lineTo(9f, 0f); path.lineTo(2f, 7f) }
+            "back" -> { path.moveTo(9f, 0f); path.lineTo(-9f, 0f); path.moveTo(-2f, -7f); path.lineTo(-9f, 0f); path.lineTo(-2f, 7f) }
+            "photo" -> { path.addRoundRect(RectF(-10f, -7f, 10f, 8f), 2f, 2f, Path.Direction.CW); path.moveTo(-9f, 5f); path.lineTo(-3f, -1f); path.lineTo(2f, 4f); path.lineTo(5f, 1f); path.lineTo(9f, 5f); path.addCircle(5f, -3f, 1.4f, Path.Direction.CW) }
+            "drop" -> { path.moveTo(0f, -10f); path.cubicTo(3f, -4f, 7f, -1f, 7f, 3f); path.cubicTo(7f, 12f, -7f, 12f, -7f, 3f); path.cubicTo(-7f, -1f, -3f, -4f, 0f, -10f) }
+            "finger" -> { path.moveTo(-3f, 3f); path.lineTo(-3f, -8f); path.cubicTo(-3f, -11f, 1f, -11f, 1f, -8f); path.lineTo(1f, -1f); path.lineTo(6f, 0f); path.cubicTo(9f, .6f, 9f, 3f, 8.5f, 5f); path.lineTo(7f, 10f); path.lineTo(-2f, 10f); path.lineTo(-7.5f, 4.5f); path.cubicTo(-9f, 2f, -6.5f, 0f, -5f, 1.4f); path.close() }
+            "pen" -> { path.moveTo(-9f, 9f); path.lineTo(-7f, 3f); path.lineTo(5f, -9f); path.lineTo(9f, -5f); path.lineTo(-3f, 7f); path.close(); path.moveTo(2f, -6f); path.lineTo(6f, -2f); path.moveTo(-7f, 3f); path.lineTo(-3f, 7f) }
+            "down" -> { path.moveTo(0f, -10f); path.lineTo(0f, 3f); path.moveTo(-6f, -3f); path.lineTo(0f, 3f); path.lineTo(6f, -3f); path.moveTo(-9f, 9f); path.lineTo(9f, 9f) }
+            "tick" -> { path.moveTo(-9f, 0f); path.lineTo(-3f, 7f); path.lineTo(9f, -7f) }
+        }
+        c.drawPath(path, p); c.restore()
+    }
+    /** A pen lying across the edge of the tray, tip to the right. The chosen one slides out. */
+    fun pen(c: Canvas, tool: Tool, right: Float, y: Float, col: Int, on: Boolean) {
+        val x = right; val h = 27f; fun q(vararg v: Float): Path { path.reset(); path.moveTo(v[0], v[1]); var i = 2; while (i < v.size) { path.lineTo(v[i], v[i + 1]); i += 2 }; path.close(); return path }
+        fun bar(a: Float, b: Float, hh: Float, colr: Int, rad: Float = 0f) { r.set(a, y - hh, b, y + hh); c.drawRoundRect(r, rad, rad, fill(colr)) }
+        val rim = Color.argb(60, 0, 0, 0)
+        r.set(-20f, y - h + 5, x - 4, y + h + 5); c.drawRoundRect(r, 12f, 12f, fill(Color.argb(if (on) 70 else 40, 0, 20, 20)))
+        when (tool) {
+            Tool.PENCIL -> { bar(-20f, x - 42, h, Color.rgb(0xF6, 0xB9, 0x2E)); bar(-20f, x - 42, h / 3, Color.rgb(0xFF, 0xD0, 0x5C)); c.drawPath(q(x - 42, y - h, x - 42, y + h, x, y), fill(Color.rgb(0xF0, 0xD2, 0xA8))); c.drawPath(q(x - 16, y - h * .38f, x - 16, y + h * .38f, x, y), fill(col)) }
+            Tool.FELT -> { bar(-20f, x - 34, h, Color.WHITE, 5f); bar(x - 58, x - 34, h, col); bar(x - 36, x - 15, h * .6f, Color.rgb(0xD5, 0xDC, 0xE6), 3f); bar(x - 17, x, h * .3f, col, 7f) }
+            Tool.PAINT -> { bar(-20f, x - 60, h * .8f, Color.rgb(0xC9, 0x4F, 0x3A), 9f); bar(x - 64, x - 42, h * .92f, Color.rgb(0xB9, 0xC4, 0xD2)); path.reset(); path.moveTo(x - 42, y - h * .92f); path.cubicTo(x - 22, y - h * 1.15f, x - 12, y - 8, x, y); path.cubicTo(x - 12, y + 8, x - 22, y + h * 1.15f, x - 42, y + h * .92f); path.close(); c.drawPath(path, fill(col)) }
+            Tool.RUBBER -> { bar(-20f, x, h, Color.rgb(0xF7, 0xA8, 0xB8), 9f); bar(-20f, x - 26, h + 1, Color.rgb(0x2B, 0x62, 0xC9), 3f) }
+            Tool.FILL -> { bar(-20f, x - 30, h, Color.rgb(0x9A, 0xA8, 0xB8), 5f); r.set(x - 46, y - h, x - 14, y + h); c.drawOval(r, fill(Color.rgb(0x6E, 0x7D, 0x90))); r.set(x - 42, y - h + 5, x - 18, y + h - 5); c.drawOval(r, fill(col)); path.reset(); path.moveTo(x - 30, y - 6); path.cubicTo(x - 6, y - 8, x, y, x, y + 14); path.cubicTo(x, y + 24, x - 12, y + 24, x - 12, y + 14); path.cubicTo(x - 13, y + 6, x - 20, y + 6, x - 30, y + 8); path.close(); c.drawPath(path, fill(col)) }
+            Tool.STICKER -> { bar(-20f, x, h, Color.rgb(0xFF, 0xF1, 0xC2), 5f) }
+            Tool.BLEND -> { bar(-20f, x - 30, h * .5f, Color.rgb(0xBF, 0xE3, 0xF7), 6f); r.set(x - 46, y - h * .85f, x, y + h * .85f); c.drawRoundRect(r, 22f, 22f, fill(Color.WHITE)) }
+        }
+        if (col == Color.WHITE && (tool == Tool.PENCIL || tool == Tool.PAINT || tool == Tool.FELT)) { line(Color.argb(90, 30, 42, 74), 1.5f); r.set(x - 16, y - 8, x, y + 8); c.drawArc(r, -90f, 180f, false, p) }
+        val tc = if (tool == Tool.PAINT || tool == Tool.RUBBER) Color.WHITE else Pal.ink
+        text(c, tool.label, 12f, y, 19f, tc, true, Paint.Align.LEFT, x - (if (tool == Tool.PAINT) 80 else 68))
+        if (on) line(rim, 0f)
+    }
+}
+
+class Btn(val r: RectF, val on: Boolean = true, val hold: Long = 0, val draw: (Canvas, RectF, Boolean) -> Unit, val tap: () -> Unit)
+
+abstract class Screen(val app: App) {
+    val k get() = app.kit; val W get() = app.W; val H get() = app.H
+    val btns = ArrayList<Btn>()
+    var pressed: Btn? = null; private var pressId = -1; private var pressAt = 0L
+    /** Rebuild the buttons for the current state. */
+    abstract fun layout()
+    abstract fun draw(c: Canvas)
+    open fun canvasPtr(e: Ptr) {}
+    /** Where Back goes. Set when a drawing is opened from somewhere other than usual. */
+    var from: (() -> Screen)? = null
+    open fun back() { app.go(from?.invoke() ?: Home(app)) }
+    open fun save(leaving: Boolean) {}
+    open fun shown() {}
+    fun redraw() = app.host.invalidate()
+    fun refresh() { btns.clear(); layout(); redraw() }
+    fun drawBtns(c: Canvas) { for (b in btns) b.draw(c, b.r, b === pressed) }
+
+    fun ptr(e: Ptr) {
+        if (e.act == Act.DOWN && pressed == null) {
+            val b = btns.lastOrNull { it.r.contains(e.x, e.y) }
+            if (b != null) { if (b.on) { pressed = b; pressId = e.id; pressAt = app.host.now(); redraw()
+                if (b.hold > 0) app.host.later(b.hold) { if (pressed === b) { pressed = null; pressId = -1; b.tap(); redraw() } } }
+                swallowed.add(e.id); return }
+        }
+        if (e.id in swallowed) {
+            val b = pressed
+            if (e.id == pressId && b != null) when (e.act) {
+                Act.UP -> { pressed = null; pressId = -1; val r = RectF(b.r); r.inset(-14f, -14f); if (b.hold == 0L && r.contains(e.x, e.y)) b.tap(); redraw() }
+                Act.CANCEL -> { pressed = null; pressId = -1; redraw() }
+                else -> {}
+            }
+            if (e.act == Act.UP || e.act == Act.CANCEL) swallowed.remove(e.id)
+            return
+        }
+        canvasPtr(e)
+    }
+    private val swallowed = HashSet<Int>()
+
+    // ready-made buttons
+    fun plate(x: Float, y: Float, w: Float, h: Float, icon: String, label: String?, on: Boolean = true, hot: Boolean = false, paper: Boolean = false, tap: () -> Unit) = Btn(RectF(x, y, x + w, y + h), on, 0, { c, r, d ->
+        val col = if (hot) Pal.sun else if (paper) Pal.soft else Color.WHITE
+        c.save(); if (d) c.translate(0f, 3f)
+        if (!on) { k.box(c, r, 14f, if (paper) Color.rgb(0xF1, 0xF4, 0xF4) else Color.argb(70, 255, 255, 255)) } else { val s = RectF(r); s.offset(0f, if (d) 1f else 4f); k.box(c, s, 14f, Pal.matDark); k.box(c, r, 14f, col) }
+        val ink = if (on) Pal.ink else if (paper) Color.rgb(0x9A, 0xA8, 0xB8) else Color.argb(150, 255, 255, 255)
+        if (label == null) k.icon(c, icon, r.centerX(), r.centerY(), 30f, ink)
+        else if (r.width() < 150 && r.height() > 58) { k.icon(c, icon, r.centerX(), r.top + r.height() * .36f, 28f, ink); k.text(c, label, r.centerX(), r.bottom - 17f, 19f, ink, true, maxW = r.width() - 12) }
+        else { k.fill(ink); k.p.typeface = app.host.bold; k.p.textSize = 22f; val tw = min(k.p.measureText(label), r.width() - 66); val x0 = r.centerX() - (tw + 38) / 2; k.icon(c, icon, x0 + 13, r.centerY(), 26f, ink); k.text(c, label, x0 + 38, r.centerY(), 22f, ink, true, Paint.Align.LEFT, r.width() - 66) }
+        c.restore() }, tap)
+}
+
+class App(val host: Host) {
+    val kit = Kit(host); var W = 1200f; var H = 800f; private var scale = 1f
+    val pics by lazy { parsePics(host.asset("pictures.txt")) }
+    val stickers by lazy { parseStickers(host.asset("stickers.txt")) }
+    val shelf = Shelf(this)
+    var screen: Screen = Home(this); private set
+    var fingers = host.getFlag("fingers", false)
+    var artist = host.getFlag("artist", false)
+    private var ready = false
+
+    fun size(w: Int, h: Int) { if (w <= 0 || h <= 0) return; scale = min(h / 800f, w / 1060f); W = w / scale; H = h / scale; ready = true; screen.refresh() }
+    fun go(s: Screen) { screen.save(true); screen = s; if (ready) s.refresh(); s.shown(); host.invalidate() }
+    fun draw(c: Canvas) { if (!ready) return; c.save(); c.scale(scale, scale); screen.draw(c); c.restore() }
+    private var penAt = -9999L; private val palms = HashSet<Int>()
+    fun penNear() { penAt = host.now() }
+    fun ptr(act: Act, id: Int, x: Float, y: Float, pr: Float, kind: Kind) {
+        if (kind != Kind.FINGER) penNear()
+        else {
+            // a hand resting on the glass while the pen is close must not press buttons or zoom
+            if (act == Act.DOWN) { palms.remove(id); if (screen is Board && host.now() - penAt < 350) palms.add(id) }
+            if (id in palms) { if (act == Act.UP || act == Act.CANCEL) palms.remove(id); return }
+        }
+        screen.ptr(Ptr(act, id, x / scale, y / scale, pr, kind))
+    }
+    var update: Update? = null; private var lookedAt = 0L
+    /** A quiet check when the app opens, at most twice a day while it stays open. */
+    fun lookForUpdate() { val t = host.now(); if (t - lookedAt < 12 * 3600_000L) return; lookedAt = t; host.findUpdate { u, _ -> if (u != null) { update = u; if (ready && (screen is Home || screen is GrownUps)) screen.refresh() } } }
+    fun pause() = screen.save(false)
+    fun back() = screen.back()
+}
+
+class Home(app: App) : Screen(app) {
+    private var latest: Bitmap? = null; private var said = -9999L
+    override fun shown() { load() }
+    private fun load() { val h = app.host; h.background { val f = app.shelf.list().firstOrNull()?.let { File(it.dir, "thumb.png") }; val b = f?.let { BitmapFactory.decodeFile(it.path) }; h.ui { latest = b; redraw() } } }
+    override fun layout() {
+        val w = min(340f, (W - 120) / 3 - 20); val g = 34f; val h = 430f; val x0 = (W - 3 * w - 2 * g) / 2; val y = 220f + (H - 800) / 2
+        fun card(i: Int, tilt: Float, name: String, art: (Canvas, RectF) -> Unit, tap: () -> Unit) {
+            val r = RectF(x0 + i * (w + g), y, x0 + i * (w + g) + w, y + h)
+            btns.add(Btn(r, draw = { c, a, d -> c.save(); c.rotate(if (d) 0f else tilt, a.centerX(), a.centerY()); if (d) c.scale(.97f, .97f, a.centerX(), a.centerY())
+                k.sheet(c, a); art(c, RectF(a.left + 24, a.top + 24, a.right - 24, a.bottom - 104)); k.text(c, name, a.centerX(), a.bottom - 54, 40f, Pal.ink, true); c.restore() }, tap = tap))
+        }
+        card(0, -2.2f, "Trace", { c, a -> traceArt(c, a) }) { app.go(Picker(app)) }
+        card(1, 1.2f, "Free Draw", { c, a -> drawArt(c, a) }) { app.go(Editor.blank(app)) }
+        card(2, -.8f, "My Pictures", { c, a -> mineArt(c, a) }) { app.go(Gallery(app)) }
+        val gr = RectF(W - 190, 26f, W - 26, 80f)
+        btns.add(Btn(gr, draw = { c, r, d -> k.box(c, r, 27f, if (d) Pal.sun else Pal.matDark); k.text(c, "Grown-ups", r.centerX(), r.centerY(), 21f, if (d) Pal.ink else Color.WHITE, true); if (app.update != null) { c.drawCircle(r.right - 10, r.top + 8, 13f, k.fill(Pal.mat)); c.drawCircle(r.right - 10, r.top + 8, 10f, k.fill(Pal.sun)) } }) { app.go(GrownUps(app)) })
+        // shows what a press will change to: a finger while the pen is in use, a pen while fingers are
+        btns.add(Btn(RectF(26f, 22f, 236f, 96f), draw = { c, r, d ->
+            val s = RectF(r); s.offset(0f, 5f); k.box(c, s, 18f, Pal.matDark); val a = RectF(r); if (d) a.offset(0f, 3f); k.box(c, a, 18f, if (d) Pal.sun else Color.WHITE)
+            k.icon(c, if (app.fingers) "pen" else "finger", a.left + 40, a.centerY(), 42f, Pal.ink); k.text(c, if (app.fingers) "Use pen" else "Use finger", a.left + 74, a.centerY(), 24f, Pal.ink, true, Paint.Align.LEFT, 126f) }) {
+            app.fingers = !app.fingers; app.host.setFlag("fingers", app.fingers); said = app.host.now(); redraw(); app.host.later(3100) { redraw() } })
+    }
+    private fun traceArt(c: Canvas, a: RectF) {
+        val pic = app.pics.first { it.id == "elephant" }; val s = a.width() / 700f; c.save(); c.translate(a.centerX() - 395 * s, a.centerY() - 320 * s); c.scale(s, s)
+        pic.steps.forEachIndexed { i, st -> for (p in st.paths) { if (i < 3) k.line(Pal.ink, 15f) else { k.line(Color.rgb(0x8F, 0xB7, 0xB2), 10f); k.p.pathEffect = DashPathEffect(floatArrayOf(4f, 22f), 0f) }; c.drawPath(p, k.p) } }
+        c.restore()
+    }
+    private val squiggle = listOf(parsePath("M10 60 C50 5 70 5 80 50 C90 95 110 95 130 50 C150 10 170 20 180 60 C190 95 215 90 235 45"), parsePath("M10 130 C60 85 90 175 130 130 C170 85 200 170 235 125"), parsePath("M10 200 C50 160 80 240 120 200 C160 160 190 235 235 195"))
+    private fun drawArt(c: Canvas, a: RectF) {
+        c.save(); c.translate(a.left + 10, a.top + 18); val s = (a.width() - 20) / 245f; c.scale(s, s)
+        val cs = intArrayOf(Pal.tomato, Pal.sun, Color.rgb(0x2B, 0x62, 0xC9)); val ws = floatArrayOf(13f, 24f, 17f)
+        for (i in 0..2) { k.line(cs[i], ws[i]); c.drawPath(squiggle[i], k.p) }; c.restore()
+    }
+    private fun mineArt(c: Canvas, a: RectF) {
+        val h = a.width() * .75f; val r = RectF(a.left, a.centerY() - h / 2, a.right, a.centerY() + h / 2); val b = latest
+        if (b != null) { c.drawBitmap(b, null, r, k.fill(Color.WHITE)); k.line(Pal.soft, 3f); c.drawRect(r, k.p) }
+        else { k.line(Color.rgb(0x8F, 0xB7, 0xB2), 3f); k.p.pathEffect = DashPathEffect(floatArrayOf(12f, 10f), 0f); c.drawRoundRect(r, 10f, 10f, k.p); k.text(c, "Your drawings", r.centerX(), r.centerY() - 16, 25f, Pal.grey); k.text(c, "will go here", r.centerX(), r.centerY() + 18, 25f, Pal.grey) }
+    }
+    override fun draw(c: Canvas) { k.mat(c, W, H); val y = 110f + (H - 800) / 2; k.text(c, "Doodle Steps", W / 2, y, 70f, Color.WHITE, true)
+        if (app.host.now() - said < 3000) k.text(c, if (app.fingers) "You can draw with your finger now" else "Only the pen draws now", W / 2, y + 66, 27f, Color.WHITE)
+        drawBtns(c) }
+    override fun back() = app.host.leave()
+}
+
+/** Vertical scrolling with a finger or the pen, shared by the picture grids. */
+abstract class Scroller(app: App) : Screen(app) {
+    var top = 0f; var tall = 0f; private var id = -1; private var y0 = 0f; private var x0 = 0f; private var t0 = 0f; private var moved = false
+    abstract val view: RectF
+    abstract fun tapAt(x: Float, y: Float)
+    override fun canvasPtr(e: Ptr) {
+        when (e.act) {
+            Act.DOWN -> if (id < 0 && view.contains(e.x, e.y)) { id = e.id; y0 = e.y; x0 = e.x; t0 = top; moved = false }
+            Act.MOVE -> if (e.id == id) { if (abs(e.y - y0) > 12) moved = true; if (moved) { top = (t0 + y0 - e.y).coerceIn(0f, max(0f, tall - view.height())); redraw() } }
+            Act.UP -> if (e.id == id) { id = -1; if (!moved && hypot(e.x - x0, e.y - y0) < 16) tapAt(e.x, e.y + top) }
+            Act.CANCEL -> if (e.id == id) id = -1
+        }
+    }
+    fun bar(c: Canvas) { if (tall > view.height() + 1) { val h = view.height() * view.height() / tall; val y = view.top + (view.height() - h) * top / (tall - view.height()); k.box(c, RectF(view.right + 8, y, view.right + 14, y + h), 3f, Color.argb(150, 255, 255, 255)) } }
+}
+
+class Picker(app: App) : Scroller(app) {
+    companion object { var group = "Animals"; val thumbs = HashMap<String, Bitmap>() }
+    private val groups = listOf("Animals", "Horses", "Dinosaurs", "Fairies and Magic", "Sparkly Things", "Nature", "Vehicles", "Buildings", "Shapes", "Letters", "Numbers", "My photos")
+    private var items: List<Pic> = emptyList()
+    override val view get() = RectF(290f, 20f, W - 30, H - 10)
+    private val cols = 4; private val gap = 20f
+    private val cw get() = (view.width() - gap * (cols - 1)) / cols; private val ch get() = cw * .75f + 52
+    override fun shown() { load() }
+    private fun load() { if (group == "My photos") app.host.background { val l = app.shelf.photos(); app.host.ui { items = l; measure(); redraw() } } else { items = app.pics.filter { it.group == group }; measure(); redraw() } }
+    private val extra get() = if (group == "My photos") 1 else 0
+    private fun measure() { tall = ((items.size + extra + cols - 1) / cols) * (ch + gap) + 20; top = 0f }
+    override fun layout() {
+        btns.add(plate(20f, 20f, 236f, 62f, "back", "Back") { back() })
+        val h = (H - 110) / groups.size
+        groups.forEachIndexed { i, g -> btns.add(Btn(RectF(0f, 98 + i * h, 256f, 98 + i * h + h - 8), draw = { c, r, d ->
+            val on = g == group; val a = RectF(-10f, r.top, if (on) 268f else if (d) 250f else 236f, r.bottom)
+            k.box(c, a, 12f, if (on) Color.WHITE else Pal.matDark); k.text(c, g, 22f, r.centerY(), 25f, if (on) Pal.ink else Color.WHITE, on, Paint.Align.LEFT, 212f) }) { group = g; load() }) }
+    }
+    override fun draw(c: Canvas) {
+        k.mat(c, W, H); val v = view; c.save(); c.clipRect(v.left - 8, 0f, v.right + 8, H)
+        for (i in 0 until items.size + extra) {
+            val x = v.left + (i % cols) * (cw + gap); val y = v.top + (i / cols) * (ch + gap) - top; if (y > H || y + ch < 0) continue
+            val r = RectF(x, y, x + cw, y + ch); k.sheet(c, r)
+            if (i < extra) { k.icon(c, "photo", r.centerX(), r.top + ch * .36f, 62f, Pal.leaf); k.text(c, "Use a photo", r.centerX(), r.bottom - 34, 25f, Pal.ink, true); continue }
+            val pic = items[i - extra]; val b = thumb(pic); c.drawBitmap(b, null, RectF(x + 6, y + 6, x + cw - 6, y + 6 + (cw - 12) * .75f), k.fill(Color.WHITE))
+            if (pic.group in listOf("Letters", "Numbers", "Shapes", "My photos")) k.text(c, pic.name, r.centerX(), r.bottom - 27, 24f, Pal.ink, true, maxW = cw - 20)
+            else { k.text(c, pic.name, x + 14, r.bottom - 27, 23f, Pal.ink, true, Paint.Align.LEFT, cw - 104); k.text(c, arrayOf("Easy", "Medium", "Tricky")[pic.level - 1], r.right - 12, r.bottom - 27, 17f, Pal.grey, false, Paint.Align.RIGHT) }
+        }
+        c.restore(); bar(c); drawBtns(c)
+    }
+    private fun thumb(p: Pic) = thumbs.getOrPut(p.id) {
+        val b = Bitmap.createBitmap(400, 300, Bitmap.Config.ARGB_8888); val c = Canvas(b); c.drawColor(Color.WHITE); c.scale(.5f, .5f); k.line(Pal.ink, if (p.group == "My photos") 5f else 8f)
+        for (s in p.steps) for (q in s.paths) c.drawPath(q, k.p); b }
+    override fun tapAt(x: Float, y: Float) {
+        val v = view; val cx = ((x - v.left) / (cw + gap)).toInt(); val i = ((y - v.top) / (ch + gap)).toInt() * cols + cx - extra; if (cx !in 0 until cols || i >= items.size) return
+        if (i < 0) app.host.pickPhoto { b -> if (b != null) app.go(PhotoScreen(app, b)) } else app.go(Trace(app, items[i]))
+    }
+}
+
+class PhotoScreen(app: App, private val photo: Bitmap) : Screen(app) {
+    private var detail = 1; private var pic: Pic? = null; private var busy = true; private val id = "photo_" + app.host.now(); private val name = "Photo " + java.text.SimpleDateFormat("d MMM", java.util.Locale.UK).format(java.util.Date(app.host.now()))
+    override fun shown() { work() }
+    private fun work() { busy = true; refresh(); val d = detail; app.host.background { val r = try { PhotoLines.trace(photo, d, id, name) } catch (e: Throwable) { null }; app.host.ui { if (d == detail) { pic = r; busy = false; if (app.screen === this) refresh() } } } }
+    override fun layout() {
+        btns.add(plate(20f, 20f, 236f, 62f, "back", "Back") { back() })
+        listOf("Fewer lines", "Some lines", "Lots of lines").forEachIndexed { i, t -> val w = 210f; val x = W / 2 - 1.5f * w - 10 + i * (w + 10)
+            btns.add(Btn(RectF(x, H - 170, x + w, H - 112), draw = { c, r, _ -> k.box(c, r, 14f, if (i == detail) Pal.sun else Pal.matDark); k.text(c, t, r.centerX(), r.centerY(), 24f, if (i == detail) Pal.ink else Color.WHITE, true) }) { if (detail != i) { detail = i; work() } }) }
+        val ok = pic != null && !busy; btns.add(plate(W / 2 - 150, H - 92, 300f, 68f, "tick", "Trace this one", ok, ok) { pic?.let { app.shelf.savePhoto(it); Picker.group = "My photos"; Picker.thumbs.remove(it.id); app.go(Trace(app, it)) } })
+    }
+    override fun draw(c: Canvas) {
+        k.mat(c, W, H); val h = H - 300; val w = min(h * 4 / 3, (W - 100) / 2); val hh = w * .75f; val y = 100f + (H - 290 - hh) / 2
+        val a = RectF(W / 2 - w - 14, y, W / 2 - 14, y + hh); val b = RectF(W / 2 + 14, y, W / 2 + 14 + w, y + hh); k.sheet(c, a); k.sheet(c, b)
+        val s = min((w - 20) / photo.width, (hh - 20) / photo.height); val pw = photo.width * s; val ph = photo.height * s
+        c.drawBitmap(photo, null, RectF(a.centerX() - pw / 2, a.centerY() - ph / 2, a.centerX() + pw / 2, a.centerY() + ph / 2), k.fill(Color.WHITE))
+        val p = pic
+        if (busy) k.text(c, "Finding the lines", b.centerX(), b.centerY(), 28f, Pal.grey)
+        else if (p == null) k.wrap(c, "No clear lines in this photo. Try one with a plain background and good light.", b.centerX(), b.centerY() - 40, 26f, w - 60)
+        else { c.save(); c.translate(b.left, b.top); c.scale(w / PW, w / PW); k.line(Pal.ink, 5f); for (st in p.steps) for (q in st.paths) c.drawPath(q, k.p); c.restore() }
+        drawBtns(c)
+    }
+    override fun back() = app.go(Picker(app))
+}
+
+class Gallery(app: App) : Scroller(app) {
+    private var items: List<Shelf.Item> = emptyList(); private val thumbs = HashMap<String, Bitmap?>(); private var loaded = false; private var binning = false; private var ask: Shelf.Item? = null
+    override val view get() = RectF(40f, 104f, W - 40, H - 10)
+    private val cols = 4; private val gap = 22f; private val cw get() = (view.width() - gap * (cols - 1)) / cols; private val ch get() = (cw - 16) * .75f + 16
+    override fun shown() { load() }
+    private fun load() { app.host.background { val l = app.shelf.list(); val t = l.associate { it.id to BitmapFactory.decodeFile(File(it.dir, "thumb.png").path, BitmapFactory.Options().apply { inPreferredConfig = Bitmap.Config.RGB_565 }) }; app.host.ui { items = l; thumbs.clear(); thumbs.putAll(t); loaded = true; tall = ((l.size + cols - 1) / cols) * (ch + gap) + 20; top = top.coerceIn(0f, max(0f, tall - view.height())); if (l.isEmpty()) binning = false; refresh() } } }
+    override fun layout() {
+        ask?.let { a ->
+            val x = W / 2; val y = H / 2 + 90
+            btns.add(Btn(RectF(0f, 0f, W, H), draw = { _, _, _ -> }) {})
+            btns.add(plate(x - 250, y, 240f, 66f, "back", "Keep it", paper = true) { ask = null; refresh() }); btns.add(plate(x + 10, y, 240f, 66f, "bin", "Throw away", hot = true) { ask = null; app.shelf.delete(a); load() }); return }
+        btns.add(plate(20f, 20f, 180f, 62f, "back", "Back") { back() })
+        if (items.isNotEmpty()) btns.add(plate(W - 220, 20f, 200f, 62f, if (binning) "tick" else "bin", if (binning) "Done" else "Throw away", hot = binning) { binning = !binning; refresh() })
+    }
+    override fun draw(c: Canvas) {
+        k.mat(c, W, H); val v = view; c.save(); c.clipRect(0f, 94f, W, H)
+        items.forEachIndexed { i, it ->
+            val x = v.left + (i % cols) * (cw + gap); val y = v.top + (i / cols) * (ch + gap) - top; if (y < H && y + ch > 0) {
+                val r = RectF(x, y, x + cw, y + ch); k.sheet(c, r); thumbs[it.id]?.let { b -> c.drawBitmap(b, null, RectF(x + 8, y + 8, r.right - 8, r.bottom - 8), k.fill(Color.WHITE)) }
+                if (it.unfinished) { val t = RectF(x + 8, r.bottom - 44, x + 128, r.bottom - 8); k.box(c, t, 0f, Pal.sun); k.text(c, "Keep going", t.centerX(), t.centerY(), 19f, Pal.ink, true) }
+                if (binning) { c.drawCircle(r.right - 32, y + 32, 25f, k.fill(Pal.tomato)); k.icon(c, "bin", r.right - 32, y + 32, 27f, Color.WHITE) }
+            } }
+        c.restore(); bar(c); k.text(c, "My Pictures", W / 2, 50f, 40f, Color.WHITE, true)
+        if (loaded && items.isEmpty()) { k.text(c, "Nothing here yet", W / 2, H / 2 - 30, 40f, Color.WHITE, true); k.text(c, "Pictures you trace or draw are kept here for you.", W / 2, H / 2 + 24, 27f, Color.WHITE) }
+        ask?.let { a -> c.drawRect(0f, 0f, W, H, k.fill(Color.argb(150, 0, 20, 20))); val r = RectF(W / 2 - 290, H / 2 - 210, W / 2 + 290, H / 2 + 186); k.sheet(c, r)
+            thumbs[a.id]?.let { b -> c.drawBitmap(b, null, RectF(W / 2 - 120, r.top + 26, W / 2 + 120, r.top + 206), k.fill(Color.WHITE)) }; k.text(c, "Throw this picture away for good?", W / 2, H / 2 + 42, 30f, Pal.ink, true, maxW = 530f) }
+        drawBtns(c)
+    }
+    override fun tapAt(x: Float, y: Float) {
+        val v = view; val cx = ((x - v.left) / (cw + gap)).toInt(); val i = ((y - v.top) / (ch + gap)).toInt() * cols + cx; if (cx !in 0 until cols || i !in items.indices) return
+        if (binning) { ask = items[i]; refresh() } else app.shelf.open(items[i]) { s -> if (app.screen === this && s != null) { s.from = { Gallery(app) }; app.go(s) } }
+    }
+}
+
+class GrownUps(app: App) : Screen(app) {
+    private var note = ""; private var photos = 0; private var sure = false; private var busy = false; private var got = -1; private var state = ""; private var about: Update? = null
+    override fun shown() { app.host.background { val n = app.shelf.photos().size; app.host.ui { photos = n; refresh() } } }
+    override fun layout() {
+        btns.add(plate(20f, 20f, 180f, 62f, "back", "Back") { back() }); val x = W / 2 - 380
+        btns.add(Btn(RectF(x, 150f, x + 760, 250f), draw = { c, r, _ -> k.sheet(c, r); k.text(c, "Draw with a finger", r.left + 28, r.top + 34, 27f, Pal.ink, true, Paint.Align.LEFT)
+            k.text(c, "Turn on if the pen is lost or not working. Resting hands will leave marks.", r.left + 28, r.top + 70, 20f, Pal.grey, false, Paint.Align.LEFT, 580f)
+            val s = RectF(r.right - 116, r.centerY() - 26, r.right - 24, r.centerY() + 26); k.box(c, s, 26f, if (app.fingers) Pal.leaf else Color.rgb(0x9A, 0xA8, 0xB8)); c.drawCircle(if (app.fingers) s.right - 26 else s.left + 26, s.centerY(), 21f, k.fill(Color.WHITE)) }) { app.fingers = !app.fingers; app.host.setFlag("fingers", app.fingers); redraw() })
+        btns.add(plate(x + 480, 300f, 256f, 62f, "photo", "Copy to Photos", paper = true) { note = "Copying pictures"; redraw(); app.host.background { val f = app.shelf.exportAll(); app.host.ui { app.host.copyToPhotos(f) { n -> note = if (n == 0) "There were no pictures to copy." else if (n == 1) "Copied 1 picture to Photos." else "Copied $n pictures to Photos."; redraw() } } } })
+        btns.add(plate(x + 480, 420f, 256f, 62f, "bin", if (sure) "Yes, remove" else "Remove", photos > 0, hot = sure, paper = true) { if (!sure) { sure = true; note = "Press again to remove them for good."; refresh(); return@plate }; sure = false; app.shelf.deletePhotos(); photos = 0; note = "Photo tracings removed. Finished drawings are still in My Pictures."; refresh() })
+        val u = app.update
+        btns.add(plate(x + 480, 540f, 256f, 62f, "down", if (got >= 0) "$got%" else if (busy) "Checking" else if (u != null) "Update to ${u.version}" else "Check now", !busy, hot = u != null, paper = true) {
+            busy = true; state = ""
+            if (u == null) app.host.findUpdate { n, e -> busy = false; app.update = n; state = e ?: if (n == null) "You have the newest version." else ""; about = n; if (app.screen === this) refresh() }
+            else { got = 0; app.host.install(u, { got = it; if (app.screen === this) refresh() }) { m -> busy = false; got = -1; state = m; about = u; if (app.screen === this) refresh() } }
+            refresh() })
+    }
+    override fun draw(c: Canvas) {
+        k.mat(c, W, H); k.text(c, "Grown-ups", W / 2, 50f, 40f, Color.WHITE, true); val x = W / 2 - 380
+        k.sheet(c, RectF(x, 280f, x + 760, 380f)); k.text(c, "Save copies of every drawing", x + 28, 314f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, "So you can print or share them.", x + 28, 350f, 20f, Pal.grey, false, Paint.Align.LEFT)
+        k.sheet(c, RectF(x, 400f, x + 760, 500f)); k.text(c, "Remove photo tracings", x + 28, 434f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, if (photos == 1) "There is 1 in the Trace list." else "There are $photos in the Trace list.", x + 28, 470f, 20f, Pal.grey, false, Paint.Align.LEFT)
+        k.sheet(c, RectF(x, 520f, x + 760, 620f)); k.text(c, "App version ${app.host.version}", x + 28, 554f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, if (got >= 0) "Downloading the update." else if (state.isNotEmpty() && about === app.update) state else if (app.update != null) "A new version is ready." else "New versions appear here.", x + 28, 590f, 20f, Pal.grey, false, Paint.Align.LEFT, 440f)
+        k.text(c, note, W / 2, 660f, 24f, Color.WHITE, true, maxW = 760f); k.text(c, "Drawings and photos stay on this tablet. The app only goes online to look for updates.", W / 2, H - 60, 21f, Color.WHITE); drawBtns(c)
+    }
+}

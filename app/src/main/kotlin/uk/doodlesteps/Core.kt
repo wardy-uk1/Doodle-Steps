@@ -1,0 +1,101 @@
+package uk.doodlesteps
+
+import android.graphics.*
+import java.io.File
+import kotlin.math.*
+
+/** Everything the app needs from Android, so the rest can be run and tested without a tablet. */
+interface Host {
+    val dir: File
+    val font: Typeface
+    val bold: Typeface
+    fun asset(name: String): String
+    fun invalidate()
+    fun later(ms: Long, f: () -> Unit)
+    fun background(work: () -> Unit)      // one at a time, in order
+    fun ui(f: () -> Unit)
+    fun now(): Long
+    fun getFlag(k: String, d: Boolean): Boolean
+    fun setFlag(k: String, v: Boolean)
+    fun pickPhoto(done: (Bitmap?) -> Unit)
+    fun copyToPhotos(files: List<File>, done: (Int) -> Unit)
+    fun leave()
+    val version: String
+    /** Looks for a newer version. The second value says what went wrong, if anything did. */
+    fun findUpdate(done: (Update?, String?) -> Unit)
+    /** Downloads it and hands it to Android to install. Finishes with a message to show. */
+    fun install(u: Update, progress: (Int) -> Unit, done: (String) -> Unit)
+}
+
+object Pal {
+    val mat = Color.rgb(0x1F, 0x6F, 0x68); val matDark = Color.rgb(0x17, 0x57, 0x52); val matLine = Color.argb(46, 255, 255, 255)
+    val ink = Color.rgb(0x1E, 0x2A, 0x4A); val paper = Color.WHITE; val shade = Color.argb(70, 0, 20, 20)
+    val sun = Color.rgb(0xFF, 0xC9, 0x3C); val tomato = Color.rgb(0xD9, 0x3F, 0x2B); val leaf = Color.rgb(0x1F, 0x8A, 0x5B)
+    val soft = Color.rgb(0xE3, 0xEE, 0xEC); val grey = Color.rgb(0x5B, 0x68, 0x78)
+    val simple = intArrayOf(c(0x1E2A4A), c(0xE0392B), c(0xFF8A1F), c(0xFFC93C), c(0x7CC242), c(0x1F8A5B), c(0x39B7E8), c(0x2B62C9), c(0x8A56C9), c(0xF277AE), c(0x8A5A33), c(0xF2BE98), c(0x8E99A8), c(0xFFFFFF))
+    private fun c(v: Int) = v or (0xFF shl 24)
+}
+
+const val DW = 1800; const val DH = 1350        // drawing size in pixels
+const val PW = 800f; const val PH = 600f         // picture (tracing) units
+const val P2D = DW / PW
+
+class Step(val caption: String, val paths: List<Path>, val raw: List<String>)
+class Pic(val id: String, val name: String, val group: String, val level: Int, val steps: List<Step>)
+
+fun parsePath(s: String): Path {
+    val p = Path(); val t = s.replace("M", " M ").replace("L", " L ").replace("C", " C ").replace("Z", " Z ").trim().split(Regex("\\s+"))
+    var i = 0; var cmd = ' '; fun n() = t[i++].toFloat()
+    while (i < t.size) {
+        if (t[i].length == 1 && t[i][0] in "MLCZ") { cmd = t[i++][0]; if (cmd == 'Z') { p.close(); continue } }
+        when (cmd) {
+            'M' -> { p.moveTo(n(), n()); cmd = 'L' }
+            'L' -> p.lineTo(n(), n())
+            'C' -> p.cubicTo(n(), n(), n(), n(), n(), n())
+            else -> i++
+        }
+    }
+    return p
+}
+
+fun parsePics(text: String): List<Pic> {
+    val out = ArrayList<Pic>(); var head: List<String>? = null; var steps = ArrayList<Step>(); var cap = ""; var raw = ArrayList<String>()
+    fun endStep() { if (raw.isNotEmpty()) steps.add(Step(cap, raw.map { parsePath(it) }, raw)); raw = ArrayList() }
+    fun endPic() { endStep(); head?.let { if (steps.isNotEmpty()) out.add(Pic(it[0], it[1], it[2], it[3].toInt(), steps)) }; steps = ArrayList() }
+    for (l in text.lineSequence()) when {
+        l.isBlank() -> {}
+        l[0] == '#' -> { endPic(); head = l.substring(1).split("|") }
+        l[0] == '=' -> { endStep(); cap = l.substring(1) }
+        else -> raw.add(l)
+    }
+    endPic(); return out
+}
+
+fun picText(p: Pic) = buildString {
+    append("#${p.id}|${p.name}|${p.group}|${p.level}\n")
+    for (s in p.steps) { append("=${s.caption}\n"); s.raw.forEach { append(it).append('\n') } }
+}
+
+class Sticker(val name: String, val parts: List<Pair<Int, Path>>) {
+    fun draw(c: Canvas, x: Float, y: Float, size: Float, p: Paint) {
+        c.save(); c.translate(x - size / 2, y - size / 2); c.scale(size / 100, size / 100)
+        p.reset(); p.isAntiAlias = true
+        for ((col, path) in parts) { p.color = col; c.drawPath(path, p) }
+        c.restore()
+    }
+}
+fun parseStickers(t: String): List<Sticker> {
+    val out = ArrayList<Sticker>(); var name = ""; var parts = ArrayList<Pair<Int, Path>>()
+    fun end() { if (parts.isNotEmpty()) out.add(Sticker(name, parts)); parts = ArrayList() }
+    for (l in t.lineSequence()) if (l.isNotBlank()) {
+        if (l[0] == '#' && !l.contains(" M")) { end(); name = l.substring(1) }
+        else { val k = l.indexOf(' '); parts.add(Color.parseColor(l.substring(0, k)) to parsePath(l.substring(k + 1))) }
+    }
+    end(); return out
+}
+
+enum class Kind { PEN, ERASER, FINGER }
+enum class Act { DOWN, MOVE, UP, CANCEL }
+class Ptr(val act: Act, val id: Int, val x: Float, val y: Float, val pressure: Float, val kind: Kind)
+
+fun lerp(a: Float, b: Float, t: Float) = a + (b - a) * t

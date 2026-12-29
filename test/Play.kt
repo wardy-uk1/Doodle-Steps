@@ -1,0 +1,110 @@
+import android.graphics.*
+import uk.doodlesteps.*
+import java.io.File
+import kotlin.math.*
+
+class TH : Host {
+    var clock = 1_800_000_000_000L; class J(val at: Long, val f: () -> Unit); val q = ArrayList<J>(); var left = false; val flags = HashMap<String, Boolean>(); var photo: Bitmap? = null; var copied = 0
+    override val dir = File("/tmp/data").apply { mkdirs() }
+    override val font = Typeface.createFromFile("/tmp/assets/Andika-Regular.ttf"); override val bold = Typeface.createFromFile("/tmp/assets/Andika-Bold.ttf")
+    override fun asset(name: String) = File("/tmp/assets/$name").readText()
+    override fun invalidate() {}
+    override fun later(ms: Long, f: () -> Unit) { q.add(J(clock + ms, f)) }
+    override fun background(work: () -> Unit) = work()
+    override fun ui(f: () -> Unit) = f()
+    override fun now() = clock
+    override fun getFlag(k: String, d: Boolean) = flags[k] ?: d
+    override fun setFlag(k: String, v: Boolean) { flags[k] = v }
+    override fun pickPhoto(done: (Bitmap?) -> Unit) = done(photo)
+    override fun copyToPhotos(files: List<File>, done: (Int) -> Unit) { copied = files.size; done(files.size) }
+    override fun leave() { left = true }
+    override val version = "1.2"; var offer: Update? = null; var trouble: String? = null; var installed: Update? = null
+    override fun findUpdate(done: (Update?, String?) -> Unit) = done(offer, trouble)
+    override fun install(u: Update, progress: (Int) -> Unit, done: (String) -> Unit) { installed = u; progress(45); Play.shot("40down"); done("Press Update when Android asks.") }
+    fun run(ms: Long) { val end = clock + ms; while (true) { val j = q.filter { it.at <= end }.minByOrNull { it.at } ?: break; q.remove(j); clock = max(clock, j.at); j.f() }; clock = end }
+}
+object Play {
+    lateinit var h: TH; lateinit var a: App; val W = 2400; val H = 1600; var fails = 0
+    fun shot(n: String, w: Int = W, hh: Int = H) { val b = Bitmap.createBitmap(w, hh, Bitmap.Config.ARGB_8888); a.draw(Canvas(b)); val s = Bitmap.createScaledBitmap(b, w / 2, hh / 2, true); java.io.FileOutputStream("/tmp/$n.png").use { s.compress(Bitmap.CompressFormat.PNG, 90, it) }; println("shot $n ${a.screen.javaClass.simpleName}") }
+    fun check(n: String, ok: Boolean) { println((if (ok) "PASS " else "FAIL ") + n); if (!ok) fails++ }
+    val S get() = H / 800f
+    fun tap(x: Float, y: Float, k: Kind = Kind.PEN) { a.ptr(Act.DOWN, 9, x * S, y * S, .5f, k); h.run(30); a.ptr(Act.UP, 9, x * S, y * S, .5f, k); h.run(30) }
+    fun line(pts: List<PointF>, k: Kind = Kind.PEN, id: Int = 1, pr: (Float) -> Float = { .3f + .4f * sin(it * 3.14f) }, end: Act = Act.UP) { pts.forEachIndexed { i, p -> a.ptr(if (i == 0) Act.DOWN else Act.MOVE, id, p.x * S, p.y * S, pr(i / pts.size.toFloat()), k); h.run(4) }; a.ptr(end, id, pts.last().x * S, pts.last().y * S, 0f, k); h.run(20) }
+    fun board() = a.screen as Board
+    fun wave(x: Float, y: Float, l: Float) = (0..60).map { PointF(x + l * it / 60, y + 16 * sin(it / 6f)) }
+    fun circle(x: Float, y: Float, r: Float, to: Int = 72) = (0..to).map { PointF(x + r * cos(it * PI.toFloat() / 36), y + r * sin(it * PI.toFloat() / 36)) }
+    fun tracePts(p: Path): List<List<PointF>> { val m = PathMeasure(p, false); val out = ArrayList<List<PointF>>(); val r = board().paper; val s = r.width() / PW; val rnd = java.util.Random(3); val xy = FloatArray(2)
+        do { val n = max(3, (m.length / 7).toInt()); out.add((0..n).map { m.getPosTan(m.length * it / n, xy, null); PointF(r.left + xy[0] * s + (2.2f * sin(it / 3f)) + rnd.nextFloat(), r.top + xy[1] * s + 2 * cos(it / 4f)) }) } while (m.nextContour()); return out }
+    val early = ArrayList<String>()
+    fun doStep(t: Trace) { val s0 = t.step; val all = t.pic.steps[s0].paths.flatMap { tracePts(it) }; all.forEachIndexed { i, l -> if (!t.canDraw || t.step != s0) early.add("${t.pic.id}/$s0 ${i}of${all.size}"); line(l) } }
+
+    @JvmStatic fun main(v: Array<String>) {
+        com.android.internal.util.WithFramework.registerNatives(); Class.forName("android.graphics.Typeface"); File("/tmp/data").deleteRecursively()
+        h = TH(); a = App(h); a.size(W, H); a.screen.shown(); shot("01home")
+        tap(W / S - 110, 53f); check("one tap opens grown-ups", a.screen is GrownUps); a.back()
+        for (kind in listOf(Kind.FINGER, Kind.PEN)) { a.fingers = false; h.run(500); tap(130f, 60f, kind); check("$kind tap switches to finger", a.fingers && h.flags["fingers"] == true); if (kind == Kind.FINGER) shot("01b"); a.go(Editor.blank(a)); h.run(1000)
+            line(wave(400f, 300f, 300f), Kind.FINGER); check("finger draws", !(a.screen as Editor).doc.isBlank()); a.go(Home(a)); tap(130f, 60f, kind); check("$kind tap switches back to pen", !a.fingers && h.flags["fingers"] == false); h.run(3500); a.go(Editor.blank(a)); h.run(1000); line(wave(400f, 300f, 300f), Kind.FINGER); check("finger no longer draws", (a.screen as Editor).doc.isBlank()); line(wave(400f, 300f, 300f)); check("pen draws", !(a.screen as Editor).doc.isBlank()); a.go(Home(a)) }
+        a.shelf.savePhoto(a.pics[0]); a.go(GrownUps(a)); tap(830f, 450f); check("remove asks first", a.shelf.photos().size == 1); shot("23b"); tap(830f, 450f); check("then removes", a.shelf.photos().isEmpty())
+        File("/tmp/data").deleteRecursively(); a.go(Home(a)); h.run(4000)
+        fun backTap() { val b = a.screen; if (b is Trace) tap(W / S - 118, 50f) else if (b is Editor) tap(W / S - 126, 50f) else tap(80f, 50f) }
+        a.go(Picker(a)); backTap(); check("back: picker to home", a.screen is Home); a.go(GrownUps(a)); backTap(); check("back: grown-ups to home", a.screen is Home); a.go(Gallery(a)); backTap(); check("back: gallery to home", a.screen is Home)
+        a.go(Trace(a, a.pics.first { it.id == "s_circle" })); backTap(); check("back: trace to picker", a.screen is Picker); a.go(Editor.blank(a)); h.run(1000); line(wave(400f, 300f, 300f)); backTap(); check("back: free draw to home, saved", a.screen is Home && a.shelf.list().size == 1)
+        a.go(Gallery(a)); tap(180f, 200f); check("opened from gallery", a.screen is Editor); backTap(); check("back: drawing to gallery", a.screen is Gallery)
+        Trace(a, a.pics.first { it.id == "s_circle" }).let { t -> a.go(t); h.run(1000); doStep(t); h.run(700); tap(board().paper.centerX(), 750f); check("colouring", a.screen is Editor); backTap(); check("back: colouring to picker, saved", a.screen is Picker && a.shelf.list().size == 2) }
+        a.go(Trace(a, a.pics.first { it.id == "cat" })); tap(W / S - 50, 50f); check("home button still works", a.screen is Home); File("/tmp/data").deleteRecursively(); a.go(Home(a)); h.run(1000)
+        fun rel(tag: String, name: String = "DoodleSteps.apk", host: String = "https://github.com/wardy-uk1/Doodle-Steps/releases/download/", pre: Boolean = false) = """{"tag_name":"$tag","draft":false,"prerelease":$pre,"assets":[{"name":"notes.txt","browser_download_url":"${host}x/notes.txt","size":3},{"name":"$name","browser_download_url":"$host$tag/$name","size":99,"digest":"sha256:ab12"}]}"""
+        check("newer release found", Updates.read(rel("v1.10"), "1.9")?.let { it.version == "1.10" && it.sha256 == "ab12" && it.size == 99L } == true); check("same, older, test and foreign ignored", listOf(rel("v1.2"), rel("v1.1.9"), rel("v2.0", pre = true), rel("v2.0", name = "other.apk"), rel("v2.0", host = "https://evil.example/")).all { Updates.read(it, "1.2") == null })
+        a.go(GrownUps(a)); tap(830f, 570f); check("no update", a.update == null); shot("41none"); h.trouble = "No internet. Check the wifi and try again."; tap(830f, 570f); h.trouble = null; h.offer = Update("1.3", "u", 9, null); a.lookForUpdate(); shot("42ready"); a.go(Home(a)); shot("43dot"); a.go(GrownUps(a)); tap(830f, 570f); check("update installs", h.installed?.version == "1.3"); a.update = null; h.offer = null; a.go(Home(a))
+        // --- picker
+        tap(250f, 400f); check("home opens picker", a.screen is Picker); shot("02picker"); Picker.group = "Fairies and Magic"; a.go(Picker(a)); shot("03fairies"); Picker.group = "Sparkly Things"; a.go(Picker(a)); shot("04b"); Picker.group = "Horses"; a.go(Picker(a)); shot("04c"); Picker.group = "Letters"; a.go(Picker(a)); shot("04letters")
+        line((0..20).map { PointF(700f, 700f - it * 25) }, Kind.FINGER); shot("05scrolled"); check("scrolls", (a.screen as Scroller).top > 100)
+        // --- trace a cat with the pen
+        a.go(Trace(a, a.pics.first { it.id == "cat" })); var t = a.screen as Trace; shot("06trace0"); doStep(t); check("step 1 finishes when traced", t.step == 0 || t.step == 1); h.run(200); shot("07pop"); h.run(600); check("moves to step 2", t.step == 1)
+        val l1 = tracePts(t.pic.steps[1].paths[0])[0]; line(l1); check("half a step does not finish it", t.step == 1); h.run(700); check("still step 2", t.step == 1); shot("08half")
+        a.pause(); check("unfinished picture is saved", a.shelf.list().let { it.size == 1 && it[0].unfinished })
+        // undo steps back
+        tap(1115f, 155f); tap(1115f, 155f); h.run(600); check("undo returns to step 1", t.step == 0); doStep(t); h.run(700)
+        tap(1115f, H / S / 2); h.run(900); shot("09showme"); h.run(9000)
+        tap(1115f, H / S / 2 + 120); h.run(700); check("do it for me moves on", t.step == 2)
+        a.go(Home(a)); h.run(50); shot("10home_after"); a.go(Gallery(a)); shot("11gallery1"); tap(180f, 200f); h.run(50); check("gallery reopens tracing at same step", a.screen is Trace && (a.screen as Trace).step == 2)
+        t = a.screen as Trace; while (!t.done) { doStep(t); h.run(700) }; shot("12done"); tap(board().paper.centerX(), 750f); check("colour it in opens editor", a.screen is Editor)
+        val r = board().paper; fun p(x: Float, y: Float) = PointF(r.left + x / PW * r.width(), r.top + y / PH * r.height())
+        val e = a.screen as Editor; e.tool = Tool.FILL; e.color = Pal.simple[2]; p(400f, 160f).let { tap(it.x, it.y) }; p(400f, 420f).let { tap(it.x, it.y) }; e.color = Pal.simple[9]; p(302f, 100f).let { tap(it.x, it.y) }; e.color = Pal.simple[6]; p(100f, 100f).let { tap(it.x, it.y) }; shot("13coloured")
+        check("fill stays inside the lines", e.doc.flatten(800, 600).let { it.getPixel(400, 160) == Pal.simple[2] && it.getPixel(60, 300) == Pal.simple[6] && it.getPixel(302, 100) == Pal.simple[9] })
+        // --- free draw, simple
+        a.go(Editor.blank(a)); var f = a.screen as Editor; check("editor pen area", f.paper.width() > 700)
+        val y0 = f.paper.top; val x0 = f.paper.left
+        f.size = 1; f.tool = Tool.PENCIL; line(wave(x0 + 40, y0 + 60, 380f)); f.tool = Tool.FELT; f.color = Pal.simple[1]; line(wave(x0 + 40, y0 + 130, 380f)); f.tool = Tool.PAINT; f.color = Pal.simple[7]; line(wave(x0 + 40, y0 + 210, 380f)); f.size = 2; f.color = Pal.simple[3]; line(wave(x0 + 40, y0 + 300, 380f)); f.tool = Tool.PENCIL; f.color = Pal.simple[5]; line(wave(x0 + 40, y0 + 390, 380f))
+        f.size = 1; f.tool = Tool.FELT; f.color = Pal.simple[0]; line(circle(x0 + 620, y0 + 180, 110f, 71)); f.tool = Tool.FILL; f.color = Pal.simple[9]; tap(x0 + 620, y0 + 180); f.tool = Tool.RUBBER; line(wave(x0 + 480, y0 + 180, 280f))
+        val d = f.doc; check("fill does not leak through a small gap", (Color.alpha(d.layer.bmp.getPixel(1700, 100)) == 0))
+        f.tool = Tool.STICKER; for (i in 0..4) { f.sticker = i * 3; tap(x0 + 80 + i * 160, y0 + 520) }; f.refresh(); shot("14simple")
+        // palm and fingers
+        f.tool = Tool.FELT; val dep = d.undoDepth; h.run(1000); line(wave(x0 + 40, y0 + 450, 300f), Kind.FINGER); check("finger does not draw", d.undoDepth == dep); shot("15hint"); h.run(4000)
+        a.ptr(Act.DOWN, 1, (x0 + 100) * S, (y0 + 450) * S, .4f, Kind.PEN); a.ptr(Act.DOWN, 2, (x0 + 200) * S, 760 * S, .5f, Kind.FINGER); a.ptr(Act.DOWN, 3, (x0 + 260) * S, (y0 + 600) * S, .5f, Kind.FINGER); val col = f.color
+        for (i in 1..30) { a.ptr(Act.MOVE, 1, (x0 + 100 + i * 8) * S, (y0 + 450) * S, .4f, Kind.PEN); a.ptr(Act.MOVE, 3, (x0 + 260 + i * 5) * S, (y0 + 600) * S, .5f, Kind.FINGER); h.run(5) }; a.ptr(Act.UP, 1, (x0 + 340) * S, (y0 + 450) * S, 0f, Kind.PEN); a.ptr(Act.UP, 2, (x0 + 200) * S, 760 * S, 0f, Kind.FINGER); a.ptr(Act.UP, 3, (x0 + 400) * S, (y0 + 600) * S, 0f, Kind.FINGER)
+        check("palm ignored while drawing", f.color == col && f.zoom == 1f && d.undoDepth == dep + 1)
+        h.run(1000); a.ptr(Act.DOWN, 1, 500 * S, 400 * S, .5f, Kind.FINGER); a.ptr(Act.DOWN, 2, 600 * S, 400 * S, .5f, Kind.FINGER); for (i in 1..20) { a.ptr(Act.MOVE, 1, (500 - i * 5) * S, 400 * S, .5f, Kind.FINGER); a.ptr(Act.MOVE, 2, (600 + i * 5) * S, 400 * S, .5f, Kind.FINGER) }; a.ptr(Act.UP, 1, 400 * S, 400 * S, 0f, Kind.FINGER); a.ptr(Act.UP, 2, 700 * S, 400 * S, 0f, Kind.FINGER)
+        check("two fingers zoom", f.zoom > 2.5f); shot("16zoom"); f.zoom = 1f; f.panX = 0f; f.panY = 0f; h.run(1000)
+        // undo everything gives a clean page, redo restores
+        val full = d.flatten(450, 337); var n = 0; while (d.canUndo) { d.undo(); n++ }; check("undo $n steps leaves a blank page", d.isBlank()); while (d.canRedo) d.redo(); check("redo restores exactly", d.flatten(450, 337).sameAs(full))
+        // rubber button on pen, clear
+        f.tool = Tool.FELT; val a0 = d.flatten(450, 337); line(wave(x0 + 40, y0 + 130, 200f), Kind.ERASER); check("pen's rubber end rubs out", !d.flatten(450, 337).sameAs(a0)); tap(1110f, 210f); shot("17clear"); tap(f.paper.centerX() + 130, 400f + 50); check("rub all out", d.isBlank()); d.undo(); check("rub all out can be undone", !d.isBlank())
+        tap(60f, 635f); f.refresh(); shot("18stickers"); a.back()
+        // --- artist
+        tap(1170f, H / S - 46); check("artist view on", a.artist); f.tool = Tool.FELT; val b4 = d.layers.size; d.addLayer("Layer 2"); f.refresh(); f.color = Color.rgb(20, 120, 200); f.size = 2; line(wave(x0 + 460, y0 + 330, 300f)); f.color = Pal.simple[3]; line(wave(x0 + 460, y0 + 360, 300f)); f.tool = Tool.BLEND; for (i in 0..5) line((0..20).map { PointF(x0 + 480 + i * 46f, y0 + 300 + it * 5f) }); shot("19artist")
+        tap(840f, 752f); shot("20colour")
+        val c0 = f.color; line(listOf(PointF(f.paper.centerX() - 100, 420f), PointF(f.paper.centerX(), 350f))); shot("20colour"); check("colour picker changes colour", f.color != c0); a.back()
+        d.removeLayer(); check("layer removed", d.layers.size == b4); d.undo(); check("layer removal undone", d.layers.size == b4 + 1); f.touched = true
+        val before = d.flatten(450, 337); a.go(Gallery(a)); shot("21gallery"); val it0 = a.shelf.list(); check("two pictures saved", it0.size == 2); tap(180f, 200f); check("reopened drawing is identical", (a.screen as Editor).doc.let { it.layers.size == b4 + 1 && it.flatten(450, 337).sameAs(before) })
+        a.go(Gallery(a)); tap(1090f, 50f); tap(180f, 200f); shot("22bin"); tap(700f, 520f); check("thrown away", a.shelf.list().size == 1)
+        a.go(GrownUps(a)); h.run(10); tap(830f, 330f); shot("23grown"); check("copies made", h.copied == 1); tap(600f, 200f); check("finger drawing on", a.fingers); a.go(Editor.blank(a)); f = a.screen as Editor; h.run(1000); line(wave(f.paper.left + 50, 300f, 300f), Kind.FINGER); check("finger draws when allowed", !f.doc.isBlank()); a.fingers = false
+        a.go(Home(a)); a.go(Editor.blank(a)); a.go(Home(a)); check("blank page is not saved", a.shelf.list().size == 2)
+        // letters and an awkward screen shape
+        a.go(Trace(a, a.pics.first { it.id == "l_a" })); shot("24letter"); a.go(Trace(a, a.pics.first { it.id == "fairy" })); shot("25fairy")
+        a.size(1280, 800); shot("26small", 1280, 800); a.size(1600, 1600); shot("27square", 1600, 1600); a.go(Editor.blank(a)); shot("28square", 1600, 1600); a.size(W, H)
+        // every picture can be finished by tracing it
+        val bad = a.pics.filter { q -> val s = Trace(a, q); a.go(s); var g = 0; while (!s.done && g++ < 12) { doStep(s); h.run(600) }; a.shelf.list().filter { i -> i.unfinished }.forEach { a.shelf.delete(it) }; if (!s.done) println("stuck ${q.id} step ${s.step}"); val ok = s.done; for (l in s.doc.layers) if (ok) {}; ok.not() }; check("all ${a.pics.size} pictures can be completed", bad.isEmpty())
+        println("finished early: ${early.size} $early")
+        println(if (fails == 0) "ALL GOOD" else "$fails FAILED")
+    }
+}

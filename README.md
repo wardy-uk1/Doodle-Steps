@@ -1,0 +1,26 @@
+# Doodle Steps
+
+A learn-to-draw app for Android tablets with a pen. Trace a picture one step at a time, or draw freely.
+
+- 104 pictures in 11 groups, plus tracing from your own photos
+- Only the pen draws, so a resting hand leaves no marks. Two fingers zoom.
+- No adverts or accounts. Drawings and photos stay on the tablet.
+- Updates itself from this repo's releases, under Grown-ups
+
+## Building
+
+`./build.sh` makes `out/DoodleSteps.apk`. It needs a JDK, the Kotlin compiler, aapt, zipalign and the Android SDK. Set `SDK` and `KC` to where yours are.
+
+## Releasing a new version
+
+Raise `versionCode` and `versionName` in `app/src/main/AndroidManifest.xml` and push to `main`. GitHub builds it, signs it and publishes the release, and the app offers it as an update.
+
+Signing uses a repository secret called `SIGNING`. Every update must be signed with the same key or Android will refuse it, so keep a private copy.
+
+## Changing the pictures
+
+Pictures are drawn in code in `tools/pics.py`. Run `python3 tools/pics.py` from this folder, then build again.
+
+## Font
+
+Andika by SIL International, under the SIL Open Font License (`app/src/main/assets/Andika-OFL.txt`).

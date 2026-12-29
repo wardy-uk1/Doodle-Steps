@@ -1,0 +1,151 @@
+package uk.doodlesteps
+
+import android.app.Activity
+import android.app.PendingIntent
+import android.content.pm.PackageInstaller
+import android.net.Uri
+import android.provider.Settings
+import java.net.HttpURLConnection
+import java.net.URL
+import java.security.MessageDigest
+import android.content.ContentValues
+import android.content.Intent
+import android.graphics.*
+import android.os.*
+import android.provider.MediaStore
+import android.view.*
+import java.io.File
+import java.util.concurrent.Executors
+
+/** Connects the app to Android: the window, pen input, photo picker and storage. */
+class MainActivity : Activity(), Host {
+    private lateinit var app: App; private lateinit var view: Pad
+    private val main = Handler(Looper.getMainLooper()); private val worker = Executors.newSingleThreadExecutor()
+    private var picked: ((Bitmap?) -> Unit)? = null
+    override val dir: File get() = filesDir
+    override val font: Typeface by lazy { Typeface.createFromAsset(assets, "Andika-Regular.ttf") }
+    override val bold: Typeface by lazy { Typeface.createFromAsset(assets, "Andika-Bold.ttf") }
+    private val prefs by lazy { getSharedPreferences("settings", MODE_PRIVATE) }
+
+    override fun onCreate(b: Bundle?) {
+        super.onCreate(b)
+        window.attributes = window.attributes.apply { layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES }
+        app = App(this); view = Pad(); setContentView(view); view.requestFocus(); app.screen.shown()
+    }
+    override fun onWindowFocusChanged(f: Boolean) { super.onWindowFocusChanged(f); if (f) fullScreen() }
+    @Suppress("DEPRECATION")
+    private fun fullScreen() {
+        if (Build.VERSION.SDK_INT >= 30) { window.setDecorFitsSystemWindows(false); window.insetsController?.let { it.hide(WindowInsets.Type.systemBars()); it.systemBarsBehavior = WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE } }
+        else window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY or View.SYSTEM_UI_FLAG_FULLSCREEN or View.SYSTEM_UI_FLAG_HIDE_NAVIGATION or View.SYSTEM_UI_FLAG_LAYOUT_STABLE or View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN or View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION
+    }
+    override fun onResume() { super.onResume(); app.lookForUpdate(); waiting?.let { w -> waiting = null; if (packageManager.canRequestPackageInstalls()) w() else installDone?.invoke("Android needs your permission first. Press Update to try again.") } }
+    override fun onDestroy() { InstallReceiver.heard = null; super.onDestroy() }
+    override fun onPause() { super.onPause(); app.pause() }
+    @Deprecated("Deprecated in Java") override fun onBackPressed() = app.back()
+
+    override fun asset(name: String) = assets.open(name).bufferedReader().use { it.readText() }
+    override fun invalidate() { if (::view.isInitialized) view.invalidate() }
+    override fun later(ms: Long, f: () -> Unit) { main.postDelayed(f, ms) }
+    override fun background(work: () -> Unit) { worker.execute { try { work() } catch (e: Exception) { android.util.Log.e("DoodleSteps", "background work failed", e) } } }
+    override fun ui(f: () -> Unit) { main.post(f) }
+    override fun now() = System.currentTimeMillis()
+    override fun getFlag(k: String, d: Boolean) = prefs.getBoolean(k, d)
+    override fun setFlag(k: String, v: Boolean) { prefs.edit().putBoolean(k, v).apply() }
+    // ---- updates from GitHub
+    private val net = Executors.newSingleThreadExecutor(); private var waiting: (() -> Unit)? = null; private var installDone: ((String) -> Unit)? = null
+    override val version: String get() = packageManager.getPackageInfo(packageName, 0).versionName ?: "0"
+    private fun open(url: String) = (URL(url).openConnection() as HttpURLConnection).apply { connectTimeout = 15000; readTimeout = 30000; setRequestProperty("User-Agent", "DoodleSteps/$version") }
+    override fun findUpdate(done: (Update?, String?) -> Unit) = net.execute {
+        var u: Update? = null; var e: String? = null
+        try { val h = open(Updates.LATEST); h.setRequestProperty("Accept", "application/vnd.github+json")
+            when (h.responseCode) { 200 -> u = Updates.read(h.inputStream.bufferedReader().use { it.readText() }, version); 404 -> e = "No versions have been released yet."; else -> e = "GitHub is busy. Try again later." }; h.disconnect()
+        } catch (x: java.io.IOException) { e = "No internet. Check the wifi and try again." } catch (x: Exception) { android.util.Log.e("DoodleSteps", "update check failed", x); e = "The check didn't work. Try again later." }
+        ui { done(u, e) }
+    }
+    override fun install(u: Update, progress: (Int) -> Unit, done: (String) -> Unit) {
+        installDone = done
+        if (!packageManager.canRequestPackageInstalls()) {
+            waiting = { install(u, progress, done) }
+            try { startActivity(Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:$packageName"))) } catch (e: Exception) { waiting = null; done("Allow Doodle Steps to install apps in the tablet's settings, then try again.") }
+            return
+        }
+        net.execute {
+            val f = File(cacheDir, "update.apk")
+            try {
+                val h = open(u.url); if (h.responseCode != 200) throw java.io.IOException("answer ${h.responseCode}"); val total = if (u.size > 0) u.size else h.contentLengthLong
+                val sum = MessageDigest.getInstance("SHA-256"); var n = 0L; var last = -1
+                h.inputStream.use { i -> f.outputStream().use { o -> val buf = ByteArray(65536); while (true) { val r = i.read(buf); if (r < 0) break; o.write(buf, 0, r); sum.update(buf, 0, r); n += r; val p = if (total > 0) (n * 100 / total).toInt().coerceAtMost(100) else 0; if (p != last) { last = p; ui { progress(p) } } } } }
+                val hex = sum.digest().joinToString("") { "%02x".format(it) }
+                if ((u.size > 0 && n != u.size) || (u.sha256 != null && !u.sha256.equals(hex, true)) || packageManager.getPackageArchiveInfo(f.path, 0)?.packageName != packageName) { ui { done("The download was damaged. Try again.") }; return@execute }
+                ui { app.pause() }                                   // save the drawing before Android restarts the app
+                InstallReceiver.heard = { i -> heard(i) }
+                val pi = packageManager.packageInstaller; val id = pi.createSession(PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL).apply { setAppPackageName(packageName); setSize(n) })
+                pi.openSession(id).use { s -> s.openWrite("DoodleSteps", 0, n).use { o -> f.inputStream().use { it.copyTo(o) }; s.fsync(o) }
+                    s.commit(PendingIntent.getBroadcast(this, id, Intent(this, InstallReceiver::class.java), PendingIntent.FLAG_UPDATE_CURRENT or if (Build.VERSION.SDK_INT >= 31) PendingIntent.FLAG_MUTABLE else 0).intentSender) }
+            } catch (e: java.io.IOException) { ui { done("The download stopped. Check the wifi and try again.") } } catch (e: Exception) { android.util.Log.e("DoodleSteps", "update failed", e); ui { done("The update didn't install. Try again.") } } finally { f.delete() }
+        }
+    }
+    @Suppress("DEPRECATION")
+    private fun heard(i: Intent) {
+        when (i.getIntExtra(PackageInstaller.EXTRA_STATUS, PackageInstaller.STATUS_FAILURE)) {
+            PackageInstaller.STATUS_PENDING_USER_ACTION -> { val ask = i.getParcelableExtra<Intent>(Intent.EXTRA_INTENT); if (ask != null) startActivity(ask); installDone?.invoke("Press Update when Android asks.") }
+            PackageInstaller.STATUS_SUCCESS -> installDone?.invoke("Updated.")
+            PackageInstaller.STATUS_FAILURE_ABORTED -> installDone?.invoke("The update was cancelled.")
+            PackageInstaller.STATUS_FAILURE_STORAGE -> installDone?.invoke("The tablet is full. Free some space and try again.")
+            else -> { android.util.Log.e("DoodleSteps", "install: " + i.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE)); installDone?.invoke("Android couldn't install the update.") }
+        }
+    }
+    override fun leave() { moveTaskToBack(true) }
+
+    override fun pickPhoto(done: (Bitmap?) -> Unit) {
+        picked = done
+        val i = if (Build.VERSION.SDK_INT >= 33) Intent(MediaStore.ACTION_PICK_IMAGES).setType("image/*") else Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("image/*")
+        try { startActivityForResult(i, 7) } catch (e: Exception) { try { startActivityForResult(Intent(Intent.ACTION_GET_CONTENT).setType("image/*"), 7) } catch (e2: Exception) { picked = null } }
+    }
+    @Deprecated("Deprecated in Java")
+    override fun onActivityResult(code: Int, result: Int, data: Intent?) {
+        val cb = picked ?: return; picked = null; val uri = data?.data; if (code != 7 || result != RESULT_OK || uri == null) return
+        background {
+            val b = try { ImageDecoder.decodeBitmap(ImageDecoder.createSource(contentResolver, uri)) { d, info, _ -> d.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
+                val big = maxOf(info.size.width, info.size.height); if (big > 1600) d.setTargetSize(maxOf(1, info.size.width * 1600 / big), maxOf(1, info.size.height * 1600 / big)) } } catch (e: Exception) { null }
+            ui { cb(b) }
+        }
+    }
+    override fun copyToPhotos(files: List<File>, done: (Int) -> Unit) = background {
+        var n = 0
+        for (f in files) try {
+            val v = ContentValues().apply { put(MediaStore.Images.Media.DISPLAY_NAME, f.name); put(MediaStore.Images.Media.MIME_TYPE, "image/png"); put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/Doodle Steps") }
+            val u = contentResolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, v) ?: continue
+            contentResolver.openOutputStream(u)!!.use { o -> f.inputStream().use { it.copyTo(o) } }; n++
+        } catch (e: Exception) { android.util.Log.e("DoodleSteps", "copy failed", e) } finally { f.delete() }
+        ui { done(n) }
+    }
+
+    inner class Pad : View(this@MainActivity) {
+        init { isFocusable = true; contentDescription = "Doodle Steps drawing screen" }
+        override fun onSizeChanged(w: Int, h: Int, ow: Int, oh: Int) = app.size(w, h)
+        override fun onDraw(c: Canvas) = app.draw(c)
+        private fun kind(e: MotionEvent, i: Int) = when (e.getToolType(i)) {
+            MotionEvent.TOOL_TYPE_ERASER -> Kind.ERASER
+            MotionEvent.TOOL_TYPE_STYLUS -> if (e.buttonState and (MotionEvent.BUTTON_STYLUS_PRIMARY or MotionEvent.BUTTON_STYLUS_SECONDARY) != 0) Kind.ERASER else Kind.PEN
+            MotionEvent.TOOL_TYPE_MOUSE -> Kind.PEN
+            else -> Kind.FINGER
+        }
+        private fun send(a: Act, e: MotionEvent, i: Int) { val k = kind(e, i); app.ptr(a, e.getPointerId(i), e.getX(i), e.getY(i), if (k == Kind.FINGER) .5f else e.getPressure(i).coerceIn(0f, 1f), k) }
+        override fun onHoverEvent(e: MotionEvent): Boolean { if (e.getToolType(0) == MotionEvent.TOOL_TYPE_STYLUS) app.penNear(); return true }
+        override fun onTouchEvent(e: MotionEvent): Boolean {
+            val i = e.actionIndex
+            when (e.actionMasked) {
+                MotionEvent.ACTION_DOWN, MotionEvent.ACTION_POINTER_DOWN -> { if (kind(e, i) != Kind.FINGER) requestUnbufferedDispatch(e); send(Act.DOWN, e, i) }
+                MotionEvent.ACTION_MOVE -> {
+                    for (p in 0 until e.pointerCount) { val k = kind(e, p); val id = e.getPointerId(p)
+                        if (k != Kind.FINGER) for (h in 0 until e.historySize) app.ptr(Act.MOVE, id, e.getHistoricalX(p, h), e.getHistoricalY(p, h), e.getHistoricalPressure(p, h).coerceIn(0f, 1f), k)
+                        send(Act.MOVE, e, p) }
+                }
+                MotionEvent.ACTION_UP, MotionEvent.ACTION_POINTER_UP -> send(if (e.flags and 0x20 != 0) Act.CANCEL else Act.UP, e, i)   // 0x20: Android decided this was a palm
+                MotionEvent.ACTION_CANCEL -> for (p in 0 until e.pointerCount) send(Act.CANCEL, e, p)
+            }
+            return true
+        }
+    }
+}
