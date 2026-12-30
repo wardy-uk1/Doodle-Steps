@@ -1,0 +1,142 @@
+# Words on buttons and messages. {0} is filled in by the app.
+en|fr|es|de|it|pl|pt|ro|tr
+Trace|Repasser|Calcar|Nachmalen|Ricalca|Po śladzie|Decalcar|Pe contur|Üstünden çiz
+Free Draw|Dessin libre|Dibujo libre|Frei malen|Disegno libero|Rysuj sam|Desenho livre|Desen liber|Serbest çizim
+My Pictures|Mes dessins|Mis dibujos|Meine Bilder|I miei disegni|Moje rysunki|Os meus desenhos|Desenele mele|Resimlerim
+Grown-ups|Adultes|Adultos|Für Eltern|Adulti|Dla dorosłych|Adultos|Adulți|Yetişkinler
+Use pen|Stylet|Lápiz óptico|Stift|Penna|Rysik|Caneta|Stilou|Kalem
+Use finger|Doigt|Dedo|Finger|Dito|Palec|Dedo|Deget|Parmak
+Your drawings|Tes dessins|Tus dibujos|Deine Bilder|I tuoi disegni|Twoje rysunki|Os teus desenhos|Desenele tale|Çizimlerin
+will go here|iront ici|irán aquí|kommen hierher|andranno qui|pojawią się tutaj|ficam aqui|vor apărea aici|burada olacak
+You can draw with your finger now|Tu peux dessiner avec le doigt|Ya puedes dibujar con el dedo|Du kannst jetzt mit dem Finger malen|Ora puoi disegnare con il dito|Możesz teraz rysować palcem|Já podes desenhar com o dedo|Acum poți desena cu degetul|Artık parmağınla çizebilirsin
+Only the pen draws now|Seul le stylet dessine maintenant|Ahora solo dibuja el lápiz|Jetzt malt nur der Stift|Ora disegna solo la penna|Teraz rysuje tylko rysik|Agora só a caneta desenha|Acum desenează doar stiloul|Artık yalnızca kalem çiziyor
+Back|Retour|Atrás|Zurück|Indietro|Wróć|Voltar|Înapoi|Geri
+Favourites|Favoris|Favoritos|Lieblinge|Preferiti|Ulubione|Favoritos|Favorite|Favoriler
+Animals|Animaux|Animales|Tiere|Animali|Zwierzęta|Animais|Animale|Hayvanlar
+Horses|Chevaux|Caballos|Pferde|Cavalli|Konie|Cavalos|Cai|Atlar
+Dinosaurs|Dinosaures|Dinosaurios|Dinosaurier|Dinosauri|Dinozaury|Dinossauros|Dinozauri|Dinozorlar
+Space|Espace|Espacio|Weltraum|Spazio|Kosmos|Espaço|Spațiu|Uzay
+Fairies and Magic|Fées et magie|Hadas y magia|Feen und Zauber|Fate e magia|Wróżki i magia|Fadas e magia|Zâne și magie|Periler ve sihir
+Sparkly Things|Ça brille !|Cosas brillantes|Glitzersachen|Cose luccicanti|Błyskotki|Coisas brilhantes|Sclipici|Işıltılı şeyler
+Nature|Nature|Naturaleza|Natur|Natura|Przyroda|Natureza|Natură|Doğa
+Vehicles|Véhicules|Vehículos|Fahrzeuge|Veicoli|Pojazdy|Veículos|Vehicule|Taşıtlar
+Buildings|Bâtiments|Edificios|Gebäude|Edifici|Budynki|Edifícios|Clădiri|Binalar
+Shapes|Formes|Formas|Formen|Forme|Kształty|Formas|Forme|Şekiller
+Letters|Lettres|Letras|Buchstaben|Lettere|Litery|Letras|Litere|Harfler
+Words|Mots|Palabras|Wörter|Parole|Słowa|Palavras|Cuvinte|Kelimeler
+Numbers|Nombres|Números|Zahlen|Numeri|Liczby|Números|Numere|Sayılar
+My photos|Mes photos|Mis fotos|Meine Fotos|Le mie foto|Moje zdjęcia|As minhas fotos|Pozele mele|Fotoğraflarım
+Use a photo|Choisir une photo|Usar una foto|Foto nehmen|Usa una foto|Użyj zdjęcia|Usar uma foto|Alege o poză|Fotoğraf kullan
+Easy|Facile|Fácil|Leicht|Facile|Łatwy|Fácil|Ușor|Kolay
+Medium|Moyen|Medio|Mittel|Medio|Średni|Médio|Mediu|Orta
+Tricky|Difficile|Difícil|Knifflig|Difficile|Trudny|Difícil|Greu|Zor
+No favourites yet|Pas encore de favoris|Aún no hay favoritos|Noch keine Lieblinge|Ancora nessun preferito|Nie ma jeszcze ulubionych|Ainda não há favoritos|Încă nu ai favorite|Henüz favori yok
+Press the heart on a picture to keep it here.|Touche le cœur d'un dessin pour le garder ici.|Toca el corazón de un dibujo para guardarlo aquí.|Tippe auf das Herz an einem Bild, um es hier zu behalten.|Tocca il cuore su un disegno per tenerlo qui.|Dotknij serca na obrazku, żeby był tutaj.|Toca no coração de um desenho para o guardar aqui.|Apasă inima de pe un desen ca să îl păstrezi aici.|Bir resmi burada tutmak için kalbine dokun.
+Fewer lines|Moins de lignes|Menos líneas|Weniger Linien|Meno linee|Mniej linii|Menos linhas|Mai puține linii|Az çizgi
+Some lines|Quelques lignes|Algunas líneas|Einige Linien|Alcune linee|Trochę linii|Algumas linhas|Câteva linii|Orta çizgi
+Lots of lines|Beaucoup de lignes|Muchas líneas|Viele Linien|Tante linee|Dużo linii|Muitas linhas|Multe linii|Çok çizgi
+Trace this one|Repasser celui-ci|Calcar este|Dieses nachmalen|Ricalca questo|Wybierz ten|Decalcar este|Aleg asta|Bunu çiz
+Finding the lines|Je cherche les lignes|Buscando las líneas|Linien werden gesucht|Cerco le linee|Szukam linii|A procurar as linhas|Caut liniile|Çizgiler aranıyor
+No clear lines in this photo. Try one with a plain background and good light.|Pas de lignes nettes sur cette photo. Essaie avec un fond uni et une bonne lumière.|No hay líneas claras en esta foto. Prueba una con fondo liso y buena luz.|Keine klaren Linien in diesem Foto. Nimm eins mit einfachem Hintergrund und gutem Licht.|In questa foto non ci sono linee chiare. Provane una con lo sfondo semplice e una buona luce.|Na tym zdjęciu nie widać wyraźnych linii. Wybierz takie z gładkim tłem i dobrym światłem.|Esta foto não tem linhas nítidas. Experimenta uma com fundo liso e boa luz.|Poza nu are linii clare. Încearcă una cu fundal simplu și lumină bună.|Bu fotoğrafta net çizgi yok. Düz arka planlı ve aydınlık bir tane dene.
+Photo {0}|Photo {0}|Foto {0}|Foto {0}|Foto {0}|Zdjęcie {0}|Foto {0}|Poza {0}|Fotoğraf {0}
+Keep it|Le garder|Guardarlo|Behalten|Tienilo|Zostaw|Guardar|Îl păstrez|Kalsın
+Throw away|Jeter|Tirar|Wegwerfen|Butta via|Wyrzuć|Deitar fora|Aruncă|At
+Done|Fini|Listo|Fertig|Fatto|Gotowe|Pronto|Gata|Tamam
+Keep going|À finir|Seguir|Weiter|Continua|Dokończ|Continuar|Continuă|Devam et
+Nothing here yet|Rien ici pour l'instant|Aún no hay nada|Hier ist noch nichts|Ancora niente qui|Nic tu jeszcze nie ma|Ainda não há nada aqui|Încă nu e nimic aici|Burada henüz bir şey yok
+Pictures you trace or draw are kept here for you.|Les dessins que tu fais sont gardés ici.|Aquí se guardan los dibujos que haces.|Deine Bilder werden hier für dich aufbewahrt.|I disegni che fai restano qui per te.|Tutaj znajdziesz swoje rysunki.|Os desenhos que fazes ficam guardados aqui.|Desenele pe care le faci sunt păstrate aici.|Çizdiğin resimler burada saklanır.
+Throw this picture away for good?|Jeter ce dessin pour toujours ?|¿Tirar este dibujo para siempre?|Dieses Bild für immer wegwerfen?|Buttare via per sempre questo disegno?|Wyrzucić ten rysunek na zawsze?|Deitar fora este desenho para sempre?|Arunci desenul pentru totdeauna?|Bu resim tamamen atılsın mı?
+Draw with a finger|Dessiner avec le doigt|Dibujar con el dedo|Mit dem Finger malen|Disegnare con il dito|Rysowanie palcem|Desenhar com o dedo|Desenat cu degetul|Parmakla çizim
+Turn on if the pen is lost or not working. Resting hands will leave marks.|À activer si le stylet est perdu ou en panne. Une main posée laissera des traces.|Actívalo si el lápiz se pierde o no funciona. Una mano apoyada dejará marcas.|Einschalten, wenn der Stift fehlt oder nicht geht. Aufgelegte Hände hinterlassen Spuren.|Da attivare se la penna è persa o non funziona. La mano appoggiata lascerà segni.|Włącz, gdy rysik zginie lub nie działa. Oparta dłoń zostawi ślady.|Ligue se a caneta se perder ou não funcionar. Uma mão apoiada deixa marcas.|Activați dacă stiloul s-a pierdut sau nu merge. Mâna sprijinită va lăsa urme.|Kalem kaybolursa veya çalışmazsa açın. Ekrana dayanan el iz bırakır.
+Copy drawings to Photos|Copier les dessins dans Photos|Copiar los dibujos a Fotos|Bilder in Fotos kopieren|Copia i disegni in Foto|Kopiuj rysunki do Zdjęć|Copiar os desenhos para Fotos|Copiază desenele în Fotografii|Çizimleri Fotoğraflar'a kopyala
+Off. Drawings are only kept inside this app.|Désactivé. Les dessins restent seulement dans cette application.|Desactivado. Los dibujos solo se guardan en esta aplicación.|Aus. Die Bilder bleiben nur in dieser App.|Disattivato. I disegni restano solo in questa app.|Wyłączone. Rysunki są tylko w tej aplikacji.|Desligado. Os desenhos ficam só nesta aplicação.|Oprit. Desenele rămân doar în această aplicație.|Kapalı. Çizimler yalnızca bu uygulamada saklanır.
+The last copy didn't work. The tablet may be full.|La dernière copie a échoué. La tablette est peut-être pleine.|La última copia falló. Puede que la tableta esté llena.|Die letzte Kopie hat nicht geklappt. Vielleicht ist das Tablet voll.|L'ultima copia non è riuscita. Il tablet potrebbe essere pieno.|Ostatnia kopia się nie udała. Tablet może być pełny.|A última cópia falhou. O tablet pode estar cheio.|Ultima copie nu a reușit. Tableta poate fi plină.|Son kopyalama olmadı. Tablet dolu olabilir.
+Finished drawings are copied by themselves, ready to print or share.|Les dessins finis sont copiés tout seuls, prêts à imprimer ou à partager.|Los dibujos terminados se copian solos, listos para imprimir o compartir.|Fertige Bilder werden von selbst kopiert, bereit zum Drucken oder Teilen.|I disegni finiti si copiano da soli, pronti da stampare o condividere.|Gotowe rysunki kopiują się same, można je drukować i wysyłać.|Os desenhos acabados são copiados sozinhos, prontos a imprimir ou partilhar.|Desenele terminate se copiază singure, gata de tipărit sau trimis.|Biten çizimler kendiliğinden kopyalanır, basmaya veya paylaşmaya hazırdır.
+Copying drawings to Photos|Copie des dessins dans Photos|Copiando los dibujos a Fotos|Bilder werden in Fotos kopiert|Copio i disegni in Foto|Kopiowanie rysunków do Zdjęć|A copiar os desenhos para Fotos|Se copiază desenele în Fotografii|Çizimler Fotoğraflar'a kopyalanıyor
+Finished drawings are in Photos, in the Doodle Steps folder.|Les dessins finis sont dans Photos, dossier Doodle Steps.|Los dibujos terminados están en Fotos, en la carpeta Doodle Steps.|Fertige Bilder sind in Fotos, im Ordner Doodle Steps.|I disegni finiti sono in Foto, nella cartella Doodle Steps.|Gotowe rysunki są w Zdjęciach, w folderze Doodle Steps.|Os desenhos acabados estão em Fotos, na pasta Doodle Steps.|Desenele terminate sunt în Fotografii, în dosarul Doodle Steps.|Biten çizimler Fotoğraflar'da, Doodle Steps klasöründe.
+Yes, remove|Oui, supprimer|Sí, quitar|Ja, löschen|Sì, elimina|Tak, usuń|Sim, remover|Da, șterge|Evet, sil
+Remove|Supprimer|Quitar|Löschen|Elimina|Usuń|Remover|Șterge|Sil
+Press again to remove them for good.|Appuyez encore pour les supprimer définitivement.|Pulse otra vez para quitarlas del todo.|Noch einmal drücken, um sie endgültig zu löschen.|Premi di nuovo per eliminarle per sempre.|Naciśnij ponownie, aby usunąć je na zawsze.|Prima outra vez para as remover de vez.|Apăsați din nou pentru a le șterge definitiv.|Tamamen silmek için yeniden basın.
+Photo tracings removed. Finished drawings are still in My Pictures.|Modèles photo supprimés. Les dessins finis sont toujours dans Mes dessins.|Plantillas de fotos quitadas. Los dibujos terminados siguen en Mis dibujos.|Fotovorlagen gelöscht. Fertige Bilder sind noch in Meine Bilder.|Modelli da foto eliminati. I disegni finiti sono ancora in I miei disegni.|Szablony ze zdjęć usunięte. Gotowe rysunki są nadal w Moich rysunkach.|Modelos de fotos removidos. Os desenhos acabados continuam em Os meus desenhos.|Modelele din poze au fost șterse. Desenele terminate sunt tot în Desenele mele.|Fotoğraf şablonları silindi. Biten çizimler hâlâ Resimlerim'de.
+Remove photo tracings|Supprimer les modèles photo|Quitar plantillas de fotos|Fotovorlagen löschen|Elimina i modelli da foto|Usuń szablony ze zdjęć|Remover modelos de fotos|Șterge modelele din poze|Fotoğraf şablonlarını sil
+There are none in the Trace list.|Il n'y en a aucun dans la liste.|No hay ninguna en la lista.|Es sind keine in der Liste.|Non ce ne sono nella lista.|Nie ma żadnych na liście.|Não há nenhum na lista.|Nu există niciunul în listă.|Listede hiç yok.
+There is 1 in the Trace list.|Il y en a 1 dans la liste.|Hay 1 en la lista.|Es ist 1 in der Liste.|Ce n'è 1 nella lista.|Na liście jest 1.|Há 1 na lista.|Există 1 în listă.|Listede 1 tane var.
+There are {0} in the Trace list.|Il y en a {0} dans la liste.|Hay {0} en la lista.|Es sind {0} in der Liste.|Ce ne sono {0} nella lista.|Liczba na liście: {0}.|Há {0} na lista.|În listă: {0}.|Listede {0} tane var.
+Checking|Vérification|Comprobando|Wird geprüft|Controllo|Sprawdzam|A verificar|Se verifică|Bakılıyor
+Update to {0}|Installer {0}|Actualizar a {0}|Update auf {0}|Aggiorna a {0}|Aktualizuj: {0}|Atualizar para {0}|Actualizează: {0}|Güncelle: {0}
+Check now|Vérifier|Comprobar|Jetzt prüfen|Controlla ora|Sprawdź teraz|Verificar|Verifică acum|Şimdi bak
+You have the newest version.|Vous avez la dernière version.|Tiene la versión más reciente.|Sie haben die neueste Version.|Hai la versione più recente.|To jest najnowsza wersja.|Tem a versão mais recente.|Aveți cea mai nouă versiune.|En yeni sürüme sahipsiniz.
+App version {0}|Version {0}|Versión {0}|App-Version {0}|Versione {0}|Wersja aplikacji {0}|Versão {0}|Versiunea {0}|Uygulama sürümü {0}
+Downloading the update.|Téléchargement de la mise à jour.|Descargando la actualización.|Das Update wird geladen.|Scarico l'aggiornamento.|Pobieranie aktualizacji.|A transferir a atualização.|Se descarcă actualizarea.|Güncelleme indiriliyor.
+A new version is ready.|Une nouvelle version est prête.|Hay una versión nueva.|Eine neue Version ist da.|È pronta una nuova versione.|Nowa wersja jest gotowa.|Há uma nova versão pronta.|O versiune nouă este gata.|Yeni bir sürüm hazır.
+New versions appear here.|Les nouvelles versions apparaissent ici.|Las versiones nuevas aparecen aquí.|Neue Versionen erscheinen hier.|Le nuove versioni appaiono qui.|Tu pojawią się nowe wersje.|As novas versões aparecem aqui.|Versiunile noi apar aici.|Yeni sürümler burada görünür.
+This app never sends drawings or photos anywhere. It only goes online to look for updates.|Cette application n'envoie jamais de dessins ni de photos. Elle va en ligne seulement pour chercher les mises à jour.|Esta aplicación nunca envía dibujos ni fotos. Solo se conecta para buscar actualizaciones.|Diese App verschickt niemals Bilder oder Fotos. Sie geht nur online, um nach Updates zu suchen.|Questa app non invia mai disegni o foto. Va online solo per cercare aggiornamenti.|Ta aplikacja nigdy nie wysyła rysunków ani zdjęć. Łączy się z siecią tylko po aktualizacje.|Esta aplicação nunca envia desenhos nem fotos. Só vai à internet para procurar atualizações.|Aplicația nu trimite niciodată desene sau poze. Intră pe internet doar ca să caute actualizări.|Bu uygulama çizimleri veya fotoğrafları asla göndermez. Yalnızca güncelleme aramak için internete girer.
+Android needs your permission first. Press Update to try again.|Android a d'abord besoin de votre accord. Appuyez encore sur le bouton.|Android necesita antes su permiso. Pulse el botón otra vez.|Android braucht zuerst Ihre Erlaubnis. Drücken Sie noch einmal auf Update.|Android ha prima bisogno del permesso. Premi di nuovo il pulsante.|Android potrzebuje najpierw zgody. Naciśnij przycisk ponownie.|O Android precisa primeiro da sua autorização. Prima o botão outra vez.|Android are nevoie întâi de permisiune. Apăsați din nou butonul.|Android önce izninizi istiyor. Düğmeye yeniden basın.
+No versions have been released yet.|Aucune version n'est encore sortie.|Aún no se ha publicado ninguna versión.|Es gibt noch keine Versionen.|Non è ancora uscita nessuna versione.|Nie wydano jeszcze żadnej wersji.|Ainda não saiu nenhuma versão.|Nu a apărut încă nicio versiune.|Henüz sürüm yayınlanmadı.
+GitHub is busy. Try again later.|GitHub est occupé. Réessayez plus tard.|GitHub está ocupado. Inténtelo más tarde.|GitHub ist beschäftigt. Versuchen Sie es später.|GitHub è occupato. Riprova più tardi.|GitHub jest zajęty. Spróbuj później.|O GitHub está ocupado. Tente mais tarde.|GitHub este ocupat. Încercați mai târziu.|GitHub meşgul. Daha sonra deneyin.
+No internet. Check the wifi and try again.|Pas d'internet. Vérifiez le wifi et réessayez.|No hay internet. Revise el wifi e inténtelo otra vez.|Kein Internet. Prüfen Sie das WLAN und versuchen Sie es noch einmal.|Niente internet. Controlla il wifi e riprova.|Brak internetu. Sprawdź wifi i spróbuj ponownie.|Sem internet. Verifique o wifi e tente de novo.|Nu există internet. Verificați wifi-ul și încercați din nou.|İnternet yok. Wifi'yi kontrol edip yeniden deneyin.
+The check didn't work. Try again later.|La vérification a échoué. Réessayez plus tard.|La comprobación falló. Inténtelo más tarde.|Die Prüfung hat nicht geklappt. Versuchen Sie es später.|Il controllo non è riuscito. Riprova più tardi.|Sprawdzanie się nie udało. Spróbuj później.|A verificação falhou. Tente mais tarde.|Verificarea nu a reușit. Încercați mai târziu.|Kontrol olmadı. Daha sonra deneyin.
+Allow Doodle Steps to install apps in the tablet's settings, then try again.|Autorisez Doodle Steps à installer des applications dans les réglages, puis réessayez.|Permita que Doodle Steps instale aplicaciones en los ajustes e inténtelo otra vez.|Erlauben Sie Doodle Steps in den Einstellungen, Apps zu installieren, und versuchen Sie es noch einmal.|Consenti a Doodle Steps di installare app nelle impostazioni, poi riprova.|Zezwól Doodle Steps na instalowanie aplikacji w ustawieniach i spróbuj ponownie.|Autorize o Doodle Steps a instalar aplicações nas definições e tente de novo.|Permiteți ca Doodle Steps să instaleze aplicații din setări, apoi încercați din nou.|Tablet ayarlarından Doodle Steps'e uygulama yükleme izni verip yeniden deneyin.
+The download was damaged. Try again.|Le téléchargement est abîmé. Réessayez.|La descarga está dañada. Inténtelo otra vez.|Der Download war beschädigt. Versuchen Sie es noch einmal.|Il download è danneggiato. Riprova.|Pobrany plik jest uszkodzony. Spróbuj ponownie.|A transferência ficou danificada. Tente de novo.|Descărcarea este deteriorată. Încercați din nou.|İndirilen dosya bozuk. Yeniden deneyin.
+The download stopped. Check the wifi and try again.|Le téléchargement s'est arrêté. Vérifiez le wifi et réessayez.|La descarga se detuvo. Revise el wifi e inténtelo otra vez.|Der Download wurde unterbrochen. Prüfen Sie das WLAN und versuchen Sie es noch einmal.|Il download si è fermato. Controlla il wifi e riprova.|Pobieranie przerwane. Sprawdź wifi i spróbuj ponownie.|A transferência parou. Verifique o wifi e tente de novo.|Descărcarea s-a oprit. Verificați wifi-ul și încercați din nou.|İndirme durdu. Wifi'yi kontrol edip yeniden deneyin.
+The update didn't install. Try again.|La mise à jour ne s'est pas installée. Réessayez.|La actualización no se instaló. Inténtelo otra vez.|Das Update wurde nicht installiert. Versuchen Sie es noch einmal.|L'aggiornamento non è stato installato. Riprova.|Aktualizacja się nie zainstalowała. Spróbuj ponownie.|A atualização não foi instalada. Tente de novo.|Actualizarea nu s-a instalat. Încercați din nou.|Güncelleme yüklenmedi. Yeniden deneyin.
+Press Update when Android asks.|Acceptez la mise à jour quand Android le demande.|Acepte la actualización cuando Android lo pida.|Drücken Sie auf Aktualisieren, wenn Android fragt.|Accetta l'aggiornamento quando Android lo chiede.|Potwierdź aktualizację, gdy Android zapyta.|Aceite a atualização quando o Android pedir.|Acceptați actualizarea când întreabă Android.|Android sorduğunda güncellemeyi onaylayın.
+Updated.|Mise à jour faite.|Actualizado.|Aktualisiert.|Aggiornato.|Zaktualizowano.|Atualizado.|Actualizat.|Güncellendi.
+The update was cancelled.|La mise à jour a été annulée.|Se canceló la actualización.|Das Update wurde abgebrochen.|L'aggiornamento è stato annullato.|Aktualizacja anulowana.|A atualização foi cancelada.|Actualizarea a fost anulată.|Güncelleme iptal edildi.
+The tablet is full. Free some space and try again.|La tablette est pleine. Libérez de la place et réessayez.|La tableta está llena. Libere espacio e inténtelo otra vez.|Das Tablet ist voll. Schaffen Sie Platz und versuchen Sie es noch einmal.|Il tablet è pieno. Libera spazio e riprova.|Tablet jest pełny. Zwolnij miejsce i spróbuj ponownie.|O tablet está cheio. Liberte espaço e tente de novo.|Tableta este plină. Eliberați spațiu și încercați din nou.|Tablet dolu. Yer açıp yeniden deneyin.
+Android couldn't install the update.|Android n'a pas pu installer la mise à jour.|Android no pudo instalar la actualización.|Android konnte das Update nicht installieren.|Android non ha potuto installare l'aggiornamento.|Android nie mógł zainstalować aktualizacji.|O Android não conseguiu instalar a atualização.|Android nu a putut instala actualizarea.|Android güncellemeyi yükleyemedi.
+Use the pen, or pick finger on the home screen|Prends le stylet, ou choisis le doigt sur l'accueil|Usa el lápiz, o elige el dedo en la pantalla de inicio|Nimm den Stift oder wähle auf der Startseite den Finger|Usa la penna, o scegli il dito nella schermata iniziale|Użyj rysika albo wybierz palec na ekranie głównym|Usa a caneta, ou escolhe o dedo no ecrã inicial|Folosește stiloul sau alege degetul pe ecranul principal|Kalemi kullan ya da ana ekranda parmağı seç
+You drew your photo!|Tu as dessiné ta photo !|¡Has dibujado tu foto!|Du hast dein Foto gemalt!|Hai disegnato la tua foto!|Udało się narysować zdjęcie!|Desenhaste a tua foto!|Ți-ai desenat poza!|Fotoğrafını çizdin!
+You wrote {0}!|Tu as écrit {0} !|¡Has escrito {0}!|Du hast {0} geschrieben!|Hai scritto {0}!|Udało się napisać: {0}!|Escreveste {0}!|Ai scris {0}!|{0} yazdın!
+{0}. Well done!|{0}. Bravo, c'est réussi !|{0}. ¡Muy bien!|{0}. Super gemacht!|{0}. Bravo, ben fatto!|{0}. Świetna robota!|{0}. Muito bem!|{0}. Foarte bine!|{0}. Aferin sana!
+{0}, from memory. Well done!|{0}, de mémoire. Bravo !|{0}, de memoria. ¡Muy bien!|{0}, aus dem Kopf. Super gemacht!|{0}, a memoria. Bravo!|{0}, z pamięci. Świetna robota!|{0}, de memória. Muito bem!|{0}, din memorie. Foarte bine!|{0}, ezberden. Aferin sana!
+Have a good look.|Regarde bien.|Fíjate bien.|Schau genau hin.|Guarda bene.|Przyjrzyj się dobrze.|Observa bem.|Uită-te bine.|İyice bak.
+Have a good look|Regarde bien|Fíjate bien|Schau genau hin|Guarda bene|Przyjrzyj się dobrze|Observa bem|Uită-te bine|İyice bak
+Change it|Modifier|Cambiar|Ändern|Cambia|Popraw|Mudar|Schimbă|Değiştir
+Colour it in|Colorier|Colorear|Ausmalen|Colora|Pokoloruj|Colorir|Colorează|Boya
+Try with dots|Avec des points|Con puntos|Mit Punkten|Con i puntini|Z kropkami|Com pontos|Cu puncte|Noktalarla dene
+From memory|De mémoire|De memoria|Aus dem Kopf|A memoria|Z pamięci|De memória|Din memorie|Ezberden
+Draw another|Un autre|Otro dibujo|Noch eins|Un altro|Następny|Outro|Alt desen|Başka çiz
+Undo|Annuler|Deshacer|Rückgängig|Annulla|Cofnij|Desfazer|Anulează|Geri al
+Voice on|Voix activée|Con voz|Stimme an|Voce sì|Głos wł.|Com voz|Cu voce|Ses açık
+Voice off|Voix coupée|Sin voz|Stimme aus|Voce no|Głos wył.|Sem voz|Fără voce|Ses kapalı
+This tablet has no {0} voice yet|La tablette n'a pas encore de voix pour : {0}|La tableta aún no tiene voz para: {0}|Das Tablet hat noch keine Stimme für: {0}|Il tablet non ha ancora una voce per: {0}|Tablet nie ma jeszcze głosu dla: {0}|O tablet ainda não tem voz para: {0}|Tableta nu are încă voce pentru: {0}|Tablette henüz ses yok: {0}
+Peek|Revoir|Mirar|Gucken|Sbircia|Podejrzyj|Espreitar|Privește|Göz at
+Finished|Fini|Terminado|Fertig|Finito|Gotowe|Acabei|Am terminat|Bitti
+Next bit|La suite|Siguiente|Weiter|Avanti|Dalej|Seguinte|Mai departe|Sonraki
+Draw something first|Dessine d'abord quelque chose|Dibuja algo primero|Mal zuerst etwas|Prima disegna qualcosa|Najpierw coś narysuj|Desenha primeiro alguma coisa|Desenează întâi ceva|Önce bir şey çiz
+Show me|Montre-moi|Enséñame|Zeig mir|Fammi vedere|Pokaż mi|Mostra-me|Arată-mi|Göster
+Do it for me|Fais-le pour moi|Hazlo por mí|Mach du es|Fallo tu|Zrób to za mnie|Faz por mim|Fă tu|Sen yap
+Dots|Points|Puntos|Punkte|Puntini|Kropki|Pontos|Puncte|Noktalar
+Memory|Mémoire|Memoria|Merken|Memoria|Pamięć|Memória|Memorie|Ezber
+Pencil|Crayon|Lápiz|Bleistift|Matita|Ołówek|Lápis|Creion|Kalem
+Felt tip|Feutre|Rotulador|Filzstift|Pennarello|Flamaster|Marcador|Cariocă|Keçeli
+Paint|Peinture|Pintura|Farbe|Pittura|Farba|Tinta|Pensulă|Boya
+Rubber|Gomme|Goma|Radierer|Gomma|Gumka|Borracha|Radieră|Silgi
+Fill|Remplir|Rellenar|Füllen|Riempi|Wypełnij|Encher|Umple|Doldur
+Stickers|Gommettes|Pegatinas|Sticker|Adesivi|Naklejki|Autocolantes|Abțibilduri|Çıkartma
+Blend|Estomper|Difuminar|Verwischen|Sfuma|Rozmaż|Esbater|Estompează|Karıştır
+Glitter|Paillettes|Purpurina|Glitzer|Brillantini|Brokat|Purpurina|Sclipici|Simli
+Rub all out|Tout effacer|Borrar todo|Alles weg|Cancella tutto|Zmaż wszystko|Apagar tudo|Șterge tot|Hepsini sil
+Rub out the whole picture?|Effacer tout le dessin ?|¿Borrar todo el dibujo?|Das ganze Bild wegradieren?|Cancellare tutto il disegno?|Zmazać cały rysunek?|Apagar o desenho todo?|Ștergi tot desenul?|Resmin tamamı silinsin mi?
+Mirror|Miroir|Espejo|Spiegel|Specchio|Lustro|Espelho|Oglindă|Ayna
+Simple|Simple|Fácil|Einfach|Facile|Prosty|Simples|Simplu|Basit
+Artist|Artiste|Artista|Profi|Artista|Artysta|Artista|Artist|Usta
+Hello!|Bonjour !|¡Hola!|Hallo!|Ciao!|Cześć!|Olá!|Bună!|Merhaba!
+Voice: {0}|Voix : {0}|Voz: {0}|Stimme: {0}|Voce: {0}|Głos: {0}|Voz: {0}|Voce: {0}|Ses: {0}
+Ready. Steps are read out loud.|Prête. Les étapes sont lues à voix haute.|Lista. Los pasos se leen en voz alta.|Bereit. Die Schritte werden vorgelesen.|Pronta. I passi vengono letti ad alta voce.|Gotowy. Kroki są czytane na głos.|Pronta. Os passos são lidos em voz alta.|Gata. Pașii sunt citiți cu voce tare.|Hazır. Adımlar sesli okunur.
+Not on this tablet yet. Press to add it.|Pas encore sur la tablette. Appuyez pour l'ajouter.|Aún no está en la tableta. Pulse para añadirla.|Noch nicht auf dem Tablet. Zum Hinzufügen drücken.|Non è ancora sul tablet. Premi per aggiungerla.|Nie ma go jeszcze na tablecie. Naciśnij, aby dodać.|Ainda não está no tablet. Prima para a adicionar.|Nu este încă pe tabletă. Apăsați pentru a o adăuga.|Henüz tablette yok. Eklemek için basın.
+Voices|Voix|Voces|Stimmen|Voci|Głosy|Vozes|Voci|Sesler
+Open the tablet's settings and look for Text-to-speech.|Ouvrez les réglages de la tablette et cherchez Synthèse vocale.|Abra los ajustes de la tableta y busque Texto a voz.|Öffnen Sie die Einstellungen und suchen Sie nach Sprachausgabe.|Apri le impostazioni del tablet e cerca Sintesi vocale.|Otwórz ustawienia tabletu i poszukaj: zamiana tekstu na mowę.|Abra as definições do tablet e procure Conversão de texto em voz.|Deschideți setările tabletei și căutați Redare text în vorbire.|Tablet ayarlarını açıp metin okuma seçeneğini arayın.
+Big {0}|{0} majuscule|{0} mayúscula|Großes {0}|{0} maiuscola|Wielkie {0}|{0} maiúsculo|{0} mare|Büyük {0}
+Little {0}|{0} minuscule|{0} minúscula|Kleines {0}|{0} minuscola|Małe {0}|{0} minúsculo|{0} mic|Küçük {0}
+Write {0}|Écris {0}|Escribe {0}|Schreib {0}|Scrivi {0}|Napisz {0}|Escreve {0}|Scrie {0}|{0} yaz
+Draw {0}|Dessine {0}|Dibuja {0}|Mal die {0}|Disegna {0}|Narysuj {0}|Desenha {0}|Desenează {0}|{0} çiz
+First the {0}|D'abord le {0}|Primero el {0}|Zuerst die {0}|Prima il {0}|Najpierw {0}|Primeiro o {0}|Întâi {0}|Önce {0}
+Then the {0}|Puis le {0}|Luego el {0}|Dann die {0}|Poi il {0}|Potem {0}|Depois o {0}|Apoi {0}|Sonra {0}
+The biggest shapes|Les plus grandes formes|Las formas más grandes|Die größten Formen|Le forme più grandi|Największe kształty|As formas maiores|Cele mai mari forme|En büyük şekiller
+More big shapes|Encore de grandes formes|Más formas grandes|Noch mehr große Formen|Altre forme grandi|Więcej dużych kształtów|Mais formas grandes|Mai multe forme mari|Daha çok büyük şekil
+Medium lines|Des lignes moyennes|Líneas medianas|Mittlere Linien|Linee medie|Średnie linie|Linhas médias|Linii medii|Orta çizgiler
+Smaller lines|Des lignes plus petites|Líneas más pequeñas|Kleinere Linien|Linee più piccole|Mniejsze linie|Linhas mais pequenas|Linii mai mici|Daha küçük çizgiler
+Little details|De petits détails|Pequeños detalles|Kleine Details|Piccoli dettagli|Małe szczegóły|Pequenos pormenores|Detalii mici|Küçük ayrıntılar
+The last bits|Les derniers traits|Los últimos trazos|Die letzten Striche|Gli ultimi tratti|Ostatnie kreski|Os últimos traços|Ultimele linii|Son çizgiler

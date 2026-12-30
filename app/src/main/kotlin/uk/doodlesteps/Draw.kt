@@ -157,9 +157,10 @@ class Trace(app: App, val pic: Pic, id: String? = null, d: Doc? = null, start: I
     private fun nextStep() { step++; show = 0; changed = true; if (done) { zoom = 1f; panX = 0f; panY = 0f; doc.active = 0; app.host.setFlag("done_${pic.id}_$help", true) }; loadStep(); if (app.screen === this) { speak(); refresh() } }
     private fun tick() { redraw(); if (app.screen === this && (moving || show > 0)) app.host.later(16) { tick() } }
     // ---- voice and levels
-    private val finished get() = if (pic.group == "My photos") "You drew your photo!" else if (letters) "You wrote ${pic.name}!" else "You drew ${named(pic.name)}${if (help == 2) " from memory" else ""}!"
-    private fun speak() = app.say(if (done) finished else if (peeking) "Have a good look." else pic.steps[step].caption)
-    override fun shown() { if (help == 2 && step == 0 && !changed && doc.isBlank()) peek(4500) else if (step == 0 && !done && pic.group != "My photos" && !letters) app.say("${pic.name}. ${pic.steps[0].caption}") else speak() }
+    private val finished get() = if (Lang.code != "en") when { pic.group == "My photos" -> Lang.t("You drew your photo!"); letters -> Lang.t("You wrote {0}!", pic.name); help == 2 -> Lang.t("{0}, from memory. Well done!", Lang.t(pic.name)); else -> Lang.t("{0}. Well done!", Lang.t(pic.name)) }
+        else if (pic.group == "My photos") "You drew your photo!" else if (letters) "You wrote ${pic.name}!" else "You drew ${named(pic.name)}${if (help == 2) " from memory" else ""}!"
+    private fun speak() = app.sayRaw(if (done) finished else if (peeking) Lang.t("Have a good look.") else Lang.step(pic, pic.steps[step]))
+    override fun shown() { if (help == 2 && step == 0 && !changed && doc.isBlank()) peek(4500) else if (step == 0 && !done && pic.group != "My photos" && !letters) app.sayRaw("${Lang.t(pic.name)}. ${Lang.step(pic, pic.steps[0])}") else speak() }
     private fun peek(ms: Long) { peekEnd = app.host.now() + ms; show = 0; speak(); refresh(); app.host.later(ms + 20) { if (app.screen === this && !peeking) { if (!done && help == 2) speak(); refresh() } } }
     private fun setHelp(h: Int) { if (h == help || moving) return; help = h; peekEnd = 0; show = 0; if (step > 0 || !doc.isBlank()) changed = true
         val old = guides.map { it.hit }; loadStep(); guides.forEachIndexed { i, g -> if (i < old.size) g.hit = old[i] }
@@ -185,7 +186,7 @@ class Trace(app: App, val pic: Pic, id: String? = null, d: Doc? = null, start: I
         pens(listOf(Tool.FELT, Tool.PENCIL, Tool.PAINT, Tool.RUBBER)) {}
         btns.add(plate(rx, 116f, 128f, 76f, "undo", "Undo", doc.canUndo) { undo() })
         btns.add(plate(rx, 206f, 128f, 76f, if (app.voice) "voice" else "mute", if (app.voice) "Voice on" else "Voice off") { app.voice = !app.voice; app.host.setFlag("voice", app.voice)
-            if (!app.voice) app.host.hush() else if (!app.host.hasVoice) tell("This tablet has no English voice installed") else speak(); refresh() })
+            if (!app.voice) app.host.hush() else if (!app.host.hasVoice) tell(Lang.t("This tablet has no {0} voice yet", Lang.name)) else speak(); refresh() })
         if (help == 2) { btns.add(plate(rx, H / 2 - 30, 128f, 92f, "eye", "Peek", !peeking, true) { peek(2500) }); btns.add(plate(rx, H / 2 + 82, 128f, 92f, "next", if (step == pic.steps.size - 1) "Finished" else "Next bit", !peeking) { if (!moving && !peeking) { if (step == pic.steps.size - 1 && doc.isBlank()) tell("Draw something first") else nextStep() } }) }
         else { btns.add(plate(rx, H / 2 - 30, 128f, 92f, "play", "Show me", hot = true) { show = app.host.now(); tick() }); btns.add(plate(rx, H / 2 + 82, 128f, 92f, "next", "Do it for me") { doIt() }) }
         listOf("Trace", "Dots", "Memory").forEachIndexed { i, t -> btns.add(Btn(RectF(0f, 20f + i * 56, 160f, 70f + i * 56), draw = { c, r, d -> val on = i == help
@@ -196,8 +197,8 @@ class Trace(app: App, val pic: Pic, id: String? = null, d: Doc? = null, start: I
     private fun colouring(): Editor { doc.active = 0; return Editor(app, doc, id, true).also { it.tool = Tool.FILL; it.color = Pal.simple[3]; it.touched = true; it.from = from ?: { Picker(app) } } }
     override fun draw(c: Canvas) {
         k.mat(c, W, H); drawPaper(c); val m = paper.centerX()
-        if (done) { k.text(c, finished, m, 44f, 40f, Color.WHITE, true) }
-        else { k.text(c, if (peeking) "Have a good look" else pic.steps[step].caption, m, 34f, 34f, Color.WHITE, true, maxW = paper.width() - 140)
+        if (done) { k.text(c, finished, m, 44f, 40f, Color.WHITE, true, maxW = W - 420, raw = true) }
+        else { k.text(c, if (peeking) Lang.t("Have a good look") else Lang.step(pic, pic.steps[step]), m, 34f, 34f, Color.WHITE, true, maxW = paper.width() - 140, raw = true)
             val n = pic.steps.size; for (i in 0 until n) { val x = m + (i - (n - 1) / 2f) * 26; if (i == step) c.drawCircle(x, 68f, 8f, k.fill(Pal.sun)) else if (i < step) c.drawCircle(x, 68f, 6f, k.fill(Color.WHITE)) else { k.line(Color.WHITE, 2f); c.drawCircle(x, 68f, 5f, k.p) } } }
         drawBtns(c)
     }
@@ -278,7 +279,7 @@ class Editor(app: App, d: Doc, private val id: String, private val lines: Boolea
             "stickers" -> { btns.add(Btn(b, draw = { c, r, _ -> k.sheet(c, r); k.line(Color.rgb(0xC5, 0xD6, 0xD3), 2f); c.drawRect(r, k.p) }) {}); val s = (b.width() - 40) / 4
                 app.stickers.forEachIndexed { i, st -> val x = b.left + 20 + (i % 4) * s; val y = b.top + 20 + (i / 4) * s
                     btns.add(Btn(RectF(x, y, x + s, y + s), draw = { c, r, d -> if (i == sticker) k.box(c, r, 14f, Pal.soft); st.draw(c, r.centerX(), r.centerY(), if (d) 78f else 88f, Paint()) }) { sticker = i; panel = ""; refresh() }) } }
-            "clear" -> { btns.add(Btn(b, draw = { c, r, _ -> k.sheet(c, r); k.text(c, "Rub out the whole picture?", r.centerX(), r.top + 62, 32f, Pal.ink, true) }) {})
+            "clear" -> { btns.add(Btn(b, draw = { c, r, _ -> k.sheet(c, r); k.text(c, "Rub out the whole picture?", r.centerX(), r.top + 62, 32f, Pal.ink, true, maxW = 500f) }) {})
                 btns.add(plate(b.left + 20, b.bottom - 90, 240f, 66f, "back", "Keep it", paper = true) { panel = ""; refresh() }); btns.add(plate(b.right - 260, b.bottom - 90, 240f, 66f, "bin", "Rub all out", hot = true) { panel = ""; doc.clearAll(); touched = true; refresh() }) }
             "colour" -> { // the picker itself is handled in canvasPtr so it can be dragged
                 btns.removeAt(btns.size - 1); btns.add(plate(b.right - 158, b.bottom - 80, 130f, 60f, "tick", "Done", hot = true) { panel = ""; refresh() }) }

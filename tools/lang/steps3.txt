@@ -1,0 +1,396 @@
+# What each step says: fairies and magic, space, sparkly things and counting.
+en|fr|es|de|it|pl|pt|ro|tr
+Flowing hair|Des cheveux au vent|Pelo al viento|Wehende Haare|Capelli al vento|Rozwiane włosy|Cabelo ao vento|Păr în vânt|Dalgalanan saçlar
+A flower dress|Une robe fleur|Un vestido de flor|Ein Blütenkleid|Un vestito a fiore|Kwiatowa sukienka|Um vestido de flor|O rochie ca o floare|Çiçek gibi bir elbise
+Big wings|De grandes ailes|Alas grandes|Große Flügel|Ali grandi|Duże skrzydła|Asas grandes|Aripi mari|Büyük kanatlar
+Arms and a wand|Les bras et une baguette|Los brazos y una varita|Arme und ein Zauberstab|Braccia e una bacchetta|Ręce i różdżka|Os braços e uma varinha|Brațele și o baghetă|Kollar ve bir değnek
+Legs and shoes|Les jambes et les chaussures|Las piernas y los zapatos|Beine und Schuhe|Gambe e scarpe|Nogi i buty|As pernas e os sapatos|Picioarele și pantofii|Bacaklar ve ayakkabılar
+A happy face|Un visage joyeux|Una cara feliz|Ein fröhliches Gesicht|Un viso felice|Wesoła buzia|Uma cara feliz|O față veselă|Mutlu bir yüz
+Fairy dust|De la poussière de fée|Polvo de hadas|Feenstaub|Polvere di fata|Magiczny pył|Pó de fada|Praf de zâne|Peri tozu
+Neck and chest|Le cou et la poitrine|El cuello y el pecho|Hals und Brust|Collo e petto|Szyja i pierś|O pescoço e o peito|Gâtul și pieptul|Boyun ve göğüs
+A magic horn|Une corne magique|Un cuerno mágico|Ein magisches Horn|Un corno magico|Magiczny róg|Um corno mágico|Un corn magic|Sihirli bir boynuz
+A wavy mane|Une crinière ondulée|Una crin ondulada|Eine wellige Mähne|Una criniera ondulata|Falista grzywa|Uma crina ondulada|O coamă ondulată|Dalgalı bir yele
+Mane swirls and stars|Des boucles et des étoiles|Rizos de la crin y estrellas|Mähnenlocken und Sterne|Riccioli della criniera e stelle|Loki grzywy i gwiazdki|Caracóis da crina e estrelas|Bucle și stele|Yele kıvrımları ve yıldızlar
+Long wavy hair|De longs cheveux ondulés|Pelo largo y ondulado|Lange wellige Haare|Capelli lunghi e ondulati|Długie falowane włosy|Cabelo comprido e ondulado|Păr lung și ondulat|Uzun dalgalı saçlar
+Body and arms|Le corps et les bras|El cuerpo y los brazos|Körper und Arme|Corpo e braccia|Tułów i ręce|O corpo e os braços|Corpul și brațele|Gövde ve kollar
+A shell top|Un haut en coquillages|Un top de conchas|Ein Muscheloberteil|Un top di conchiglie|Bluzka z muszelek|Um top de conchas|Un top din scoici|Deniz kabuklu bir üst
+A fishy tail|Une queue de poisson|Una cola de pez|Ein Fischschwanz|Una coda di pesce|Rybi ogon|Uma cauda de peixe|O coadă de pește|Balık gibi bir kuyruk
+The tail fin|La nageoire de la queue|La aleta de la cola|Die Schwanzflosse|La pinna della coda|Płetwa ogonowa|A barbatana da cauda|Înotătoarea cozii|Kuyruk yüzgeci
+Scales and bubbles|Des écailles et des bulles|Escamas y burbujas|Schuppen und Blasen|Squame e bolle|Łuski i bąbelki|Escamas e bolhas|Solzi și bule|Pullar ve baloncuklar
+The head|La tête|La cabeza|Der Kopf|La testa|Głowa|A cabeça|Capul|Baş
+Neck and back|Le cou et le dos|El cuello y el lomo|Hals und Rücken|Collo e schiena|Szyja i grzbiet|O pescoço e as costas|Gâtul și spatele|Boyun ve sırt
+Tummy and legs|Le ventre et les pattes|La barriga y las patas|Bauch und Beine|Pancia e zampe|Brzuch i nogi|A barriga e as patas|Burta și picioarele|Karın ve bacaklar
+A great big wing|Une immense aile|Un ala enorme|Ein riesiger Flügel|Un'ala enorme|Ogromne skrzydło|Uma asa enorme|O aripă uriașă|Kocaman bir kanat
+Horns and spikes|Des cornes et des pointes|Cuernos y púas|Hörner und Zacken|Corna e punte|Rogi i kolce|Cornos e picos|Coarne și țepi|Boynuzlar ve dikenler
+Eye, smile and tummy lines|L'œil, le sourire et les lignes du ventre|Ojo, sonrisa y líneas de la barriga|Auge, Lächeln und Bauchlinien|Occhio, sorriso e linee della pancia|Oko, uśmiech i linie na brzuchu|Olho, sorriso e linhas da barriga|Ochi, zâmbet și linii pe burtă|Göz, gülümseme ve karın çizgileri
+A puff of fire|Une petite flamme|Una llamarada|Ein bisschen Feuer|Uno sbuffo di fuoco|Trochę ognia|Um sopro de fogo|O suflare de foc|Bir nefes ateş
+A big star|Une grande étoile|Una estrella grande|Ein großer Stern|Una grande stella|Duża gwiazda|Uma estrela grande|O stea mare|Büyük bir yıldız
+A long handle|Un long manche|Un mango largo|Ein langer Stiel|Un lungo manico|Długi trzonek|Um cabo comprido|Un mâner lung|Uzun bir sap
+Ribbons|Des rubans|Cintas|Bänder|I nastri|Wstążki|Fitas|Panglici|Kurdeleler
+A smiley face|Un visage souriant|Una cara sonriente|Ein lachendes Gesicht|Una faccina sorridente|Uśmiechnięta buzia|Uma cara sorridente|O față zâmbitoare|Gülen bir yüz
+Sparkles|Des étincelles|Destellos|Funkeln|I luccichii|Iskierki|Brilhos|Sclipiri|Işıltılar
+A toadstool roof|Un toit de champignon|Un tejado de seta|Ein Pilzdach|Un tetto a fungo|Dach z muchomora|Um telhado de cogumelo|Un acoperiș de ciupercă|Mantar bir çatı
+A little round door|Une petite porte ronde|Una puertecita redonda|Eine kleine runde Tür|Una porticina rotonda|Małe okrągłe drzwi|Uma porta pequena e redonda|O ușă mică și rotundă|Küçük yuvarlak bir kapı
+Roof spots|Les taches du toit|Manchas del tejado|Punkte auf dem Dach|Macchie sul tetto|Kropki na dachu|Pintas do telhado|Pete pe acoperiș|Çatı benekleri
+Chimney and flowers|La cheminée et des fleurs|La chimenea y flores|Schornstein und Blumen|Camino e fiori|Komin i kwiaty|A chaminé e flores|Coșul și flori|Baca ve çiçekler
+A bendy point|Une pointe pliée|Una punta doblada|Eine krumme Spitze|Una punta piegata|Zgięty czubek|Uma ponta dobrada|Un vârf îndoit|Kıvrık bir uç
+A wide brim|Un large bord|Un ala ancha|Eine breite Krempe|Una tesa larga|Szerokie rondo|Uma aba larga|Un bor lat|Geniş bir kenar
+The hat band|Le ruban du chapeau|La cinta del sombrero|Das Hutband|Il nastro del cappello|Wstążka kapelusza|A fita do chapéu|Panglica pălăriei|Şapka bandı
+A buckle|Une boucle|Una hebilla|Eine Schnalle|Una fibbia|Klamra|Uma fivela|O cataramă|Bir toka
+Stars and moon|Des étoiles et la lune|Estrellas y luna|Sterne und Mond|Stelle e luna|Gwiazdki i księżyc|Estrelas e lua|Stele și lună|Yıldızlar ve ay
+A crown|Une couronne|Una corona|Eine Krone|Una corona|Korona|Uma coroa|O coroană|Bir taç
+Curly hair|Des cheveux bouclés|Pelo rizado|Lockige Haare|Capelli ricci|Kręcone włosy|Cabelo encaracolado|Păr creț|Kıvırcık saçlar
+The top of the dress|Le haut de la robe|La parte de arriba del vestido|Das Oberteil vom Kleid|La parte alta del vestito|Góra sukienki|A parte de cima do vestido|Partea de sus a rochiei|Elbisenin üstü
+Puffy sleeves and arms|Des manches bouffantes et les bras|Mangas abullonadas y brazos|Puffärmel und Arme|Maniche a sbuffo e braccia|Bufiaste rękawy i ręce|Mangas de balão e braços|Mâneci bufante și brațe|Kabarık kollar
+A great big skirt|Une immense jupe|Una falda enorme|Ein riesiger Rock|Una gonna enorme|Ogromna spódnica|Uma saia enorme|O fustă uriașă|Kocaman bir etek
+Bows and hearts|Des nœuds et des cœurs|Lazos y corazones|Schleifen und Herzen|Fiocchi e cuori|Kokardki i serduszka|Laços e corações|Funde și inimi|Fiyonklar ve kalpler
+The bottom band|La bande du bas|La banda de abajo|Das untere Band|La fascia in basso|Dolny pasek|A faixa de baixo|Banda de jos|Alttaki bant
+Balls on top|Des boules au sommet|Bolas arriba|Kugeln obendrauf|Palline in cima|Kulki na górze|Bolas em cima|Bile în vârf|Tepede toplar
+Jewels|Des bijoux|Joyas|Juwelen|I gioielli|Klejnoty|Joias|Bijuterii|Mücevherler
+Dots and sparkles|Des points et des étincelles|Puntos y destellos|Punkte und Funkeln|Puntini e luccichii|Kropki i iskierki|Pontos e brilhos|Puncte și sclipiri|Noktalar ve ışıltılar
+The top|Le haut|La parte de arriba|Der obere Teil|La parte in alto|Góra|A parte de cima|Partea de sus|Üst kısım
+A twirly skirt|Une jupe qui tourne|Una falda con vuelo|Ein schwingender Rock|Una gonna che gira|Wirująca spódnica|Uma saia rodada|O fustă care se învârte|Dönen bir etek
+Folds|Les plis|Los pliegues|Falten|Le pieghe|Fałdy|As pregas|Pliurile|Kıvrımlar
+A bow|Un nœud|Un lazo|Eine Schleife|Un fiocco|Kokarda|Um laço|O fundă|Bir fiyonk
+Straps and stars|Les bretelles et des étoiles|Tirantes y estrellas|Träger und Sterne|Bretelle e stelle|Ramiączka i gwiazdki|As alças e estrelas|Bretele și stele|Askılar ve yıldızlar
+The left shoe|Le chausson gauche|El zapato izquierdo|Der linke Schuh|La scarpa sinistra|Lewy but|O sapato esquerdo|Pantoful stâng|Sol ayakkabı
+The right shoe|Le chausson droit|El zapato derecho|Der rechte Schuh|La scarpa destra|Prawy but|O sapato direito|Pantoful drept|Sağ ayakkabı
+The openings|Les ouvertures|Las aberturas|Die Öffnungen|Le aperture|Otwory|As aberturas|Deschizăturile|Açıklıklar
+Long ribbons|De longs rubans|Cintas largas|Lange Bänder|Lunghi nastri|Długie wstążki|Fitas compridas|Panglici lungi|Uzun kurdeleler
+Little bows|De petits nœuds|Lazos pequeños|Kleine Schleifen|Fiocchetti|Małe kokardki|Laços pequenos|Funde mici|Küçük fiyonklar
+The knot|Le nœud|El nudo|Der Knoten|Il nodo|Węzeł|O nó|Nodul|Düğüm
+Two loops|Deux boucles|Dos lazadas|Zwei Schlaufen|Due anse|Dwie pętle|Duas argolas|Două bucle|İki halka
+Two tails|Deux rubans qui pendent|Dos puntas de cinta|Zwei Bandenden|Due code|Dwa końce wstążki|Duas pontas|Două capete|İki uç
+Creases|Les plis du tissu|Las arrugas|Fältchen|Le pieghette|Zagniecenia|As dobras|Cutele|Kırışıklar
+The bag|Le sac|El bolso|Die Tasche|La borsa|Torebka|A mala|Geanta|Çanta
+A curved handle|Une anse arrondie|Un asa curva|Ein gebogener Henkel|Un manico curvo|Wygięta rączka|Uma pega curva|Un mâner curbat|Kavisli bir sap
+The flap|Le rabat|La solapa|Die Klappe|La patta|Klapka|A aba|Clapa|Kapak
+A heart clasp|Un fermoir en cœur|Un cierre de corazón|Ein Herzverschluss|Una chiusura a cuore|Zapięcie w kształcie serca|Um fecho de coração|O închizătoare inimă|Kalpli bir toka
+Flowers|Des fleurs|Flores|Blumen|I fiori|Kwiaty|Flores|Flori|Çiçekler
+The paper case|Le moule en papier|El molde de papel|Das Papierförmchen|Il pirottino|Papierowa foremka|A forma de papel|Forma de hârtie|Kâğıt kalıp
+Swirly icing|Un glaçage en spirale|Glaseado en espiral|Gekringelte Creme|Una glassa a spirale|Zakręcony krem|Cobertura em espiral|Glazură în spirală|Kıvrımlı krema
+A cherry on top|Une cerise dessus|Una cereza arriba|Eine Kirsche obendrauf|Una ciliegina in cima|Wisienka na górze|Uma cereja em cima|O cireașă în vârf|Tepede bir kiraz
+Swirls|Des tourbillons|Remolinos|Kringel|I riccioli|Zawijasy|Espirais|Spirale|Kıvrımlar
+Case lines|Les lignes du moule|Las líneas del molde|Linien am Förmchen|Le linee del pirottino|Linie na foremce|As linhas da forma|Liniile formei|Kalıp çizgileri
+Sprinkles|Des vermicelles colorés|Virutas de colores|Zuckerstreusel|Gli zuccherini|Posypka|Pepitas coloridas|Ornamente de zahăr|Renkli şekerler
+The cone|Le cornet|El cucurucho|Die Waffel|Il cono|Wafelek|O cone|Cornetul|Külah
+A big scoop|Une grosse boule|Una bola grande|Eine große Kugel|Una grande pallina|Duża gałka|Uma bola grande|O cupă mare|Büyük bir top
+Another scoop|Encore une boule|Otra bola|Noch eine Kugel|Un'altra pallina|Druga gałka|Outra bola|Încă o cupă|Bir top daha
+Waffle lines|Les lignes de la gaufrette|Las líneas del barquillo|Waffellinien|Le linee della cialda|Kratka na wafelku|As linhas da bolacha|Liniile vafei|Külah çizgileri
+A flake and sprinkles|Un bâton de chocolat et des vermicelles|Un barquillo de chocolate y virutas|Ein Schokostab und Streusel|Un bastoncino di cioccolato e zuccherini|Czekoladowy patyczek i posypka|Um pau de chocolate e pepitas|Un baton de ciocolată și ornamente|Çikolata çubuğu ve renkli şekerler
+A big diamond|Un gros diamant|Un diamante grande|Ein großer Diamant|Un grande diamante|Duży diament|Um diamante grande|Un diamant mare|Büyük bir elmas
+Cut lines|Les facettes|Las líneas del diamante|Schlifflinien|Le sfaccettature|Linie szlifu|As linhas do diamante|Fațetele|Kesim çizgileri
+One star to count|Une étoile à compter|Una estrella para contar|Ein Stern zum Zählen|Una stella da contare|Policz: jedna gwiazdka|Uma estrela para contar|O stea de numărat|Saymak için bir yıldız
+Two stars to count|Deux étoiles à compter|Dos estrellas para contar|Zwei Sterne zum Zählen|Due stelle da contare|Policz: dwie gwiazdki|Duas estrelas para contar|Două stele de numărat|Saymak için iki yıldız
+Three stars to count|Trois étoiles à compter|Tres estrellas para contar|Drei Sterne zum Zählen|Tre stelle da contare|Policz: trzy gwiazdki|Três estrelas para contar|Trei stele de numărat|Saymak için üç yıldız
+Four stars to count|Quatre étoiles à compter|Cuatro estrellas para contar|Vier Sterne zum Zählen|Quattro stelle da contare|Policz: cztery gwiazdki|Quatro estrelas para contar|Patru stele de numărat|Saymak için dört yıldız
+Five stars to count|Cinq étoiles à compter|Cinco estrellas para contar|Fünf Sterne zum Zählen|Cinque stelle da contare|Policz: pięć gwiazdek|Cinco estrelas para contar|Cinci stele de numărat|Saymak için beş yıldız
+Six stars to count|Six étoiles à compter|Seis estrellas para contar|Sechs Sterne zum Zählen|Sei stelle da contare|Policz: sześć gwiazdek|Seis estrelas para contar|Șase stele de numărat|Saymak için altı yıldız
+Seven stars to count|Sept étoiles à compter|Siete estrellas para contar|Sieben Sterne zum Zählen|Sette stelle da contare|Policz: siedem gwiazdek|Sete estrelas para contar|Șapte stele de numărat|Saymak için yedi yıldız
+Eight stars to count|Huit étoiles à compter|Ocho estrellas para contar|Acht Sterne zum Zählen|Otto stelle da contare|Policz: osiem gwiazdek|Oito estrelas para contar|Opt stele de numărat|Saymak için sekiz yıldız
+Nine stars to count|Neuf étoiles à compter|Nueve estrellas para contar|Neun Sterne zum Zählen|Nove stelle da contare|Policz: dziewięć gwiazdek|Nove estrelas para contar|Nouă stele de numărat|Saymak için dokuz yıldız
+Horns and ears|Les cornes et les oreilles|Los cuernos y las orejas|Hörner und Ohren|Corna e orecchie|Rogi i uszy|Os cornos e as orelhas|Coarnele și urechile|Boynuzlar ve kulaklar
+A chubby body|Un corps potelé|Un cuerpo gordito|Ein pummeliger Körper|Un corpo paffuto|Pulchne ciało|Um corpo gordinho|Un corp dolofan|Tombul bir gövde
+Tail and feet|La queue et les pieds|La cola y los pies|Schwanz und Füße|Coda e piedi|Ogon i stopy|A cauda e os pés|Coada și picioarele|Kuyruk ve ayaklar
+Arms and tummy lines|Les bras et les lignes du ventre|Los brazos y las líneas de la barriga|Arme und Bauchlinien|Braccia e linee della pancia|Łapki i linie na brzuchu|Os braços e as linhas da barriga|Brațele și liniile burții|Kollar ve karın çizgileri
+A tall hat|Un grand chapeau|Un sombrero alto|Ein hoher Hut|Un cappello alto|Wysoka czapka|Um chapéu alto|O pălărie înaltă|Uzun bir şapka
+Face and nose|Le visage et le nez|La cara y la nariz|Gesicht und Nase|Viso e naso|Twarz i nos|A cara e o nariz|Fața și nasul|Yüz ve burun
+A long beard|Une longue barbe|Una barba larga|Ein langer Bart|Una lunga barba|Długa broda|Uma barba comprida|O barbă lungă|Uzun bir sakal
+The robe|La robe de magicien|La túnica|Der Umhang|La tunica|Szata|A túnica|Roba|Cüppe
+Wide sleeves|De larges manches|Mangas anchas|Weite Ärmel|Maniche larghe|Szerokie rękawy|Mangas largas|Mâneci largi|Geniş kollar
+A magic staff|Un bâton magique|Un bastón mágico|Ein Zauberstock|Un bastone magico|Magiczna laska|Um cajado mágico|Un toiag magic|Sihirli bir asa
+Stars|Des étoiles|Estrellas|Sterne|Le stelle|Gwiazdki|Estrelas|Stele|Yıldızlar
+A pointy hat|Un chapeau pointu|Un sombrero puntiagudo|Ein spitzer Hut|Un cappello a punta|Spiczasty kapelusz|Um chapéu pontiagudo|O pălărie ascuțită|Sivri bir şapka
+Long hair|De longs cheveux|Pelo largo|Lange Haare|Capelli lunghi|Długie włosy|Cabelo comprido|Păr lung|Uzun saçlar
+A dress|Une robe|Un vestido|Ein Kleid|Un vestito|Sukienka|Um vestido|O rochie|Bir elbise
+Arms|Les bras|Los brazos|Arme|Le braccia|Ręce|Os braços|Brațele|Kollar
+Face, buttons and boots|Le visage, les boutons et les bottes|Cara, botones y botas|Gesicht, Knöpfe und Stiefel|Viso, bottoni e stivali|Twarz, guziki i buty|Cara, botões e botas|Față, nasturi și cizme|Yüz, düğmeler ve çizmeler
+A little cat|Un petit chat|Un gatito|Eine kleine Katze|Un gattino|Mały kotek|Um gatinho|O pisicuță|Küçük bir kedi
+A round nose|Un nez rond|Una nariz redonda|Eine runde Nase|Un naso rotondo|Okrągły nos|Um nariz redondo|Un nas rotund|Yuvarlak bir burun
+A big beard|Une grosse barbe|Una barba grande|Ein großer Bart|Una grande barba|Duża broda|Uma barba grande|O barbă mare|Büyük bir sakal
+Belt and boots|La ceinture et les bottes|El cinturón y las botas|Gürtel und Stiefel|Cintura e stivali|Pasek i buty|O cinto e as botas|Cureaua și cizmele|Kemer ve çizmeler
+Moustache and eyes|La moustache et les yeux|El bigote y los ojos|Schnurrbart und Augen|Baffi e occhi|Wąsy i oczy|O bigode e os olhos|Mustața și ochii|Bıyık ve gözler
+Hat patches|Des pièces sur le chapeau|Parches del sombrero|Flicken am Hut|Toppe sul cappello|Łatki na czapce|Remendos no chapéu|Petice pe pălărie|Şapka yamaları
+A round bottle|Une bouteille ronde|Una botella redonda|Eine runde Flasche|Una bottiglia rotonda|Okrągła butelka|Uma garrafa redonda|O sticlă rotundă|Yuvarlak bir şişe
+The cork|Le bouchon|El corcho|Der Korken|Il tappo|Korek|A rolha|Dopul|Mantar tıpa
+The potion|La potion|La poción|Der Zaubertrank|La pozione|Eliksir|A poção|Poțiunea|İksir
+Label and sparkles|L'étiquette et des étincelles|La etiqueta y destellos|Etikett und Funkeln|Etichetta e luccichii|Etykieta i iskierki|O rótulo e brilhos|Eticheta și sclipiri|Etiket ve ışıltılar
+A perfect ball|Une boule parfaite|Una bola perfecta|Eine perfekte Kugel|Una sfera perfetta|Idealna kula|Uma bola perfeita|O bilă perfectă|Kusursuz bir küre
+The stand|Le support|El soporte|Der Ständer|Il supporto|Stojak|O suporte|Suportul|Ayaklık
+A shiny curve|Une courbe brillante|Una curva brillante|Ein glänzender Bogen|Una curva lucida|Błyszczący łuk|Uma curva brilhante|O curbă lucioasă|Parlak bir kavis
+What can you see?|Que vois-tu ?|¿Qué ves?|Was siehst du?|Che cosa vedi?|Co widzisz?|O que vês?|Ce vezi?|Ne görüyorsun?
+Swirly mist|De la brume qui tourne|Niebla en remolinos|Wirbelnder Nebel|Nebbia a spirale|Wirująca mgła|Névoa às voltas|Ceață în spirală|Dönen sis
+Jewels and sparkles|Des bijoux et des étincelles|Joyas y destellos|Juwelen und Funkeln|Gioielli e luccichii|Klejnoty i iskierki|Joias e brilhos|Bijuterii și sclipiri|Mücevherler ve ışıltılar
+The left page|La page de gauche|La página izquierda|Die linke Seite|La pagina sinistra|Lewa strona|A página esquerda|Pagina din stânga|Sol sayfa
+The right page|La page de droite|La página derecha|Die rechte Seite|La pagina destra|Prawa strona|A página direita|Pagina din dreapta|Sağ sayfa
+The middle and cover|Le milieu et la couverture|El centro y la tapa|Die Mitte und der Umschlag|Il centro e la copertina|Środek i okładka|O meio e a capa|Mijlocul și coperta|Orta ve kapak
+Magic writing|Une écriture magique|Escritura mágica|Zauberschrift|Scritte magiche|Magiczne pismo|Escrita mágica|Scris magic|Sihirli yazı
+A star spell|Un sort étoilé|Un hechizo de estrellas|Ein Sternenzauber|Un incantesimo di stelle|Gwiezdne zaklęcie|Um feitiço de estrelas|O vrajă cu stele|Yıldız büyüsü
+Magic floating out|De la magie qui s'envole|Magia que sale flotando|Zauber schwebt heraus|Magia che vola via|Ulatująca magia|Magia a flutuar|Magie care plutește|Süzülen sihir
+The band|Le lien|La cinta|Das Band|La fascia|Opaska|A faixa|Legătura|Bant
+Bushy bristles|Des poils touffus|Cerdas tupidas|Buschige Borsten|Setole folte|Gęste witki|Cerdas farfalhudas|Nuiele stufoase|Gür süpürge telleri
+Bristle lines|Les lignes des poils|Las líneas de las cerdas|Borstenlinien|Le linee delle setole|Linie witek|As linhas das cerdas|Liniile nuielelor|Süpürge çizgileri
+The rim|Le bord du chaudron|El borde|Der Rand|Il bordo|Brzeg|O bordo|Marginea|Kenar
+A fat pot|Une grosse marmite|Una olla gorda|Ein dicker Topf|Una pentola panciuta|Pękaty kociołek|Uma panela gorda|O oală mare și rotundă|Şişman bir kazan
+Feet and handles|Les pieds et les anses|Las patas y las asas|Füße und Griffe|Piedi e manici|Nóżki i uchwyty|Os pés e as pegas|Picioarele și toartele|Ayaklar ve kulplar
+A big spoon|Une grande cuillère|Una cuchara grande|Ein großer Löffel|Un grande cucchiaio|Duża łyżka|Uma colher grande|O lingură mare|Büyük bir kaşık
+A moon on the pot|Une lune sur la marmite|Una luna en la olla|Ein Mond auf dem Topf|Una luna sulla pentola|Księżyc na kociołku|Uma lua na panela|O lună pe oală|Kazanda bir ay
+The bowl|Le corps de la lampe|El cuenco|Die Schale|La coppa|Czara|A taça|Vasul|Hazne
+The spout|Le bec|El pico|Die Tülle|Il beccuccio|Dzióbek|O bico|Ciocul lămpii|Lambanın ağzı
+The lid|Le couvercle|La tapa|Der Deckel|Il coperchio|Pokrywka|A tampa|Capacul|Kapak
+The handle|La poignée|El asa|Der Griff|Il manico|Uchwyt|A pega|Mânerul|Sap
+Magic smoke|De la fumée magique|Humo mágico|Zauberrauch|Fumo magico|Magiczny dym|Fumo mágico|Fum magic|Sihirli duman
+Jewels and stars|Des bijoux et des étoiles|Joyas y estrellas|Juwelen und Sterne|Gioielli e stelle|Klejnoty i gwiazdki|Joias e estrelas|Bijuterii și stele|Mücevherler ve yıldızlar
+A wavy carpet|Un tapis ondulé|Una alfombra ondulada|Ein welliger Teppich|Un tappeto ondulato|Falujący dywan|Um tapete ondulado|Un covor ondulat|Dalgalı bir halı
+A border|Une bordure|Un borde|Eine Umrandung|Una cornice|Obramowanie|Uma borda|O bordură|Bir kenar süsü
+Tassels|Des pompons|Borlas|Quasten|Le nappe|Frędzle|Borlas|Ciucuri|Püsküller
+A diamond pattern|Un motif de losanges|Un dibujo de rombos|Ein Rautenmuster|Un motivo a rombi|Wzór w romby|Um padrão de losangos|Un model cu romburi|Baklava deseni
+Clouds|Des nuages|Nubes|Wolken|Le nuvole|Chmury|Nuvens|Nori|Bulutlar
+Moon and stars|La lune et des étoiles|Luna y estrellas|Mond und Sterne|Luna e stelle|Księżyc i gwiazdki|Lua e estrelas|Lună și stele|Ay ve yıldızlar
+A fiery crest|Une crête de feu|Una cresta de fuego|Ein feuriger Kamm|Una cresta di fuoco|Ognisty czub|Uma crista de fogo|O creastă de foc|Ateşli bir ibik
+Great big wings|D'immenses ailes|Alas enormes|Riesige Flügel|Ali enormi|Ogromne skrzydła|Asas enormes|Aripi uriașe|Kocaman kanatlar
+A flaming tail|Une queue de flammes|Una cola en llamas|Ein flammender Schweif|Una coda di fiamme|Płonący ogon|Uma cauda em chamas|O coadă în flăcări|Alevli bir kuyruk
+Face|Le visage|La cara|Das Gesicht|Il muso|Twarz|A cara|Fața|Yüz
+An arched door|Une porte en arc|Una puerta con arco|Eine Bogentür|Una porta ad arco|Łukowe drzwi|Uma porta em arco|O ușă arcuită|Kemerli bir kapı
+The tree trunk|Le tronc de l'arbre|El tronco del árbol|Der Baumstamm|Il tronco dell'albero|Pień drzewa|O tronco da árvore|Trunchiul copacului|Ağaç gövdesi
+Planks and handle|Les planches et la poignée|Las tablas y el pomo|Bretter und Griff|Assi e maniglia|Deski i klamka|As tábuas e o puxador|Scândurile și mânerul|Tahtalar ve kapı kolu
+A heart window|Une fenêtre en cœur|Una ventana de corazón|Ein Herzfenster|Una finestra a cuore|Okno w kształcie serca|Uma janela de coração|O fereastră inimă|Kalp şeklinde bir pencere
+A stone step|Une marche en pierre|Un escalón de piedra|Eine Steinstufe|Un gradino di pietra|Kamienny stopień|Um degrau de pedra|O treaptă de piatră|Taş bir basamak
+Toadstools|Des champignons|Setas|Fliegenpilze|I funghi|Muchomory|Cogumelos|Ciuperci|Mantarlar
+A lantern and stars|Une lanterne et des étoiles|Un farol y estrellas|Eine Laterne und Sterne|Una lanterna e le stelle|Latarnia i gwiazdki|Uma lanterna e estrelas|Un felinar și stele|Bir fener ve yıldızlar
+The glass|La glace du miroir|El cristal|Das Glas|Il vetro|Szkło|O vidro|Sticla|Cam
+A fancy frame|Un joli cadre|Un marco elegante|Ein schöner Rahmen|Una cornice elegante|Ozdobna rama|Uma moldura elegante|O ramă elegantă|Süslü bir çerçeve
+Curly top|Un sommet en spirale|Adorno rizado arriba|Oben verschnörkelt|Decorazione arricciata|Zakręcona góra|Topo enrolado|Vârf răsucit|Kıvrımlı tepe
+A shiny sparkle|Un éclat brillant|Un destello brillante|Ein heller Glanz|Un riflesso brillante|Lśniący błysk|Um brilho|O sclipire|Parlak bir ışıltı
+The box|La boîte|La caja|Die Kiste|La cassa|Skrzynia|A caixa|Cutia|Kutu
+The open lid|Le couvercle ouvert|La tapa abierta|Der offene Deckel|Il coperchio aperto|Otwarte wieko|A tampa aberta|Capacul deschis|Açık kapak
+Straps|Les sangles|Las correas|Riemen|Le cinghie|Pasy|As correias|Curelele|Kayışlar
+Ballet Tutu>Straps|Les bretelles|Los tirantes|Träger|Le bretelle|Ramiączka|As alças|Bretelele|Askılar
+The lock|La serrure|La cerradura|Das Schloss|La serratura|Zamek|A fechadura|Încuietoarea|Kilit
+Piles of gold|Des tas d'or|Montones de oro|Berge von Gold|Mucchi d'oro|Stosy złota|Montes de ouro|Grămezi de aur|Altın yığınları
+A crown and jewels|Une couronne et des bijoux|Una corona y joyas|Eine Krone und Juwelen|Una corona e gioielli|Korona i klejnoty|Uma coroa e joias|O coroană și bijuterii|Bir taç ve mücevherler
+Spilled coins|Des pièces renversées|Monedas caídas|Verstreute Münzen|Monete sparse|Rozsypane monety|Moedas espalhadas|Monede împrăștiate|Dökülen paralar
+A twisty stalk|Une tige tordue|Un tallo retorcido|Ein gedrehter Stängel|Un gambo attorcigliato|Skręcona łodyga|Um caule torcido|O tulpină răsucită|Burgulu bir sap
+Leaf lines|Les lignes des feuilles|Las líneas de las hojas|Blattlinien|Le linee delle foglie|Linie na liściach|As linhas das folhas|Liniile frunzelor|Yaprak çizgileri
+A cloud on top|Un nuage au sommet|Una nube arriba|Eine Wolke obendrauf|Una nuvola in cima|Chmura na górze|Uma nuvem em cima|Un nor în vârf|Tepede bir bulut
+Beans|Des haricots|Judías|Bohnen|I fagioli|Fasolki|Feijões|Fasole|Fasulyeler
+The trunk|Le tronc|El tronco|Der Stamm|Il tronco|Pień|O tronco|Trunchiul|Gövde
+A kind face|Un visage gentil|Una cara amable|Ein liebes Gesicht|Un viso gentile|Dobra twarz|Uma cara meiga|O față blândă|Nazik bir yüz
+Two branch arms|Deux bras en branches|Dos brazos de ramas|Zwei Astarme|Due braccia di rami|Dwie ręce z gałęzi|Dois braços de ramos|Două brațe din crengi|Daldan iki kol
+Stars and apples|Des étoiles et des pommes|Estrellas y manzanas|Sterne und Äpfel|Stelle e mele|Gwiazdki i jabłka|Estrelas e maçãs|Stele și mere|Yıldızlar ve elmalar
+The neck and head|Le cou et la tête|El cuello y la cabeza|Hals und Kopf|Il collo e la testa|Szyja i głowa|O pescoço e a cabeça|Gâtul și capul|Boyun ve baş
+Two humps|Deux bosses|Dos jorobas|Zwei Buckel|Due gobbe|Dwa garby|Duas bossas|Două cocoașe|İki kambur
+Spikes|Des pointes|Púas|Zacken|Le punte|Kolce|Picos|Țepi|Dikenler
+The sea|La mer|El mar|Das Meer|Il mare|Morze|O mar|Marea|Deniz
+Hearts and stars|Des cœurs et des étoiles|Corazones y estrellas|Herzen und Sterne|Cuori e stelle|Serduszka i gwiazdki|Corações e estrelas|Inimi și stele|Kalpler ve yıldızlar
+A tall round top|Un grand sommet arrondi|Una parte de arriba alta y redonda|Oben hoch und rund|Una parte alta e rotonda|Wysoka okrągła góra|Um topo alto e redondo|Un vârf înalt și rotund|Uzun yuvarlak bir tepe
+A wavy bottom|Un bas ondulé|Una parte de abajo ondulada|Unten wellig|Un fondo ondulato|Falisty dół|Uma parte de baixo ondulada|O parte de jos ondulată|Dalgalı bir alt
+Big eyes|De grands yeux|Ojos grandes|Große Augen|Occhi grandi|Duże oczy|Olhos grandes|Ochi mari|Büyük gözler
+Waving arms|Des bras qui font coucou|Brazos que saludan|Winkende Arme|Braccia che salutano|Machające ręce|Braços a acenar|Brațe care fac cu mâna|El sallayan kollar
+A bow tie|Un nœud papillon|Una pajarita|Eine Fliege|Un papillon|Muszka|Um laço de pescoço|Un papion|Bir papyon
+A big round helmet|Un gros casque rond|Un casco grande y redondo|Ein großer runder Helm|Un grande casco rotondo|Duży okrągły hełm|Um capacete grande e redondo|O cască mare și rotundă|Büyük yuvarlak bir kask
+The window|La vitre|La ventana|Das Fenster|La finestra|Okno|A janela|Fereastra|Pencere
+Astronaut,Space Helmet>The window|La visière|La visera|Das Visier|La visiera|Szybka hełmu|A viseira|Viziera|Kaskın camı
+The space suit|La combinaison spatiale|El traje espacial|Der Raumanzug|La tuta spaziale|Skafander|O fato espacial|Costumul spațial|Uzay giysisi
+Two puffy arms|Deux bras gonflés|Dos brazos abultados|Zwei dicke Arme|Due braccia gonfie|Dwie pękate ręce|Dois braços inchados|Două brațe umflate|İki şişkin kol
+Legs and boots|Les jambes et les bottes|Las piernas y las botas|Beine und Stiefel|Gambe e stivali|Nogi i buty|As pernas e as botas|Picioarele și cizmele|Bacaklar ve çizmeler
+A backpack|Un sac à dos|Una mochila|Ein Rucksack|Uno zaino|Plecak|Uma mochila|Un rucsac|Bir sırt çantası
+Buttons and stars|Des boutons et des étoiles|Botones y estrellas|Knöpfe und Sterne|Pulsanti e stelle|Guziki i gwiazdki|Botões e estrelas|Butoane și stele|Düğmeler ve yıldızlar
+A tall body|Un grand corps|Un cuerpo alto|Ein hoher Rumpf|Un corpo alto|Wysoki kadłub|Um corpo alto|Un corp înalt|Uzun bir gövde
+Three fins|Trois ailerons|Tres aletas|Drei Flossen|Tre alette|Trzy stateczniki|Três aletas|Trei aripioare|Üç kanatçık
+Fire!|Du feu !|¡Fuego!|Feuer!|Fuoco!|Ogień!|Fogo!|Foc!|Ateş!
+Stars and a planet|Des étoiles et une planète|Estrellas y un planeta|Sterne und ein Planet|Stelle e un pianeta|Gwiazdki i planeta|Estrelas e um planeta|Stele și o planetă|Yıldızlar ve bir gezegen
+The saucer|La soucoupe|El platillo|Die Untertasse|Il piattino|Spodek|O pires|Farfuria|Tabak
+Flying Saucer>The saucer|La soucoupe|El platillo|Die Untertasse|Il disco|Spodek|O disco|Farfuria|Daire
+A glass dome|Un dôme en verre|Una cúpula de cristal|Eine Glaskuppel|Una cupola di vetro|Szklana kopuła|Uma cúpula de vidro|O cupolă de sticlă|Cam bir kubbe
+An alien driver|Un pilote extraterrestre|Un piloto extraterrestre|Ein außerirdischer Fahrer|Un pilota alieno|Kosmita kierowca|Um piloto extraterrestre|Un pilot extraterestru|Uzaylı bir sürücü
+Round lights|Des lumières rondes|Luces redondas|Runde Lichter|Luci rotonde|Okrągłe światła|Luzes redondas|Lumini rotunde|Yuvarlak ışıklar
+A light beam|Un rayon de lumière|Un rayo de luz|Ein Lichtstrahl|Un raggio di luce|Promień światła|Um raio de luz|O rază de lumină|Bir ışık huzmesi
+A big planet|Une grande planète|Un planeta grande|Ein großer Planet|Un grande pianeta|Duża planeta|Um planeta grande|O planetă mare|Büyük bir gezegen
+The front of the ring|Le devant de l'anneau|La parte de delante del anillo|Der vordere Teil vom Ring|Il davanti dell'anello|Przód pierścienia|A frente do anel|Partea din față a inelului|Halkanın önü
+The back of the ring|L'arrière de l'anneau|La parte de atrás del anillo|Der hintere Teil vom Ring|Il dietro dell'anello|Tył pierścienia|A parte de trás do anel|Partea din spate a inelului|Halkanın arkası
+Little moons|De petites lunes|Lunas pequeñas|Kleine Monde|Piccole lune|Małe księżyce|Luas pequenas|Luni mici|Küçük aylar
+A round world|Un monde tout rond|Un mundo redondo|Eine runde Welt|Un mondo rotondo|Okrągły świat|Um mundo redondo|O lume rotundă|Yuvarlak bir dünya
+America|L'Amérique|América|Amerika|L'America|Ameryka|A América|America|Amerika
+Africa and Europe|L'Afrique et l'Europe|África y Europa|Afrika und Europa|Africa ed Europa|Afryka i Europa|A África e a Europa|Africa și Europa|Afrika ve Avrupa
+Icy top and bottom|De la glace en haut et en bas|Hielo arriba y abajo|Eis oben und unten|Ghiaccio sopra e sotto|Lód na górze i na dole|Gelo em cima e em baixo|Gheață sus și jos|Üstte ve altta buz
+The moon|La lune|La luna|Der Mond|La luna|Księżyc|A lua|Luna|Ay
+A giant circle|Un cercle géant|Un círculo gigante|Ein riesiger Kreis|Un cerchio gigante|Ogromne koło|Um círculo gigante|Un cerc uriaș|Dev bir daire
+Big craters|De grands cratères|Cráteres grandes|Große Krater|Grandi crateri|Duże kratery|Crateras grandes|Cratere mari|Büyük kraterler
+Small craters|De petits cratères|Cráteres pequeños|Kleine Krater|Piccoli crateri|Małe kratery|Crateras pequenas|Cratere mici|Küçük kraterler
+Crater shadows|L'ombre des cratères|Sombras de los cráteres|Kraterschatten|Le ombre dei crateri|Cienie kraterów|Sombras das crateras|Umbrele craterelor|Krater gölgeleri
+A nightcap|Un bonnet de nuit|Un gorro de dormir|Eine Schlafmütze|Un berretto da notte|Szlafmyca|Uma touca de dormir|O scufie de noapte|Bir gece başlığı
+Zzz|Zzz|Zzz|Zzz|Zzz|Zzz|Zzz|Zzz|Zzz
+Swooshes|Des traits de vitesse|Líneas de velocidad|Schwungvolle Linien|Scie veloci|Smugi|Riscos de velocidade|Dâre de viteză|Hız çizgileri
+Little stars|De petites étoiles|Estrellitas|Kleine Sterne|Stelline|Małe gwiazdki|Estrelinhas|Steluțe|Küçük yıldızlar
+A rocky ball|Une boule de roche|Una bola de roca|Eine Felskugel|Una palla di roccia|Skalna kula|Uma bola de rocha|O bilă de piatră|Kayalık bir top
+Craters|Des cratères|Cráteres|Krater|I crateri|Kratery|Crateras|Cratere|Kraterler
+An icy glow|Une lueur glacée|Un brillo helado|Ein eisiges Leuchten|Un bagliore ghiacciato|Lodowa poświata|Um brilho gelado|O strălucire de gheață|Buzlu bir parıltı
+Streaming tail|Une queue qui file|Una cola que se alarga|Ein wehender Schweif|Una coda che scorre|Rozwiany warkocz|Uma cauda ao vento|O coadă lungă în urmă|Akıp giden kuyruk
+Tail streaks|Les traits de la queue|Las líneas de la cola|Streifen im Schweif|Le strisce della coda|Smugi warkocza|Os riscos da cauda|Dârele cozii|Kuyruk çizgileri
+A big head|Une grosse tête|Una cabeza grande|Ein großer Kopf|Una grande testa|Duża głowa|Uma cabeça grande|Un cap mare|Büyük bir baş
+Three eyes|Trois yeux|Tres ojos|Drei Augen|Tre occhi|Troje oczu|Três olhos|Trei ochi|Üç göz
+Feelers|Des antennes|Antenas|Fühler|Le antenne|Czułki|Antenas|Antene|Duyargalar
+A cheeky grin|Un sourire coquin|Una sonrisa traviesa|Ein freches Grinsen|Un sorriso birichino|Łobuzerski uśmiech|Um sorriso maroto|Un zâmbet șmecher|Muzip bir sırıtış
+Spots and stars|Des taches et des étoiles|Manchas y estrellas|Punkte und Sterne|Macchie e stelle|Kropki i gwiazdki|Pintas e estrelas|Pete și stele|Benekler ve yıldızlar
+Two tubes|Deux tubes|Dos tubos|Zwei Röhren|Due tubi|Dwie rury|Dois tubos|Două tuburi|İki tüp
+Solar panels|Des panneaux solaires|Paneles solares|Solarmodule|I pannelli solari|Panele słoneczne|Painéis solares|Panouri solare|Güneş panelleri
+Panel lines|Les lignes des panneaux|Las líneas de los paneles|Linien auf den Modulen|Le linee dei pannelli|Linie na panelach|As linhas dos painéis|Liniile panourilor|Panel çizgileri
+Top and bottom|Le haut et le bas|Arriba y abajo|Oben und unten|Sopra e sotto|Góra i dół|Em cima e em baixo|Sus și jos|Üst ve alt
+Windows and aerial|Les hublots et l'antenne|Las ventanas y la antena|Fenster und Antenne|Finestre e antenna|Okna i antena|As janelas e a antena|Ferestrele și antena|Pencereler ve anten
+Two arms|Deux bras|Dos brazos|Zwei Arme|Due bracci|Dwa ramiona|Dois braços|Două brațe|İki kol
+Two panels|Deux panneaux|Dos paneles|Zwei Module|Due pannelli|Dwa panele|Dois painéis|Două panouri|İki panel
+A dish|Une parabole|Una antena parabólica|Eine Schüssel|Una parabola|Antena satelitarna|Uma antena parabólica|O antenă parabolică|Bir çanak anten
+Beep beep!|Bip bip !|¡Bip, bip!|Piep, piep!|Bip bip!|Bip, bip!|Bip, bip!|Bip, bip!|Bip bip!
+Seats and wheel|Les sièges et le volant|Los asientos y el volante|Sitze und Lenkrad|Sedili e volante|Siedzenia i kierownica|Os bancos e o volante|Scaunele și volanul|Koltuklar ve direksiyon
+A flag|Un drapeau|Una bandera|Eine Fahne|Una bandiera|Flaga|Uma bandeira|Un steag|Bir bayrak
+Moon ground|Le sol de la lune|El suelo de la luna|Der Mondboden|Il suolo lunare|Powierzchnia księżyca|O chão da lua|Solul lunii|Ay zemini
+A long tube|Un long tube|Un tubo largo|Ein langes Rohr|Un lungo tubo|Długa rura|Um tubo comprido|Un tub lung|Uzun bir tüp
+The big end|Le gros bout|El extremo grande|Das große Ende|L'estremità grande|Duży koniec|A ponta grande|Capătul mare|Büyük uç
+The eyepiece|L'oculaire|El ocular|Das Okular|L'oculare|Okular|A ocular|Ocularul|Göz merceği
+Three legs|Trois pieds|Tres patas|Drei Beine|Tre gambe|Trzy nogi|Três pernas|Trei picioare|Üç ayak
+The joint|L'articulation|La articulación|Das Gelenk|Lo snodo|Przegub|A articulação|Încheietura|Eklem
+Bands|Des anneaux|Bandas|Ringe am Rohr|Le fasce|Opaski|Faixas|Benzi|Bantlar
+Two boosters|Deux propulseurs|Dos propulsores|Zwei Zusatzraketen|Due razzi|Dwie rakiety pomocnicze|Dois propulsores|Două propulsoare|İki itici roket
+Windows and doors|Les fenêtres et les portes|Las ventanas y las puertas|Fenster und Türen|Finestre e porte|Okna i drzwi|As janelas e as portas|Ferestrele și ușile|Pencereler ve kapılar
+Blast off!|Décollage !|¡Despegue!|Abflug!|Decollo!|Start!|Descolagem!|Decolare!|Kalkış!
+The bottom|Le bas|La parte de abajo|Der untere Teil|La parte in basso|Dół|A parte de baixo|Partea de jos|Alt kısım
+Bent legs|Des pieds pliés|Patas dobladas|Gebeugte Beine|Gambe piegate|Zgięte nogi|Pernas dobradas|Picioare îndoite|Bükük ayaklar
+Flat feet|Des pieds plats|Bases planas|Flache Füße|Piedi piatti|Płaskie stopy|Pés planos|Tălpi plate|Düz tabanlar
+Rocket and dish|La tuyère et la parabole|El cohete y la antena|Triebwerk und Schüssel|Razzo e parabola|Silnik i antena|O foguete e a antena|Racheta și antena|Roket ve çanak
+The bright middle|Le milieu brillant|El centro brillante|Die helle Mitte|Il centro luminoso|Jasny środek|O meio brilhante|Mijlocul strălucitor|Parlak orta
+One long arm|Un long bras|Un brazo largo|Ein langer Arm|Un lungo braccio|Jedno długie ramię|Um braço comprido|Un braț lung|Uzun bir kol
+The other arm|L'autre bras|El otro brazo|Der andere Arm|L'altro braccio|Drugie ramię|O outro braço|Celălalt braț|Diğer kol
+Sparkly stars|Des étoiles brillantes|Estrellas brillantes|Funkelnde Sterne|Stelle luccicanti|Błyszczące gwiazdy|Estrelas brilhantes|Stele sclipitoare|Işıltılı yıldızlar
+More stars|Encore des étoiles|Más estrellas|Noch mehr Sterne|Altre stelle|Więcej gwiazd|Mais estrelas|Mai multe stele|Daha çok yıldız
+Sun rays|Les rayons du soleil|Los rayos del sol|Die Sonnenstrahlen|I raggi del sole|Promienie słońca|Os raios do sol|Razele soarelui|Güneş ışınları
+Small planets|De petites planètes|Planetas pequeños|Kleine Planeten|Pianeti piccoli|Małe planety|Planetas pequenos|Planete mici|Küçük gezegenler
+Our moon|Notre lune|Nuestra luna|Unser Mond|La nostra luna|Nasz księżyc|A nossa lua|Luna noastră|Bizim ayımız
+A stripy giant|Une géante à rayures|Un gigante a rayas|Ein gestreifter Riese|Un gigante a strisce|Olbrzym w paski|Um gigante às riscas|Un gigant în dungi|Çizgili bir dev
+A planet with rings|Une planète avec des anneaux|Un planeta con anillos|Ein Planet mit Ringen|Un pianeta con gli anelli|Planeta z pierścieniami|Um planeta com anéis|O planetă cu inele|Halkalı bir gezegen
+Two far away|Deux au loin|Dos muy lejos|Zwei weit weg|Due lontani|Dwie daleko|Dois lá longe|Două departe|Uzakta iki tane
+A square head|Une tête carrée|Una cabeza cuadrada|Ein eckiger Kopf|Una testa quadrata|Kwadratowa głowa|Uma cabeça quadrada|Un cap pătrat|Kare bir baş
+An aerial|Une antenne|Una antena|Eine Antenne|Un'antenna|Antena|Uma antena|O antenă|Bir anten
+Bendy arms|Des bras souples|Brazos flexibles|Biegsame Arme|Braccia pieghevoli|Giętkie ręce|Braços flexíveis|Brațe flexibile|Bükülen kollar
+Legs and wheels|Les jambes et les roues|Las piernas y las ruedas|Beine und Räder|Gambe e ruote|Nogi i kółka|As pernas e as rodas|Picioarele și roțile|Bacaklar ve tekerlekler
+Buttons and dials|Des boutons et des cadrans|Botones y diales|Knöpfe und Regler|Pulsanti e manopole|Guziki i pokrętła|Botões e mostradores|Butoane și cadrane|Düğmeler ve göstergeler
+A round helmet|Un casque rond|Un casco redondo|Ein runder Helm|Un casco rotondo|Okrągły hełm|Um capacete redondo|O cască rotundă|Yuvarlak bir kask
+The neck ring|L'anneau du cou|El anillo del cuello|Der Halsring|L'anello del collo|Pierścień na szyi|O anel do pescoço|Inelul de la gât|Boyun halkası
+Shiny lines|Des lignes brillantes|Líneas brillantes|Glanzlinien|Linee lucide|Błyszczące linie|Linhas brilhantes|Linii lucioase|Parlak çizgiler
+Earpieces|Les écouteurs|Los auriculares|Kopfhörer|Gli auricolari|Słuchawki|Os auscultadores|Căștile|Kulaklıklar
+Aerial and shoulders|L'antenne et les épaules|La antena y los hombros|Antenne und Schultern|Antenna e spalle|Antena i ramiona|A antena e os ombros|Antena și umerii|Anten ve omuzlar
+A planet and star in the window|Une planète et une étoile dans la visière|Un planeta y una estrella en la visera|Ein Planet und ein Stern im Visier|Un pianeta e una stella nella visiera|Planeta i gwiazdka w szybce|Um planeta e uma estrela na viseira|O planetă și o stea în vizieră|Camda bir gezegen ve yıldız
+A see-through helmet|Un casque transparent|Un casco transparente|Ein durchsichtiger Helm|Un casco trasparente|Przezroczysty hełm|Um capacete transparente|O cască transparentă|Saydam bir kask
+A dog's face|Une tête de chien|Una cara de perro|Ein Hundegesicht|Un muso di cane|Psi pyszczek|Uma cara de cão|O față de câine|Bir köpek yüzü
+Floppy ears|Des oreilles tombantes|Orejas caídas|Schlappohren|Orecchie pendenti|Klapnięte uszy|Orelhas caídas|Urechi blegi|Sarkık kulaklar
+Eyes, nose and tongue|Les yeux, le nez et la langue|Ojos, nariz y lengua|Augen, Nase und Zunge|Occhi, naso e lingua|Oczy, nos i język|Olhos, nariz e língua|Ochi, nas și limbă|Gözler, burun ve dil
+Paws and badge|Les pattes et l'écusson|Las patas y la insignia|Pfoten und Abzeichen|Zampe e distintivo|Łapy i odznaka|As patas e o emblema|Lăbuțele și insigna|Patiler ve rozet
+Wavy stripes|Des rayures ondulées|Rayas onduladas|Wellige Streifen|Strisce ondulate|Faliste paski|Riscas onduladas|Dungi ondulate|Dalgalı şeritler
+A big spot|Une grande tache|Una mancha grande|Ein großer Fleck|Una grande macchia|Duża plama|Uma mancha grande|O pată mare|Büyük bir benek
+Three moons|Trois lunes|Tres lunas|Drei Monde|Tre lune|Trzy księżyce|Três luas|Trei luni|Üç ay
+Moon craters|Les cratères des lunes|Cráteres de las lunas|Mondkrater|I crateri delle lune|Kratery księżyców|Crateras das luas|Craterele lunilor|Ay kraterleri
+Seven stars|Sept étoiles|Siete estrellas|Sieben Sterne|Sette stelle|Siedem gwiazd|Sete estrelas|Șapte stele|Yedi yıldız
+Join them up|Relie-les|Únelas|Verbinde sie|Uniscile|Połącz je|Une-as|Unește-le|Onları birleştir
+A sleepy hill|Une colline endormie|Una colina dormida|Ein schläfriger Hügel|Una collina addormentata|Śpiące wzgórze|Uma colina a dormir|Un deal adormit|Uykulu bir tepe
+Three wheels|Trois roues|Tres ruedas|Drei Räder|Tre ruote|Trzy koła|Três rodas|Trei roți|Üç tekerlek
+Wheel arms|Les bras des roues|Los brazos de las ruedas|Die Radarme|I bracci delle ruote|Ramiona kół|Os braços das rodas|Brațele roților|Tekerlek kolları
+A camera on a pole|Une caméra sur un mât|Una cámara en un palo|Eine Kamera auf einer Stange|Una telecamera su un palo|Kamera na słupku|Uma câmara num poste|O cameră pe un stâlp|Direkte bir kamera
+A robot arm|Un bras de robot|Un brazo robótico|Ein Roboterarm|Un braccio robotico|Ramię robota|Um braço de robô|Un braț de robot|Bir robot kolu
+Solar panel and aerial|Le panneau solaire et l'antenne|El panel solar y la antena|Solarmodul und Antenne|Pannello solare e antenna|Panel słoneczny i antena|O painel solar e a antena|Panoul solar și antena|Güneş paneli ve anten
+Rocks and stars|Des pierres et des étoiles|Rocas y estrellas|Steine und Sterne|Rocce e stelle|Skały i gwiazdki|Pedras e estrelas|Pietre și stele|Taşlar ve yıldızlar
+A huge rock|Un énorme rocher|Una roca enorme|Ein riesiger Felsen|Una roccia enorme|Ogromna skała|Uma rocha enorme|O stâncă uriașă|Kocaman bir kaya
+Smaller craters|Des cratères plus petits|Cráteres más pequeños|Kleinere Krater|Crateri più piccoli|Mniejsze kratery|Crateras mais pequenas|Cratere mai mici|Daha küçük kraterler
+Little rocks|De petits rochers|Rocas pequeñas|Kleine Felsen|Rocce piccole|Małe skały|Rochas pequenas|Pietre mici|Küçük kayalar
+Tiny rocks|De tout petits rochers|Rocas pequeñitas|Winzige Felsen|Rocce piccoline|Malutkie skałki|Rochas pequeninas|Pietre micuțe|Minicik kayalar
+A big bow tie|Un grand nœud papillon|Una pajarita grande|Eine große Fliege|Un grande papillon|Duża muszka|Um grande laço de pescoço|Un papion mare|Büyük bir papyon
+A cuddly body|Un corps à câliner|Un cuerpo para abrazar|Ein kuscheliger Körper|Un corpo da abbracciare|Ciało do przytulania|Um corpo para abraçar|Un corp de îmbrățișat|Sarılmalık bir gövde
+A heart on the tummy|Un cœur sur le ventre|Un corazón en la barriga|Ein Herz auf dem Bauch|Un cuore sulla pancia|Serduszko na brzuchu|Um coração na barriga|O inimă pe burtă|Karnında bir kalp
+Two chains|Deux chaînes|Dos cadenas|Zwei Ketten|Due catenine|Dwa łańcuszki|Duas correntes|Două lănțișoare|İki zincir
+A big heart|Un grand cœur|Un corazón grande|Ein großes Herz|Un grande cuore|Duże serce|Um coração grande|O inimă mare|Büyük bir kalp
+Beads|Des perles|Cuentas|Perlen|Le perline|Koraliki|Contas|Mărgele|Boncuklar
+The clasp|Le fermoir|El cierre|Der Verschluss|La chiusura|Zapięcie|O fecho|Închizătoarea|Kopça
+The bottle|Le flacon|El frasco|Die Flasche|La bottiglietta|Buteleczka|O frasco|Sticluța|Şişe
+A fancy stopper|Un joli bouchon|Un tapón elegante|Ein schöner Stöpsel|Un tappo elegante|Ozdobny korek|Uma tampa elegante|Un dop elegant|Süslü bir tıpa
+A puffer|Une poire à parfum|Un pulverizador|Ein Zerstäuber|Uno spruzzino|Pompka|Um borrifador|Un pulverizator|Bir pompa
+The perfume|Le parfum|El perfume|Das Parfüm|Il profumo|Perfumy|O perfume|Parfumul|Parfüm
+A flower label|Une étiquette fleurie|Una etiqueta de flor|Ein Blumenetikett|Un'etichetta con un fiore|Etykieta z kwiatkiem|Um rótulo com uma flor|O etichetă cu floare|Çiçekli bir etiket
+Spritz!|Pschitt !|¡Fssss!|Pfft!|Spruzz!|Psik!|Pssst!|Pâș!|Fıs fıs!
+The varnish|Le vernis|El esmalte|Der Lack|Lo smalto|Lakier|O verniz|Lacul|Oje
+A shiny line|Une ligne brillante|Una línea brillante|Eine Glanzlinie|Una linea lucida|Błyszcząca linia|Uma linha brilhante|O linie lucioasă|Parlak bir çizgi
+A flower|Une fleur|Una flor|Eine Blume|Un fiore|Kwiatek|Uma flor|O floare|Bir çiçek
+A spill of colour|Une tache de couleur|Un charco de color|Ein Farbklecks|Una macchia di colore|Kolorowa plama|Uma mancha de cor|O pată de culoare|Bir renk lekesi
+The case|Le tube|El tubo|Die Hülse|L'astuccio|Oprawka|O estojo|Tubul|Kutusu
+The gold band|La bande dorée|La banda dorada|Das goldene Band|La fascia dorata|Złoty pasek|A faixa dourada|Banda aurie|Altın bant
+The lipstick|Le rouge à lèvres|El pintalabios|Der Lippenstift|Il rossetto|Szminka|O batom|Rujul|Ruj
+Lines and a heart|Des lignes et un cœur|Líneas y un corazón|Linien und ein Herz|Linee e un cuore|Linie i serce|Linhas e um coração|Linii și o inimă|Çizgiler ve bir kalp
+A big kiss|Un gros bisou|Un beso grande|Ein dicker Kuss|Un grande bacio|Duży całus|Um beijo grande|Un pupic mare|Kocaman bir öpücük
+The brush|La brosse|El cepillo|Die Bürste|La spazzola|Szczotka|A escova|Peria|Fırça
+The cushion|Le coussin|La almohadilla|Das Kissen|Il cuscinetto|Poduszeczka|A almofada|Pernița|Yastık kısmı
+Lots of bristles|Beaucoup de poils|Muchas cerdas|Viele Borsten|Tante setole|Dużo włosków|Muitas cerdas|Mulți peri|Bir sürü tel
+A heart and stripes|Un cœur et des rayures|Un corazón y rayas|Ein Herz und Streifen|Un cuore e strisce|Serce i paski|Um coração e riscas|O inimă și dungi|Bir kalp ve çizgiler
+A hair bobble and clip|Un élastique et une barrette|Una goma y una horquilla|Ein Haargummi und eine Spange|Un elastico e una molletta|Gumka i spinka|Um elástico e um gancho|Un elastic și o agrafă|Bir lastik toka ve tel toka
+The top of the shoe|Le dessus de la chaussure|La parte de arriba del zapato|Der obere Teil vom Schuh|La parte alta della scarpa|Góra buta|A parte de cima do sapato|Partea de sus a pantofului|Ayakkabının üstü
+The bottom of the shoe|Le dessous de la chaussure|La parte de abajo del zapato|Der untere Teil vom Schuh|La parte bassa della scarpa|Dół buta|A parte de baixo do sapato|Partea de jos a pantofului|Ayakkabının altı
+The back and heel|L'arrière et le talon|La parte de atrás y el tacón|Hinten und der Absatz|Il dietro e il tacco|Tył i obcas|A parte de trás e o salto|Spatele și tocul|Arka ve topuk
+A big bow|Un grand nœud|Un lazo grande|Eine große Schleife|Un grande fiocco|Duża kokarda|Um laço grande|O fundă mare|Büyük bir fiyonk
+Two hearts|Deux cœurs|Dos corazones|Zwei Herzen|Due cuori|Dwa serca|Dois corações|Două inimi|İki kalp
+Two smaller hearts|Deux cœurs plus petits|Dos corazones más pequeños|Zwei kleinere Herzen|Due cuori più piccoli|Dwa mniejsze serca|Dois corações mais pequenos|Două inimi mai mici|Daha küçük iki kalp
+The bridge|Le pont|El puente|Der Steg|Il ponte|Mostek|A ponte|Puntea|Köprü
+The arms|Les branches|Las patillas|Die Bügel|Le stanghette|Zauszniki|As hastes|Brațele|Saplar
+Little flowers|De petites fleurs|Florecitas|Kleine Blumen|Fiorellini|Małe kwiatki|Florzinhas|Floricele|Küçük çiçekler
+The top frill|Le volant du haut|El volante de arriba|Die obere Rüsche|La balza di sopra|Górna falbanka|O folho de cima|Volanul de sus|Üst fırfır
+The middle frill|Le volant du milieu|El volante del medio|Die mittlere Rüsche|La balza di mezzo|Środkowa falbanka|O folho do meio|Volanul din mijloc|Orta fırfır
+The bottom frill|Le volant du bas|El volante de abajo|Die untere Rüsche|La balza di sotto|Dolna falbanka|O folho de baixo|Volanul de jos|Alt fırfır
+Stars and hearts|Des étoiles et des cœurs|Estrellas y corazones|Sterne und Herzen|Stelle e cuori|Gwiazdki i serduszka|Estrelas e corações|Stele și inimi|Yıldızlar ve kalpler
+The bottom layer|L'étage du bas|El piso de abajo|Die untere Schicht|Lo strato di sotto|Dolna warstwa|A camada de baixo|Stratul de jos|Alt kat
+The top layer|L'étage du haut|El piso de arriba|Die obere Schicht|Lo strato di sopra|Górna warstwa|A camada de cima|Stratul de sus|Üst kat
+Dripping icing|Un glaçage qui coule|Glaseado que gotea|Tropfender Zuckerguss|Glassa che cola|Kapiący lukier|Cobertura a escorrer|Glazură care curge|Akan krema
+Three candles|Trois bougies|Tres velas|Drei Kerzen|Tre candeline|Trzy świeczki|Três velas|Trei lumânări|Üç mum
+Little flames|De petites flammes|Llamitas|Kleine Flammen|Fiammelle|Małe płomyki|Chamas pequenas|Flăcări mici|Küçük alevler
+A plate|Une assiette|Un plato|Ein Teller|Un piatto|Talerz|Um prato|O farfurie|Bir tabak
+Hearts and dots|Des cœurs et des points|Corazones y puntos|Herzen und Punkte|Cuori e puntini|Serduszka i kropki|Corações e pontos|Inimi și puncte|Kalpler ve noktalar
+Stripes on the candles|Des rayures sur les bougies|Rayas en las velas|Streifen auf den Kerzen|Strisce sulle candeline|Paski na świeczkach|Riscas nas velas|Dungi pe lumânări|Mumlarda çizgiler
+A big ring|Un grand anneau|Un anillo grande|Ein großer Ring|Un grande anello|Duży krąg|Um anel grande|Un inel mare|Büyük bir halka
+The hole|Le trou|El agujero|Das Loch|Il buco|Dziurka|O buraco|Gaura|Delik
+Wavy icing|Un glaçage ondulé|Glaseado ondulado|Wellige Glasur|Glassa ondulata|Falisty lukier|Cobertura ondulada|Glazură ondulată|Dalgalı krema
+A bite mark|Une bouchée croquée|Un mordisco|Ein Biss|Un morso|Ugryziony kawałek|Uma dentada|O mușcătură|Bir ısırık
+A twirly swirl|Une spirale qui tourne|Una espiral que gira|Ein gedrehter Kringel|Una spirale che gira|Zakręcony zawijas|Uma espiral às voltas|O spirală răsucită|Dönen bir sarmal
+Sweets|Des bonbons|Caramelos|Bonbons|Le caramelle|Cukierki|Doces|Bomboane|Şekerler
+A tall glass|Un grand verre|Un vaso alto|Ein hohes Glas|Un bicchiere alto|Wysoka szklanka|Um copo alto|Un pahar înalt|Uzun bir bardak
+Whipped cream|De la chantilly|Nata montada|Schlagsahne|Panna montata|Bita śmietana|Chantilly|Frișcă|Krem şanti
+A cherry|Une cerise|Una cereza|Eine Kirsche|Una ciliegia|Wisienka|Uma cereja|O cireașă|Bir kiraz
+A stripy straw|Une paille à rayures|Una pajita a rayas|Ein gestreifter Strohhalm|Una cannuccia a strisce|Słomka w paski|Uma palhinha às riscas|Un pai în dungi|Çizgili bir pipet
+The milkshake|Le milk-shake|El batido|Der Milchshake|Il frappè|Koktajl|O batido|Milkshake-ul|Milkshake'in kendisi
+Hearts and sprinkles|Des cœurs et des vermicelles|Corazones y virutas|Herzen und Streusel|Cuori e zuccherini|Serduszka i posypka|Corações e pepitas|Inimi și ornamente|Kalpler ve renkli şekerler
+A big box|Une grande boîte|Una caja grande|Eine große Schachtel|Una grande scatola|Duże pudełko|Uma caixa grande|O cutie mare|Büyük bir kutu
+The ribbon|Le ruban|La cinta|Das Band|Il nastro|Wstążka|A fita|Panglica|Kurdele
+Bow loops|Les boucles du nœud|Las lazadas del lazo|Schleifenschlaufen|Le anse del fiocco|Pętle kokardy|As argolas do laço|Buclele fundei|Fiyonk halkaları
+The big balloon|Le grand ballon|El globo grande|Der große Ballon|Il palloncino grande|Duży balon|O balão grande|Balonul mare|Büyük balon
+Two more balloons|Encore deux ballons|Dos globos más|Noch zwei Ballons|Altri due palloncini|Jeszcze dwa balony|Mais dois balões|Încă două baloane|İki balon daha
+The knots|Les nœuds|Los nudos|Die Knoten|I nodi|Węzełki|Os nós|Nodurile|Düğümler
+Long strings|De longues ficelles|Cuerdas largas|Lange Schnüre|Lunghi fili|Długie sznurki|Fios compridos|Sfori lungi|Uzun ipler
+Shiny curves|Des courbes brillantes|Curvas brillantes|Glänzende Bögen|Curve lucide|Błyszczące łuki|Curvas brilhantes|Curbe lucioase|Parlak kavisler
+The chain|La chaîne|La cadena|Die Kette|La catenina|Łańcuszek|A corrente|Lănțișorul|Zincir
+Links|Les maillons|Los eslabones|Kettenglieder|Gli anelli della catena|Ogniwa|Os elos|Zalele|Halkalar
+A heart and star|Un cœur et une étoile|Un corazón y una estrella|Ein Herz und ein Stern|Un cuore e una stella|Serce i gwiazda|Um coração e uma estrela|O inimă și o stea|Bir kalp ve yıldız
+A moon and flower|Une lune et une fleur|Una luna y una flor|Ein Mond und eine Blume|Una luna e un fiore|Księżyc i kwiatek|Uma lua e uma flor|O lună și o floare|Bir ay ve çiçek
+A key|Une clé|Una llave|Ein Schlüssel|Una chiave|Kluczyk|Uma chave|O cheie|Bir anahtar
+The envelope|L'enveloppe|El sobre|Der Umschlag|La busta|Koperta|O envelope|Plicul|Zarf
+The folds|Les plis|Los dobleces|Die Falten|Le pieghe|Zagięcia|As dobras|Îndoiturile|Katlar
+A heart seal|Un sceau en cœur|Un sello de corazón|Ein Herzsiegel|Un sigillo a cuore|Pieczęć z sercem|Um selo de coração|Un sigiliu inimă|Kalpli bir mühür
+Hearts flying out|Des cœurs qui s'envolent|Corazones que salen volando|Herzen fliegen heraus|Cuori che volano via|Wylatujące serduszka|Corações a voar|Inimi care zboară|Uçuşan kalpler
+Little lines|De petites lignes|Líneas pequeñas|Kleine Linien|Lineette|Małe kreski|Linhas pequenas|Linii mici|Küçük çizgiler
+A glass ball|Une boule en verre|Una bola de cristal|Eine Glaskugel|Una sfera di vetro|Szklana kula|Uma bola de vidro|Un glob de sticlă|Cam bir küre
+A little house|Une petite maison|Una casita|Ein kleines Haus|Una casetta|Mały domek|Uma casinha|O căsuță|Küçük bir ev
+A snowy tree|Un arbre enneigé|Un árbol nevado|Ein verschneiter Baum|Un albero innevato|Zaśnieżone drzewo|Uma árvore com neve|Un copac înzăpezit|Karlı bir ağaç
+Falling snow|De la neige qui tombe|Nieve que cae|Fallender Schnee|Neve che cade|Padający śnieg|Neve a cair|Zăpadă care cade|Yağan kar
+Stars on the base|Des étoiles sur le socle|Estrellas en la base|Sterne auf dem Sockel|Stelle sulla base|Gwiazdki na podstawie|Estrelas na base|Stele pe bază|Tabanda yıldızlar
+The cup|La tasse|La taza|Die Tasse|La tazza|Filiżanka|A chávena|Ceașca|Fincan
+Acorns>The cup|La cupule|El sombrerito|Der Becher|Il cappuccio|Czapeczka|A cúpula|Căciulița|Şapkası
+Steam|De la vapeur|Vapor|Dampf|Il vapore|Para|Vapor|Abur|Buhar
+A biscuit|Un biscuit|Una galleta|Ein Keks|Un biscotto|Ciastko|Uma bolacha|Un biscuit|Bir bisküvi
+Tea|Le thé|El té|Tee|Il tè|Herbata|O chá|Ceaiul|Çay
+A wide floppy brim|Un large bord souple|Un ala ancha y blanda|Eine breite weiche Krempe|Una tesa larga e morbida|Szerokie miękkie rondo|Uma aba larga e mole|Un bor lat și moale|Geniş yumuşak bir kenar
+Straw lines|Les lignes de la paille|Las líneas de la paja|Strohlinien|Le linee della paglia|Linie słomy|As linhas da palha|Liniile paiului|Hasır çizgileri
+Rocket Ship>The nose|La pointe|La punta|Die Spitze|La punta|Dziób rakiety|A ponta|Vârful|Burun
+Lines|Des lignes|Líneas|Linien|Le linee|Linie|Linhas|Linii|Çizgiler

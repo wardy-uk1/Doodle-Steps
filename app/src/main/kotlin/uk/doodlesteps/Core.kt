@@ -26,11 +26,43 @@ interface Host {
     fun hush()
     /** False when the tablet has no voice to use. */
     val hasVoice: Boolean
+    /** Changes the language of the voice. hasVoice then says whether the tablet has one for it. */
+    fun speakIn(code: String)
+    /** Opens the tablet's own voice settings. False if they can't be opened. */
+    fun voiceSettings(): Boolean
     val version: String
     /** Looks for a newer version. The second value says what went wrong, if anything did. */
     fun findUpdate(done: (Update?, String?) -> Unit)
     /** Downloads it and hands it to Android to install. Finishes with a message to show. */
     fun install(u: Update, progress: (Int) -> Unit, done: (String) -> Unit)
+}
+
+/** The languages. Everything is written in English in the code and looked up here when it is drawn or spoken. */
+object Lang {
+    val all = listOf("en" to "English", "fr" to "Français", "es" to "Español", "de" to "Deutsch", "it" to "Italiano", "pl" to "Polski", "pt" to "Português", "ro" to "Română", "tr" to "Türkçe")
+    var code = "en"; private set
+    val name get() = all.first { it.first == code }.second
+    private var words: Map<String, String> = emptyMap()
+    private val abc = mapOf("fr" to "aàâbcçdeéèêëfghiîïjklmnoôœpqrstuùûvwxyz", "es" to "aábcdeéfghiíjklmnñoópqrstuúüvwxyz", "de" to "aäbcdefghijklmnoöpqrsßtuüvwxyz", "it" to "aàbcdeéèfghiìjklmnoòpqrstuùvwxyz", "pl" to "aąbcćdeęfghijklłmnńoóprsśtuwyzźż", "pt" to "aáâãàbcçdeéêfghiíjklmnoóôõpqrstuúvwxyz", "ro" to "aăâbcdefghiîjklmnopqrsștțuvwxyz", "tr" to "abcçdefgğhıijklmnoöprsştuüvyz")
+    fun load(host: Host, to: String) {
+        code = if (all.any { it.first == to }) to else "en"
+        words = if (code == "en") emptyMap() else host.asset("$code.txt").lineSequence().filter { '\t' in it }.associate { it.substringBefore('\t') to it.substringAfter('\t') }
+    }
+    /** Only used by the tests, to find words nobody translated. */
+    var missing: ((String) -> Unit)? = null
+    fun t(s: String, vararg a: String): String {
+        var r = words[s]
+        if (r == null && words.isNotEmpty()) {
+            // "Big A", "Write é", "First the 1": the letter or number itself stays as it is
+            val n = s.length; if (n > 2 && s[n - 2] == ' ') r = words[s.substring(0, n - 1) + "{0}"]?.replace("{0}", s.substring(n - 1))
+            if (r == null) missing?.invoke(s)
+        }
+        var o = r ?: s; if (a.isNotEmpty()) o = o.replace("{0}", a[0]); return o
+    }
+    /** A step's words. A few mean something else on one picture, such as the cup of an acorn. */
+    fun step(p: Pic, s: Step) = words[p.name + ">" + s.caption] ?: if (p.group == "My photos") s.caption.let { words[it] ?: it } else t(s.caption)
+    /** Puts letters in the order of that language's alphabet. */
+    fun order(p: Pic): Int = abc[code]?.indexOf(p.name.last()) ?: 0
 }
 
 object Pal {
@@ -47,7 +79,10 @@ const val PW = 800f; const val PH = 600f         // picture (tracing) units
 const val P2D = DW / PW
 
 class Step(val caption: String, val raw: List<String>) { val paths by lazy { raw.map { parsePath(it) } } }   // lines are only worked out when needed
-class Pic(val id: String, val name: String, val group: String, val level: Int, val steps: List<Step>)
+class Pic(val id: String, val name: String, val group: String, val level: Int, val steps: List<Step>, val langs: String = "") {
+    /** "fr,es": only in those languages. "-tr": in all but that one. */
+    fun isFor(code: String) = langs.isEmpty() || (code in langs.removePrefix("-").split(",")) != langs.startsWith("-")
+}
 
 fun parsePath(s: String): Path {
     val p = Path(); val t = s.replace("M", " M ").replace("L", " L ").replace("C", " C ").replace("Z", " Z ").trim().split(Regex("\\s+"))
@@ -67,7 +102,7 @@ fun parsePath(s: String): Path {
 fun parsePics(text: String): List<Pic> {
     val out = ArrayList<Pic>(); var head: List<String>? = null; var steps = ArrayList<Step>(); var cap = ""; var raw = ArrayList<String>()
     fun endStep() { if (raw.isNotEmpty()) steps.add(Step(cap, raw)); raw = ArrayList() }
-    fun endPic() { endStep(); head?.let { if (steps.isNotEmpty()) out.add(Pic(it[0], it[1], it[2], it[3].toInt(), steps)) }; steps = ArrayList() }
+    fun endPic() { endStep(); head?.let { if (steps.isNotEmpty()) out.add(Pic(it[0], it[1], it[2], it[3].toInt(), steps, it.getOrElse(4) { "" })) }; steps = ArrayList() }
     for (l in text.lineSequence()) when {
         l.isBlank() -> {}
         l[0] == '#' -> { endPic(); head = l.substring(1).split("|") }
@@ -86,7 +121,7 @@ fun named(n: String): String {
 }
 
 fun picText(p: Pic) = buildString {
-    append("#${p.id}|${p.name}|${p.group}|${p.level}\n")
+    append("#${p.id}|${p.name}|${p.group}|${p.level}${if (p.langs.isEmpty()) "" else "|" + p.langs}\n")
     for (s in p.steps) { append("=${s.caption}\n"); s.raw.forEach { append(it).append('\n') } }
 }
 

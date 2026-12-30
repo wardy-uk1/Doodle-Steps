@@ -1,0 +1,275 @@
+# Names of the pictures.
+en|fr|es|de|it|pl|pt|ro|tr
+Cat|Chat|Gato|Katze|Gatto|Kot|Gato|Pisică|Kedi
+Dog|Chien|Perro|Hund|Cane|Pies|Cão|Câine|Köpek
+Fish|Poisson|Pez|Fisch|Pesce|Ryba|Peixe|Pește|Balık
+Rabbit|Lapin|Conejo|Hase|Coniglio|Królik|Coelho|Iepure|Tavşan
+Owl|Hibou|Búho|Eule|Gufo|Sowa|Coruja|Bufniță|Baykuş
+Elephant|Éléphant|Elefante|Elefant|Elefante|Słoń|Elefante|Elefant|Fil
+Turtle|Tortue|Tortuga|Schildkröte|Tartaruga|Żółw|Tartaruga|Broască țestoasă|Kaplumbağa
+Lion|Lion|León|Löwe|Leone|Lew|Leão|Leu|Aslan
+Butterfly|Papillon|Mariposa|Schmetterling|Farfalla|Motyl|Borboleta|Fluture|Kelebek
+Penguin|Pingouin|Pingüino|Pinguin|Pinguino|Pingwin|Pinguim|Pinguin|Penguen
+Giraffe|Girafe|Jirafa|Giraffe|Giraffa|Żyrafa|Girafa|Girafă|Zürafa
+Hedgehog|Hérisson|Erizo|Igel|Riccio|Jeż|Ouriço|Arici|Kirpi
+Snail|Escargot|Caracol|Schnecke|Lumaca|Ślimak|Caracol|Melc|Salyangoz
+Bee|Abeille|Abeja|Biene|Ape|Pszczoła|Abelha|Albină|Arı
+Ladybird|Coccinelle|Mariquita|Marienkäfer|Coccinella|Biedronka|Joaninha|Buburuză|Uğur böceği
+Dolphin|Dauphin|Delfín|Delfin|Delfino|Delfin|Golfinho|Delfin|Yunus
+Frog|Grenouille|Rana|Frosch|Rana|Żaba|Rã|Broască|Kurbağa
+Pig|Cochon|Cerdo|Schwein|Maiale|Świnka|Porco|Porc|Domuz
+Bear|Ours|Oso|Bär|Orso|Niedźwiedź|Urso|Urs|Ayı
+Panda|Panda|Panda|Panda|Panda|Panda|Panda|Panda|Panda
+Koala|Koala|Koala|Koala|Koala|Koala|Coala|Koala|Koala
+Monkey|Singe|Mono|Affe|Scimmia|Małpka|Macaco|Maimuță|Maymun
+Mouse|Souris|Ratón|Maus|Topo|Mysz|Rato|Șoarece|Fare
+Duck|Canard|Pato|Ente|Anatra|Kaczka|Pato|Rață|Ördek
+Chick|Poussin|Pollito|Küken|Pulcino|Kurczaczek|Pintainho|Pui|Civciv
+Cow|Vache|Vaca|Kuh|Mucca|Krowa|Vaca|Vacă|İnek
+Sheep|Mouton|Oveja|Schaf|Pecora|Owca|Ovelha|Oaie|Koyun
+Fox|Renard|Zorro|Fuchs|Volpe|Lis|Raposa|Vulpe|Tilki
+Crab|Crabe|Cangrejo|Krabbe|Granchio|Krab|Caranguejo|Crab|Yengeç
+Octopus|Pieuvre|Pulpo|Krake|Polpo|Ośmiornica|Polvo|Caracatiță|Ahtapot
+Whale|Baleine|Ballena|Wal|Balena|Wieloryb|Baleia|Balenă|Balina
+Shark|Requin|Tiburón|Hai|Squalo|Rekin|Tubarão|Rechin|Köpek balığı
+Snake|Serpent|Serpiente|Schlange|Serpente|Wąż|Cobra|Șarpe|Yılan
+Jellyfish|Méduse|Medusa|Qualle|Medusa|Meduza|Medusa|Meduză|Denizanası
+Flamingo|Flamant rose|Flamenco|Flamingo|Fenicottero|Flaming|Flamingo|Flamingo|Flamingo
+Parrot|Perroquet|Loro|Papagei|Pappagallo|Papuga|Papagaio|Papagal|Papağan
+Squirrel|Écureuil|Ardilla|Eichhörnchen|Scoiattolo|Wiewiórka|Esquilo|Veveriță|Sincap
+Caterpillar|Chenille|Oruga|Raupe|Bruco|Gąsienica|Lagarta|Omidă|Tırtıl
+Long Neck|Long cou|Cuello largo|Langhals|Collolungo|Długoszyi|Pescoço comprido|Gât lung|Uzun boyun
+T-Rex|T-Rex|T-Rex|T-Rex|T-Rex|T-Rex|T-Rex|T-Rex|T-Rex
+Triceratops|Tricératops|Triceratops|Triceratops|Triceratopo|Triceratops|Triceratops|Triceratops|Triceratops
+Stegosaurus|Stégosaure|Estegosaurio|Stegosaurus|Stegosauro|Stegozaur|Estegossauro|Stegosaurus|Stegosaurus
+Pterodactyl|Ptérodactyle|Pterodáctilo|Pterodaktylus|Pterodattilo|Pterodaktyl|Pterodáctilo|Pterodactil|Pterodaktil
+Baby Dino|Bébé dino|Dino bebé|Baby-Dino|Cucciolo di dinosauro|Mały dinozaur|Dino bebé|Pui de dinozaur|Bebek dinozor
+Ankylosaurus|Ankylosaure|Anquilosaurio|Ankylosaurus|Anchilosauro|Ankylozaur|Anquilossauro|Ankylosaurus|Ankylosaurus
+Brachiosaurus|Brachiosaure|Braquiosaurio|Brachiosaurus|Brachiosauro|Brachiozaur|Braquiossauro|Brachiosaurus|Brachiosaurus
+Velociraptor|Vélociraptor|Velociraptor|Velociraptor|Velociraptor|Welociraptor|Velociraptor|Velociraptor|Velociraptor
+Spinosaurus|Spinosaure|Espinosaurio|Spinosaurus|Spinosauro|Spinozaur|Espinossauro|Spinosaurus|Spinosaurus
+Parasaurolophus|Parasaurolophus|Parasaurolophus|Parasaurolophus|Parasaurolofo|Parazaurolof|Parassaurolofo|Parasaurolophus|Parasaurolophus
+Diplodocus|Diplodocus|Diplodocus|Diplodocus|Diplodoco|Diplodok|Diplodoco|Diplodocus|Diplodocus
+Iguanodon|Iguanodon|Iguanodonte|Iguanodon|Iguanodonte|Iguanodon|Iguanodonte|Iguanodon|Iguanodon
+Pachycephalosaurus|Pachycéphalosaure|Paquicefalosaurio|Pachycephalosaurus|Pachicefalosauro|Pachycefalozaur|Paquicefalossauro|Pachycephalosaurus|Pachycephalosaurus
+Plesiosaur|Plésiosaure|Plesiosaurio|Plesiosaurier|Plesiosauro|Plezjozaur|Plesiossauro|Plesiozaur|Plesiosaurus
+Ichthyosaur|Ichtyosaure|Ictiosaurio|Ichthyosaurier|Ittiosauro|Ichtiozaur|Ictiossauro|Ihtiozaur|İhtiyozor
+Dimetrodon|Dimétrodon|Dimetrodon|Dimetrodon|Dimetrodonte|Dimetrodon|Dimetrodonte|Dimetrodon|Dimetrodon
+Carnotaurus|Carnotaure|Carnotauro|Carnotaurus|Carnotauro|Karnotaur|Carnotauro|Carnotaurus|Carnotaurus
+Styracosaurus|Styracosaure|Estiracosaurio|Styracosaurus|Stiracosauro|Styrakozaur|Estiracossauro|Styracosaurus|Styracosaurus
+Little Compy|Petit Compy|Pequeño Compy|Kleiner Compy|Piccolo Compy|Mały Compy|Pequeno Compy|Micul Compy|Küçük Compy
+Woolly Mammoth|Mammouth laineux|Mamut lanudo|Wollhaarmammut|Mammut lanoso|Mamut włochaty|Mamute-lanoso|Mamut lânos|Yünlü mamut
+Dinosaur Skull|Crâne de dinosaure|Cráneo de dinosaurio|Dino-Schädel|Teschio di dinosauro|Czaszka dinozaura|Crânio de dinossauro|Craniu de dinozaur|Dinozor kafatası
+Dinosaur Footprint|Empreinte de dinosaure|Huella de dinosaurio|Dino-Fußabdruck|Impronta di dinosauro|Ślad dinozaura|Pegada de dinossauro|Urmă de dinozaur|Dinozor ayak izi
+Dinosaur Nest|Nid de dinosaure|Nido de dinosaurio|Dino-Nest|Nido di dinosauro|Gniazdo dinozaura|Ninho de dinossauro|Cuib de dinozaur|Dinozor yuvası
+Volcano|Volcan|Volcán|Vulkan|Vulcano|Wulkan|Vulcão|Vulcan|Yanardağ
+Ammonite|Ammonite|Amonites|Ammonit|Ammonite|Amonit|Amonite|Amonit|Ammonit
+Car|Voiture|Coche|Auto|Macchina|Samochód|Carro|Mașină|Araba
+Train|Train|Tren|Zug|Treno|Pociąg|Comboio|Tren|Tren
+Aeroplane|Avion|Avión|Flugzeug|Aeroplano|Samolot|Avião|Avion|Uçak
+Rocket|Fusée|Cohete|Rakete|Razzo|Rakieta|Foguetão|Rachetă|Roket
+Tractor|Tracteur|Tractor|Traktor|Trattore|Traktor|Trator|Tractor|Traktör
+Sailing Boat|Voilier|Velero|Segelboot|Barca a vela|Żaglówka|Veleiro|Barcă cu pânze|Yelkenli
+Double Decker Bus|Bus à deux étages|Autobús de dos pisos|Doppeldeckerbus|Autobus a due piani|Autobus piętrowy|Autocarro de dois andares|Autobuz cu etaj|Çift katlı otobüs
+Lorry|Camion|Camión|Lastwagen|Camion|Ciężarówka|Camião|Camion|Kamyon
+Fire Engine|Camion de pompiers|Camión de bomberos|Feuerwehrauto|Camion dei pompieri|Wóz strażacki|Carro de bombeiros|Mașină de pompieri|İtfaiye aracı
+Police Car|Voiture de police|Coche de policía|Polizeiauto|Macchina della polizia|Radiowóz|Carro da polícia|Mașină de poliție|Polis arabası
+Ambulance|Ambulance|Ambulancia|Krankenwagen|Ambulanza|Karetka|Ambulância|Ambulanță|Ambulans
+Digger|Pelleteuse|Excavadora|Bagger|Escavatore|Koparka|Escavadora|Excavator|Kepçe
+Helicopter|Hélicoptère|Helicóptero|Hubschrauber|Elicottero|Helikopter|Helicóptero|Elicopter|Helikopter
+Hot Air Balloon|Montgolfière|Globo aerostático|Heißluftballon|Mongolfiera|Balon|Balão de ar quente|Balon cu aer cald|Sıcak hava balonu
+Bicycle|Vélo|Bicicleta|Fahrrad|Bicicletta|Rower|Bicicleta|Bicicletă|Bisiklet
+Motorbike|Moto|Moto|Motorrad|Moto|Motocykl|Mota|Motocicletă|Motosiklet
+Scooter|Trottinette|Patinete|Roller|Monopattino|Hulajnoga|Trotinete|Trotinetă|Skuter
+Submarine|Sous-marin|Submarino|U-Boot|Sottomarino|Łódź podwodna|Submarino|Submarin|Denizaltı
+Big Ship|Grand bateau|Barco grande|Großes Schiff|Grande nave|Duży statek|Navio grande|Vapor mare|Büyük gemi
+Racing Car|Voiture de course|Coche de carreras|Rennauto|Macchina da corsa|Wyścigówka|Carro de corrida|Mașină de curse|Yarış arabası
+Ice Cream Van|Camion de glaces|Furgoneta de helados|Eiswagen|Furgone dei gelati|Samochód z lodami|Carrinha dos gelados|Mașină cu înghețată|Dondurma arabası
+Bin Lorry|Camion poubelle|Camión de basura|Müllauto|Camion della spazzatura|Śmieciarka|Camião do lixo|Mașină de gunoi|Çöp kamyonu
+Crane|Grue|Grúa|Kran|Gru|Dźwig|Grua|Macara|Vinç
+Dumper Truck|Camion-benne|Volquete|Kipplaster|Camion ribaltabile|Wywrotka|Camião basculante|Basculantă|Damperli kamyon
+Caravan|Caravane|Caravana|Wohnwagen|Roulotte|Przyczepa kempingowa|Caravana|Rulotă|Karavan
+Monster Truck|Monster truck|Monster truck|Monstertruck|Monster truck|Monster truck|Monster truck|Monster truck|Canavar kamyon
+House|Maison|Casa|Haus|Casa|Dom|Casa|Casă|Ev
+Castle|Château|Castillo|Burg|Castello|Zamek|Castelo|Castel|Kale
+Lighthouse|Phare|Faro|Leuchtturm|Faro|Latarnia morska|Farol|Far|Deniz feneri
+Windmill|Moulin à vent|Molino de viento|Windmühle|Mulino a vento|Wiatrak|Moinho de vento|Moară de vânt|Yel değirmeni
+Skyscrapers|Gratte-ciel|Rascacielos|Wolkenkratzer|Grattacieli|Wieżowce|Arranha-céus|Zgârie-nori|Gökdelenler
+Tent|Tente|Tienda de campaña|Zelt|Tenda|Namiot|Tenda|Cort|Çadır
+Igloo|Igloo|Iglú|Iglu|Igloo|Igloo|Iglu|Iglu|İglo
+Barn|Grange|Granero|Scheune|Fienile|Stodoła|Celeiro|Hambar|Ahır
+Church|Église|Iglesia|Kirche|Chiesa|Kościół|Igreja|Biserică|Kilise
+School|École|Escuela|Schule|Scuola|Szkoła|Escola|Școală|Okul
+Sweet Shop|Confiserie|Tienda de dulces|Süßwarenladen|Negozio di dolciumi|Sklep ze słodyczami|Loja de doces|Magazin de dulciuri|Şekerci
+Tree House|Cabane dans l'arbre|Casa del árbol|Baumhaus|Casa sull'albero|Domek na drzewie|Casa na árvore|Casă în copac|Ağaç ev
+Pyramids|Pyramides|Pirámides|Pyramiden|Piramidi|Piramidy|Pirâmides|Piramide|Piramitler
+Big Bridge|Grand pont|Puente grande|Große Brücke|Grande ponte|Wielki most|Ponte grande|Pod mare|Büyük köprü
+Clock Tower|Tour de l'horloge|Torre del reloj|Uhrturm|Torre dell'orologio|Wieża zegarowa|Torre do relógio|Turn cu ceas|Saat kulesi
+Log Cabin|Cabane en rondins|Cabaña de troncos|Blockhütte|Capanna di tronchi|Chatka z bali|Cabana de troncos|Cabană din lemn|Kütük kulübe
+Greenhouse|Serre|Invernadero|Gewächshaus|Serra|Szklarnia|Estufa|Seră|Sera
+Ancient Temple|Temple antique|Templo antiguo|Alter Tempel|Tempio antico|Starożytna świątynia|Templo antigo|Templu antic|Antik tapınak
+Spooky House|Maison hantée|Casa encantada|Gruselhaus|Casa stregata|Nawiedzony dom|Casa assombrada|Casă bântuită|Perili ev
+Pagoda|Pagode|Pagoda|Pagode|Pagoda|Pagoda|Pagode|Pagodă|Pagoda
+Beach Huts|Cabines de plage|Casetas de playa|Strandhäuschen|Cabine da spiaggia|Domki plażowe|Barracas de praia|Căsuțe de plajă|Plaj kulübeleri
+Bird House|Nichoir|Casita para pájaros|Vogelhaus|Casetta per uccelli|Budka dla ptaków|Casa de pássaros|Căsuță pentru păsări|Kuş evi
+Dog House|Niche|Caseta del perro|Hundehütte|Cuccia|Psia buda|Casota do cão|Cușcă de câine|Köpek kulübesi
+Airport Control Tower|Tour de contrôle|Torre de control|Flughafenturm|Torre di controllo|Wieża kontroli lotów|Torre de controlo|Turn de control|Kontrol kulesi
+Flower|Fleur|Flor|Blume|Fiore|Kwiat|Flor|Floare|Çiçek
+Sunflower|Tournesol|Girasol|Sonnenblume|Girasole|Słonecznik|Girassol|Floarea-soarelui|Ayçiçeği
+Tree|Arbre|Árbol|Baum|Albero|Drzewo|Árvore|Copac|Ağaç
+Toadstool|Champignon|Seta|Fliegenpilz|Fungo|Muchomor|Cogumelo|Ciupercă|Mantar
+Rainbow|Arc-en-ciel|Arcoíris|Regenbogen|Arcobaleno|Tęcza|Arco-íris|Curcubeu|Gökkuşağı
+Sunshine|Soleil|Sol|Sonne|Sole|Słońce|Sol|Soare|Güneş
+Cactus|Cactus|Cactus|Kaktus|Cactus|Kaktus|Cato|Cactus|Kaktüs
+Autumn Leaf|Feuille d'automne|Hoja de otoño|Herbstblatt|Foglia d'autunno|Jesienny liść|Folha de outono|Frunză de toamnă|Sonbahar yaprağı
+Rose|Rose|Rosa|Rose|Rosa|Róża|Rosa|Trandafir|Gül
+Tulips|Tulipes|Tulipanes|Tulpen|Tulipani|Tulipany|Tulipas|Lalele|Laleler
+Daisies|Marguerites|Margaritas|Gänseblümchen|Margherite|Stokrotki|Margaridas|Margarete|Papatyalar
+Dandelion Clock|Pissenlit|Diente de león|Pusteblume|Soffione|Dmuchawiec|Dente-de-leão|Păpădie|Karahindiba
+Water Lily|Nénuphar|Nenúfar|Seerose|Ninfea|Lilia wodna|Nenúfar|Nufăr|Nilüfer
+Pine Tree|Sapin|Pino|Tanne|Pino|Choinka|Pinheiro|Brad|Çam ağacı
+Desert Island|Île déserte|Isla desierta|Einsame Insel|Isola deserta|Bezludna wyspa|Ilha deserta|Insulă pustie|Issız ada
+Acorns|Glands|Bellotas|Eicheln|Ghiande|Żołędzie|Bolotas|Ghinde|Meşe palamutları
+Apple|Pomme|Manzana|Apfel|Mela|Jabłko|Maçã|Măr|Elma
+Pear|Poire|Pera|Birne|Pera|Gruszka|Pera|Pară|Armut
+Strawberry|Fraise|Fresa|Erdbeere|Fragola|Truskawka|Morango|Căpșună|Çilek
+Cherries|Cerises|Cerezas|Kirschen|Ciliegie|Wiśnie|Cerejas|Cireșe|Kirazlar
+Pumpkin|Citrouille|Calabaza|Kürbis|Zucca|Dynia|Abóbora|Dovleac|Bal kabağı
+Snowflake|Flocon de neige|Copo de nieve|Schneeflocke|Fiocco di neve|Płatek śniegu|Floco de neve|Fulg de nea|Kar tanesi
+Rain Cloud|Nuage de pluie|Nube de lluvia|Regenwolke|Nuvola di pioggia|Deszczowa chmura|Nuvem de chuva|Nor de ploaie|Yağmur bulutu
+Mountains|Montagnes|Montañas|Berge|Montagne|Góry|Montanhas|Munți|Dağlar
+Spider Web|Toile d'araignée|Telaraña|Spinnennetz|Ragnatela|Pajęczyna|Teia de aranha|Pânză de păianjen|Örümcek ağı
+Bird's Nest|Nid d'oiseau|Nido de pájaros|Vogelnest|Nido d'uccello|Ptasie gniazdo|Ninho de pássaros|Cuib de păsări|Kuş yuvası
+Sea Shell|Coquillage|Concha|Muschel|Conchiglia|Muszla|Concha|Scoică|Deniz kabuğu
+Campfire|Feu de camp|Hoguera|Lagerfeuer|Falò|Ognisko|Fogueira|Foc de tabără|Kamp ateşi
+Fairy|Fée|Hada|Fee|Fata|Wróżka|Fada|Zână|Peri
+Unicorn|Licorne|Unicornio|Einhorn|Unicorno|Jednorożec|Unicórnio|Unicorn|Tek boynuzlu at
+Mermaid|Sirène|Sirena|Meerjungfrau|Sirena|Syrenka|Sereia|Sirenă|Deniz kızı
+Dragon|Dragon|Dragón|Drache|Drago|Smok|Dragão|Dragon|Ejderha
+Magic Wand|Baguette magique|Varita mágica|Zauberstab|Bacchetta magica|Różdżka|Varinha mágica|Baghetă magică|Sihirli değnek
+Fairy House|Maison de fée|Casa de hadas|Feenhaus|Casa delle fate|Domek wróżki|Casa das fadas|Casa zânelor|Peri evi
+Wizard Hat|Chapeau de magicien|Sombrero de mago|Zauberhut|Cappello da mago|Kapelusz czarodzieja|Chapéu de feiticeiro|Pălărie de vrăjitor|Büyücü şapkası
+Baby Dragon|Bébé dragon|Dragón bebé|Baby-Drache|Draghetto|Mały smok|Dragão bebé|Pui de dragon|Bebek ejderha
+Wizard|Magicien|Mago|Zauberer|Mago|Czarodziej|Feiticeiro|Vrăjitor|Büyücü
+Friendly Witch|Gentille sorcière|Bruja buena|Nette Hexe|Strega buona|Miła czarownica|Bruxa simpática|Vrăjitoare bună|İyi kalpli cadı
+Garden Gnome|Nain de jardin|Gnomo de jardín|Gartenzwerg|Gnomo da giardino|Krasnal ogrodowy|Gnomo de jardim|Pitic de grădină|Bahçe cücesi
+Magic Potion|Potion magique|Poción mágica|Zaubertrank|Pozione magica|Magiczny eliksir|Poção mágica|Poțiune magică|Sihirli iksir
+Crystal Ball|Boule de cristal|Bola de cristal|Kristallkugel|Sfera di cristallo|Kryształowa kula|Bola de cristal|Glob de cristal|Kristal küre
+Spell Book|Livre de sorts|Libro de hechizos|Zauberbuch|Libro degli incantesimi|Księga zaklęć|Livro de feitiços|Carte de vrăji|Büyü kitabı
+Broomstick|Balai magique|Escoba voladora|Hexenbesen|Scopa volante|Latająca miotła|Vassoura voadora|Mătură zburătoare|Uçan süpürge
+Bubbling Cauldron|Chaudron bouillonnant|Caldero burbujeante|Blubbernder Kessel|Calderone ribollente|Bulgoczący kociołek|Caldeirão a borbulhar|Cazan care clocotește|Fokurdayan kazan
+Magic Lamp|Lampe magique|Lámpara mágica|Wunderlampe|Lampada magica|Magiczna lampa|Lâmpada mágica|Lampă magică|Sihirli lamba
+Flying Carpet|Tapis volant|Alfombra voladora|Fliegender Teppich|Tappeto volante|Latający dywan|Tapete voador|Covor zburător|Uçan halı
+Phoenix|Phénix|Fénix|Phönix|Fenice|Feniks|Fénix|Pasărea Phoenix|Anka kuşu
+Fairy Door|Porte des fées|Puerta de hadas|Feentür|Porta delle fate|Drzwi wróżki|Porta das fadas|Ușa zânelor|Peri kapısı
+Magic Mirror|Miroir magique|Espejo mágico|Zauberspiegel|Specchio magico|Magiczne lustro|Espelho mágico|Oglindă magică|Sihirli ayna
+Treasure Chest|Coffre au trésor|Cofre del tesoro|Schatztruhe|Forziere del tesoro|Skrzynia skarbów|Arca do tesouro|Cufăr cu comori|Hazine sandığı
+Beanstalk|Haricot magique|Planta de judías|Bohnenranke|Pianta di fagioli|Magiczna fasola|Pé de feijão|Vrejul de fasole|Fasulye sırığı
+Enchanted Tree|Arbre enchanté|Árbol encantado|Zauberbaum|Albero incantato|Zaczarowane drzewo|Árvore encantada|Copac fermecat|Büyülü ağaç
+Friendly Sea Monster|Gentil monstre marin|Monstruo marino bueno|Nettes Seeungeheuer|Mostro marino buono|Miły potwór morski|Monstro marinho simpático|Monstru marin prietenos|Sevimli deniz canavarı
+Baby Unicorn|Bébé licorne|Unicornio bebé|Baby-Einhorn|Cucciolo di unicorno|Mały jednorożec|Unicórnio bebé|Pui de unicorn|Yavru tek boynuzlu at
+Friendly Ghost|Gentil fantôme|Fantasma bueno|Nettes Gespenst|Fantasma buono|Miły duszek|Fantasma simpático|Fantomă prietenoasă|Sevimli hayalet
+Horse|Cheval|Caballo|Pferd|Cavallo|Koń|Cavalo|Cal|At
+Pony|Poney|Poni|Pony|Pony|Kucyk|Pónei|Ponei|Midilli
+Rocking Horse|Cheval à bascule|Caballito balancín|Schaukelpferd|Cavallo a dondolo|Koń na biegunach|Cavalo de baloiço|Căluț balansoar|Sallanan at
+Horseshoe|Fer à cheval|Herradura|Hufeisen|Ferro di cavallo|Podkowa|Ferradura|Potcoavă|At nalı
+Foal|Poulain|Potrillo|Fohlen|Puledro|Źrebię|Potro|Mânz|Tay
+Galloping Horse|Cheval au galop|Caballo al galope|Galoppierendes Pferd|Cavallo al galoppo|Galopujący koń|Cavalo a galope|Cal în galop|Dörtnala koşan at
+Jumping Horse|Cheval qui saute|Caballo saltando|Springendes Pferd|Cavallo che salta|Skaczący koń|Cavalo a saltar|Cal care sare|Zıplayan at
+Winged Horse|Cheval ailé|Caballo alado|Geflügeltes Pferd|Cavallo alato|Skrzydlaty koń|Cavalo alado|Cal înaripat|Kanatlı at
+Carousel Horse|Cheval de manège|Caballo de carrusel|Karussellpferd|Cavallo della giostra|Koń z karuzeli|Cavalo de carrossel|Cal de carusel|Atlıkarınca atı
+Zebra|Zèbre|Cebra|Zebra|Zebra|Zebra|Zebra|Zebră|Zebra
+Donkey|Âne|Burro|Esel|Asino|Osioł|Burro|Măgar|Eşek
+Fluffy Pony|Poney tout doux|Poni peludo|Flauschiges Pony|Pony peloso|Puszysty kucyk|Pónei fofo|Ponei pufos|Pofuduk midilli
+Grazing Horse|Cheval qui broute|Caballo pastando|Grasendes Pferd|Cavallo al pascolo|Koń na łące|Cavalo a pastar|Cal la păscut|Otlayan at
+Horse Face|Tête de cheval|Cara de caballo|Pferdegesicht|Muso di cavallo|Koński pysk|Cara de cavalo|Cap de cal|At yüzü
+Hobby Horse|Cheval bâton|Caballito de palo|Steckenpferd|Cavallo di legno|Konik na kiju|Cavalo de pau|Căluț pe băț|Sopa atı
+Chess Knight|Cavalier d'échecs|Caballo de ajedrez|Springer beim Schach|Cavallo degli scacchi|Skoczek szachowy|Cavalo de xadrez|Cal de șah|Satranç atı
+Horse Cart|Charrette|Carreta de caballos|Pferdewagen|Carretto|Wóz konny|Carroça|Căruță|At arabası
+Stable|Écurie|Establo|Stall|Stalla|Stajnia|Estábulo|Grajd|At ahırı
+Saddle|Selle|Silla de montar|Sattel|Sella|Siodło|Sela|Șa|Eyer
+Riding Hat|Bombe d'équitation|Casco de equitación|Reithelm|Casco da equitazione|Kask jeździecki|Capacete de equitação|Cască de călărie|Binici şapkası
+Riding Boot|Botte d'équitation|Bota de montar|Reitstiefel|Stivale da equitazione|But jeździecki|Bota de montar|Cizmă de călărie|Binici çizmesi
+Winner's Rosette|Cocarde du gagnant|Escarapela del ganador|Siegerschleife|Coccarda del vincitore|Rozetka zwycięzcy|Roseta do vencedor|Cocarda câștigătorului|Birincilik rozeti
+Show Jump|Obstacle|Obstáculo de saltos|Springhindernis|Ostacolo per cavalli|Przeszkoda do skoków|Obstáculo de saltos|Obstacol de sărituri|Atlama engeli
+Crunchy Carrot|Carotte croquante|Zanahoria crujiente|Knackige Karotte|Carota croccante|Chrupiąca marchewka|Cenoura estaladiça|Morcov crocant|Kıtır havuç
+Princess|Princesse|Princesa|Prinzessin|Principessa|Księżniczka|Princesa|Prințesă|Prenses
+Crown|Couronne|Corona|Krone|Corona|Korona|Coroa|Coroană|Taç
+Party Dress|Robe de fête|Vestido de fiesta|Partykleid|Vestito da festa|Suknia balowa|Vestido de festa|Rochie de petrecere|Parti elbisesi
+Ballet Shoes|Chaussons de danse|Zapatillas de ballet|Ballettschuhe|Scarpette da ballo|Baletki|Sapatilhas de ballet|Balerini|Bale ayakkabıları
+Big Bow|Grand nœud|Lazo grande|Große Schleife|Grande fiocco|Duża kokarda|Laço grande|Fundă mare|Büyük fiyonk
+Handbag|Sac à main|Bolso|Handtasche|Borsetta|Torebka|Mala de mão|Poșetă|El çantası
+Cupcake|Cupcake|Magdalena|Cupcake|Cupcake|Babeczka|Queque|Brioșă|Kap kek
+Ice Cream|Glace|Helado|Eis|Gelato|Lody|Gelado|Înghețată|Dondurma
+Diamond Ring|Bague en diamant|Anillo de diamante|Diamantring|Anello di diamanti|Pierścionek z diamentem|Anel de diamante|Inel cu diamant|Elmas yüzük
+Teddy Bear|Ours en peluche|Osito de peluche|Teddybär|Orsacchiotto|Miś|Ursinho de peluche|Ursuleț de pluș|Oyuncak ayı
+Necklace|Collier|Collar|Halskette|Collana|Naszyjnik|Colar|Colier|Kolye
+Perfume Bottle|Flacon de parfum|Frasco de perfume|Parfümflasche|Bottiglia di profumo|Flakon perfum|Frasco de perfume|Sticlă de parfum|Parfüm şişesi
+Nail Varnish|Vernis à ongles|Esmalte de uñas|Nagellack|Smalto per unghie|Lakier do paznokci|Verniz das unhas|Lac de unghii|Oje
+Lipstick|Rouge à lèvres|Pintalabios|Lippenstift|Rossetto|Szminka|Batom|Ruj|Ruj
+Hairbrush|Brosse à cheveux|Cepillo de pelo|Haarbürste|Spazzola per capelli|Szczotka do włosów|Escova de cabelo|Perie de păr|Saç fırçası
+Sparkly Shoe|Chaussure à paillettes|Zapato brillante|Glitzerschuh|Scarpa luccicante|Błyszczący bucik|Sapato brilhante|Pantof sclipitor|Işıltılı ayakkabı
+Heart Sunglasses|Lunettes cœur|Gafas de corazones|Herz-Sonnenbrille|Occhiali a cuore|Okulary w serca|Óculos de corações|Ochelari cu inimi|Kalpli gözlük
+Ballet Tutu|Tutu de danse|Tutú de ballet|Ballett-Tutu|Tutù da ballo|Tutu baletowe|Tutu de ballet|Fustă de balet|Bale tütüsü
+Birthday Cake|Gâteau d'anniversaire|Tarta de cumpleaños|Geburtstagstorte|Torta di compleanno|Tort urodzinowy|Bolo de anos|Tort de ziua mea|Doğum günü pastası
+Doughnut|Donut|Rosquilla|Donut|Ciambella|Pączek z dziurką|Donut|Gogoașă|Donut
+Lollipop|Sucette|Piruleta|Lutscher|Lecca-lecca|Lizak|Chupa-chupa|Acadea|Lolipop
+Milkshake|Milk-shake|Batido|Milchshake|Frappè|Koktajl mleczny|Batido|Milkshake|Milkshake
+Present|Cadeau|Regalo|Geschenk|Regalo|Prezent|Presente|Cadou|Hediye
+Heart Balloons|Ballons cœur|Globos de corazón|Herzballons|Palloncini a cuore|Balony w kształcie serca|Balões de coração|Baloane inimă|Kalpli balonlar
+Charm Bracelet|Bracelet à breloques|Pulsera de amuletos|Bettelarmband|Braccialetto con ciondoli|Bransoletka z zawieszkami|Pulseira de pendentes|Brățară cu talismane|Tılsımlı bileklik
+Love Letter|Lettre d'amour|Carta de amor|Liebesbrief|Lettera d'amore|List miłosny|Carta de amor|Scrisoare de dragoste|Aşk mektubu
+Snow Globe|Boule à neige|Bola de nieve|Schneekugel|Palla di neve|Śnieżna kula|Globo de neve|Glob de zăpadă|Kar küresi
+Fancy Teacup|Jolie tasse|Taza elegante|Feine Teetasse|Tazza elegante|Elegancka filiżanka|Chávena elegante|Ceașcă elegantă|Süslü çay fincanı
+Sun Hat|Chapeau de soleil|Sombrero de sol|Sonnenhut|Cappello da sole|Kapelusz na słońce|Chapéu de sol|Pălărie de soare|Güneş şapkası
+Circle|Cercle|Círculo|Kreis|Cerchio|Koło|Círculo|Cerc|Daire
+Square|Carré|Cuadrado|Quadrat|Quadrato|Kwadrat|Quadrado|Pătrat|Kare
+Triangle|Triangle|Triángulo|Dreieck|Triangolo|Trójkąt|Triângulo|Triunghi|Üçgen
+Rectangle|Rectangle|Rectángulo|Rechteck|Rettangolo|Prostokąt|Retângulo|Dreptunghi|Dikdörtgen
+Star|Étoile|Estrella|Stern|Stella|Gwiazda|Estrela|Stea|Yıldız
+Heart|Cœur|Corazón|Herz|Cuore|Serce|Coração|Inimă|Kalp
+Oval|Ovale|Óvalo|Oval|Ovale|Owal|Oval|Oval|Oval
+Pentagon|Pentagone|Pentágono|Fünfeck|Pentagono|Pięciokąt|Pentágono|Pentagon|Beşgen
+Hexagon|Hexagone|Hexágono|Sechseck|Esagono|Sześciokąt|Hexágono|Hexagon|Altıgen
+Octagon|Octogone|Octógono|Achteck|Ottagono|Ośmiokąt|Octógono|Octogon|Sekizgen
+Diamond|Losange|Rombo|Raute|Rombo|Romb|Losango|Romb|Eşkenar dörtgen
+Semicircle|Demi-cercle|Semicírculo|Halbkreis|Semicerchio|Półkole|Semicírculo|Semicerc|Yarım daire
+Crescent|Croissant|Media luna|Halbmond|Mezzaluna|Półksiężyc|Meia-lua|Semilună|Hilal
+Cross|Croix|Cruz|Kreuz|Croce|Krzyż|Cruz|Cruce|Artı
+Arrow|Flèche|Flecha|Pfeil|Freccia|Strzałka|Seta|Săgeată|Ok
+Teardrop|Goutte|Gota|Tropfen|Goccia|Kropla|Gota|Picătură|Damla
+Trapezium|Trapèze|Trapecio|Trapez|Trapezio|Trapez|Trapézio|Trapez|Yamuk
+Parallelogram|Parallélogramme|Paralelogramo|Parallelogramm|Parallelogramma|Równoległobok|Paralelogramo|Paralelogram|Paralelkenar
+Kite|Cerf-volant|Cometa|Drachen|Aquilone|Latawiec|Papagaio de papel|Zmeu|Uçurtma
+Ring|Anneau|Anillo|Ring|Anello|Pierścień|Anel|Inel|Halka
+Spiral|Spirale|Espiral|Spirale|Spirale|Spirala|Espiral|Spirală|Sarmal
+Zigzag|Zigzag|Zigzag|Zickzack|Zigzag|Zygzak|Ziguezague|Zigzag|Zikzak
+Wavy Line|Ligne ondulée|Línea ondulada|Wellenlinie|Linea ondulata|Falista linia|Linha ondulada|Linie ondulată|Dalgalı çizgi
+Cube|Cube|Cubo|Würfel|Cubo|Sześcian|Cubo|Cub|Küp
+Cylinder|Cylindre|Cilindro|Zylinder|Cilindro|Walec|Cilindro|Cilindru|Silindir
+Cone|Cône|Cono|Kegel|Cono|Stożek|Cone|Con|Koni
+Astronaut|Astronaute|Astronauta|Astronaut|Astronauta|Astronauta|Astronauta|Astronaut|Astronot
+Rocket Ship|Vaisseau spatial|Nave espacial|Raumschiff|Astronave|Statek kosmiczny|Nave espacial|Navă spațială|Uzay gemisi
+Flying Saucer|Soucoupe volante|Platillo volante|Fliegende Untertasse|Disco volante|Latający spodek|Disco voador|Farfurie zburătoare|Uçan daire
+Ringed Planet|Planète à anneaux|Planeta con anillos|Ringplanet|Pianeta con gli anelli|Planeta z pierścieniami|Planeta com anéis|Planetă cu inele|Halkalı gezegen
+Earth|La Terre|La Tierra|Die Erde|La Terra|Ziemia|A Terra|Pământul|Dünya
+The Moon|La Lune|La Luna|Der Mond|La Luna|Księżyc|A Lua|Luna|Ay
+Sleepy Moon|Lune endormie|Luna dormilona|Schläfriger Mond|Luna addormentata|Śpiący księżyc|Lua com sono|Luna somnoroasă|Uykulu ay
+Shooting Star|Étoile filante|Estrella fugaz|Sternschnuppe|Stella cadente|Spadająca gwiazda|Estrela cadente|Stea căzătoare|Kayan yıldız
+Comet|Comète|Cometa|Komet|Cometa|Kometa|Cometa|Cometă|Kuyruklu yıldız
+Friendly Alien|Gentil extraterrestre|Extraterrestre amistoso|Netter Außerirdischer|Alieno simpatico|Miły kosmita|Extraterrestre simpático|Extraterestru prietenos|Sevimli uzaylı
+Space Station|Station spatiale|Estación espacial|Raumstation|Stazione spaziale|Stacja kosmiczna|Estação espacial|Stație spațială|Uzay istasyonu
+Satellite|Satellite|Satélite|Satellit|Satellite|Satelita|Satélite|Satelit|Uydu
+Moon Buggy|Buggy lunaire|Coche lunar|Mondauto|Buggy lunare|Pojazd księżycowy|Carro lunar|Mașină lunară|Ay aracı
+Telescope|Télescope|Telescopio|Teleskop|Telescopio|Teleskop|Telescópio|Telescop|Teleskop
+Space Shuttle|Navette spatiale|Transbordador espacial|Raumfähre|Navetta spaziale|Prom kosmiczny|Vaivém espacial|Navetă spațială|Uzay mekiği
+Moon Lander|Module lunaire|Módulo lunar|Mondlandefähre|Modulo lunare|Lądownik księżycowy|Módulo lunar|Modul lunar|Ay iniş aracı
+Spiral Galaxy|Galaxie spirale|Galaxia espiral|Spiralgalaxie|Galassia a spirale|Galaktyka spiralna|Galáxia espiral|Galaxie spirală|Sarmal galaksi
+Solar System|Système solaire|Sistema solar|Sonnensystem|Sistema solare|Układ Słoneczny|Sistema solar|Sistemul solar|Güneş sistemi
+Space Robot|Robot de l'espace|Robot espacial|Weltraumroboter|Robot spaziale|Kosmiczny robot|Robô espacial|Robot spațial|Uzay robotu
+Space Helmet|Casque spatial|Casco espacial|Raumhelm|Casco spaziale|Hełm kosmiczny|Capacete espacial|Cască spațială|Uzay kaskı
+Space Dog|Chien de l'espace|Perro espacial|Weltraumhund|Cane spaziale|Kosmiczny pies|Cão espacial|Câine spațial|Uzay köpeği
+Stripy Planet|Planète à rayures|Planeta a rayas|Streifenplanet|Pianeta a strisce|Planeta w paski|Planeta às riscas|Planetă în dungi|Çizgili gezegen
+Star Pattern|Constellation|Constelación|Sternbild|Costellazione|Gwiazdozbiór|Constelação|Constelație|Takımyıldız
+Mars Rover|Robot martien|Róver de Marte|Marsroboter|Rover marziano|Łazik marsjański|Robô de Marte|Rover marțian|Mars gezgini
+Asteroids|Astéroïdes|Asteroides|Asteroiden|Asteroidi|Asteroidy|Asteroides|Asteroizi|Asteroitler

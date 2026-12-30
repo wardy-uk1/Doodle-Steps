@@ -3,6 +3,7 @@
 A learn-to-draw app for Android tablets with a pen. Trace a picture one step at a time, or draw freely.
 
 - 353 pictures in 13 groups, plus tracing from your own photos
+- Nine languages: English, French, Spanish, German, Italian, Polish, Portuguese, Romanian and Turkish, each with its own letters and short words to trace
 - Three levels for every picture: trace the lines, join a few dots, or draw from memory
 - Reads each step out loud with the tablet's own voice
 - Ticks for finished pictures, a favourites group, and rainbow, glitter and mirror drawing
@@ -24,6 +25,10 @@ Signing uses a repository secret called `SIGNING`. Every update must be signed w
 ## Changing the pictures
 
 Pictures are drawn in code in `tools/pics.py` and the `tools/more_*.py` files. Run `python3 tools/make.py` from this folder (it needs `pip install shapely`), then build again.
+
+## Changing the words
+
+The translations are in `tools/lang/`, one line per phrase with a column for each language. Run `python3 tools/make.py` afterwards; it stops if anything is missing.
 
 ## Font
 

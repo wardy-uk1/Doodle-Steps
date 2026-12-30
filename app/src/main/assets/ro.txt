@@ -1,0 +1,1638 @@
+Trace	Pe contur
+Free Draw	Desen liber
+My Pictures	Desenele mele
+Grown-ups	Adulți
+Use pen	Stilou
+Use finger	Deget
+Your drawings	Desenele tale
+will go here	vor apărea aici
+You can draw with your finger now	Acum poți desena cu degetul
+Only the pen draws now	Acum desenează doar stiloul
+Back	Înapoi
+Favourites	Favorite
+Animals	Animale
+Horses	Cai
+Dinosaurs	Dinozauri
+Space	Spațiu
+Fairies and Magic	Zâne și magie
+Sparkly Things	Sclipici
+Nature	Natură
+Vehicles	Vehicule
+Buildings	Clădiri
+Shapes	Forme
+Letters	Litere
+Words	Cuvinte
+Numbers	Numere
+My photos	Pozele mele
+Use a photo	Alege o poză
+Easy	Ușor
+Medium	Mediu
+Tricky	Greu
+No favourites yet	Încă nu ai favorite
+Press the heart on a picture to keep it here.	Apasă inima de pe un desen ca să îl păstrezi aici.
+Fewer lines	Mai puține linii
+Some lines	Câteva linii
+Lots of lines	Multe linii
+Trace this one	Aleg asta
+Finding the lines	Caut liniile
+No clear lines in this photo. Try one with a plain background and good light.	Poza nu are linii clare. Încearcă una cu fundal simplu și lumină bună.
+Photo {0}	Poza {0}
+Keep it	Îl păstrez
+Throw away	Aruncă
+Done	Gata
+Keep going	Continuă
+Nothing here yet	Încă nu e nimic aici
+Pictures you trace or draw are kept here for you.	Desenele pe care le faci sunt păstrate aici.
+Throw this picture away for good?	Arunci desenul pentru totdeauna?
+Draw with a finger	Desenat cu degetul
+Turn on if the pen is lost or not working. Resting hands will leave marks.	Activați dacă stiloul s-a pierdut sau nu merge. Mâna sprijinită va lăsa urme.
+Copy drawings to Photos	Copiază desenele în Fotografii
+Off. Drawings are only kept inside this app.	Oprit. Desenele rămân doar în această aplicație.
+The last copy didn't work. The tablet may be full.	Ultima copie nu a reușit. Tableta poate fi plină.
+Finished drawings are copied by themselves, ready to print or share.	Desenele terminate se copiază singure, gata de tipărit sau trimis.
+Copying drawings to Photos	Se copiază desenele în Fotografii
+Finished drawings are in Photos, in the Doodle Steps folder.	Desenele terminate sunt în Fotografii, în dosarul Doodle Steps.
+Yes, remove	Da, șterge
+Remove	Șterge
+Press again to remove them for good.	Apăsați din nou pentru a le șterge definitiv.
+Photo tracings removed. Finished drawings are still in My Pictures.	Modelele din poze au fost șterse. Desenele terminate sunt tot în Desenele mele.
+Remove photo tracings	Șterge modelele din poze
+There are none in the Trace list.	Nu există niciunul în listă.
+There is 1 in the Trace list.	Există 1 în listă.
+There are {0} in the Trace list.	În listă: {0}.
+Checking	Se verifică
+Update to {0}	Actualizează: {0}
+Check now	Verifică acum
+You have the newest version.	Aveți cea mai nouă versiune.
+App version {0}	Versiunea {0}
+Downloading the update.	Se descarcă actualizarea.
+A new version is ready.	O versiune nouă este gata.
+New versions appear here.	Versiunile noi apar aici.
+This app never sends drawings or photos anywhere. It only goes online to look for updates.	Aplicația nu trimite niciodată desene sau poze. Intră pe internet doar ca să caute actualizări.
+Android needs your permission first. Press Update to try again.	Android are nevoie întâi de permisiune. Apăsați din nou butonul.
+No versions have been released yet.	Nu a apărut încă nicio versiune.
+GitHub is busy. Try again later.	GitHub este ocupat. Încercați mai târziu.
+No internet. Check the wifi and try again.	Nu există internet. Verificați wifi-ul și încercați din nou.
+The check didn't work. Try again later.	Verificarea nu a reușit. Încercați mai târziu.
+Allow Doodle Steps to install apps in the tablet's settings, then try again.	Permiteți ca Doodle Steps să instaleze aplicații din setări, apoi încercați din nou.
+The download was damaged. Try again.	Descărcarea este deteriorată. Încercați din nou.
+The download stopped. Check the wifi and try again.	Descărcarea s-a oprit. Verificați wifi-ul și încercați din nou.
+The update didn't install. Try again.	Actualizarea nu s-a instalat. Încercați din nou.
+Press Update when Android asks.	Acceptați actualizarea când întreabă Android.
+Updated.	Actualizat.
+The update was cancelled.	Actualizarea a fost anulată.
+The tablet is full. Free some space and try again.	Tableta este plină. Eliberați spațiu și încercați din nou.
+Android couldn't install the update.	Android nu a putut instala actualizarea.
+Use the pen, or pick finger on the home screen	Folosește stiloul sau alege degetul pe ecranul principal
+You drew your photo!	Ți-ai desenat poza!
+You wrote {0}!	Ai scris {0}!
+{0}. Well done!	{0}. Foarte bine!
+{0}, from memory. Well done!	{0}, din memorie. Foarte bine!
+Have a good look.	Uită-te bine.
+Have a good look	Uită-te bine
+Change it	Schimbă
+Colour it in	Colorează
+Try with dots	Cu puncte
+From memory	Din memorie
+Draw another	Alt desen
+Undo	Anulează
+Voice on	Cu voce
+Voice off	Fără voce
+This tablet has no {0} voice yet	Tableta nu are încă voce pentru: {0}
+Peek	Privește
+Finished	Am terminat
+Next bit	Mai departe
+Draw something first	Desenează întâi ceva
+Show me	Arată-mi
+Do it for me	Fă tu
+Dots	Puncte
+Memory	Memorie
+Pencil	Creion
+Felt tip	Cariocă
+Paint	Pensulă
+Rubber	Radieră
+Fill	Umple
+Stickers	Abțibilduri
+Blend	Estompează
+Glitter	Sclipici
+Rub all out	Șterge tot
+Rub out the whole picture?	Ștergi tot desenul?
+Mirror	Oglindă
+Simple	Simplu
+Artist	Artist
+Hello!	Bună!
+Voice: {0}	Voce: {0}
+Ready. Steps are read out loud.	Gata. Pașii sunt citiți cu voce tare.
+Not on this tablet yet. Press to add it.	Nu este încă pe tabletă. Apăsați pentru a o adăuga.
+Voices	Voci
+Open the tablet's settings and look for Text-to-speech.	Deschideți setările tabletei și căutați Redare text în vorbire.
+Big {0}	{0} mare
+Little {0}	{0} mic
+Write {0}	Scrie {0}
+Draw {0}	Desenează {0}
+First the {0}	Întâi {0}
+Then the {0}	Apoi {0}
+The biggest shapes	Cele mai mari forme
+More big shapes	Mai multe forme mari
+Medium lines	Linii medii
+Smaller lines	Linii mai mici
+Little details	Detalii mici
+The last bits	Ultimele linii
+Cat	Pisică
+Dog	Câine
+Fish	Pește
+Rabbit	Iepure
+Owl	Bufniță
+Elephant	Elefant
+Turtle	Broască țestoasă
+Lion	Leu
+Butterfly	Fluture
+Penguin	Pinguin
+Giraffe	Girafă
+Hedgehog	Arici
+Snail	Melc
+Bee	Albină
+Ladybird	Buburuză
+Dolphin	Delfin
+Frog	Broască
+Pig	Porc
+Bear	Urs
+Panda	Panda
+Koala	Koala
+Monkey	Maimuță
+Mouse	Șoarece
+Duck	Rață
+Chick	Pui
+Cow	Vacă
+Sheep	Oaie
+Fox	Vulpe
+Crab	Crab
+Octopus	Caracatiță
+Whale	Balenă
+Shark	Rechin
+Snake	Șarpe
+Jellyfish	Meduză
+Flamingo	Flamingo
+Parrot	Papagal
+Squirrel	Veveriță
+Caterpillar	Omidă
+Long Neck	Gât lung
+T-Rex	T-Rex
+Triceratops	Triceratops
+Stegosaurus	Stegosaurus
+Pterodactyl	Pterodactil
+Baby Dino	Pui de dinozaur
+Ankylosaurus	Ankylosaurus
+Brachiosaurus	Brachiosaurus
+Velociraptor	Velociraptor
+Spinosaurus	Spinosaurus
+Parasaurolophus	Parasaurolophus
+Diplodocus	Diplodocus
+Iguanodon	Iguanodon
+Pachycephalosaurus	Pachycephalosaurus
+Plesiosaur	Plesiozaur
+Ichthyosaur	Ihtiozaur
+Dimetrodon	Dimetrodon
+Carnotaurus	Carnotaurus
+Styracosaurus	Styracosaurus
+Little Compy	Micul Compy
+Woolly Mammoth	Mamut lânos
+Dinosaur Skull	Craniu de dinozaur
+Dinosaur Footprint	Urmă de dinozaur
+Dinosaur Nest	Cuib de dinozaur
+Volcano	Vulcan
+Ammonite	Amonit
+Car	Mașină
+Train	Tren
+Aeroplane	Avion
+Rocket	Rachetă
+Tractor	Tractor
+Sailing Boat	Barcă cu pânze
+Double Decker Bus	Autobuz cu etaj
+Lorry	Camion
+Fire Engine	Mașină de pompieri
+Police Car	Mașină de poliție
+Ambulance	Ambulanță
+Digger	Excavator
+Helicopter	Elicopter
+Hot Air Balloon	Balon cu aer cald
+Bicycle	Bicicletă
+Motorbike	Motocicletă
+Scooter	Trotinetă
+Submarine	Submarin
+Big Ship	Vapor mare
+Racing Car	Mașină de curse
+Ice Cream Van	Mașină cu înghețată
+Bin Lorry	Mașină de gunoi
+Crane	Macara
+Dumper Truck	Basculantă
+Caravan	Rulotă
+Monster Truck	Monster truck
+House	Casă
+Castle	Castel
+Lighthouse	Far
+Windmill	Moară de vânt
+Skyscrapers	Zgârie-nori
+Tent	Cort
+Igloo	Iglu
+Barn	Hambar
+Church	Biserică
+School	Școală
+Sweet Shop	Magazin de dulciuri
+Tree House	Casă în copac
+Pyramids	Piramide
+Big Bridge	Pod mare
+Clock Tower	Turn cu ceas
+Log Cabin	Cabană din lemn
+Greenhouse	Seră
+Ancient Temple	Templu antic
+Spooky House	Casă bântuită
+Pagoda	Pagodă
+Beach Huts	Căsuțe de plajă
+Bird House	Căsuță pentru păsări
+Dog House	Cușcă de câine
+Airport Control Tower	Turn de control
+Flower	Floare
+Sunflower	Floarea-soarelui
+Tree	Copac
+Toadstool	Ciupercă
+Rainbow	Curcubeu
+Sunshine	Soare
+Cactus	Cactus
+Autumn Leaf	Frunză de toamnă
+Rose	Trandafir
+Tulips	Lalele
+Daisies	Margarete
+Dandelion Clock	Păpădie
+Water Lily	Nufăr
+Pine Tree	Brad
+Desert Island	Insulă pustie
+Acorns	Ghinde
+Apple	Măr
+Pear	Pară
+Strawberry	Căpșună
+Cherries	Cireșe
+Pumpkin	Dovleac
+Snowflake	Fulg de nea
+Rain Cloud	Nor de ploaie
+Mountains	Munți
+Spider Web	Pânză de păianjen
+Bird's Nest	Cuib de păsări
+Sea Shell	Scoică
+Campfire	Foc de tabără
+Fairy	Zână
+Unicorn	Unicorn
+Mermaid	Sirenă
+Dragon	Dragon
+Magic Wand	Baghetă magică
+Fairy House	Casa zânelor
+Wizard Hat	Pălărie de vrăjitor
+Baby Dragon	Pui de dragon
+Wizard	Vrăjitor
+Friendly Witch	Vrăjitoare bună
+Garden Gnome	Pitic de grădină
+Magic Potion	Poțiune magică
+Crystal Ball	Glob de cristal
+Spell Book	Carte de vrăji
+Broomstick	Mătură zburătoare
+Bubbling Cauldron	Cazan care clocotește
+Magic Lamp	Lampă magică
+Flying Carpet	Covor zburător
+Phoenix	Pasărea Phoenix
+Fairy Door	Ușa zânelor
+Magic Mirror	Oglindă magică
+Treasure Chest	Cufăr cu comori
+Beanstalk	Vrejul de fasole
+Enchanted Tree	Copac fermecat
+Friendly Sea Monster	Monstru marin prietenos
+Baby Unicorn	Pui de unicorn
+Friendly Ghost	Fantomă prietenoasă
+Horse	Cal
+Pony	Ponei
+Rocking Horse	Căluț balansoar
+Horseshoe	Potcoavă
+Foal	Mânz
+Galloping Horse	Cal în galop
+Jumping Horse	Cal care sare
+Winged Horse	Cal înaripat
+Carousel Horse	Cal de carusel
+Zebra	Zebră
+Donkey	Măgar
+Fluffy Pony	Ponei pufos
+Grazing Horse	Cal la păscut
+Horse Face	Cap de cal
+Hobby Horse	Căluț pe băț
+Chess Knight	Cal de șah
+Horse Cart	Căruță
+Stable	Grajd
+Saddle	Șa
+Riding Hat	Cască de călărie
+Riding Boot	Cizmă de călărie
+Winner's Rosette	Cocarda câștigătorului
+Show Jump	Obstacol de sărituri
+Crunchy Carrot	Morcov crocant
+Princess	Prințesă
+Crown	Coroană
+Party Dress	Rochie de petrecere
+Ballet Shoes	Balerini
+Big Bow	Fundă mare
+Handbag	Poșetă
+Cupcake	Brioșă
+Ice Cream	Înghețată
+Diamond Ring	Inel cu diamant
+Teddy Bear	Ursuleț de pluș
+Necklace	Colier
+Perfume Bottle	Sticlă de parfum
+Nail Varnish	Lac de unghii
+Lipstick	Ruj
+Hairbrush	Perie de păr
+Sparkly Shoe	Pantof sclipitor
+Heart Sunglasses	Ochelari cu inimi
+Ballet Tutu	Fustă de balet
+Birthday Cake	Tort de ziua mea
+Doughnut	Gogoașă
+Lollipop	Acadea
+Milkshake	Milkshake
+Present	Cadou
+Heart Balloons	Baloane inimă
+Charm Bracelet	Brățară cu talismane
+Love Letter	Scrisoare de dragoste
+Snow Globe	Glob de zăpadă
+Fancy Teacup	Ceașcă elegantă
+Sun Hat	Pălărie de soare
+Circle	Cerc
+Square	Pătrat
+Triangle	Triunghi
+Rectangle	Dreptunghi
+Star	Stea
+Heart	Inimă
+Oval	Oval
+Pentagon	Pentagon
+Hexagon	Hexagon
+Octagon	Octogon
+Diamond	Romb
+Semicircle	Semicerc
+Crescent	Semilună
+Cross	Cruce
+Arrow	Săgeată
+Teardrop	Picătură
+Trapezium	Trapez
+Parallelogram	Paralelogram
+Kite	Zmeu
+Ring	Inel
+Spiral	Spirală
+Zigzag	Zigzag
+Wavy Line	Linie ondulată
+Cube	Cub
+Cylinder	Cilindru
+Cone	Con
+Astronaut	Astronaut
+Rocket Ship	Navă spațială
+Flying Saucer	Farfurie zburătoare
+Ringed Planet	Planetă cu inele
+Earth	Pământul
+The Moon	Luna
+Sleepy Moon	Luna somnoroasă
+Shooting Star	Stea căzătoare
+Comet	Cometă
+Friendly Alien	Extraterestru prietenos
+Space Station	Stație spațială
+Satellite	Satelit
+Moon Buggy	Mașină lunară
+Telescope	Telescop
+Space Shuttle	Navetă spațială
+Moon Lander	Modul lunar
+Spiral Galaxy	Galaxie spirală
+Solar System	Sistemul solar
+Space Robot	Robot spațial
+Space Helmet	Cască spațială
+Space Dog	Câine spațial
+Stripy Planet	Planetă în dungi
+Star Pattern	Constelație
+Mars Rover	Rover marțian
+Asteroids	Asteroizi
+A big round head	Un cap mare și rotund
+Two pointy ears	Două urechi ascuțite
+Eyes, nose and smile	Ochi, nas și zâmbet
+Whiskers	Mustățile
+A curvy body	Un corp curbat
+Paws and a tail	Lăbuțe și coadă
+The top of the head	Partea de sus a capului
+Two floppy ears	Două urechi blegi
+Cheeks and chin	Obrajii și bărbia
+Eyes, nose and mouth	Ochi, nas și gură
+The body	Corpul
+Legs, collar and tail	Picioare, zgardă și coadă
+A big oval body	Un corp mare și oval
+A swishy tail	O coadă care se mișcă
+Fins, top and bottom	Înotătoare, sus și jos
+Eye, smile and gill	Ochi, zâmbet și branhie
+Scales	Solzii
+Bubbles	Bule
+A round head	Un cap rotund
+Two long ears	Două urechi lungi
+Eyes, nose and teeth	Ochi, nas și dinți
+A round body	Un corp rotund
+Big feet	Picioare mari
+Arms and whiskers	Brațe și mustăți
+An egg-shaped body	Un corp ca un ou
+Two ear tufts	Două moțuri la urechi
+Great big eyes	Ochi foarte mari
+A pointy beak	Un cioc ascuțit
+Two wings	Două aripi
+Feathers	Pene
+Feet on a branch	Picioare pe o creangă
+Head and trunk	Capul și trompa
+A big floppy ear	O ureche mare și bleagă
+A curved back	Un spate curbat
+Legs and tummy	Picioarele și burta
+Eye and trunk lines	Ochiul și liniile trompei
+Tail and toes	Coada și degetele
+A dome shell	O carapace rotundă
+The bottom of the shell	Partea de jos a carapacei
+Head and neck	Capul și gâtul
+Legs and tail	Picioarele și coada
+Shell pattern	Modelul carapacei
+Eye and smile	Ochiul și zâmbetul
+A round face	O față rotundă
+A fluffy mane	O coamă pufoasă
+Two ears	Două urechi
+Eyes and nose	Ochii și nasul
+A smiley mouth	O gură zâmbitoare
+Whiskers and dots	Mustăți și puncte
+Head and long body	Capul și corpul lung
+Top wings	Aripile de sus
+Bottom wings	Aripile de jos
+Curly feelers	Antene ondulate
+Pretty patterns	Modele frumoase
+A tall round body	Un corp înalt și rotund
+A white tummy	O burtă albă
+Eyes and beak	Ochii și ciocul
+Two flippers	Două aripioare
+A long face	O față lungă
+A long, long neck	Un gât lung, foarte lung
+Four legs	Patru picioare
+Horns and ear	Cornițele și urechea
+Eye, nose and tail	Ochi, nas și coadă
+Spots	Pete
+A pointy face	O față ascuțită
+A spiky back	Un spate cu țepi
+A flat tummy	O burtă dreaptă
+Eye, nose and smile	Ochi, nas și zâmbet
+An ear and little feet	O ureche și lăbuțe mici
+More spikes	Mai mulți țepi
+A round shell	O cochilie rotundă
+A swirl inside	O spirală înăuntru
+A long foot	Un picior lung
+Two eyes on stalks	Doi ochi pe antene
+A smile and some grass	Un zâmbet și puțină iarbă
+A fat oval body	Un corp oval și grăsuț
+Stripes	Dungi
+Feelers and sting	Antenele și acul
+A loopy trail	O urmă cu bucle
+A little head	Un cap mic
+A line down the middle	O linie la mijloc
+Eyes and feelers	Ochii și antenele
+Six legs	Șase picioare
+A long curved back	Un spate lung și curbat
+The tummy	Burta
+A big tail	O coadă mare
+Two fins	Două înotătoare
+Splashy waves	Valuri care stropesc
+A wide head	Un cap lat
+Two bulging eyes	Doi ochi bulbucați
+A huge smile	Un zâmbet uriaș
+Back legs	Picioarele din spate
+Front legs	Picioarele din față
+A big round nose	Un nas mare și rotund
+Eyes	Ochii
+A happy mouth	O gură veselă
+Rosy cheeks	Obraji roz
+Nose and smile	Nasul și zâmbetul
+A big body	Un corp mare
+A round tummy	O burtă rotundă
+Arms and feet	Brațele și picioarele
+Black ears	Urechi negre
+Eye patches	Pete la ochi
+Arms and legs	Brațele și picioarele
+Some bamboo	Puțin bambus
+Fluffy ears	Urechi pufoase
+A big nose	Un nas mare
+The tree	Copacul
+Leaves	Frunze
+Big ears	Urechi mari
+A heart shaped face	O față ca o inimă
+Eyes, nose and grin	Ochi, nas și un zâmbet larg
+Long arms	Brațe lungi
+Legs and a curly tail	Picioare și o coadă răsucită
+A banana	O banană
+Two giant ears	Două urechi uriașe
+Paws and feet	Lăbuțe și picioare
+Tail and cheese	Coada și o brânză
+A flat beak	Un cioc lat
+A wing	O aripă
+Eye and feathers	Ochiul și penele
+Water	Apa
+A round fluffy body	Un corp rotund și pufos
+A tiny beak	Un cioc micuț
+Little wings	Aripi mici
+Feathers on top	Pene în vârf
+Thin legs	Picioare subțiri
+A wide pink nose	Un nas lat și roz
+Ears and horns	Urechile și coarnele
+Eyes and mouth	Ochii și gura
+A patch	O pată
+Collar and bell	Zgarda și clopoțelul
+A daisy	O margaretă
+A woolly body	Un corp lânos
+A smooth face	O față netedă
+Woolly hair	Păr lânos
+Tall ears	Urechi înalte
+Cheeks and nose	Obrajii și nasul
+A sitting body	Un corp așezat
+White chest and legs	Pieptul alb și picioarele
+A bushy tail	O coadă stufoasă
+A wide shell	O carapace lată
+Eyes on stalks	Ochi pe antene
+Strong arms	Brațe puternice
+Snappy claws	Clești care ciupesc
+A happy smile	Un zâmbet vesel
+Friendly eyes	Ochi prietenoși
+A smile	Un zâmbet
+Curly arms	Brațe răsucite
+More curly arms	Mai multe brațe răsucite
+Two in the middle	Două la mijloc
+Suckers	Ventuze
+A huge body	Un corp uriaș
+Tummy line	Linia burții
+Eye and fin	Ochiul și înotătoarea
+Tummy stripes	Dungi pe burtă
+Water spout	Jetul de apă
+The tail	Coada
+A long body	Un corp lung
+Aeroplane>A long body	Un fuselaj lung
+Aeroplane>The tail	Coada
+Space Shuttle>The tail	Coada
+The big fin	Înotătoarea mare
+Side fins	Înotătoare laterale
+Eye and gills	Ochiul și branhiile
+Teeth	Dinții
+A wiggly body	Un corp ondulat
+Eyes and tongue	Ochii și limba
+A smooth dome	O cupolă netedă
+A wavy edge	O margine ondulată
+Long wavy arms	Brațe lungi și ondulate
+A sleepy face	O față somnoroasă
+A fluffy body	Un corp pufos
+A long bendy neck	Un gât lung și îndoit
+A curved beak	Un cioc curbat
+One long leg	Un picior lung
+The tucked up leg	Piciorul îndoit
+Wing and eye	Aripa și ochiul
+Head and body	Capul și corpul
+A hooked beak	Un cioc încovoiat
+The wing	Aripa
+Long tail feathers	Pene lungi la coadă
+A perch	O stinghie
+A giant curly tail	O coadă uriașă și răsucită
+Eye, nose and cheek	Ochi, nas și obraz
+Holding an acorn	Ține o ghindă
+Feet	Picioarele
+Two round bumps	Două cocoașe rotunde
+Two more	Încă două
+The last one	Ultima
+Eyes, smile and feelers	Ochi, zâmbet și antene
+Lots of little feet	Multe piciorușe
+A tasty leaf	O frunză gustoasă
+The other legs	Celelalte picioare
+A flowing mane	O coamă în vânt
+A long tail	O coadă lungă
+Eye, nose and hooves	Ochi, nas și copite
+A bridle	Un căpăstru
+Hearts	Inimi
+A curved rocker	O talpă curbată
+Back and tummy	Spatele și burta
+The legs	Picioarele
+Mane and tail	Coama și coada
+Saddle and eye	Șaua și ochiul
+The outside	Exteriorul
+The inside	Interiorul
+Join the ends	Unește capetele
+Nail holes	Găurile pentru cuie
+Flowers and a heart	Flori și o inimă
+Neck and head	Gâtul și capul
+Two front and back legs	Un picior din față și unul din spate
+Ears and tail	Urechile și coada
+Butterfly friend	Un prieten fluture
+Dust clouds	Nori de praf
+The jump	Obstacolul
+A feathery wing	O aripă cu pene
+A twisty pole	O bară răsucită
+A pretty saddle	O șa frumoasă
+A shaggy fringe	Un breton ciufulit
+Grass and flowers	Iarbă și flori
+The nose	Nasul
+Kind eyes	Ochi blânzi
+A swishy fringe	Un breton fluturând
+The neck	Gâtul
+Magic Potion>The neck	Gâtul sticlei
+Perfume Bottle>The neck	Gâtul sticlei
+A blaze and bridle	O pată albă și căpăstrul
+An ear	O ureche
+A woolly mane	O coamă de lână
+A long stick	Un băț lung
+Reins and wheels	Hățurile și roțile
+The base	Baza
+The back of the neck	Partea din spate a gâtului
+The chest	Pieptul
+An ear and mane	O ureche și coama
+The cart	Căruța
+Two big wheels	Două roți mari
+Spokes	Spițele
+Hay on top	Fân deasupra
+The pole	Bara
+Planks	Scândurile
+A lucky horseshoe	O potcoavă norocoasă
+A big roof	Un acoperiș mare
+The opening	Deschizătura
+A horse looking out	Un cal care privește afară
+Window and hay	Fereastra și fân
+A horseshoe	O potcoavă
+The seat	Șezutul
+The strap	Cureaua
+The stirrup	Scara șeii
+A blanket	O pătură
+Stitches	Cusăturile
+A round top	O parte de sus rotundă
+The brim	Borul
+A button on top	Un nasture în vârf
+The chin strap	Cureaua de la bărbie
+A little ribbon	O panglică mică
+The tall leg	Carâmbul înalt
+The foot	Piciorul
+The sole	Talpa
+Strap and buckle	Cureaua și catarama
+A spur	Un pinten
+A frilly edge	O margine cu volane
+Another frill	Încă un volan
+Two ribbons	Două panglici
+Number one	Numărul unu
+Two posts	Doi stâlpi
+Three poles	Trei bare
+Flower tubs	Ghivece cu flori
+One side	O parte
+Leafy top	Frunzele de sus
+An apple as well	Și un măr
+Head and long neck	Capul și gâtul lung
+A humpy back	Un spate cocoșat
+Tail and tummy	Coada și burta
+Thick legs	Picioare groase
+Spots and toes	Pete și degete
+A huge head	Un cap uriaș
+The jaw	Falca
+Back and tail	Spatele și coada
+Chest and tummy	Pieptul și burta
+A strong leg	Un picior puternic
+The other foot	Celălalt picior
+Tiny arms	Brațe micuțe
+Eye, teeth and stripes	Ochi, dinți și dungi
+A bony frill	Un guler osos
+The face	Fața
+Three horns	Trei coarne
+A round back	Un spate rotund
+Sturdy legs	Picioare zdravene
+Eye and mouth	Ochiul și gura
+Frill bumps and toes	Umflături pe guler și degete
+A big arched back	Un spate mare și arcuit
+A small head	Un cap mic
+Four square legs	Patru picioare pătrate
+Diamond plates	Plăci în formă de romb
+Tail spikes	Țepi pe coadă
+Eye, smile and toes	Ochi, zâmbet și degete
+A long beak and crest	Un cioc lung și o creastă
+Neck and body	Gâtul și corpul
+The left wing	Aripa stângă
+The right wing	Aripa dreaptă
+Eye and beak line	Ochiul și linia ciocului
+Legs	Picioarele
+The bottom of an egg	Partea de jos a unui ou
+The cracked edge	Marginea crăpată
+A baby head	Un cap de pui
+Big eyes and smile	Ochi mari și zâmbet
+Little hands	Mâini mici
+Spots and a bit of shell	Pete și o bucată de coajă
+Back, tummy and tail	Spate, burtă și coadă
+Two strong legs	Două picioare puternice
+Spikes all along	Țepi de-a lungul
+Bony bumps	Umflături osoase
+A tail like a hammer	O coadă ca un ciocan
+Leaves to eat	Frunze de mâncat
+A big strong leg	Un picior mare și puternic
+The other leg	Celălalt picior
+Little arms	Brațe mici
+A big claw	O gheară mare
+A giant sail	O velă uriașă
+Sail lines	Liniile velei
+A long curved crest	O creastă lungă și curbată
+A row of spikes	Un șir de țepi
+A thumbs up	Degetul mare în sus
+Belly lines	Linii pe burtă
+A bony dome	O cupolă osoasă
+Bumps	Umflături
+A long neck	Un gât lung
+Body and tail	Corpul și coada
+Big flippers	Înotătoare mari
+Bubbles and fish	Bule și pești
+Seaweed	Alge
+A long nose	Un nas lung
+A smooth body	Un corp neted
+A moon shaped tail	O coadă în formă de lună
+Fins	Înotătoarele
+A huge eye	Un ochi uriaș
+Mouth and stripes	Gura și dungi
+A sail on its back	O velă pe spate
+Two horns	Două coarne
+Bumpy skin	Piele cu umflături
+A spiky frill	Un guler cu țepi
+A long nose horn	Un corn lung pe nas
+A dragonfly	O libelulă
+A big shaggy head	Un cap mare și lățos
+A long trunk	O trompă lungă
+Curved tusks	Colți curbați
+A woolly back	Un spate lânos
+Four thick legs	Patru picioare groase
+Ear, eye and hair	Ureche, ochi și păr
+Woolly lines	Linii lânoase
+The top jaw	Falca de sus
+The bottom jaw	Falca de jos
+Eye holes	Găurile ochilor
+Sharp top teeth	Dinți ascuțiți sus
+Bottom teeth	Dinții de jos
+The heel	Călcâiul
+The middle toe	Degetul din mijloc
+The side toes	Degetele laterale
+Cracks in the mud	Crăpături în noroi
+Pebbles	Pietricele
+The front of the nest	Partea din față a cuibului
+Three big eggs	Trei ouă mari
+A baby popping out	Un pui care iese
+Twigs	Crenguțe
+Two steep sides	Două laturi abrupte
+Lava running down	Lavă care curge
+Whoosh!	Vâjj!
+Flying rocks	Pietre zburătoare
+Smoke	Fum
+Rocks and cracks	Pietre și crăpături
+A big spiral	O spirală mare
+Ridges	Striații
+Rocking Horse>The legs	Picioarele
+Car>The body	Caroseria
+Moon Buggy>The body	Caroseria
+Mars Rover>The body	Caroseria
+Fire Engine>The body	Caroseria
+Digger>The body	Caroseria
+Magic Lamp>The foot	Baza
+Milkshake>The foot	Baza
+Show Jump>Feet	Picioarele
+The roof	Acoperișul
+Two wheels	Două roți
+Hubcaps	Capacele de roți
+Windows	Ferestrele
+Lights and handle	Farurile și mânerul
+The boiler	Cazanul
+The cab	Cabina
+Chimney and dome	Coșul și cupola
+Wheels	Roțile
+Window and buffer	Fereastra și tamponul
+Puffs of steam	Rotocoale de abur
+The track	Șinele
+The big wing	Aripa mare
+The far wing	Aripa din spate
+A little cloud	Un norișor
+A pointy body	Un corp ascuțit
+A round window	O fereastră rotundă
+The engine	Motorul
+Whoosh! Flames	Vâjj! Flăcări
+Stripe and stars	O dungă și stele
+A huge back wheel	O roată uriașă în spate
+A small front wheel	O roată mică în față
+The bonnet	Capota
+Window and chimney	Fereastra și coșul
+Grille and light	Grila și farul
+The hull	Coca
+A tall mast	Un catarg înalt
+A big sail	O pânză mare
+A small sail	O pânză mică
+A flag and portholes	Un steag și hublouri
+Waves	Valuri
+A long trailer	O remorcă lungă
+Lots of wheels	Multe roți
+Light, handle and pattern	Far, mâner și model
+The big body	Caroseria mare
+The top windows	Ferestrele de sus
+The bottom windows	Ferestrele de jos
+Driver and stripe	Șoferul și o dungă
+Lights and sign	Farurile și indicatorul
+The cab windows	Ferestrele cabinei
+A long ladder	O scară lungă
+Flashing light	Lumina care clipește
+Flashing lights	Luminile care clipesc
+Doors and hose	Ușile și furtunul
+Stripe and lights	O dungă și farurile
+The bottom of the car	Partea de jos a mașinii
+Checks and lights	Pătrățelele și farurile
+The back	Spatele
+The front	Fața
+Window and door	Fereastra și ușa
+A big cross	O cruce mare
+The tracks	Șenilele
+Little wheels	Roți mici
+A long arm	Un braț lung
+The bucket	Cupa
+A pile of mud	O grămadă de noroi
+Exhaust and bolts	Țeava și șuruburile
+The big window	Fereastra mare
+The top blades	Elicea de sus
+The tail blades	Elicea din coadă
+Landing skids	Tălpile de aterizare
+Door and stripe	Ușa și o dungă
+A giant balloon	Un balon uriaș
+Curvy stripes	Dungi curbate
+The ropes	Frânghiile
+The basket	Coșul
+Basket weave	Împletitura coșului
+Clouds and birds	Nori și păsări
+The frame	Cadrul
+The front fork	Furca din față
+Handlebars and seat	Ghidonul și șaua
+Pedals	Pedalele
+A bell and basket	O sonerie și un coș
+Two fat wheels	Două roți groase
+Inside the wheels	În interiorul roților
+The tank and seat	Rezervorul și șaua
+Light and mudguard	Farul și aripa
+Flames on the tank	Flăcări pe rezervor
+Two small wheels	Două roți mici
+The board	Platforma
+The tall pole	Bara înaltă
+The handlebars	Ghidonul
+Back brake and stars	Frâna din spate și stele
+The path	Aleea
+A long round body	Un corp lung și rotund
+The periscope	Periscopul
+Portholes	Hublourile
+The propeller	Elicea
+Fish and seaweed	Pești și alge
+The first deck	Prima punte
+The second deck	A doua punte
+Two funnels	Două coșuri
+Puffs of smoke	Rotocoale de fum
+Lots of windows	Multe ferestre
+The anchor	Ancora
+A low body	O caroserie joasă
+The driver	Pilotul
+The back wing	Eleronul din spate
+Number and stripes	Numărul și dungi
+A chequered flag	Un steag în carouri
+Wheel middles	Mijlocul roților
+The van	Furgoneta
+The serving window	Ghișeul
+The front window	Parbrizul
+A giant ice cream	O înghețată uriașă
+Hearts and light	Inimi și farul
+The big back	Partea mare din spate
+Window and light	Fereastra și farul
+Lines on the back	Linii pe spate
+The lifting arms	Brațele care ridică
+A wheelie bin	O pubelă cu roți
+A recycling sign	Un semn de reciclare
+The tall tower	Turnul înalt
+Zigzag inside	Zigzag înăuntru
+The long arm	Brațul lung
+Zigzag on the arm	Zigzag pe braț
+The hook	Cârligul
+Lifting a box	Ridică o ladă
+Weight and ground	Greutatea și pământul
+The tipping back	Bena basculantă
+Three huge wheels	Trei roți uriașe
+A pile of rocks	O grămadă de pietre
+Lines and light	Linii și farul
+The caravan	Rulota
+One wheel	O roată
+The hubcap	Capacul roții
+The windows	Ferestrele
+Curtains	Perdelele
+Stripe and tow bar	O dungă și cârligul de remorcare
+Bunting and grass	Stegulețe și iarbă
+Two enormous wheels	Două roți gigantice
+Chunky tyres	Anvelope groase
+The truck body	Caroseria
+Springs	Arcurile
+Flames	Flăcări
+Lights on top	Lumini pe acoperiș
+A big square	Un pătrat mare
+A pointy roof	Un acoperiș ascuțit
+The door	Ușa
+Two windows	Două ferestre
+A chimney	Un coș
+Smoke and flowers	Fum și flori
+Two tall towers	Două turnuri înalte
+Pointy tower roofs	Acoperișuri ascuțite la turnuri
+The wall	Zidul
+The big gate	Poarta mare
+Flags	Steaguri
+A tall tower	Un turn înalt
+The balcony	Balconul
+The light room	Camera luminii
+Stripes and door	Dungi și ușa
+Light beams	Razele de lumină
+Rocks and sea	Stânci și mare
+The tower	Turnul
+The dome top	Vârful rotund
+The middle	Mijlocul
+Two sails	Două aripi
+Two more sails	Încă două aripi
+Door and windows	Ușa și ferestrele
+Hills	Dealuri
+The tallest one	Cel mai înalt
+The pointy top	Vârful ascuțit
+Two shorter ones	Două mai scunde
+Windows in the middle	Ferestre la mijloc
+Windows each side	Ferestre pe laterale
+Doors	Ușile
+The street	Strada
+A big triangle	Un triunghi mare
+The poles	Bețele
+Ropes and pegs	Sforile și țărușii
+Trees behind	Copaci în spate
+A campfire	Un foc de tabără
+A big dome	O cupolă mare
+The doorway	Intrarea
+Curved lines	Linii curbate
+Snow bricks	Cărămizi de zăpadă
+The snowy ground	Pământul înzăpezit
+Snowy ground	Pământ înzăpezit
+A penguin friend	Un prieten pinguin
+Snowflakes	Fulgi de nea
+A bendy roof	Un acoperiș îndoit
+Big doors	Uși mari
+Crosses on the doors	Cruci pe uși
+The hay loft	Podul cu fân
+A fence	Un gard
+Ground and a weather vane	Pământul și o giruetă
+The walls	Pereții
+The hall	Sala
+The hall roof	Acoperișul sălii
+The steeple	Clopotnița
+A cross and clock	O cruce și un ceas
+Arched windows	Ferestre arcuite
+The path and trees	Aleea și copaci
+The big middle	Mijlocul mare
+The two sides	Cele două părți
+Roofs	Acoperișurile
+The bell	Clopotul
+Double doors	Uși duble
+The sign	Firma
+A flag and path	Un steag și o alee
+The shop	Magazinul
+A stripy awning	O copertină în dungi
+Wavy edge	Margine ondulată
+Sweets in the window	Dulciuri în vitrină
+Pavement and flowers	Trotuarul și flori
+The house	Casa
+The floor	Podeaua
+A ladder	O scară
+A swing	Un leagăn
+Door and window	Ușa și fereastra
+The biggest pyramid	Cea mai mare piramidă
+Another behind	Încă una în spate
+Stone lines	Linii de piatră
+Little bricks	Cărămizi mici
+A camel	O cămilă
+Desert sand	Nisipul deșertului
+The sun	Soarele
+The road	Drumul
+The big curve	Curba mare
+The side curves	Curbele laterale
+Straight cables	Cabluri drepte
+Cars	Mașini
+Water and a boat	Apă și o barcă
+The clock part	Partea cu ceasul
+The clock	Ceasul
+Long windows	Ferestre lungi
+The town	Orașul
+Birds	Păsări
+The snowy roof	Acoperișul înzăpezit
+Log lines	Liniile buștenilor
+Log ends	Capetele buștenilor
+Chimney and smoke	Coșul și fumul
+Trees and ground	Copaci și pământ
+Glass panes	Geamurile
+Plants inside	Plante înăuntru
+Pots outside	Ghivece afară
+Watering can	O stropitoare
+Ground and sun	Pământul și soarele
+The top beam	Grinda de sus
+Tall columns	Coloane înalte
+Lines on the columns	Linii pe coloane
+The steps	Treptele
+Trees and sun	Copaci și soarele
+A pattern	Un model
+The wonky walls	Pereții strâmbi
+The big roof	Acoperișul mare
+The creaky door	Ușa care scârțâie
+Bats	Lilieci
+A twisty tree	Un copac răsucit
+Fence and ground	Gardul și pământul
+The bottom roof	Acoperișul de jos
+The middle roof	Acoperișul din mijloc
+The top roof	Acoperișul de sus
+The spike	Vârful
+Doors and windows	Ușile și ferestrele
+Lanterns	Felinare
+Blossom and ground	Flori de copac și pământ
+Three huts	Trei căsuțe
+Three roofs	Trei acoperișuri
+The doors	Ușile
+Pictures on top	Desene sus
+Steps and sand	Trepte și nisip
+Beach things	Lucruri de plajă
+Bunting	Stegulețe
+A round hole	O gaură rotundă
+The perch	Stinghia
+The post	Stâlpul
+A little bird	O păsărică
+Flowers and heart	Flori și inimă
+Lines of wood	Linii de lemn
+A sleepy dog	Un câine somnoros
+The name sign	Plăcuța cu numele
+A bone	Un os
+A bowl	Un castron
+The ground	Pământul
+The viewing room	Camera de observare
+Windows all around	Ferestre de jur împrejur
+The roof and ring	Acoperișul și inelul
+An aerial and dish	O antenă și o parabolă
+An aeroplane	Un avion
+The runway	Pista
+A round middle	Un mijloc rotund
+Six petals	Șase petale
+A long stem	O tulpină lungă
+Two leaves	Două frunze
+Dots in the middle	Puncte la mijloc
+A big round middle	Un mijloc mare și rotund
+Lots of petals	Multe petale
+A tall stem	O tulpină înaltă
+Big leaves	Frunze mari
+Criss-cross seeds	Semințe încrucișate
+A thick trunk	Un trunchi gros
+A leafy top	O coroană cu frunze
+Branches	Crengile
+Apples	Mere
+Grass	Iarbă
+A big cap	O pălărie mare
+The stalk	Codița
+Toadstool>The stalk	Piciorul
+A frilly ring	Un inel cu volane
+A baby one	Una mică
+One big arch	Un arc mare
+Another inside	Încă unul înăuntru
+And two more	Și încă două
+A cloud on the left	Un nor la stânga
+A cloud on the right	Un nor la dreapta
+A sunny face	Un soare cu față
+A big circle	Un cerc mare
+Sunny rays	Raze de soare
+Two eyes	Doi ochi
+A big smile	Un zâmbet mare
+A tall middle	Un mijloc înalt
+The left arm	Brațul stâng
+The right arm	Brațul drept
+A flower pot	Un ghiveci
+A flower on top	O floare în vârf
+Prickles	Ghimpi
+One side of the leaf	O parte a frunzei
+The other side	Cealaltă parte
+The stem	Tulpina
+Autumn Leaf>The stem	Codița
+Veins	Nervurile
+Falling leaves	Frunze care cad
+The middle swirl	Spirala din mijloc
+Curly petals	Petale răsucite
+Outside petals	Petalele din exterior
+Green bits	Părțile verzi
+Thorns	Spini
+The big flower	Floarea mare
+Two more flowers	Încă două flori
+Long stems	Tulpini lungi
+Tall leaves	Frunze înalte
+A butterfly	Un fluture
+Long thin petals	Petale lungi și subțiri
+A little daisy	O margaretă mică
+Stems	Tulpinile
+A ladybird	O buburuză
+Lots of thin lines	Multe linii subțiri
+Fluffy ends	Capete pufoase
+Jagged leaves	Frunze zimțate
+Seeds blowing away	Semințe care zboară
+The middle petal	Petala din mijloc
+Petals each side	Petale pe laterale
+A big lily pad	O frunză mare de nufăr
+A frog friend	O broscuță prietenă
+Ripples	Unduiri
+Pad lines	Liniile frunzei
+Snowy bits	Puțină zăpadă
+Little trees	Copăcei
+A sandy island	O insulă de nisip
+A bendy trunk	Un trunchi îndoit
+Big palm leaves	Frunze mari de palmier
+Coconuts	Nuci de cocos
+A crab and the sun	Un crab și soarele
+Lines on the trunk	Linii pe trunchi
+The nut	Ghinda
+Criss-cross pattern	Model încrucișat
+A little acorn	O ghindă mică
+An oak leaf	O frunză de stejar
+The round apple	Mărul rotund
+A leaf	O frunză
+A friendly worm	Un vierme prietenos
+The pear shape	Forma perei
+Little spots	Pete mici
+The strawberry	Căpșuna
+The green top	Partea verde de sus
+Lots of seeds	Multe semințe
+Two round cherries	Două cireșe rotunde
+The stalks	Codițele
+A little dip	O mică adâncitură
+Happy faces	Fețe vesele
+Bumps each side	Umflături pe laterale
+The outside bumps	Umflăturile din exterior
+A curly vine	Un cârcel răsucit
+Six long lines	Șase linii lungi
+Little arrows	Săgeți mici
+More arrows	Mai multe săgeți
+Tiny snowflakes	Fulgi micuți
+A fluffy cloud	Un nor pufos
+Big raindrops	Picături mari
+More raindrops	Mai multe picături
+A lightning flash	Un fulger
+Puddles	Bălți
+The tallest mountain	Cel mai înalt munte
+Snowy tops	Vârfuri înzăpezite
+The ground and trees	Pământul și copaci
+Sun and clouds	Soare și nori
+A little path	O cărare mică
+Lines from the middle	Linii din mijloc
+A little ring	Un cerc mic
+A bigger ring	Un cerc mai mare
+The biggest ring	Cel mai mare cerc
+A friendly spider	Un păianjen prietenos
+Three baby birds	Trei puișori
+Open beaks	Ciocuri deschise
+Eyes and fluff	Ochi și puf
+A branch	O creangă
+A fan shape	O formă de evantai
+Lines like a fan	Linii ca un evantai
+Curved stripes	Dungi curbate
+Bubbles and a starfish	Bule și o stea de mare
+Sand	Nisip
+Two crossed logs	Doi bușteni încrucișați
+The big flame	Flacăra mare
+The little flame	Flacăra mică
+Stones	Pietre
+Sparks	Scântei
+Marshmallows	Bezele
+Round and round	De jur împrejur
+Four straight sides	Patru laturi drepte
+Three straight sides	Trei laturi drepte
+Two long, two short	Două lungi, două scurte
+Down one side, down the other	În jos pe o parte, apoi pe cealaltă
+Five points	Cinci colțuri
+A stretched circle	Un cerc întins
+Five straight sides	Cinci laturi drepte
+Six straight sides	Șase laturi drepte
+Eight straight sides	Opt laturi drepte
+Four slanted sides	Patru laturi înclinate
+The curved top	Partea curbată de sus
+The flat bottom	Partea dreaptă de jos
+The outside curve	Curba din exterior
+The inside curve	Curba din interior
+Twelve sides, all the way round	Douăsprezece laturi, de jur împrejur
+The long part	Partea lungă
+The pointy part	Partea ascuțită
+Pointy at the top, round at the bottom	Ascuțită sus, rotundă jos
+Short top, long bottom	Scurt sus, lung jos
+A rectangle leaning over	Un dreptunghi înclinat
+Four sides	Patru laturi
+The cross in the middle	Crucea din mijloc
+A curly tail	O coadă răsucită
+The outside circle	Cercul din exterior
+The inside circle	Cercul din interior
+Start in the middle and go round	Începe din mijloc și rotește
+Up and down, up and down	Sus și jos, sus și jos
+A smaller one	Unul mai mic
+Like the sea	Ca marea
+Smaller waves	Valuri mai mici
+The front square	Pătratul din față
+Three slanted lines	Trei linii înclinate
+The back edges	Marginile din spate
+The round top	Partea rotundă de sus
+Two straight sides	Două laturi drepte
+The curved bottom	Partea curbată de jos
+Two slanted sides	Două laturi înclinate
+The round bottom	Partea rotundă de jos
+Flowing hair	Păr în vânt
+A flower dress	O rochie ca o floare
+Big wings	Aripi mari
+Arms and a wand	Brațele și o baghetă
+Legs and shoes	Picioarele și pantofii
+A happy face	O față veselă
+Fairy dust	Praf de zâne
+Neck and chest	Gâtul și pieptul
+A magic horn	Un corn magic
+A wavy mane	O coamă ondulată
+Mane swirls and stars	Bucle și stele
+Long wavy hair	Păr lung și ondulat
+Body and arms	Corpul și brațele
+A shell top	Un top din scoici
+A fishy tail	O coadă de pește
+The tail fin	Înotătoarea cozii
+Scales and bubbles	Solzi și bule
+The head	Capul
+Neck and back	Gâtul și spatele
+Tummy and legs	Burta și picioarele
+A great big wing	O aripă uriașă
+Horns and spikes	Coarne și țepi
+Eye, smile and tummy lines	Ochi, zâmbet și linii pe burtă
+A puff of fire	O suflare de foc
+A big star	O stea mare
+A long handle	Un mâner lung
+Ribbons	Panglici
+A smiley face	O față zâmbitoare
+Sparkles	Sclipiri
+A toadstool roof	Un acoperiș de ciupercă
+A little round door	O ușă mică și rotundă
+Roof spots	Pete pe acoperiș
+Chimney and flowers	Coșul și flori
+A bendy point	Un vârf îndoit
+A wide brim	Un bor lat
+The hat band	Panglica pălăriei
+A buckle	O cataramă
+Stars and moon	Stele și lună
+A crown	O coroană
+Curly hair	Păr creț
+The top of the dress	Partea de sus a rochiei
+Puffy sleeves and arms	Mâneci bufante și brațe
+A great big skirt	O fustă uriașă
+Bows and hearts	Funde și inimi
+The bottom band	Banda de jos
+Balls on top	Bile în vârf
+Jewels	Bijuterii
+Dots and sparkles	Puncte și sclipiri
+The top	Partea de sus
+A twirly skirt	O fustă care se învârte
+Folds	Pliurile
+A bow	O fundă
+Straps and stars	Bretele și stele
+The left shoe	Pantoful stâng
+The right shoe	Pantoful drept
+The openings	Deschizăturile
+Long ribbons	Panglici lungi
+Little bows	Funde mici
+The knot	Nodul
+Two loops	Două bucle
+Two tails	Două capete
+Creases	Cutele
+The bag	Geanta
+A curved handle	Un mâner curbat
+The flap	Clapa
+A heart clasp	O închizătoare inimă
+Flowers	Flori
+The paper case	Forma de hârtie
+Swirly icing	Glazură în spirală
+A cherry on top	O cireașă în vârf
+Swirls	Spirale
+Case lines	Liniile formei
+Sprinkles	Ornamente de zahăr
+The cone	Cornetul
+A big scoop	O cupă mare
+Another scoop	Încă o cupă
+Waffle lines	Liniile vafei
+A flake and sprinkles	Un baton de ciocolată și ornamente
+A big diamond	Un diamant mare
+Cut lines	Fațetele
+One star to count	O stea de numărat
+Two stars to count	Două stele de numărat
+Three stars to count	Trei stele de numărat
+Four stars to count	Patru stele de numărat
+Five stars to count	Cinci stele de numărat
+Six stars to count	Șase stele de numărat
+Seven stars to count	Șapte stele de numărat
+Eight stars to count	Opt stele de numărat
+Nine stars to count	Nouă stele de numărat
+Horns and ears	Coarnele și urechile
+A chubby body	Un corp dolofan
+Tail and feet	Coada și picioarele
+Arms and tummy lines	Brațele și liniile burții
+A tall hat	O pălărie înaltă
+Face and nose	Fața și nasul
+A long beard	O barbă lungă
+The robe	Roba
+Wide sleeves	Mâneci largi
+A magic staff	Un toiag magic
+Stars	Stele
+A pointy hat	O pălărie ascuțită
+Long hair	Păr lung
+A dress	O rochie
+Arms	Brațele
+Face, buttons and boots	Față, nasturi și cizme
+A little cat	O pisicuță
+A round nose	Un nas rotund
+A big beard	O barbă mare
+Belt and boots	Cureaua și cizmele
+Moustache and eyes	Mustața și ochii
+Hat patches	Petice pe pălărie
+A round bottle	O sticlă rotundă
+The cork	Dopul
+The potion	Poțiunea
+Label and sparkles	Eticheta și sclipiri
+A perfect ball	O bilă perfectă
+The stand	Suportul
+A shiny curve	O curbă lucioasă
+What can you see?	Ce vezi?
+Swirly mist	Ceață în spirală
+Jewels and sparkles	Bijuterii și sclipiri
+The left page	Pagina din stânga
+The right page	Pagina din dreapta
+The middle and cover	Mijlocul și coperta
+Magic writing	Scris magic
+A star spell	O vrajă cu stele
+Magic floating out	Magie care plutește
+The band	Legătura
+Bushy bristles	Nuiele stufoase
+Bristle lines	Liniile nuielelor
+The rim	Marginea
+A fat pot	O oală mare și rotundă
+Feet and handles	Picioarele și toartele
+A big spoon	O lingură mare
+A moon on the pot	O lună pe oală
+The bowl	Vasul
+The spout	Ciocul lămpii
+The lid	Capacul
+The handle	Mânerul
+Magic smoke	Fum magic
+Jewels and stars	Bijuterii și stele
+A wavy carpet	Un covor ondulat
+A border	O bordură
+Tassels	Ciucuri
+A diamond pattern	Un model cu romburi
+Clouds	Nori
+Moon and stars	Lună și stele
+A fiery crest	O creastă de foc
+Great big wings	Aripi uriașe
+A flaming tail	O coadă în flăcări
+Face	Fața
+An arched door	O ușă arcuită
+The tree trunk	Trunchiul copacului
+Planks and handle	Scândurile și mânerul
+A heart window	O fereastră inimă
+A stone step	O treaptă de piatră
+Toadstools	Ciuperci
+A lantern and stars	Un felinar și stele
+The glass	Sticla
+A fancy frame	O ramă elegantă
+Curly top	Vârf răsucit
+A shiny sparkle	O sclipire
+The box	Cutia
+The open lid	Capacul deschis
+Straps	Curelele
+Ballet Tutu>Straps	Bretelele
+The lock	Încuietoarea
+Piles of gold	Grămezi de aur
+A crown and jewels	O coroană și bijuterii
+Spilled coins	Monede împrăștiate
+A twisty stalk	O tulpină răsucită
+Leaf lines	Liniile frunzelor
+A cloud on top	Un nor în vârf
+Beans	Fasole
+The trunk	Trunchiul
+A kind face	O față blândă
+Two branch arms	Două brațe din crengi
+Stars and apples	Stele și mere
+The neck and head	Gâtul și capul
+Two humps	Două cocoașe
+Spikes	Țepi
+The sea	Marea
+Hearts and stars	Inimi și stele
+A tall round top	Un vârf înalt și rotund
+A wavy bottom	O parte de jos ondulată
+Big eyes	Ochi mari
+Waving arms	Brațe care fac cu mâna
+A bow tie	Un papion
+A big round helmet	O cască mare și rotundă
+The window	Fereastra
+Astronaut>The window	Viziera
+Space Helmet>The window	Viziera
+The space suit	Costumul spațial
+Two puffy arms	Două brațe umflate
+Legs and boots	Picioarele și cizmele
+A backpack	Un rucsac
+Buttons and stars	Butoane și stele
+A tall body	Un corp înalt
+Three fins	Trei aripioare
+Fire!	Foc!
+Stars and a planet	Stele și o planetă
+The saucer	Farfuria
+Flying Saucer>The saucer	Farfuria
+A glass dome	O cupolă de sticlă
+An alien driver	Un pilot extraterestru
+Round lights	Lumini rotunde
+A light beam	O rază de lumină
+A big planet	O planetă mare
+The front of the ring	Partea din față a inelului
+The back of the ring	Partea din spate a inelului
+Little moons	Luni mici
+A round world	O lume rotundă
+America	America
+Africa and Europe	Africa și Europa
+Icy top and bottom	Gheață sus și jos
+The moon	Luna
+A giant circle	Un cerc uriaș
+Big craters	Cratere mari
+Small craters	Cratere mici
+Crater shadows	Umbrele craterelor
+A nightcap	O scufie de noapte
+Zzz	Zzz
+Swooshes	Dâre de viteză
+Little stars	Steluțe
+A rocky ball	O bilă de piatră
+Craters	Cratere
+An icy glow	O strălucire de gheață
+Streaming tail	O coadă lungă în urmă
+Tail streaks	Dârele cozii
+A big head	Un cap mare
+Three eyes	Trei ochi
+Feelers	Antene
+A cheeky grin	Un zâmbet șmecher
+Spots and stars	Pete și stele
+Two tubes	Două tuburi
+Solar panels	Panouri solare
+Panel lines	Liniile panourilor
+Top and bottom	Sus și jos
+Windows and aerial	Ferestrele și antena
+Two arms	Două brațe
+Two panels	Două panouri
+A dish	O antenă parabolică
+Beep beep!	Bip, bip!
+Seats and wheel	Scaunele și volanul
+A flag	Un steag
+Moon ground	Solul lunii
+A long tube	Un tub lung
+The big end	Capătul mare
+The eyepiece	Ocularul
+Three legs	Trei picioare
+The joint	Încheietura
+Bands	Benzi
+Two boosters	Două propulsoare
+Windows and doors	Ferestrele și ușile
+Blast off!	Decolare!
+The bottom	Partea de jos
+Bent legs	Picioare îndoite
+Flat feet	Tălpi plate
+Rocket and dish	Racheta și antena
+The bright middle	Mijlocul strălucitor
+One long arm	Un braț lung
+The other arm	Celălalt braț
+Sparkly stars	Stele sclipitoare
+More stars	Mai multe stele
+Sun rays	Razele soarelui
+Small planets	Planete mici
+Our moon	Luna noastră
+A stripy giant	Un gigant în dungi
+A planet with rings	O planetă cu inele
+Two far away	Două departe
+A square head	Un cap pătrat
+An aerial	O antenă
+Bendy arms	Brațe flexibile
+Legs and wheels	Picioarele și roțile
+Buttons and dials	Butoane și cadrane
+A round helmet	O cască rotundă
+The neck ring	Inelul de la gât
+Shiny lines	Linii lucioase
+Earpieces	Căștile
+Aerial and shoulders	Antena și umerii
+A planet and star in the window	O planetă și o stea în vizieră
+A see-through helmet	O cască transparentă
+A dog's face	O față de câine
+Floppy ears	Urechi blegi
+Eyes, nose and tongue	Ochi, nas și limbă
+Paws and badge	Lăbuțele și insigna
+Wavy stripes	Dungi ondulate
+A big spot	O pată mare
+Three moons	Trei luni
+Moon craters	Craterele lunilor
+Seven stars	Șapte stele
+Join them up	Unește-le
+A sleepy hill	Un deal adormit
+Three wheels	Trei roți
+Wheel arms	Brațele roților
+A camera on a pole	O cameră pe un stâlp
+A robot arm	Un braț de robot
+Solar panel and aerial	Panoul solar și antena
+Rocks and stars	Pietre și stele
+A huge rock	O stâncă uriașă
+Smaller craters	Cratere mai mici
+Little rocks	Pietre mici
+Tiny rocks	Pietre micuțe
+A big bow tie	Un papion mare
+A cuddly body	Un corp de îmbrățișat
+A heart on the tummy	O inimă pe burtă
+Two chains	Două lănțișoare
+A big heart	O inimă mare
+Beads	Mărgele
+The clasp	Închizătoarea
+The bottle	Sticluța
+A fancy stopper	Un dop elegant
+A puffer	Un pulverizator
+The perfume	Parfumul
+A flower label	O etichetă cu floare
+Spritz!	Pâș!
+The varnish	Lacul
+A shiny line	O linie lucioasă
+A flower	O floare
+A spill of colour	O pată de culoare
+The case	Tubul
+The gold band	Banda aurie
+The lipstick	Rujul
+Lines and a heart	Linii și o inimă
+A big kiss	Un pupic mare
+The brush	Peria
+The cushion	Pernița
+Lots of bristles	Mulți peri
+A heart and stripes	O inimă și dungi
+A hair bobble and clip	Un elastic și o agrafă
+The top of the shoe	Partea de sus a pantofului
+The bottom of the shoe	Partea de jos a pantofului
+The back and heel	Spatele și tocul
+A big bow	O fundă mare
+Two hearts	Două inimi
+Two smaller hearts	Două inimi mai mici
+The bridge	Puntea
+The arms	Brațele
+Little flowers	Floricele
+The top frill	Volanul de sus
+The middle frill	Volanul din mijloc
+The bottom frill	Volanul de jos
+Stars and hearts	Stele și inimi
+The bottom layer	Stratul de jos
+The top layer	Stratul de sus
+Dripping icing	Glazură care curge
+Three candles	Trei lumânări
+Little flames	Flăcări mici
+A plate	O farfurie
+Hearts and dots	Inimi și puncte
+Stripes on the candles	Dungi pe lumânări
+A big ring	Un inel mare
+The hole	Gaura
+Wavy icing	Glazură ondulată
+A bite mark	O mușcătură
+A twirly swirl	O spirală răsucită
+Sweets	Bomboane
+A tall glass	Un pahar înalt
+Whipped cream	Frișcă
+A cherry	O cireașă
+A stripy straw	Un pai în dungi
+The milkshake	Milkshake-ul
+Hearts and sprinkles	Inimi și ornamente
+A big box	O cutie mare
+The ribbon	Panglica
+Bow loops	Buclele fundei
+The big balloon	Balonul mare
+Two more balloons	Încă două baloane
+The knots	Nodurile
+Long strings	Sfori lungi
+Shiny curves	Curbe lucioase
+The chain	Lănțișorul
+Links	Zalele
+A heart and star	O inimă și o stea
+A moon and flower	O lună și o floare
+A key	O cheie
+The envelope	Plicul
+The folds	Îndoiturile
+A heart seal	Un sigiliu inimă
+Hearts flying out	Inimi care zboară
+Little lines	Linii mici
+A glass ball	Un glob de sticlă
+A little house	O căsuță
+A snowy tree	Un copac înzăpezit
+Falling snow	Zăpadă care cade
+Stars on the base	Stele pe bază
+The cup	Ceașca
+Acorns>The cup	Căciulița
+Steam	Abur
+A biscuit	Un biscuit
+Tea	Ceaiul
+A wide floppy brim	Un bor lat și moale
+Straw lines	Liniile paiului
+Rocket Ship>The nose	Vârful
+Lines	Linii

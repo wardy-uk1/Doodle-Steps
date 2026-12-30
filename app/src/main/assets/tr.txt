@@ -1,0 +1,1638 @@
+Trace	Üstünden çiz
+Free Draw	Serbest çizim
+My Pictures	Resimlerim
+Grown-ups	Yetişkinler
+Use pen	Kalem
+Use finger	Parmak
+Your drawings	Çizimlerin
+will go here	burada olacak
+You can draw with your finger now	Artık parmağınla çizebilirsin
+Only the pen draws now	Artık yalnızca kalem çiziyor
+Back	Geri
+Favourites	Favoriler
+Animals	Hayvanlar
+Horses	Atlar
+Dinosaurs	Dinozorlar
+Space	Uzay
+Fairies and Magic	Periler ve sihir
+Sparkly Things	Işıltılı şeyler
+Nature	Doğa
+Vehicles	Taşıtlar
+Buildings	Binalar
+Shapes	Şekiller
+Letters	Harfler
+Words	Kelimeler
+Numbers	Sayılar
+My photos	Fotoğraflarım
+Use a photo	Fotoğraf kullan
+Easy	Kolay
+Medium	Orta
+Tricky	Zor
+No favourites yet	Henüz favori yok
+Press the heart on a picture to keep it here.	Bir resmi burada tutmak için kalbine dokun.
+Fewer lines	Az çizgi
+Some lines	Orta çizgi
+Lots of lines	Çok çizgi
+Trace this one	Bunu çiz
+Finding the lines	Çizgiler aranıyor
+No clear lines in this photo. Try one with a plain background and good light.	Bu fotoğrafta net çizgi yok. Düz arka planlı ve aydınlık bir tane dene.
+Photo {0}	Fotoğraf {0}
+Keep it	Kalsın
+Throw away	At
+Done	Tamam
+Keep going	Devam et
+Nothing here yet	Burada henüz bir şey yok
+Pictures you trace or draw are kept here for you.	Çizdiğin resimler burada saklanır.
+Throw this picture away for good?	Bu resim tamamen atılsın mı?
+Draw with a finger	Parmakla çizim
+Turn on if the pen is lost or not working. Resting hands will leave marks.	Kalem kaybolursa veya çalışmazsa açın. Ekrana dayanan el iz bırakır.
+Copy drawings to Photos	Çizimleri Fotoğraflar'a kopyala
+Off. Drawings are only kept inside this app.	Kapalı. Çizimler yalnızca bu uygulamada saklanır.
+The last copy didn't work. The tablet may be full.	Son kopyalama olmadı. Tablet dolu olabilir.
+Finished drawings are copied by themselves, ready to print or share.	Biten çizimler kendiliğinden kopyalanır, basmaya veya paylaşmaya hazırdır.
+Copying drawings to Photos	Çizimler Fotoğraflar'a kopyalanıyor
+Finished drawings are in Photos, in the Doodle Steps folder.	Biten çizimler Fotoğraflar'da, Doodle Steps klasöründe.
+Yes, remove	Evet, sil
+Remove	Sil
+Press again to remove them for good.	Tamamen silmek için yeniden basın.
+Photo tracings removed. Finished drawings are still in My Pictures.	Fotoğraf şablonları silindi. Biten çizimler hâlâ Resimlerim'de.
+Remove photo tracings	Fotoğraf şablonlarını sil
+There are none in the Trace list.	Listede hiç yok.
+There is 1 in the Trace list.	Listede 1 tane var.
+There are {0} in the Trace list.	Listede {0} tane var.
+Checking	Bakılıyor
+Update to {0}	Güncelle: {0}
+Check now	Şimdi bak
+You have the newest version.	En yeni sürüme sahipsiniz.
+App version {0}	Uygulama sürümü {0}
+Downloading the update.	Güncelleme indiriliyor.
+A new version is ready.	Yeni bir sürüm hazır.
+New versions appear here.	Yeni sürümler burada görünür.
+This app never sends drawings or photos anywhere. It only goes online to look for updates.	Bu uygulama çizimleri veya fotoğrafları asla göndermez. Yalnızca güncelleme aramak için internete girer.
+Android needs your permission first. Press Update to try again.	Android önce izninizi istiyor. Düğmeye yeniden basın.
+No versions have been released yet.	Henüz sürüm yayınlanmadı.
+GitHub is busy. Try again later.	GitHub meşgul. Daha sonra deneyin.
+No internet. Check the wifi and try again.	İnternet yok. Wifi'yi kontrol edip yeniden deneyin.
+The check didn't work. Try again later.	Kontrol olmadı. Daha sonra deneyin.
+Allow Doodle Steps to install apps in the tablet's settings, then try again.	Tablet ayarlarından Doodle Steps'e uygulama yükleme izni verip yeniden deneyin.
+The download was damaged. Try again.	İndirilen dosya bozuk. Yeniden deneyin.
+The download stopped. Check the wifi and try again.	İndirme durdu. Wifi'yi kontrol edip yeniden deneyin.
+The update didn't install. Try again.	Güncelleme yüklenmedi. Yeniden deneyin.
+Press Update when Android asks.	Android sorduğunda güncellemeyi onaylayın.
+Updated.	Güncellendi.
+The update was cancelled.	Güncelleme iptal edildi.
+The tablet is full. Free some space and try again.	Tablet dolu. Yer açıp yeniden deneyin.
+Android couldn't install the update.	Android güncellemeyi yükleyemedi.
+Use the pen, or pick finger on the home screen	Kalemi kullan ya da ana ekranda parmağı seç
+You drew your photo!	Fotoğrafını çizdin!
+You wrote {0}!	{0} yazdın!
+{0}. Well done!	{0}. Aferin sana!
+{0}, from memory. Well done!	{0}, ezberden. Aferin sana!
+Have a good look.	İyice bak.
+Have a good look	İyice bak
+Change it	Değiştir
+Colour it in	Boya
+Try with dots	Noktalarla dene
+From memory	Ezberden
+Draw another	Başka çiz
+Undo	Geri al
+Voice on	Ses açık
+Voice off	Ses kapalı
+This tablet has no {0} voice yet	Tablette henüz ses yok: {0}
+Peek	Göz at
+Finished	Bitti
+Next bit	Sonraki
+Draw something first	Önce bir şey çiz
+Show me	Göster
+Do it for me	Sen yap
+Dots	Noktalar
+Memory	Ezber
+Pencil	Kalem
+Felt tip	Keçeli
+Paint	Boya
+Rubber	Silgi
+Fill	Doldur
+Stickers	Çıkartma
+Blend	Karıştır
+Glitter	Simli
+Rub all out	Hepsini sil
+Rub out the whole picture?	Resmin tamamı silinsin mi?
+Mirror	Ayna
+Simple	Basit
+Artist	Usta
+Hello!	Merhaba!
+Voice: {0}	Ses: {0}
+Ready. Steps are read out loud.	Hazır. Adımlar sesli okunur.
+Not on this tablet yet. Press to add it.	Henüz tablette yok. Eklemek için basın.
+Voices	Sesler
+Open the tablet's settings and look for Text-to-speech.	Tablet ayarlarını açıp metin okuma seçeneğini arayın.
+Big {0}	Büyük {0}
+Little {0}	Küçük {0}
+Write {0}	{0} yaz
+Draw {0}	{0} çiz
+First the {0}	Önce {0}
+Then the {0}	Sonra {0}
+The biggest shapes	En büyük şekiller
+More big shapes	Daha çok büyük şekil
+Medium lines	Orta çizgiler
+Smaller lines	Daha küçük çizgiler
+Little details	Küçük ayrıntılar
+The last bits	Son çizgiler
+Cat	Kedi
+Dog	Köpek
+Fish	Balık
+Rabbit	Tavşan
+Owl	Baykuş
+Elephant	Fil
+Turtle	Kaplumbağa
+Lion	Aslan
+Butterfly	Kelebek
+Penguin	Penguen
+Giraffe	Zürafa
+Hedgehog	Kirpi
+Snail	Salyangoz
+Bee	Arı
+Ladybird	Uğur böceği
+Dolphin	Yunus
+Frog	Kurbağa
+Pig	Domuz
+Bear	Ayı
+Panda	Panda
+Koala	Koala
+Monkey	Maymun
+Mouse	Fare
+Duck	Ördek
+Chick	Civciv
+Cow	İnek
+Sheep	Koyun
+Fox	Tilki
+Crab	Yengeç
+Octopus	Ahtapot
+Whale	Balina
+Shark	Köpek balığı
+Snake	Yılan
+Jellyfish	Denizanası
+Flamingo	Flamingo
+Parrot	Papağan
+Squirrel	Sincap
+Caterpillar	Tırtıl
+Long Neck	Uzun boyun
+T-Rex	T-Rex
+Triceratops	Triceratops
+Stegosaurus	Stegosaurus
+Pterodactyl	Pterodaktil
+Baby Dino	Bebek dinozor
+Ankylosaurus	Ankylosaurus
+Brachiosaurus	Brachiosaurus
+Velociraptor	Velociraptor
+Spinosaurus	Spinosaurus
+Parasaurolophus	Parasaurolophus
+Diplodocus	Diplodocus
+Iguanodon	Iguanodon
+Pachycephalosaurus	Pachycephalosaurus
+Plesiosaur	Plesiosaurus
+Ichthyosaur	İhtiyozor
+Dimetrodon	Dimetrodon
+Carnotaurus	Carnotaurus
+Styracosaurus	Styracosaurus
+Little Compy	Küçük Compy
+Woolly Mammoth	Yünlü mamut
+Dinosaur Skull	Dinozor kafatası
+Dinosaur Footprint	Dinozor ayak izi
+Dinosaur Nest	Dinozor yuvası
+Volcano	Yanardağ
+Ammonite	Ammonit
+Car	Araba
+Train	Tren
+Aeroplane	Uçak
+Rocket	Roket
+Tractor	Traktör
+Sailing Boat	Yelkenli
+Double Decker Bus	Çift katlı otobüs
+Lorry	Kamyon
+Fire Engine	İtfaiye aracı
+Police Car	Polis arabası
+Ambulance	Ambulans
+Digger	Kepçe
+Helicopter	Helikopter
+Hot Air Balloon	Sıcak hava balonu
+Bicycle	Bisiklet
+Motorbike	Motosiklet
+Scooter	Skuter
+Submarine	Denizaltı
+Big Ship	Büyük gemi
+Racing Car	Yarış arabası
+Ice Cream Van	Dondurma arabası
+Bin Lorry	Çöp kamyonu
+Crane	Vinç
+Dumper Truck	Damperli kamyon
+Caravan	Karavan
+Monster Truck	Canavar kamyon
+House	Ev
+Castle	Kale
+Lighthouse	Deniz feneri
+Windmill	Yel değirmeni
+Skyscrapers	Gökdelenler
+Tent	Çadır
+Igloo	İglo
+Barn	Ahır
+Church	Kilise
+School	Okul
+Sweet Shop	Şekerci
+Tree House	Ağaç ev
+Pyramids	Piramitler
+Big Bridge	Büyük köprü
+Clock Tower	Saat kulesi
+Log Cabin	Kütük kulübe
+Greenhouse	Sera
+Ancient Temple	Antik tapınak
+Spooky House	Perili ev
+Pagoda	Pagoda
+Beach Huts	Plaj kulübeleri
+Bird House	Kuş evi
+Dog House	Köpek kulübesi
+Airport Control Tower	Kontrol kulesi
+Flower	Çiçek
+Sunflower	Ayçiçeği
+Tree	Ağaç
+Toadstool	Mantar
+Rainbow	Gökkuşağı
+Sunshine	Güneş
+Cactus	Kaktüs
+Autumn Leaf	Sonbahar yaprağı
+Rose	Gül
+Tulips	Laleler
+Daisies	Papatyalar
+Dandelion Clock	Karahindiba
+Water Lily	Nilüfer
+Pine Tree	Çam ağacı
+Desert Island	Issız ada
+Acorns	Meşe palamutları
+Apple	Elma
+Pear	Armut
+Strawberry	Çilek
+Cherries	Kirazlar
+Pumpkin	Bal kabağı
+Snowflake	Kar tanesi
+Rain Cloud	Yağmur bulutu
+Mountains	Dağlar
+Spider Web	Örümcek ağı
+Bird's Nest	Kuş yuvası
+Sea Shell	Deniz kabuğu
+Campfire	Kamp ateşi
+Fairy	Peri
+Unicorn	Tek boynuzlu at
+Mermaid	Deniz kızı
+Dragon	Ejderha
+Magic Wand	Sihirli değnek
+Fairy House	Peri evi
+Wizard Hat	Büyücü şapkası
+Baby Dragon	Bebek ejderha
+Wizard	Büyücü
+Friendly Witch	İyi kalpli cadı
+Garden Gnome	Bahçe cücesi
+Magic Potion	Sihirli iksir
+Crystal Ball	Kristal küre
+Spell Book	Büyü kitabı
+Broomstick	Uçan süpürge
+Bubbling Cauldron	Fokurdayan kazan
+Magic Lamp	Sihirli lamba
+Flying Carpet	Uçan halı
+Phoenix	Anka kuşu
+Fairy Door	Peri kapısı
+Magic Mirror	Sihirli ayna
+Treasure Chest	Hazine sandığı
+Beanstalk	Fasulye sırığı
+Enchanted Tree	Büyülü ağaç
+Friendly Sea Monster	Sevimli deniz canavarı
+Baby Unicorn	Yavru tek boynuzlu at
+Friendly Ghost	Sevimli hayalet
+Horse	At
+Pony	Midilli
+Rocking Horse	Sallanan at
+Horseshoe	At nalı
+Foal	Tay
+Galloping Horse	Dörtnala koşan at
+Jumping Horse	Zıplayan at
+Winged Horse	Kanatlı at
+Carousel Horse	Atlıkarınca atı
+Zebra	Zebra
+Donkey	Eşek
+Fluffy Pony	Pofuduk midilli
+Grazing Horse	Otlayan at
+Horse Face	At yüzü
+Hobby Horse	Sopa atı
+Chess Knight	Satranç atı
+Horse Cart	At arabası
+Stable	At ahırı
+Saddle	Eyer
+Riding Hat	Binici şapkası
+Riding Boot	Binici çizmesi
+Winner's Rosette	Birincilik rozeti
+Show Jump	Atlama engeli
+Crunchy Carrot	Kıtır havuç
+Princess	Prenses
+Crown	Taç
+Party Dress	Parti elbisesi
+Ballet Shoes	Bale ayakkabıları
+Big Bow	Büyük fiyonk
+Handbag	El çantası
+Cupcake	Kap kek
+Ice Cream	Dondurma
+Diamond Ring	Elmas yüzük
+Teddy Bear	Oyuncak ayı
+Necklace	Kolye
+Perfume Bottle	Parfüm şişesi
+Nail Varnish	Oje
+Lipstick	Ruj
+Hairbrush	Saç fırçası
+Sparkly Shoe	Işıltılı ayakkabı
+Heart Sunglasses	Kalpli gözlük
+Ballet Tutu	Bale tütüsü
+Birthday Cake	Doğum günü pastası
+Doughnut	Donut
+Lollipop	Lolipop
+Milkshake	Milkshake
+Present	Hediye
+Heart Balloons	Kalpli balonlar
+Charm Bracelet	Tılsımlı bileklik
+Love Letter	Aşk mektubu
+Snow Globe	Kar küresi
+Fancy Teacup	Süslü çay fincanı
+Sun Hat	Güneş şapkası
+Circle	Daire
+Square	Kare
+Triangle	Üçgen
+Rectangle	Dikdörtgen
+Star	Yıldız
+Heart	Kalp
+Oval	Oval
+Pentagon	Beşgen
+Hexagon	Altıgen
+Octagon	Sekizgen
+Diamond	Eşkenar dörtgen
+Semicircle	Yarım daire
+Crescent	Hilal
+Cross	Artı
+Arrow	Ok
+Teardrop	Damla
+Trapezium	Yamuk
+Parallelogram	Paralelkenar
+Kite	Uçurtma
+Ring	Halka
+Spiral	Sarmal
+Zigzag	Zikzak
+Wavy Line	Dalgalı çizgi
+Cube	Küp
+Cylinder	Silindir
+Cone	Koni
+Astronaut	Astronot
+Rocket Ship	Uzay gemisi
+Flying Saucer	Uçan daire
+Ringed Planet	Halkalı gezegen
+Earth	Dünya
+The Moon	Ay
+Sleepy Moon	Uykulu ay
+Shooting Star	Kayan yıldız
+Comet	Kuyruklu yıldız
+Friendly Alien	Sevimli uzaylı
+Space Station	Uzay istasyonu
+Satellite	Uydu
+Moon Buggy	Ay aracı
+Telescope	Teleskop
+Space Shuttle	Uzay mekiği
+Moon Lander	Ay iniş aracı
+Spiral Galaxy	Sarmal galaksi
+Solar System	Güneş sistemi
+Space Robot	Uzay robotu
+Space Helmet	Uzay kaskı
+Space Dog	Uzay köpeği
+Stripy Planet	Çizgili gezegen
+Star Pattern	Takımyıldız
+Mars Rover	Mars gezgini
+Asteroids	Asteroitler
+A big round head	Büyük yuvarlak bir baş
+Two pointy ears	İki sivri kulak
+Eyes, nose and smile	Gözler, burun ve gülümseme
+Whiskers	Bıyıklar
+A curvy body	Kıvrımlı bir gövde
+Paws and a tail	Patiler ve kuyruk
+The top of the head	Başın üstü
+Two floppy ears	İki sarkık kulak
+Cheeks and chin	Yanaklar ve çene
+Eyes, nose and mouth	Gözler, burun ve ağız
+The body	Gövde
+Legs, collar and tail	Bacaklar, tasma ve kuyruk
+A big oval body	Büyük oval bir gövde
+A swishy tail	Sallanan bir kuyruk
+Fins, top and bottom	Üstte ve altta yüzgeçler
+Eye, smile and gill	Göz, gülümseme ve solungaç
+Scales	Pullar
+Bubbles	Baloncuklar
+A round head	Yuvarlak bir baş
+Two long ears	İki uzun kulak
+Eyes, nose and teeth	Gözler, burun ve dişler
+A round body	Yuvarlak bir gövde
+Big feet	Büyük ayaklar
+Arms and whiskers	Kollar ve bıyıklar
+An egg-shaped body	Yumurta gibi bir gövde
+Two ear tufts	İki kulak tüyü
+Great big eyes	Kocaman gözler
+A pointy beak	Sivri bir gaga
+Two wings	İki kanat
+Feathers	Tüyler
+Feet on a branch	Dalda duran ayaklar
+Head and trunk	Baş ve hortum
+A big floppy ear	Büyük sarkık bir kulak
+A curved back	Kavisli bir sırt
+Legs and tummy	Bacaklar ve karın
+Eye and trunk lines	Göz ve hortum çizgileri
+Tail and toes	Kuyruk ve parmaklar
+A dome shell	Kubbe gibi bir kabuk
+The bottom of the shell	Kabuğun altı
+Head and neck	Baş ve boyun
+Legs and tail	Bacaklar ve kuyruk
+Shell pattern	Kabuk deseni
+Eye and smile	Göz ve gülümseme
+A round face	Yuvarlak bir yüz
+A fluffy mane	Kabarık bir yele
+Two ears	İki kulak
+Eyes and nose	Gözler ve burun
+A smiley mouth	Gülen bir ağız
+Whiskers and dots	Bıyıklar ve noktalar
+Head and long body	Baş ve uzun gövde
+Top wings	Üst kanatlar
+Bottom wings	Alt kanatlar
+Curly feelers	Kıvrık duyargalar
+Pretty patterns	Güzel desenler
+A tall round body	Uzun yuvarlak bir gövde
+A white tummy	Beyaz bir karın
+Eyes and beak	Gözler ve gaga
+Two flippers	İki yüzgeç
+A long face	Uzun bir yüz
+A long, long neck	Upuzun bir boyun
+Four legs	Dört bacak
+Horns and ear	Boynuzlar ve kulak
+Eye, nose and tail	Göz, burun ve kuyruk
+Spots	Benekler
+A pointy face	Sivri bir yüz
+A spiky back	Dikenli bir sırt
+A flat tummy	Düz bir karın
+Eye, nose and smile	Göz, burun ve gülümseme
+An ear and little feet	Bir kulak ve minik ayaklar
+More spikes	Daha çok diken
+A round shell	Yuvarlak bir kabuk
+A swirl inside	İçinde bir sarmal
+A long foot	Uzun bir ayak
+Two eyes on stalks	Saplar üzerinde iki göz
+A smile and some grass	Bir gülümseme ve biraz ot
+A fat oval body	Tombul oval bir gövde
+Stripes	Çizgiler
+Feelers and sting	Duyargalar ve iğne
+A loopy trail	Kıvrım kıvrım bir iz
+A little head	Küçük bir baş
+A line down the middle	Ortadan bir çizgi
+Eyes and feelers	Gözler ve duyargalar
+Six legs	Altı bacak
+A long curved back	Uzun kavisli bir sırt
+The tummy	Karın
+A big tail	Büyük bir kuyruk
+Two fins	İki yüzgeç
+Splashy waves	Sıçrayan dalgalar
+A wide head	Geniş bir baş
+Two bulging eyes	İki patlak göz
+A huge smile	Kocaman bir gülümseme
+Back legs	Arka bacaklar
+Front legs	Ön bacaklar
+A big round nose	Büyük yuvarlak bir burun
+Eyes	Gözler
+A happy mouth	Mutlu bir ağız
+Rosy cheeks	Pembe yanaklar
+Nose and smile	Burun ve gülümseme
+A big body	Büyük bir gövde
+A round tummy	Yuvarlak bir karın
+Arms and feet	Kollar ve ayaklar
+Black ears	Siyah kulaklar
+Eye patches	Göz lekeleri
+Arms and legs	Kollar ve bacaklar
+Some bamboo	Biraz bambu
+Fluffy ears	Pofuduk kulaklar
+A big nose	Büyük bir burun
+The tree	Ağaç
+Leaves	Yapraklar
+Big ears	Büyük kulaklar
+A heart shaped face	Kalp şeklinde bir yüz
+Eyes, nose and grin	Gözler, burun ve sırıtış
+Long arms	Uzun kollar
+Legs and a curly tail	Bacaklar ve kıvrık bir kuyruk
+A banana	Bir muz
+Two giant ears	İki dev kulak
+Paws and feet	Patiler ve ayaklar
+Tail and cheese	Kuyruk ve peynir
+A flat beak	Yassı bir gaga
+A wing	Bir kanat
+Eye and feathers	Göz ve tüyler
+Water	Su
+A round fluffy body	Yuvarlak pofuduk bir gövde
+A tiny beak	Minicik bir gaga
+Little wings	Küçük kanatlar
+Feathers on top	Tepede tüyler
+Thin legs	İnce bacaklar
+A wide pink nose	Geniş pembe bir burun
+Ears and horns	Kulaklar ve boynuzlar
+Eyes and mouth	Gözler ve ağız
+A patch	Bir leke
+Collar and bell	Tasma ve çan
+A daisy	Bir papatya
+A woolly body	Yünlü bir gövde
+A smooth face	Pürüzsüz bir yüz
+Woolly hair	Yünlü saç
+Tall ears	Dik kulaklar
+Cheeks and nose	Yanaklar ve burun
+A sitting body	Oturan bir gövde
+White chest and legs	Beyaz göğüs ve bacaklar
+A bushy tail	Gür bir kuyruk
+A wide shell	Geniş bir kabuk
+Eyes on stalks	Saplı gözler
+Strong arms	Güçlü kollar
+Snappy claws	Kıstıran kıskaçlar
+A happy smile	Mutlu bir gülümseme
+Friendly eyes	Sevimli gözler
+A smile	Bir gülümseme
+Curly arms	Kıvrık kollar
+More curly arms	Daha çok kıvrık kol
+Two in the middle	Ortada iki tane
+Suckers	Vantuzlar
+A huge body	Kocaman bir gövde
+Tummy line	Karın çizgisi
+Eye and fin	Göz ve yüzgeç
+Tummy stripes	Karın çizgileri
+Water spout	Su fıskiyesi
+The tail	Kuyruk
+A long body	Uzun bir gövde
+Aeroplane>A long body	Uzun bir gövde
+Aeroplane>The tail	Kuyruk
+Space Shuttle>The tail	Kuyruk
+The big fin	Büyük yüzgeç
+Side fins	Yan yüzgeçler
+Eye and gills	Göz ve solungaçlar
+Teeth	Dişler
+A wiggly body	Kıvrılan bir gövde
+Eyes and tongue	Gözler ve dil
+A smooth dome	Pürüzsüz bir kubbe
+A wavy edge	Dalgalı bir kenar
+Long wavy arms	Uzun dalgalı kollar
+A sleepy face	Uykulu bir yüz
+A fluffy body	Pofuduk bir gövde
+A long bendy neck	Uzun kıvrık bir boyun
+A curved beak	Kavisli bir gaga
+One long leg	Uzun bir bacak
+The tucked up leg	Katlanmış bacak
+Wing and eye	Kanat ve göz
+Head and body	Baş ve gövde
+A hooked beak	Çengel gibi bir gaga
+The wing	Kanat
+Long tail feathers	Uzun kuyruk tüyleri
+A perch	Bir tünek
+A giant curly tail	Kocaman kıvrık bir kuyruk
+Eye, nose and cheek	Göz, burun ve yanak
+Holding an acorn	Palamut tutuyor
+Feet	Ayaklar
+Two round bumps	İki yuvarlak tümsek
+Two more	İki tane daha
+The last one	Sonuncusu
+Eyes, smile and feelers	Gözler, gülümseme ve duyargalar
+Lots of little feet	Bir sürü minik ayak
+A tasty leaf	Lezzetli bir yaprak
+The other legs	Diğer bacaklar
+A flowing mane	Dalgalanan bir yele
+A long tail	Uzun bir kuyruk
+Eye, nose and hooves	Göz, burun ve toynaklar
+A bridle	Bir dizgin
+Hearts	Kalpler
+A curved rocker	Kavisli bir ayak
+Back and tummy	Sırt ve karın
+The legs	Bacaklar
+Mane and tail	Yele ve kuyruk
+Saddle and eye	Eyer ve göz
+The outside	Dış kısım
+The inside	İç kısım
+Join the ends	Uçları birleştir
+Nail holes	Çivi delikleri
+Flowers and a heart	Çiçekler ve bir kalp
+Neck and head	Boyun ve baş
+Two front and back legs	Bir ön ve bir arka bacak
+Ears and tail	Kulaklar ve kuyruk
+Butterfly friend	Kelebek arkadaş
+Dust clouds	Toz bulutları
+The jump	Engel
+A feathery wing	Tüylü bir kanat
+A twisty pole	Burgulu bir direk
+A pretty saddle	Güzel bir eyer
+A shaggy fringe	Dağınık bir kâkül
+Grass and flowers	Çimen ve çiçekler
+The nose	Burun
+Kind eyes	Tatlı gözler
+A swishy fringe	Savrulan bir kâkül
+The neck	Boyun
+Magic Potion>The neck	Şişenin boynu
+Perfume Bottle>The neck	Şişenin boynu
+A blaze and bridle	Beyaz bir leke ve dizgin
+An ear	Bir kulak
+A woolly mane	Yünlü bir yele
+A long stick	Uzun bir sopa
+Reins and wheels	Dizginler ve tekerlekler
+The base	Taban
+The back of the neck	Boynun arkası
+The chest	Göğüs
+An ear and mane	Bir kulak ve yele
+The cart	Araba kasası
+Two big wheels	İki büyük tekerlek
+Spokes	Tekerlek telleri
+Hay on top	Üstünde saman
+The pole	Direk
+Planks	Tahtalar
+A lucky horseshoe	Uğurlu bir at nalı
+A big roof	Büyük bir çatı
+The opening	Açıklık
+A horse looking out	Dışarı bakan bir at
+Window and hay	Pencere ve saman
+A horseshoe	Bir at nalı
+The seat	Oturma yeri
+The strap	Kayış
+The stirrup	Üzengi
+A blanket	Bir battaniye
+Stitches	Dikişler
+A round top	Yuvarlak bir tepe
+The brim	Şapkanın kenarı
+A button on top	Tepede bir düğme
+The chin strap	Çene kayışı
+A little ribbon	Küçük bir kurdele
+The tall leg	Uzun boğaz
+The foot	Ayak
+The sole	Taban altı
+Strap and buckle	Kayış ve toka
+A spur	Bir mahmuz
+A frilly edge	Fırfırlı bir kenar
+Another frill	Bir fırfır daha
+Two ribbons	İki kurdele
+Number one	Bir numara
+Two posts	İki direk
+Three poles	Üç çubuk
+Flower tubs	Çiçek saksıları
+One side	Bir taraf
+Leafy top	Yapraklı tepe
+An apple as well	Bir de elma
+Head and long neck	Baş ve uzun boyun
+A humpy back	Kambur bir sırt
+Tail and tummy	Kuyruk ve karın
+Thick legs	Kalın bacaklar
+Spots and toes	Benekler ve parmaklar
+A huge head	Kocaman bir baş
+The jaw	Çene
+Back and tail	Sırt ve kuyruk
+Chest and tummy	Göğüs ve karın
+A strong leg	Güçlü bir bacak
+The other foot	Diğer ayak
+Tiny arms	Minicik kollar
+Eye, teeth and stripes	Göz, dişler ve çizgiler
+A bony frill	Kemikli bir yakalık
+The face	Yüz
+Three horns	Üç boynuz
+A round back	Yuvarlak bir sırt
+Sturdy legs	Sağlam bacaklar
+Eye and mouth	Göz ve ağız
+Frill bumps and toes	Yakalık çıkıntıları ve parmaklar
+A big arched back	Büyük kemerli bir sırt
+A small head	Küçük bir baş
+Four square legs	Dört köşeli bacak
+Diamond plates	Baklava biçimli plakalar
+Tail spikes	Kuyruk dikenleri
+Eye, smile and toes	Göz, gülümseme ve parmaklar
+A long beak and crest	Uzun bir gaga ve ibik
+Neck and body	Boyun ve gövde
+The left wing	Sol kanat
+The right wing	Sağ kanat
+Eye and beak line	Göz ve gaga çizgisi
+Legs	Bacaklar
+The bottom of an egg	Yumurtanın altı
+The cracked edge	Kırık kenar
+A baby head	Bebek başı
+Big eyes and smile	Büyük gözler ve gülümseme
+Little hands	Küçük eller
+Spots and a bit of shell	Benekler ve bir kabuk parçası
+Back, tummy and tail	Sırt, karın ve kuyruk
+Two strong legs	İki güçlü bacak
+Spikes all along	Boydan boya dikenler
+Bony bumps	Kemikli çıkıntılar
+A tail like a hammer	Çekiç gibi bir kuyruk
+Leaves to eat	Yemek için yapraklar
+A big strong leg	Büyük güçlü bir bacak
+The other leg	Diğer bacak
+Little arms	Küçük kollar
+A big claw	Büyük bir pençe
+A giant sail	Dev bir yelken
+Sail lines	Yelken çizgileri
+A long curved crest	Uzun kavisli bir ibik
+A row of spikes	Bir sıra diken
+A thumbs up	Başparmak yukarı
+Belly lines	Karın çizgileri
+A bony dome	Kemikli bir kubbe
+Bumps	Çıkıntılar
+A long neck	Uzun bir boyun
+Body and tail	Gövde ve kuyruk
+Big flippers	Büyük yüzgeçler
+Bubbles and fish	Baloncuklar ve balıklar
+Seaweed	Yosunlar
+A long nose	Uzun bir burun
+A smooth body	Pürüzsüz bir gövde
+A moon shaped tail	Ay şeklinde bir kuyruk
+Fins	Yüzgeçler
+A huge eye	Kocaman bir göz
+Mouth and stripes	Ağız ve çizgiler
+A sail on its back	Sırtında bir yelken
+Two horns	İki boynuz
+Bumpy skin	Pürüzlü deri
+A spiky frill	Dikenli bir yakalık
+A long nose horn	Burunda uzun bir boynuz
+A dragonfly	Bir yusufçuk
+A big shaggy head	Büyük tüylü bir baş
+A long trunk	Uzun bir hortum
+Curved tusks	Kavisli dişler
+A woolly back	Yünlü bir sırt
+Four thick legs	Dört kalın bacak
+Ear, eye and hair	Kulak, göz ve saç
+Woolly lines	Yün çizgileri
+The top jaw	Üst çene
+The bottom jaw	Alt çene
+Eye holes	Göz delikleri
+Sharp top teeth	Üstte keskin dişler
+Bottom teeth	Alt dişler
+The heel	Topuk
+The middle toe	Ortadaki parmak
+The side toes	Yandaki parmaklar
+Cracks in the mud	Çamurda çatlaklar
+Pebbles	Çakıllar
+The front of the nest	Yuvanın önü
+Three big eggs	Üç büyük yumurta
+A baby popping out	Çıkan bir yavru
+Twigs	Çalı çırpı
+Two steep sides	İki dik yamaç
+Lava running down	Akan lav
+Whoosh!	Vızz!
+Flying rocks	Uçan taşlar
+Smoke	Duman
+Rocks and cracks	Taşlar ve çatlaklar
+A big spiral	Büyük bir sarmal
+Ridges	Oluklar
+Rocking Horse>The legs	Bacaklar
+Car>The body	Araç gövdesi
+Moon Buggy>The body	Araç gövdesi
+Mars Rover>The body	Araç gövdesi
+Fire Engine>The body	Araç gövdesi
+Digger>The body	Araç gövdesi
+Magic Lamp>The foot	Ayak
+Milkshake>The foot	Ayak
+Show Jump>Feet	Ayaklar
+The roof	Çatı
+Two wheels	İki tekerlek
+Hubcaps	Jant kapakları
+Windows	Pencereler
+Lights and handle	Farlar ve kapı kolu
+The boiler	Kazan
+The cab	Sürücü kabini
+Chimney and dome	Baca ve kubbe
+Wheels	Tekerlekler
+Window and buffer	Pencere ve tampon
+Puffs of steam	Buhar bulutları
+The track	Raylar
+The big wing	Büyük kanat
+The far wing	Arkadaki kanat
+A little cloud	Küçük bir bulut
+A pointy body	Sivri bir gövde
+A round window	Yuvarlak bir pencere
+The engine	Motor
+Whoosh! Flames	Vızz! Alevler
+Stripe and stars	Bir şerit ve yıldızlar
+A huge back wheel	Kocaman bir arka tekerlek
+A small front wheel	Küçük bir ön tekerlek
+The bonnet	Kaput
+Window and chimney	Pencere ve baca
+Grille and light	Izgara ve far
+The hull	Tekne gövdesi
+A tall mast	Uzun bir direk
+A big sail	Büyük bir yelken
+A small sail	Küçük bir yelken
+A flag and portholes	Bir bayrak ve lombozlar
+Waves	Dalgalar
+A long trailer	Uzun bir dorse
+Lots of wheels	Bir sürü tekerlek
+Light, handle and pattern	Far, kapı kolu ve desen
+The big body	Büyük gövde
+The top windows	Üst pencereler
+The bottom windows	Alt pencereler
+Driver and stripe	Sürücü ve şerit
+Lights and sign	Farlar ve tabela
+The cab windows	Kabin pencereleri
+A long ladder	Uzun bir merdiven
+Flashing light	Yanıp sönen ışık
+Flashing lights	Yanıp sönen ışıklar
+Doors and hose	Kapılar ve hortum
+Stripe and lights	Şerit ve farlar
+The bottom of the car	Arabanın altı
+Checks and lights	Kareler ve farlar
+The back	Arka kısım
+The front	Ön kısım
+Window and door	Pencere ve kapı
+A big cross	Büyük bir artı
+The tracks	Paletler
+Little wheels	Küçük tekerlekler
+A long arm	Uzun bir kol
+The bucket	Kova
+A pile of mud	Bir çamur yığını
+Exhaust and bolts	Egzoz ve cıvatalar
+The big window	Büyük pencere
+The top blades	Üst pervane
+The tail blades	Kuyruk pervanesi
+Landing skids	İniş kızakları
+Door and stripe	Kapı ve şerit
+A giant balloon	Dev bir balon
+Curvy stripes	Kavisli çizgiler
+The ropes	İpler
+The basket	Sepet
+Basket weave	Sepet örgüsü
+Clouds and birds	Bulutlar ve kuşlar
+The frame	İskelet
+The front fork	Ön çatal
+Handlebars and seat	Gidon ve sele
+Pedals	Pedallar
+A bell and basket	Bir zil ve sepet
+Two fat wheels	İki kalın tekerlek
+Inside the wheels	Tekerleklerin içi
+The tank and seat	Depo ve sele
+Light and mudguard	Far ve çamurluk
+Flames on the tank	Depoda alevler
+Two small wheels	İki küçük tekerlek
+The board	Ayak basma yeri
+The tall pole	Uzun direk
+The handlebars	Gidon
+Back brake and stars	Arka fren ve yıldızlar
+The path	Yol
+A long round body	Uzun yuvarlak bir gövde
+The periscope	Periskop
+Portholes	Lombozlar
+The propeller	Pervane
+Fish and seaweed	Balıklar ve yosunlar
+The first deck	Birinci güverte
+The second deck	İkinci güverte
+Two funnels	İki baca
+Puffs of smoke	Duman bulutları
+Lots of windows	Bir sürü pencere
+The anchor	Çapa
+A low body	Alçak bir gövde
+The driver	Sürücü
+The back wing	Arka kanat
+Number and stripes	Numara ve şeritler
+A chequered flag	Damalı bir bayrak
+Wheel middles	Tekerlek ortaları
+The van	Kamyonet
+The serving window	Satış penceresi
+The front window	Ön cam
+A giant ice cream	Dev bir dondurma
+Hearts and light	Kalpler ve far
+The big back	Büyük arka kısım
+Window and light	Pencere ve far
+Lines on the back	Arkadaki çizgiler
+The lifting arms	Kaldıran kollar
+A wheelie bin	Tekerlekli bir çöp kutusu
+A recycling sign	Geri dönüşüm işareti
+The tall tower	Yüksek kule
+Zigzag inside	İçinde zikzak
+The long arm	Uzun kol
+Zigzag on the arm	Kolda zikzak
+The hook	Kanca
+Lifting a box	Bir kutu kaldırıyor
+Weight and ground	Ağırlık ve zemin
+The tipping back	Devrilen kasa
+Three huge wheels	Üç kocaman tekerlek
+A pile of rocks	Bir taş yığını
+Lines and light	Çizgiler ve far
+The caravan	Karavan
+One wheel	Bir tekerlek
+The hubcap	Jant kapağı
+The windows	Pencereler
+Curtains	Perdeler
+Stripe and tow bar	Şerit ve çeki demiri
+Bunting and grass	Flamalar ve çimen
+Two enormous wheels	İki devasa tekerlek
+Chunky tyres	Kalın lastikler
+The truck body	Kamyon gövdesi
+Springs	Yaylar
+Flames	Alevler
+Lights on top	Tepede farlar
+A big square	Büyük bir kare
+A pointy roof	Sivri bir çatı
+The door	Kapı
+Two windows	İki pencere
+A chimney	Bir baca
+Smoke and flowers	Duman ve çiçekler
+Two tall towers	İki yüksek kule
+Pointy tower roofs	Sivri kule çatıları
+The wall	Duvar
+The big gate	Büyük kapı
+Flags	Bayraklar
+A tall tower	Yüksek bir kule
+The balcony	Balkon
+The light room	Işık odası
+Stripes and door	Çizgiler ve kapı
+Light beams	Işık huzmeleri
+Rocks and sea	Kayalar ve deniz
+The tower	Kule
+The dome top	Kubbeli tepe
+The middle	Orta
+Two sails	İki kanat
+Two more sails	İki kanat daha
+Door and windows	Kapı ve pencereler
+Hills	Tepeler
+The tallest one	En uzunu
+The pointy top	Sivri tepe
+Two shorter ones	İki kısa olan
+Windows in the middle	Ortadaki pencereler
+Windows each side	Yanlardaki pencereler
+Doors	Kapılar
+The street	Sokak
+A big triangle	Büyük bir üçgen
+The poles	Direkler
+Ropes and pegs	İpler ve kazıklar
+Trees behind	Arkada ağaçlar
+A campfire	Bir kamp ateşi
+A big dome	Büyük bir kubbe
+The doorway	Giriş
+Curved lines	Kavisli çizgiler
+Snow bricks	Kar tuğlaları
+The snowy ground	Karlı zemin
+Snowy ground	Karlı zemin
+A penguin friend	Penguen arkadaş
+Snowflakes	Kar taneleri
+A bendy roof	Kıvrık bir çatı
+Big doors	Büyük kapılar
+Crosses on the doors	Kapılarda çarpılar
+The hay loft	Samanlık
+A fence	Bir çit
+Ground and a weather vane	Zemin ve rüzgâr gülü
+The walls	Duvarlar
+The hall	Ana bina
+The hall roof	Ana binanın çatısı
+The steeple	Çan kulesi
+A cross and clock	Bir haç ve saat
+Arched windows	Kemerli pencereler
+The path and trees	Yol ve ağaçlar
+The big middle	Büyük orta kısım
+The two sides	İki yan
+Roofs	Çatılar
+The bell	Zil
+Double doors	Çift kapı
+The sign	Tabela
+A flag and path	Bir bayrak ve yol
+The shop	Dükkân
+A stripy awning	Çizgili bir tente
+Wavy edge	Dalgalı kenar
+Sweets in the window	Vitrinde şekerler
+Pavement and flowers	Kaldırım ve çiçekler
+The house	Ev
+The floor	Zemin
+A ladder	Bir merdiven
+A swing	Bir salıncak
+Door and window	Kapı ve pencere
+The biggest pyramid	En büyük piramit
+Another behind	Arkada bir tane daha
+Stone lines	Taş çizgileri
+Little bricks	Küçük tuğlalar
+A camel	Bir deve
+Desert sand	Çöl kumu
+The sun	Güneş
+The road	Yol
+The big curve	Büyük kavis
+The side curves	Yan kavisler
+Straight cables	Düz halatlar
+Cars	Arabalar
+Water and a boat	Su ve bir tekne
+The clock part	Saat bölümü
+The clock	Saat
+Long windows	Uzun pencereler
+The town	Şehir
+Birds	Kuşlar
+The snowy roof	Karlı çatı
+Log lines	Kütük çizgileri
+Log ends	Kütük uçları
+Chimney and smoke	Baca ve duman
+Trees and ground	Ağaçlar ve zemin
+Glass panes	Camlar
+Plants inside	İçeride bitkiler
+Pots outside	Dışarıda saksılar
+Watering can	Sulama kabı
+Ground and sun	Zemin ve güneş
+The top beam	Üst kiriş
+Tall columns	Yüksek sütunlar
+Lines on the columns	Sütunlarda çizgiler
+The steps	Basamaklar
+Trees and sun	Ağaçlar ve güneş
+A pattern	Bir desen
+The wonky walls	Yamuk duvarlar
+The big roof	Büyük çatı
+The creaky door	Gıcırdayan kapı
+Bats	Yarasalar
+A twisty tree	Eğri büğrü bir ağaç
+Fence and ground	Çit ve zemin
+The bottom roof	Alt çatı
+The middle roof	Orta çatı
+The top roof	Üst çatı
+The spike	Sivri uç
+Doors and windows	Kapılar ve pencereler
+Lanterns	Fenerler
+Blossom and ground	Ağaç çiçekleri ve zemin
+Three huts	Üç kulübe
+Three roofs	Üç çatı
+The doors	Kapılar
+Pictures on top	Tepede resimler
+Steps and sand	Basamaklar ve kum
+Beach things	Plaj eşyaları
+Bunting	Flamalar
+A round hole	Yuvarlak bir delik
+The perch	Tünek
+The post	Direk
+A little bird	Küçük bir kuş
+Flowers and heart	Çiçekler ve kalp
+Lines of wood	Tahta çizgileri
+A sleepy dog	Uykulu bir köpek
+The name sign	İsim tabelası
+A bone	Bir kemik
+A bowl	Bir kap
+The ground	Zemin
+The viewing room	Gözlem odası
+Windows all around	Her yanda pencereler
+The roof and ring	Çatı ve halka
+An aerial and dish	Bir anten ve çanak
+An aeroplane	Bir uçak
+The runway	Pist
+A round middle	Yuvarlak bir orta
+Six petals	Altı yaprak
+A long stem	Uzun bir sap
+Two leaves	İki yaprak
+Dots in the middle	Ortada noktalar
+A big round middle	Büyük yuvarlak bir orta
+Lots of petals	Bir sürü taç yaprak
+A tall stem	Uzun bir sap
+Big leaves	Büyük yapraklar
+Criss-cross seeds	Çapraz çizgili çekirdekler
+A thick trunk	Kalın bir gövde
+A leafy top	Yapraklı bir tepe
+Branches	Dallar
+Apples	Elmalar
+Grass	Çimen
+A big cap	Büyük bir şapka
+The stalk	Sap
+Toadstool>The stalk	Sap
+A frilly ring	Fırfırlı bir halka
+A baby one	Minik bir tane
+One big arch	Büyük bir kemer
+Another inside	İçinde bir tane daha
+And two more	Ve iki tane daha
+A cloud on the left	Solda bir bulut
+A cloud on the right	Sağda bir bulut
+A sunny face	Güneşli bir yüz
+A big circle	Büyük bir daire
+Sunny rays	Güneş ışınları
+Two eyes	İki göz
+A big smile	Büyük bir gülümseme
+A tall middle	Uzun bir orta
+The left arm	Sol kol
+The right arm	Sağ kol
+A flower pot	Bir saksı
+A flower on top	Tepede bir çiçek
+Prickles	Dikenler
+One side of the leaf	Yaprağın bir tarafı
+The other side	Diğer taraf
+The stem	Sap
+Autumn Leaf>The stem	Sap
+Veins	Damarlar
+Falling leaves	Düşen yapraklar
+The middle swirl	Ortadaki sarmal
+Curly petals	Kıvrık taç yapraklar
+Outside petals	Dıştaki taç yapraklar
+Green bits	Yeşil kısımlar
+Thorns	Dikenler
+The big flower	Büyük çiçek
+Two more flowers	İki çiçek daha
+Long stems	Uzun saplar
+Tall leaves	Uzun yapraklar
+A butterfly	Bir kelebek
+Long thin petals	Uzun ince taç yapraklar
+A little daisy	Küçük bir papatya
+Stems	Saplar
+A ladybird	Bir uğur böceği
+Lots of thin lines	Bir sürü ince çizgi
+Fluffy ends	Pofuduk uçlar
+Jagged leaves	Tırtıklı yapraklar
+Seeds blowing away	Uçuşan tohumlar
+The middle petal	Ortadaki taç yaprak
+Petals each side	Yanlarda taç yapraklar
+A big lily pad	Büyük bir nilüfer yaprağı
+A frog friend	Kurbağa arkadaş
+Ripples	Su halkaları
+Pad lines	Yaprak çizgileri
+Snowy bits	Karlı yerler
+Little trees	Küçük ağaçlar
+A sandy island	Kumlu bir ada
+A bendy trunk	Eğik bir gövde
+Big palm leaves	Büyük palmiye yaprakları
+Coconuts	Hindistan cevizleri
+A crab and the sun	Bir yengeç ve güneş
+Lines on the trunk	Gövdede çizgiler
+The nut	Palamut
+Criss-cross pattern	Çapraz desen
+A little acorn	Küçük bir palamut
+An oak leaf	Bir meşe yaprağı
+The round apple	Yuvarlak elma
+A leaf	Bir yaprak
+A friendly worm	Sevimli bir kurtçuk
+The pear shape	Armut şekli
+Little spots	Küçük benekler
+The strawberry	Çilek
+The green top	Yeşil tepe
+Lots of seeds	Bir sürü çekirdek
+Two round cherries	İki yuvarlak kiraz
+The stalks	Saplar
+A little dip	Küçük bir çukur
+Happy faces	Mutlu yüzler
+Bumps each side	Yanlarda bombeler
+The outside bumps	Dıştaki bombeler
+A curly vine	Kıvrık bir asma
+Six long lines	Altı uzun çizgi
+Little arrows	Küçük oklar
+More arrows	Daha çok ok
+Tiny snowflakes	Minicik kar taneleri
+A fluffy cloud	Pofuduk bir bulut
+Big raindrops	Büyük damlalar
+More raindrops	Daha çok damla
+A lightning flash	Bir şimşek
+Puddles	Su birikintileri
+The tallest mountain	En yüksek dağ
+Snowy tops	Karlı zirveler
+The ground and trees	Zemin ve ağaçlar
+Sun and clouds	Güneş ve bulutlar
+A little path	Küçük bir yol
+Lines from the middle	Ortadan çıkan çizgiler
+A little ring	Küçük bir halka
+A bigger ring	Daha büyük bir halka
+The biggest ring	En büyük halka
+A friendly spider	Sevimli bir örümcek
+Three baby birds	Üç yavru kuş
+Open beaks	Açık gagalar
+Eyes and fluff	Gözler ve tüycükler
+A branch	Bir dal
+A fan shape	Yelpaze şekli
+Lines like a fan	Yelpaze gibi çizgiler
+Curved stripes	Kavisli şeritler
+Bubbles and a starfish	Baloncuklar ve bir denizyıldızı
+Sand	Kum
+Two crossed logs	Çapraz iki kütük
+The big flame	Büyük alev
+The little flame	Küçük alev
+Stones	Taşlar
+Sparks	Kıvılcımlar
+Marshmallows	Marşmelovlar
+Round and round	Döne döne
+Four straight sides	Dört düz kenar
+Three straight sides	Üç düz kenar
+Two long, two short	İki uzun, iki kısa
+Down one side, down the other	Bir taraftan aşağı, sonra diğerinden
+Five points	Beş köşe
+A stretched circle	Uzatılmış bir daire
+Five straight sides	Beş düz kenar
+Six straight sides	Altı düz kenar
+Eight straight sides	Sekiz düz kenar
+Four slanted sides	Dört eğik kenar
+The curved top	Kavisli üst
+The flat bottom	Düz alt
+The outside curve	Dış kavis
+The inside curve	İç kavis
+Twelve sides, all the way round	Çepeçevre on iki kenar
+The long part	Uzun kısım
+The pointy part	Sivri kısım
+Pointy at the top, round at the bottom	Üstü sivri, altı yuvarlak
+Short top, long bottom	Üstü kısa, altı uzun
+A rectangle leaning over	Yana yatmış bir dikdörtgen
+Four sides	Dört kenar
+The cross in the middle	Ortadaki çarpı
+A curly tail	Kıvrık bir kuyruk
+The outside circle	Dış daire
+The inside circle	İç daire
+Start in the middle and go round	Ortadan başla ve dön
+Up and down, up and down	Yukarı aşağı, yukarı aşağı
+A smaller one	Daha küçük bir tane
+Like the sea	Deniz gibi
+Smaller waves	Daha küçük dalgalar
+The front square	Ön kare
+Three slanted lines	Üç eğik çizgi
+The back edges	Arka kenarlar
+The round top	Yuvarlak üst
+Two straight sides	İki düz kenar
+The curved bottom	Kavisli alt
+Two slanted sides	İki eğik kenar
+The round bottom	Yuvarlak alt
+Flowing hair	Dalgalanan saçlar
+A flower dress	Çiçek gibi bir elbise
+Big wings	Büyük kanatlar
+Arms and a wand	Kollar ve bir değnek
+Legs and shoes	Bacaklar ve ayakkabılar
+A happy face	Mutlu bir yüz
+Fairy dust	Peri tozu
+Neck and chest	Boyun ve göğüs
+A magic horn	Sihirli bir boynuz
+A wavy mane	Dalgalı bir yele
+Mane swirls and stars	Yele kıvrımları ve yıldızlar
+Long wavy hair	Uzun dalgalı saçlar
+Body and arms	Gövde ve kollar
+A shell top	Deniz kabuklu bir üst
+A fishy tail	Balık gibi bir kuyruk
+The tail fin	Kuyruk yüzgeci
+Scales and bubbles	Pullar ve baloncuklar
+The head	Baş
+Neck and back	Boyun ve sırt
+Tummy and legs	Karın ve bacaklar
+A great big wing	Kocaman bir kanat
+Horns and spikes	Boynuzlar ve dikenler
+Eye, smile and tummy lines	Göz, gülümseme ve karın çizgileri
+A puff of fire	Bir nefes ateş
+A big star	Büyük bir yıldız
+A long handle	Uzun bir sap
+Ribbons	Kurdeleler
+A smiley face	Gülen bir yüz
+Sparkles	Işıltılar
+A toadstool roof	Mantar bir çatı
+A little round door	Küçük yuvarlak bir kapı
+Roof spots	Çatı benekleri
+Chimney and flowers	Baca ve çiçekler
+A bendy point	Kıvrık bir uç
+A wide brim	Geniş bir kenar
+The hat band	Şapka bandı
+A buckle	Bir toka
+Stars and moon	Yıldızlar ve ay
+A crown	Bir taç
+Curly hair	Kıvırcık saçlar
+The top of the dress	Elbisenin üstü
+Puffy sleeves and arms	Kabarık kollar
+A great big skirt	Kocaman bir etek
+Bows and hearts	Fiyonklar ve kalpler
+The bottom band	Alttaki bant
+Balls on top	Tepede toplar
+Jewels	Mücevherler
+Dots and sparkles	Noktalar ve ışıltılar
+The top	Üst kısım
+A twirly skirt	Dönen bir etek
+Folds	Kıvrımlar
+A bow	Bir fiyonk
+Straps and stars	Askılar ve yıldızlar
+The left shoe	Sol ayakkabı
+The right shoe	Sağ ayakkabı
+The openings	Açıklıklar
+Long ribbons	Uzun kurdeleler
+Little bows	Küçük fiyonklar
+The knot	Düğüm
+Two loops	İki halka
+Two tails	İki uç
+Creases	Kırışıklar
+The bag	Çanta
+A curved handle	Kavisli bir sap
+The flap	Kapak
+A heart clasp	Kalpli bir toka
+Flowers	Çiçekler
+The paper case	Kâğıt kalıp
+Swirly icing	Kıvrımlı krema
+A cherry on top	Tepede bir kiraz
+Swirls	Kıvrımlar
+Case lines	Kalıp çizgileri
+Sprinkles	Renkli şekerler
+The cone	Külah
+A big scoop	Büyük bir top
+Another scoop	Bir top daha
+Waffle lines	Külah çizgileri
+A flake and sprinkles	Çikolata çubuğu ve renkli şekerler
+A big diamond	Büyük bir elmas
+Cut lines	Kesim çizgileri
+One star to count	Saymak için bir yıldız
+Two stars to count	Saymak için iki yıldız
+Three stars to count	Saymak için üç yıldız
+Four stars to count	Saymak için dört yıldız
+Five stars to count	Saymak için beş yıldız
+Six stars to count	Saymak için altı yıldız
+Seven stars to count	Saymak için yedi yıldız
+Eight stars to count	Saymak için sekiz yıldız
+Nine stars to count	Saymak için dokuz yıldız
+Horns and ears	Boynuzlar ve kulaklar
+A chubby body	Tombul bir gövde
+Tail and feet	Kuyruk ve ayaklar
+Arms and tummy lines	Kollar ve karın çizgileri
+A tall hat	Uzun bir şapka
+Face and nose	Yüz ve burun
+A long beard	Uzun bir sakal
+The robe	Cüppe
+Wide sleeves	Geniş kollar
+A magic staff	Sihirli bir asa
+Stars	Yıldızlar
+A pointy hat	Sivri bir şapka
+Long hair	Uzun saçlar
+A dress	Bir elbise
+Arms	Kollar
+Face, buttons and boots	Yüz, düğmeler ve çizmeler
+A little cat	Küçük bir kedi
+A round nose	Yuvarlak bir burun
+A big beard	Büyük bir sakal
+Belt and boots	Kemer ve çizmeler
+Moustache and eyes	Bıyık ve gözler
+Hat patches	Şapka yamaları
+A round bottle	Yuvarlak bir şişe
+The cork	Mantar tıpa
+The potion	İksir
+Label and sparkles	Etiket ve ışıltılar
+A perfect ball	Kusursuz bir küre
+The stand	Ayaklık
+A shiny curve	Parlak bir kavis
+What can you see?	Ne görüyorsun?
+Swirly mist	Dönen sis
+Jewels and sparkles	Mücevherler ve ışıltılar
+The left page	Sol sayfa
+The right page	Sağ sayfa
+The middle and cover	Orta ve kapak
+Magic writing	Sihirli yazı
+A star spell	Yıldız büyüsü
+Magic floating out	Süzülen sihir
+The band	Bant
+Bushy bristles	Gür süpürge telleri
+Bristle lines	Süpürge çizgileri
+The rim	Kenar
+A fat pot	Şişman bir kazan
+Feet and handles	Ayaklar ve kulplar
+A big spoon	Büyük bir kaşık
+A moon on the pot	Kazanda bir ay
+The bowl	Hazne
+The spout	Lambanın ağzı
+The lid	Kapak
+The handle	Sap
+Magic smoke	Sihirli duman
+Jewels and stars	Mücevherler ve yıldızlar
+A wavy carpet	Dalgalı bir halı
+A border	Bir kenar süsü
+Tassels	Püsküller
+A diamond pattern	Baklava deseni
+Clouds	Bulutlar
+Moon and stars	Ay ve yıldızlar
+A fiery crest	Ateşli bir ibik
+Great big wings	Kocaman kanatlar
+A flaming tail	Alevli bir kuyruk
+Face	Yüz
+An arched door	Kemerli bir kapı
+The tree trunk	Ağaç gövdesi
+Planks and handle	Tahtalar ve kapı kolu
+A heart window	Kalp şeklinde bir pencere
+A stone step	Taş bir basamak
+Toadstools	Mantarlar
+A lantern and stars	Bir fener ve yıldızlar
+The glass	Cam
+A fancy frame	Süslü bir çerçeve
+Curly top	Kıvrımlı tepe
+A shiny sparkle	Parlak bir ışıltı
+The box	Kutu
+The open lid	Açık kapak
+Straps	Kayışlar
+Ballet Tutu>Straps	Askılar
+The lock	Kilit
+Piles of gold	Altın yığınları
+A crown and jewels	Bir taç ve mücevherler
+Spilled coins	Dökülen paralar
+A twisty stalk	Burgulu bir sap
+Leaf lines	Yaprak çizgileri
+A cloud on top	Tepede bir bulut
+Beans	Fasulyeler
+The trunk	Gövde
+A kind face	Nazik bir yüz
+Two branch arms	Daldan iki kol
+Stars and apples	Yıldızlar ve elmalar
+The neck and head	Boyun ve baş
+Two humps	İki kambur
+Spikes	Dikenler
+The sea	Deniz
+Hearts and stars	Kalpler ve yıldızlar
+A tall round top	Uzun yuvarlak bir tepe
+A wavy bottom	Dalgalı bir alt
+Big eyes	Büyük gözler
+Waving arms	El sallayan kollar
+A bow tie	Bir papyon
+A big round helmet	Büyük yuvarlak bir kask
+The window	Pencere
+Astronaut>The window	Kaskın camı
+Space Helmet>The window	Kaskın camı
+The space suit	Uzay giysisi
+Two puffy arms	İki şişkin kol
+Legs and boots	Bacaklar ve çizmeler
+A backpack	Bir sırt çantası
+Buttons and stars	Düğmeler ve yıldızlar
+A tall body	Uzun bir gövde
+Three fins	Üç kanatçık
+Fire!	Ateş!
+Stars and a planet	Yıldızlar ve bir gezegen
+The saucer	Tabak
+Flying Saucer>The saucer	Daire
+A glass dome	Cam bir kubbe
+An alien driver	Uzaylı bir sürücü
+Round lights	Yuvarlak ışıklar
+A light beam	Bir ışık huzmesi
+A big planet	Büyük bir gezegen
+The front of the ring	Halkanın önü
+The back of the ring	Halkanın arkası
+Little moons	Küçük aylar
+A round world	Yuvarlak bir dünya
+America	Amerika
+Africa and Europe	Afrika ve Avrupa
+Icy top and bottom	Üstte ve altta buz
+The moon	Ay
+A giant circle	Dev bir daire
+Big craters	Büyük kraterler
+Small craters	Küçük kraterler
+Crater shadows	Krater gölgeleri
+A nightcap	Bir gece başlığı
+Zzz	Zzz
+Swooshes	Hız çizgileri
+Little stars	Küçük yıldızlar
+A rocky ball	Kayalık bir top
+Craters	Kraterler
+An icy glow	Buzlu bir parıltı
+Streaming tail	Akıp giden kuyruk
+Tail streaks	Kuyruk çizgileri
+A big head	Büyük bir baş
+Three eyes	Üç göz
+Feelers	Duyargalar
+A cheeky grin	Muzip bir sırıtış
+Spots and stars	Benekler ve yıldızlar
+Two tubes	İki tüp
+Solar panels	Güneş panelleri
+Panel lines	Panel çizgileri
+Top and bottom	Üst ve alt
+Windows and aerial	Pencereler ve anten
+Two arms	İki kol
+Two panels	İki panel
+A dish	Bir çanak anten
+Beep beep!	Bip bip!
+Seats and wheel	Koltuklar ve direksiyon
+A flag	Bir bayrak
+Moon ground	Ay zemini
+A long tube	Uzun bir tüp
+The big end	Büyük uç
+The eyepiece	Göz merceği
+Three legs	Üç ayak
+The joint	Eklem
+Bands	Bantlar
+Two boosters	İki itici roket
+Windows and doors	Pencereler ve kapılar
+Blast off!	Kalkış!
+The bottom	Alt kısım
+Bent legs	Bükük ayaklar
+Flat feet	Düz tabanlar
+Rocket and dish	Roket ve çanak
+The bright middle	Parlak orta
+One long arm	Uzun bir kol
+The other arm	Diğer kol
+Sparkly stars	Işıltılı yıldızlar
+More stars	Daha çok yıldız
+Sun rays	Güneş ışınları
+Small planets	Küçük gezegenler
+Our moon	Bizim ayımız
+A stripy giant	Çizgili bir dev
+A planet with rings	Halkalı bir gezegen
+Two far away	Uzakta iki tane
+A square head	Kare bir baş
+An aerial	Bir anten
+Bendy arms	Bükülen kollar
+Legs and wheels	Bacaklar ve tekerlekler
+Buttons and dials	Düğmeler ve göstergeler
+A round helmet	Yuvarlak bir kask
+The neck ring	Boyun halkası
+Shiny lines	Parlak çizgiler
+Earpieces	Kulaklıklar
+Aerial and shoulders	Anten ve omuzlar
+A planet and star in the window	Camda bir gezegen ve yıldız
+A see-through helmet	Saydam bir kask
+A dog's face	Bir köpek yüzü
+Floppy ears	Sarkık kulaklar
+Eyes, nose and tongue	Gözler, burun ve dil
+Paws and badge	Patiler ve rozet
+Wavy stripes	Dalgalı şeritler
+A big spot	Büyük bir benek
+Three moons	Üç ay
+Moon craters	Ay kraterleri
+Seven stars	Yedi yıldız
+Join them up	Onları birleştir
+A sleepy hill	Uykulu bir tepe
+Three wheels	Üç tekerlek
+Wheel arms	Tekerlek kolları
+A camera on a pole	Direkte bir kamera
+A robot arm	Bir robot kolu
+Solar panel and aerial	Güneş paneli ve anten
+Rocks and stars	Taşlar ve yıldızlar
+A huge rock	Kocaman bir kaya
+Smaller craters	Daha küçük kraterler
+Little rocks	Küçük kayalar
+Tiny rocks	Minicik kayalar
+A big bow tie	Büyük bir papyon
+A cuddly body	Sarılmalık bir gövde
+A heart on the tummy	Karnında bir kalp
+Two chains	İki zincir
+A big heart	Büyük bir kalp
+Beads	Boncuklar
+The clasp	Kopça
+The bottle	Şişe
+A fancy stopper	Süslü bir tıpa
+A puffer	Bir pompa
+The perfume	Parfüm
+A flower label	Çiçekli bir etiket
+Spritz!	Fıs fıs!
+The varnish	Oje
+A shiny line	Parlak bir çizgi
+A flower	Bir çiçek
+A spill of colour	Bir renk lekesi
+The case	Kutusu
+The gold band	Altın bant
+The lipstick	Ruj
+Lines and a heart	Çizgiler ve bir kalp
+A big kiss	Kocaman bir öpücük
+The brush	Fırça
+The cushion	Yastık kısmı
+Lots of bristles	Bir sürü tel
+A heart and stripes	Bir kalp ve çizgiler
+A hair bobble and clip	Bir lastik toka ve tel toka
+The top of the shoe	Ayakkabının üstü
+The bottom of the shoe	Ayakkabının altı
+The back and heel	Arka ve topuk
+A big bow	Büyük bir fiyonk
+Two hearts	İki kalp
+Two smaller hearts	Daha küçük iki kalp
+The bridge	Köprü
+The arms	Saplar
+Little flowers	Küçük çiçekler
+The top frill	Üst fırfır
+The middle frill	Orta fırfır
+The bottom frill	Alt fırfır
+Stars and hearts	Yıldızlar ve kalpler
+The bottom layer	Alt kat
+The top layer	Üst kat
+Dripping icing	Akan krema
+Three candles	Üç mum
+Little flames	Küçük alevler
+A plate	Bir tabak
+Hearts and dots	Kalpler ve noktalar
+Stripes on the candles	Mumlarda çizgiler
+A big ring	Büyük bir halka
+The hole	Delik
+Wavy icing	Dalgalı krema
+A bite mark	Bir ısırık
+A twirly swirl	Dönen bir sarmal
+Sweets	Şekerler
+A tall glass	Uzun bir bardak
+Whipped cream	Krem şanti
+A cherry	Bir kiraz
+A stripy straw	Çizgili bir pipet
+The milkshake	Milkshake'in kendisi
+Hearts and sprinkles	Kalpler ve renkli şekerler
+A big box	Büyük bir kutu
+The ribbon	Kurdele
+Bow loops	Fiyonk halkaları
+The big balloon	Büyük balon
+Two more balloons	İki balon daha
+The knots	Düğümler
+Long strings	Uzun ipler
+Shiny curves	Parlak kavisler
+The chain	Zincir
+Links	Halkalar
+A heart and star	Bir kalp ve yıldız
+A moon and flower	Bir ay ve çiçek
+A key	Bir anahtar
+The envelope	Zarf
+The folds	Katlar
+A heart seal	Kalpli bir mühür
+Hearts flying out	Uçuşan kalpler
+Little lines	Küçük çizgiler
+A glass ball	Cam bir küre
+A little house	Küçük bir ev
+A snowy tree	Karlı bir ağaç
+Falling snow	Yağan kar
+Stars on the base	Tabanda yıldızlar
+The cup	Fincan
+Acorns>The cup	Şapkası
+Steam	Buhar
+A biscuit	Bir bisküvi
+Tea	Çay
+A wide floppy brim	Geniş yumuşak bir kenar
+Straw lines	Hasır çizgileri
+Rocket Ship>The nose	Burun
+Lines	Çizgiler

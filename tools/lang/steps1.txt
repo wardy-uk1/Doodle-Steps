@@ -1,0 +1,378 @@
+# What each step says: animals, horses and dinosaurs. "Picture>step" is for one picture only.
+en|fr|es|de|it|pl|pt|ro|tr
+A big round head|Une grosse tête ronde|Una cabeza grande y redonda|Ein großer runder Kopf|Una grande testa rotonda|Duża okrągła głowa|Uma cabeça grande e redonda|Un cap mare și rotund|Büyük yuvarlak bir baş
+Two pointy ears|Deux oreilles pointues|Dos orejas puntiagudas|Zwei spitze Ohren|Due orecchie a punta|Dwoje spiczastych uszu|Duas orelhas pontiagudas|Două urechi ascuțite|İki sivri kulak
+Eyes, nose and smile|Les yeux, le nez et le sourire|Ojos, nariz y sonrisa|Augen, Nase und Lächeln|Occhi, naso e sorriso|Oczy, nos i uśmiech|Olhos, nariz e sorriso|Ochi, nas și zâmbet|Gözler, burun ve gülümseme
+Whiskers|Les moustaches|Los bigotes|Schnurrhaare|I baffi|Wąsy|Os bigodes|Mustățile|Bıyıklar
+A curvy body|Un corps tout en courbes|Un cuerpo con curvas|Ein geschwungener Körper|Un corpo tutto curve|Zaokrąglone ciało|Um corpo com curvas|Un corp curbat|Kıvrımlı bir gövde
+Paws and a tail|Les pattes et la queue|Las patas y la cola|Pfoten und Schwanz|Le zampe e la coda|Łapki i ogon|As patas e a cauda|Lăbuțe și coadă|Patiler ve kuyruk
+The top of the head|Le haut de la tête|La parte de arriba de la cabeza|Der obere Teil vom Kopf|La parte alta della testa|Górna część głowy|A parte de cima da cabeça|Partea de sus a capului|Başın üstü
+Two floppy ears|Deux oreilles tombantes|Dos orejas caídas|Zwei Schlappohren|Due orecchie pendenti|Dwoje klapniętych uszu|Duas orelhas caídas|Două urechi blegi|İki sarkık kulak
+Cheeks and chin|Les joues et le menton|Las mejillas y la barbilla|Wangen und Kinn|Guance e mento|Policzki i broda|As bochechas e o queixo|Obrajii și bărbia|Yanaklar ve çene
+Eyes, nose and mouth|Les yeux, le nez et la bouche|Ojos, nariz y boca|Augen, Nase und Mund|Occhi, naso e bocca|Oczy, nos i buzia|Olhos, nariz e boca|Ochi, nas și gură|Gözler, burun ve ağız
+The body|Le corps|El cuerpo|Der Körper|Il corpo|Tułów|O corpo|Corpul|Gövde
+Legs, collar and tail|Les pattes, le collier et la queue|Patas, collar y cola|Beine, Halsband und Schwanz|Zampe, collare e coda|Łapy, obroża i ogon|Patas, coleira e cauda|Picioare, zgardă și coadă|Bacaklar, tasma ve kuyruk
+A big oval body|Un gros corps ovale|Un gran cuerpo ovalado|Ein großer ovaler Körper|Un grande corpo ovale|Duże owalne ciało|Um grande corpo oval|Un corp mare și oval|Büyük oval bir gövde
+A swishy tail|Une queue qui remue|Una cola que se mueve|Eine Schwanzflosse|Una coda che ondeggia|Machający ogon|Uma cauda a abanar|O coadă care se mișcă|Sallanan bir kuyruk
+Fins, top and bottom|Les nageoires, en haut et en bas|Aletas, arriba y abajo|Flossen, oben und unten|Pinne, sopra e sotto|Płetwy, u góry i na dole|Barbatanas, em cima e em baixo|Înotătoare, sus și jos|Üstte ve altta yüzgeçler
+Eye, smile and gill|L'œil, le sourire et l'ouïe|Ojo, sonrisa y branquia|Auge, Lächeln und Kieme|Occhio, sorriso e branchia|Oko, uśmiech i skrzela|Olho, sorriso e guelra|Ochi, zâmbet și branhie|Göz, gülümseme ve solungaç
+Scales|Les écailles|Las escamas|Schuppen|Le squame|Łuski|As escamas|Solzii|Pullar
+Bubbles|Des bulles|Burbujas|Blasen|Le bolle|Bąbelki|Bolhas|Bule|Baloncuklar
+A round head|Une tête ronde|Una cabeza redonda|Ein runder Kopf|Una testa rotonda|Okrągła głowa|Uma cabeça redonda|Un cap rotund|Yuvarlak bir baş
+Two long ears|Deux longues oreilles|Dos orejas largas|Zwei lange Ohren|Due orecchie lunghe|Dwoje długich uszu|Duas orelhas compridas|Două urechi lungi|İki uzun kulak
+Eyes, nose and teeth|Les yeux, le nez et les dents|Ojos, nariz y dientes|Augen, Nase und Zähne|Occhi, naso e denti|Oczy, nos i zęby|Olhos, nariz e dentes|Ochi, nas și dinți|Gözler, burun ve dişler
+A round body|Un corps rond|Un cuerpo redondo|Ein runder Körper|Un corpo rotondo|Okrągłe ciało|Um corpo redondo|Un corp rotund|Yuvarlak bir gövde
+Big feet|De grands pieds|Pies grandes|Große Füße|Piedi grandi|Duże stopy|Pés grandes|Picioare mari|Büyük ayaklar
+Arms and whiskers|Les bras et les moustaches|Brazos y bigotes|Arme und Schnurrhaare|Braccia e baffi|Łapki i wąsy|Braços e bigodes|Brațe și mustăți|Kollar ve bıyıklar
+An egg-shaped body|Un corps en forme d'œuf|Un cuerpo con forma de huevo|Ein Körper wie ein Ei|Un corpo a forma di uovo|Ciało w kształcie jajka|Um corpo em forma de ovo|Un corp ca un ou|Yumurta gibi bir gövde
+Two ear tufts|Deux petites touffes|Dos penachos en las orejas|Zwei Federohren|Due ciuffetti|Dwa pędzelki na uszach|Dois tufos nas orelhas|Două moțuri la urechi|İki kulak tüyü
+Great big eyes|De très grands yeux|Unos ojos enormes|Riesengroße Augen|Occhi grandissimi|Wielkie oczy|Olhos enormes|Ochi foarte mari|Kocaman gözler
+A pointy beak|Un bec pointu|Un pico puntiagudo|Ein spitzer Schnabel|Un becco a punta|Spiczasty dziób|Um bico pontiagudo|Un cioc ascuțit|Sivri bir gaga
+Two wings|Deux ailes|Dos alas|Zwei Flügel|Due ali|Dwa skrzydła|Duas asas|Două aripi|İki kanat
+Feathers|Des plumes|Plumas|Federn|Le piume|Pióra|Penas|Pene|Tüyler
+Feet on a branch|Les pattes sur une branche|Las patas en una rama|Füße auf einem Ast|Le zampe su un ramo|Nóżki na gałęzi|As patas num ramo|Picioare pe o creangă|Dalda duran ayaklar
+Head and trunk|La tête et la trompe|La cabeza y la trompa|Kopf und Rüssel|Testa e proboscide|Głowa i trąba|A cabeça e a tromba|Capul și trompa|Baş ve hortum
+A big floppy ear|Une grande oreille tombante|Una gran oreja caída|Ein großes Schlappohr|Un grande orecchio pendente|Duże klapnięte ucho|Uma grande orelha caída|O ureche mare și bleagă|Büyük sarkık bir kulak
+A curved back|Un dos arrondi|Un lomo curvo|Ein runder Rücken|Una schiena curva|Zaokrąglony grzbiet|Umas costas curvas|Un spate curbat|Kavisli bir sırt
+Legs and tummy|Les pattes et le ventre|Las patas y la barriga|Beine und Bauch|Zampe e pancia|Nogi i brzuch|As patas e a barriga|Picioarele și burta|Bacaklar ve karın
+Eye and trunk lines|L'œil et les plis de la trompe|El ojo y las rayas de la trompa|Auge und Rüsselfalten|Occhio e pieghe della proboscide|Oko i kreski na trąbie|O olho e as linhas da tromba|Ochiul și liniile trompei|Göz ve hortum çizgileri
+Tail and toes|La queue et les orteils|La cola y los dedos|Schwanz und Zehen|Coda e dita|Ogon i palce|A cauda e os dedos|Coada și degetele|Kuyruk ve parmaklar
+A dome shell|Une carapace bombée|Un caparazón redondeado|Ein gewölbter Panzer|Un guscio a cupola|Wypukła skorupa|Uma carapaça redonda|O carapace rotundă|Kubbe gibi bir kabuk
+The bottom of the shell|Le bas de la carapace|La parte de abajo del caparazón|Der untere Rand vom Panzer|Il bordo del guscio|Dół skorupy|A parte de baixo da carapaça|Partea de jos a carapacei|Kabuğun altı
+Head and neck|La tête et le cou|La cabeza y el cuello|Kopf und Hals|Testa e collo|Głowa i szyja|A cabeça e o pescoço|Capul și gâtul|Baş ve boyun
+Legs and tail|Les pattes et la queue|Las patas y la cola|Beine und Schwanz|Zampe e coda|Nogi i ogon|As patas e a cauda|Picioarele și coada|Bacaklar ve kuyruk
+Shell pattern|Les motifs de la carapace|El dibujo del caparazón|Das Muster vom Panzer|Il disegno del guscio|Wzór na skorupie|O padrão da carapaça|Modelul carapacei|Kabuk deseni
+Eye and smile|L'œil et le sourire|El ojo y la sonrisa|Auge und Lächeln|Occhio e sorriso|Oko i uśmiech|O olho e o sorriso|Ochiul și zâmbetul|Göz ve gülümseme
+A round face|Un visage rond|Una cara redonda|Ein rundes Gesicht|Un viso rotondo|Okrągła twarz|Uma cara redonda|O față rotundă|Yuvarlak bir yüz
+A fluffy mane|Une crinière touffue|Una melena esponjosa|Eine flauschige Mähne|Una criniera folta|Puszysta grzywa|Uma juba fofa|O coamă pufoasă|Kabarık bir yele
+Two ears|Deux oreilles|Dos orejas|Zwei Ohren|Due orecchie|Dwoje uszu|Duas orelhas|Două urechi|İki kulak
+Eyes and nose|Les yeux et le nez|Los ojos y la nariz|Augen und Nase|Occhi e naso|Oczy i nos|Os olhos e o nariz|Ochii și nasul|Gözler ve burun
+A smiley mouth|Une bouche qui sourit|Una boca sonriente|Ein lächelnder Mund|Una bocca sorridente|Uśmiechnięta buzia|Uma boca sorridente|O gură zâmbitoare|Gülen bir ağız
+Whiskers and dots|Les moustaches et des points|Bigotes y puntitos|Schnurrhaare und Punkte|Baffi e puntini|Wąsy i kropki|Bigodes e pintas|Mustăți și puncte|Bıyıklar ve noktalar
+Head and long body|La tête et un long corps|La cabeza y el cuerpo largo|Kopf und langer Körper|Testa e corpo lungo|Głowa i długie ciało|A cabeça e o corpo comprido|Capul și corpul lung|Baş ve uzun gövde
+Top wings|Les ailes du haut|Las alas de arriba|Die oberen Flügel|Le ali di sopra|Górne skrzydła|As asas de cima|Aripile de sus|Üst kanatlar
+Bottom wings|Les ailes du bas|Las alas de abajo|Die unteren Flügel|Le ali di sotto|Dolne skrzydła|As asas de baixo|Aripile de jos|Alt kanatlar
+Curly feelers|Des antennes en spirale|Antenas rizadas|Gekringelte Fühler|Antenne arricciate|Zakręcone czułki|Antenas enroladas|Antene ondulate|Kıvrık duyargalar
+Pretty patterns|De jolis motifs|Dibujos bonitos|Hübsche Muster|Bei disegni|Ładne wzory|Padrões bonitos|Modele frumoase|Güzel desenler
+A tall round body|Un grand corps rond|Un cuerpo alto y redondo|Ein großer runder Körper|Un corpo alto e rotondo|Wysokie okrągłe ciało|Um corpo alto e redondo|Un corp înalt și rotund|Uzun yuvarlak bir gövde
+A white tummy|Un ventre blanc|Una barriga blanca|Ein weißer Bauch|Una pancia bianca|Biały brzuszek|Uma barriga branca|O burtă albă|Beyaz bir karın
+Eyes and beak|Les yeux et le bec|Los ojos y el pico|Augen und Schnabel|Occhi e becco|Oczy i dziób|Os olhos e o bico|Ochii și ciocul|Gözler ve gaga
+Two flippers|Deux ailerons|Dos aletas|Zwei Flossen|Due pinne|Dwa skrzydełka|Duas barbatanas|Două aripioare|İki yüzgeç
+A long face|Un long museau|Una cara larga|Ein langes Gesicht|Un muso lungo|Długi pysk|Uma cara comprida|O față lungă|Uzun bir yüz
+A long, long neck|Un très, très long cou|Un cuello largo, muy largo|Ein langer, langer Hals|Un collo lungo lungo|Długa, długa szyja|Um pescoço muito, muito comprido|Un gât lung, foarte lung|Upuzun bir boyun
+Four legs|Quatre pattes|Cuatro patas|Vier Beine|Quattro zampe|Cztery nogi|Quatro patas|Patru picioare|Dört bacak
+Horns and ear|Les cornes et l'oreille|Los cuernos y la oreja|Hörner und Ohr|Corna e orecchio|Różki i ucho|Os cornos e a orelha|Cornițele și urechea|Boynuzlar ve kulak
+Eye, nose and tail|L'œil, le nez et la queue|Ojo, nariz y cola|Auge, Nase und Schwanz|Occhio, naso e coda|Oko, nos i ogon|Olho, nariz e cauda|Ochi, nas și coadă|Göz, burun ve kuyruk
+Spots|Des taches|Manchas|Flecken|Le macchie|Plamki|Manchas|Pete|Benekler
+A pointy face|Un museau pointu|Una cara puntiaguda|Ein spitzes Gesicht|Un musetto a punta|Spiczasty pyszczek|Uma cara pontiaguda|O față ascuțită|Sivri bir yüz
+A spiky back|Un dos plein de piquants|Un lomo con púas|Ein stacheliger Rücken|Una schiena piena di aculei|Kolczasty grzbiet|Umas costas com picos|Un spate cu țepi|Dikenli bir sırt
+A flat tummy|Un ventre plat|Una barriga plana|Ein flacher Bauch|Una pancia piatta|Płaski brzuszek|Uma barriga lisa|O burtă dreaptă|Düz bir karın
+Eye, nose and smile|L'œil, le nez et le sourire|Ojo, nariz y sonrisa|Auge, Nase und Lächeln|Occhio, naso e sorriso|Oko, nos i uśmiech|Olho, nariz e sorriso|Ochi, nas și zâmbet|Göz, burun ve gülümseme
+An ear and little feet|Une oreille et des petits pieds|Una oreja y patitas|Ein Ohr und kleine Füße|Un orecchio e zampette|Ucho i małe nóżki|Uma orelha e patinhas|O ureche și lăbuțe mici|Bir kulak ve minik ayaklar
+More spikes|Encore des piquants|Más púas|Noch mehr Stacheln|Altri aculei|Więcej kolców|Mais picos|Mai mulți țepi|Daha çok diken
+A round shell|Une coquille ronde|Una concha redonda|Ein rundes Haus|Una conchiglia rotonda|Okrągła muszla|Uma concha redonda|O cochilie rotundă|Yuvarlak bir kabuk
+A swirl inside|Une spirale à l'intérieur|Una espiral por dentro|Innen ein Kringel|Una spirale dentro|Zawijas w środku|Uma espiral por dentro|O spirală înăuntru|İçinde bir sarmal
+A long foot|Un long pied|Un pie largo|Ein langer Fuß|Un piede lungo|Długa noga|Um pé comprido|Un picior lung|Uzun bir ayak
+Two eyes on stalks|Deux yeux au bout de tiges|Dos ojos en antenas|Zwei Augen auf Stielen|Due occhi sulle antenne|Dwoje oczu na czułkach|Dois olhos em antenas|Doi ochi pe antene|Saplar üzerinde iki göz
+A smile and some grass|Un sourire et un peu d'herbe|Una sonrisa y algo de hierba|Ein Lächeln und etwas Gras|Un sorriso e un po' d'erba|Uśmiech i trochę trawy|Um sorriso e alguma relva|Un zâmbet și puțină iarbă|Bir gülümseme ve biraz ot
+A fat oval body|Un gros corps ovale|Un cuerpo gordito y ovalado|Ein dicker ovaler Körper|Un corpo ovale cicciotto|Grube owalne ciało|Um corpo oval gordinho|Un corp oval și grăsuț|Tombul oval bir gövde
+Stripes|Des rayures|Rayas|Streifen|Le strisce|Paski|Riscas|Dungi|Çizgiler
+Feelers and sting|Les antennes et le dard|Las antenas y el aguijón|Fühler und Stachel|Antenne e pungiglione|Czułki i żądło|As antenas e o ferrão|Antenele și acul|Duyargalar ve iğne
+A loopy trail|Une trace en boucles|Un rastro con vueltas|Eine Spur mit Schleifen|Una scia a riccioli|Zakręcony ślad|Um rasto às voltas|O urmă cu bucle|Kıvrım kıvrım bir iz
+A little head|Une petite tête|Una cabeza pequeña|Ein kleiner Kopf|Una testa piccola|Mała głowa|Uma cabeça pequena|Un cap mic|Küçük bir baş
+A line down the middle|Une ligne au milieu|Una línea en el medio|Eine Linie in der Mitte|Una linea al centro|Kreska przez środek|Uma linha ao meio|O linie la mijloc|Ortadan bir çizgi
+Eyes and feelers|Les yeux et les antennes|Los ojos y las antenas|Augen und Fühler|Occhi e antenne|Oczy i czułki|Os olhos e as antenas|Ochii și antenele|Gözler ve duyargalar
+Six legs|Six pattes|Seis patas|Sechs Beine|Sei zampe|Sześć nóg|Seis patas|Șase picioare|Altı bacak
+A long curved back|Un long dos arrondi|Un lomo largo y curvo|Ein langer runder Rücken|Una schiena lunga e curva|Długi zaokrąglony grzbiet|Umas costas compridas e curvas|Un spate lung și curbat|Uzun kavisli bir sırt
+The tummy|Le ventre|La barriga|Der Bauch|La pancia|Brzuch|A barriga|Burta|Karın
+A big tail|Une grande queue|Una cola grande|Ein großer Schwanz|Una grande coda|Duży ogon|Uma cauda grande|O coadă mare|Büyük bir kuyruk
+Two fins|Deux ailerons|Dos aletas|Zwei Flossen|Due pinne|Dwie płetwy|Duas barbatanas|Două înotătoare|İki yüzgeç
+Splashy waves|Des vagues qui éclaboussent|Olas que salpican|Spritzende Wellen|Onde che schizzano|Pluskające fale|Ondas a salpicar|Valuri care stropesc|Sıçrayan dalgalar
+A wide head|Une tête large|Una cabeza ancha|Ein breiter Kopf|Una testa larga|Szeroka głowa|Uma cabeça larga|Un cap lat|Geniş bir baş
+Two bulging eyes|Deux gros yeux ronds|Dos ojos saltones|Zwei Glupschaugen|Due occhi sporgenti|Dwoje wyłupiastych oczu|Dois olhos salientes|Doi ochi bulbucați|İki patlak göz
+A huge smile|Un immense sourire|Una sonrisa enorme|Ein riesiges Lächeln|Un sorriso enorme|Ogromny uśmiech|Um sorriso enorme|Un zâmbet uriaș|Kocaman bir gülümseme
+Back legs|Les pattes arrière|Las patas de atrás|Hinterbeine|Le zampe di dietro|Tylne nogi|As patas de trás|Picioarele din spate|Arka bacaklar
+Front legs|Les pattes avant|Las patas de delante|Vorderbeine|Le zampe davanti|Przednie nogi|As patas da frente|Picioarele din față|Ön bacaklar
+A big round nose|Un gros nez rond|Una nariz grande y redonda|Eine große runde Nase|Un grande naso rotondo|Duży okrągły nos|Um nariz grande e redondo|Un nas mare și rotund|Büyük yuvarlak bir burun
+Eyes|Les yeux|Los ojos|Augen|Gli occhi|Oczy|Os olhos|Ochii|Gözler
+A happy mouth|Une bouche joyeuse|Una boca feliz|Ein fröhlicher Mund|Una bocca felice|Wesoła buzia|Uma boca feliz|O gură veselă|Mutlu bir ağız
+Rosy cheeks|Des joues roses|Mejillas rosadas|Rosige Wangen|Guance rosa|Różowe policzki|Bochechas rosadas|Obraji roz|Pembe yanaklar
+Nose and smile|Le nez et le sourire|La nariz y la sonrisa|Nase und Lächeln|Naso e sorriso|Nos i uśmiech|O nariz e o sorriso|Nasul și zâmbetul|Burun ve gülümseme
+A big body|Un gros corps|Un cuerpo grande|Ein großer Körper|Un corpo grande|Duże ciało|Um corpo grande|Un corp mare|Büyük bir gövde
+A round tummy|Un ventre rond|Una barriga redonda|Ein runder Bauch|Una pancia rotonda|Okrągły brzuszek|Uma barriga redonda|O burtă rotundă|Yuvarlak bir karın
+Arms and feet|Les bras et les pieds|Los brazos y los pies|Arme und Füße|Braccia e piedi|Łapy i stopy|Os braços e os pés|Brațele și picioarele|Kollar ve ayaklar
+Black ears|Des oreilles noires|Orejas negras|Schwarze Ohren|Orecchie nere|Czarne uszy|Orelhas pretas|Urechi negre|Siyah kulaklar
+Eye patches|Des taches autour des yeux|Manchas en los ojos|Flecken um die Augen|Macchie intorno agli occhi|Łatki wokół oczu|Manchas nos olhos|Pete la ochi|Göz lekeleri
+Arms and legs|Les bras et les jambes|Los brazos y las piernas|Arme und Beine|Braccia e gambe|Ręce i nogi|Os braços e as pernas|Brațele și picioarele|Kollar ve bacaklar
+Some bamboo|Du bambou|Un poco de bambú|Etwas Bambus|Un po' di bambù|Trochę bambusa|Um pouco de bambu|Puțin bambus|Biraz bambu
+Fluffy ears|Des oreilles toutes douces|Orejas peludas|Flauschige Ohren|Orecchie pelose|Puszyste uszy|Orelhas fofas|Urechi pufoase|Pofuduk kulaklar
+A big nose|Un gros nez|Una nariz grande|Eine große Nase|Un naso grande|Duży nos|Um nariz grande|Un nas mare|Büyük bir burun
+The tree|L'arbre|El árbol|Der Baum|L'albero|Drzewo|A árvore|Copacul|Ağaç
+Leaves|Des feuilles|Hojas|Blätter|Le foglie|Liście|Folhas|Frunze|Yapraklar
+Big ears|De grandes oreilles|Orejas grandes|Große Ohren|Orecchie grandi|Duże uszy|Orelhas grandes|Urechi mari|Büyük kulaklar
+A heart shaped face|Un visage en forme de cœur|Una cara con forma de corazón|Ein Gesicht wie ein Herz|Un viso a forma di cuore|Twarz w kształcie serca|Uma cara em forma de coração|O față ca o inimă|Kalp şeklinde bir yüz
+Eyes, nose and grin|Les yeux, le nez et un grand sourire|Ojos, nariz y una gran sonrisa|Augen, Nase und Grinsen|Occhi, naso e sorrisone|Oczy, nos i szeroki uśmiech|Olhos, nariz e um grande sorriso|Ochi, nas și un zâmbet larg|Gözler, burun ve sırıtış
+Long arms|De longs bras|Brazos largos|Lange Arme|Braccia lunghe|Długie ręce|Braços compridos|Brațe lungi|Uzun kollar
+Legs and a curly tail|Les jambes et une queue en spirale|Piernas y una cola rizada|Beine und ein Ringelschwanz|Gambe e una coda arricciata|Nogi i zakręcony ogon|Pernas e uma cauda enrolada|Picioare și o coadă răsucită|Bacaklar ve kıvrık bir kuyruk
+A banana|Une banane|Un plátano|Eine Banane|Una banana|Banan|Uma banana|O banană|Bir muz
+Two giant ears|Deux oreilles géantes|Dos orejas gigantes|Zwei riesige Ohren|Due orecchie giganti|Dwoje ogromnych uszu|Duas orelhas gigantes|Două urechi uriașe|İki dev kulak
+Paws and feet|Les pattes et les pieds|Manitas y pies|Pfoten und Füße|Zampe e piedi|Łapki i stopy|Mãos e pés|Lăbuțe și picioare|Patiler ve ayaklar
+Tail and cheese|La queue et du fromage|La cola y un queso|Schwanz und Käse|Coda e formaggio|Ogon i ser|A cauda e um queijo|Coada și o brânză|Kuyruk ve peynir
+A flat beak|Un bec plat|Un pico plano|Ein flacher Schnabel|Un becco piatto|Płaski dziób|Um bico achatado|Un cioc lat|Yassı bir gaga
+A wing|Une aile|Un ala|Ein Flügel|Un'ala|Skrzydło|Uma asa|O aripă|Bir kanat
+Eye and feathers|L'œil et les plumes|El ojo y las plumas|Auge und Federn|Occhio e piume|Oko i pióra|O olho e as penas|Ochiul și penele|Göz ve tüyler
+Water|L'eau|El agua|Wasser|L'acqua|Woda|A água|Apa|Su
+A round fluffy body|Un corps rond et tout doux|Un cuerpo redondo y suave|Ein runder flauschiger Körper|Un corpo rotondo e soffice|Okrągłe puszyste ciało|Um corpo redondo e fofo|Un corp rotund și pufos|Yuvarlak pofuduk bir gövde
+A tiny beak|Un tout petit bec|Un pico pequeñito|Ein winziger Schnabel|Un becco piccolino|Malutki dziobek|Um bico pequenino|Un cioc micuț|Minicik bir gaga
+Little wings|De petites ailes|Alas pequeñas|Kleine Flügel|Ali piccole|Małe skrzydełka|Asas pequenas|Aripi mici|Küçük kanatlar
+Feathers on top|Des plumes sur la tête|Plumas arriba|Federn obendrauf|Piume in testa|Piórka na górze|Penas em cima|Pene în vârf|Tepede tüyler
+Thin legs|Des pattes fines|Patas finas|Dünne Beine|Zampe sottili|Cienkie nóżki|Patas finas|Picioare subțiri|İnce bacaklar
+A wide pink nose|Un large nez rose|Una nariz ancha y rosa|Eine breite rosa Nase|Un naso largo e rosa|Szeroki różowy nos|Um nariz largo e cor-de-rosa|Un nas lat și roz|Geniş pembe bir burun
+Ears and horns|Les oreilles et les cornes|Las orejas y los cuernos|Ohren und Hörner|Orecchie e corna|Uszy i rogi|As orelhas e os cornos|Urechile și coarnele|Kulaklar ve boynuzlar
+Eyes and mouth|Les yeux et la bouche|Los ojos y la boca|Augen und Mund|Occhi e bocca|Oczy i buzia|Os olhos e a boca|Ochii și gura|Gözler ve ağız
+A patch|Une tache|Una mancha|Ein Fleck|Una macchia|Łata|Uma mancha|O pată|Bir leke
+Collar and bell|Le collier et la cloche|El collar y el cencerro|Halsband und Glocke|Collare e campanella|Obroża i dzwonek|A coleira e o chocalho|Zgarda și clopoțelul|Tasma ve çan
+A daisy|Une marguerite|Una margarita|Ein Gänseblümchen|Una margherita|Stokrotka|Uma margarida|O margaretă|Bir papatya
+A woolly body|Un corps tout en laine|Un cuerpo lanudo|Ein wolliger Körper|Un corpo lanoso|Wełniste ciało|Um corpo com lã|Un corp lânos|Yünlü bir gövde
+A smooth face|Un visage lisse|Una cara lisa|Ein glattes Gesicht|Un muso liscio|Gładki pyszczek|Uma cara lisa|O față netedă|Pürüzsüz bir yüz
+Woolly hair|Des cheveux en laine|Pelo lanudo|Wollige Haare|Capelli lanosi|Wełniste włosy|Cabelo de lã|Păr lânos|Yünlü saç
+Tall ears|De hautes oreilles|Orejas altas|Hohe Ohren|Orecchie alte|Wysokie uszy|Orelhas altas|Urechi înalte|Dik kulaklar
+Cheeks and nose|Les joues et le nez|Las mejillas y la nariz|Wangen und Nase|Guance e naso|Policzki i nos|As bochechas e o nariz|Obrajii și nasul|Yanaklar ve burun
+A sitting body|Un corps assis|Un cuerpo sentado|Ein sitzender Körper|Un corpo seduto|Siedzące ciało|Um corpo sentado|Un corp așezat|Oturan bir gövde
+White chest and legs|La poitrine blanche et les pattes|El pecho blanco y las patas|Weiße Brust und Beine|Petto bianco e zampe|Biała pierś i nogi|O peito branco e as patas|Pieptul alb și picioarele|Beyaz göğüs ve bacaklar
+A bushy tail|Une queue touffue|Una cola peluda|Ein buschiger Schwanz|Una coda folta|Puszysty ogon|Uma cauda farfalhuda|O coadă stufoasă|Gür bir kuyruk
+A wide shell|Une large carapace|Un caparazón ancho|Ein breiter Panzer|Un guscio largo|Szeroka skorupa|Uma carapaça larga|O carapace lată|Geniş bir kabuk
+Eyes on stalks|Des yeux sur des tiges|Ojos en antenas|Stielaugen|Occhi sporgenti|Oczy na szypułkach|Olhos em antenas|Ochi pe antene|Saplı gözler
+Strong arms|Des bras costauds|Brazos fuertes|Starke Arme|Braccia forti|Silne ręce|Braços fortes|Brațe puternice|Güçlü kollar
+Snappy claws|Des pinces qui claquent|Pinzas que pellizcan|Schnappende Scheren|Chele che pizzicano|Szczypce|Pinças que beliscam|Clești care ciupesc|Kıstıran kıskaçlar
+A happy smile|Un sourire joyeux|Una sonrisa feliz|Ein fröhliches Lächeln|Un sorriso felice|Wesoły uśmiech|Um sorriso feliz|Un zâmbet vesel|Mutlu bir gülümseme
+Friendly eyes|Des yeux gentils|Ojos simpáticos|Freundliche Augen|Occhi simpatici|Przyjazne oczy|Olhos simpáticos|Ochi prietenoși|Sevimli gözler
+A smile|Un sourire|Una sonrisa|Ein Lächeln|Un sorriso|Uśmiech|Um sorriso|Un zâmbet|Bir gülümseme
+Curly arms|Des bras qui ondulent|Brazos rizados|Gekringelte Arme|Braccia arricciate|Zakręcone ramiona|Braços enrolados|Brațe răsucite|Kıvrık kollar
+More curly arms|Encore des bras qui ondulent|Más brazos rizados|Noch mehr gekringelte Arme|Altre braccia arricciate|Więcej zakręconych ramion|Mais braços enrolados|Mai multe brațe răsucite|Daha çok kıvrık kol
+Two in the middle|Deux au milieu|Dos en el medio|Zwei in der Mitte|Due al centro|Dwa w środku|Dois no meio|Două la mijloc|Ortada iki tane
+Suckers|Des ventouses|Ventosas|Saugnäpfe|Le ventose|Przyssawki|Ventosas|Ventuze|Vantuzlar
+A huge body|Un corps énorme|Un cuerpo enorme|Ein riesiger Körper|Un corpo enorme|Ogromne ciało|Um corpo enorme|Un corp uriaș|Kocaman bir gövde
+Tummy line|La ligne du ventre|La línea de la barriga|Die Bauchlinie|La linea della pancia|Linia brzucha|A linha da barriga|Linia burții|Karın çizgisi
+Eye and fin|L'œil et la nageoire|El ojo y la aleta|Auge und Flosse|Occhio e pinna|Oko i płetwa|O olho e a barbatana|Ochiul și înotătoarea|Göz ve yüzgeç
+Tummy stripes|Les rayures du ventre|Rayas en la barriga|Streifen am Bauch|Strisce sulla pancia|Paski na brzuchu|Riscas na barriga|Dungi pe burtă|Karın çizgileri
+Water spout|Le jet d'eau|El chorro de agua|Die Wasserfontäne|Lo spruzzo d'acqua|Fontanna wody|O jato de água|Jetul de apă|Su fıskiyesi
+The tail|La queue|La cola|Der Schwanz|La coda|Ogon|A cauda|Coada|Kuyruk
+A long body|Un long corps|Un cuerpo largo|Ein langer Körper|Un corpo lungo|Długie ciało|Um corpo comprido|Un corp lung|Uzun bir gövde
+Aeroplane>A long body|Un long fuselage|Un fuselaje largo|Ein langer Rumpf|Una fusoliera lunga|Długi kadłub|Uma fuselagem comprida|Un fuselaj lung|Uzun bir gövde
+Aeroplane,Space Shuttle>The tail|La queue|La cola|Das Heck|La coda|Ogon|A cauda|Coada|Kuyruk
+The big fin|Le grand aileron|La aleta grande|Die große Flosse|La pinna grande|Duża płetwa|A barbatana grande|Înotătoarea mare|Büyük yüzgeç
+Side fins|Les nageoires de côté|Aletas a los lados|Seitenflossen|Pinne laterali|Boczne płetwy|Barbatanas laterais|Înotătoare laterale|Yan yüzgeçler
+Eye and gills|L'œil et les ouïes|El ojo y las branquias|Auge und Kiemen|Occhio e branchie|Oko i skrzela|O olho e as guelras|Ochiul și branhiile|Göz ve solungaçlar
+Teeth|Les dents|Los dientes|Zähne|I denti|Zęby|Os dentes|Dinții|Dişler
+A wiggly body|Un corps qui ondule|Un cuerpo ondulado|Ein Schlängelkörper|Un corpo a zigzag|Wijące się ciało|Um corpo ondulado|Un corp ondulat|Kıvrılan bir gövde
+Eyes and tongue|Les yeux et la langue|Los ojos y la lengua|Augen und Zunge|Occhi e lingua|Oczy i język|Os olhos e a língua|Ochii și limba|Gözler ve dil
+A smooth dome|Un dôme lisse|Una cúpula lisa|Eine glatte Kuppel|Una cupola liscia|Gładka kopuła|Uma cúpula lisa|O cupolă netedă|Pürüzsüz bir kubbe
+A wavy edge|Un bord ondulé|Un borde ondulado|Ein welliger Rand|Un bordo ondulato|Falisty brzeg|Uma borda ondulada|O margine ondulată|Dalgalı bir kenar
+Long wavy arms|De longs bras ondulés|Brazos largos y ondulados|Lange wellige Arme|Braccia lunghe e ondulate|Długie faliste ramiona|Braços compridos e ondulados|Brațe lungi și ondulate|Uzun dalgalı kollar
+A sleepy face|Un visage endormi|Una cara con sueño|Ein schläfriges Gesicht|Un viso assonnato|Śpiąca buzia|Uma cara com sono|O față somnoroasă|Uykulu bir yüz
+A fluffy body|Un corps tout doux|Un cuerpo esponjoso|Ein flauschiger Körper|Un corpo soffice|Puszyste ciało|Um corpo fofo|Un corp pufos|Pofuduk bir gövde
+A long bendy neck|Un long cou courbé|Un cuello largo y curvo|Ein langer gebogener Hals|Un collo lungo e curvo|Długa wygięta szyja|Um pescoço comprido e curvo|Un gât lung și îndoit|Uzun kıvrık bir boyun
+A curved beak|Un bec courbé|Un pico curvo|Ein gebogener Schnabel|Un becco curvo|Zakrzywiony dziób|Um bico curvo|Un cioc curbat|Kavisli bir gaga
+One long leg|Une longue patte|Una pata larga|Ein langes Bein|Una zampa lunga|Jedna długa noga|Uma pata comprida|Un picior lung|Uzun bir bacak
+The tucked up leg|La patte repliée|La pata doblada|Das angezogene Bein|La zampa piegata|Podkulona noga|A pata dobrada|Piciorul îndoit|Katlanmış bacak
+Wing and eye|L'aile et l'œil|El ala y el ojo|Flügel und Auge|Ala e occhio|Skrzydło i oko|A asa e o olho|Aripa și ochiul|Kanat ve göz
+Head and body|La tête et le corps|La cabeza y el cuerpo|Kopf und Körper|Testa e corpo|Głowa i ciało|A cabeça e o corpo|Capul și corpul|Baş ve gövde
+A hooked beak|Un bec crochu|Un pico ganchudo|Ein krummer Schnabel|Un becco a uncino|Haczykowaty dziób|Um bico em gancho|Un cioc încovoiat|Çengel gibi bir gaga
+The wing|L'aile|El ala|Der Flügel|L'ala|Skrzydło|A asa|Aripa|Kanat
+Long tail feathers|De longues plumes à la queue|Plumas largas en la cola|Lange Schwanzfedern|Lunghe piume sulla coda|Długie pióra ogona|Penas compridas na cauda|Pene lungi la coadă|Uzun kuyruk tüyleri
+A perch|Un perchoir|Una percha|Eine Stange|Un trespolo|Żerdź|Um poleiro|O stinghie|Bir tünek
+A giant curly tail|Une énorme queue en spirale|Una cola gigante y rizada|Ein riesiger gekringelter Schwanz|Un'enorme coda arricciata|Ogromny zakręcony ogon|Uma cauda gigante e enrolada|O coadă uriașă și răsucită|Kocaman kıvrık bir kuyruk
+Eye, nose and cheek|L'œil, le nez et la joue|Ojo, nariz y mejilla|Auge, Nase und Wange|Occhio, naso e guancia|Oko, nos i policzek|Olho, nariz e bochecha|Ochi, nas și obraz|Göz, burun ve yanak
+Holding an acorn|Il tient un gland|Sujeta una bellota|Es hält eine Eichel|Tiene una ghianda|Trzyma żołądź|Segura uma bolota|Ține o ghindă|Palamut tutuyor
+Feet|Les pieds|Los pies|Füße|I piedi|Stopy|Os pés|Picioarele|Ayaklar
+Two round bumps|Deux bosses rondes|Dos bultos redondos|Zwei runde Hügel|Due gobbe rotonde|Dwa okrągłe garbki|Duas bolas redondas|Două cocoașe rotunde|İki yuvarlak tümsek
+Two more|Encore deux|Dos más|Noch zwei|Altre due|Jeszcze dwa|Mais duas|Încă două|İki tane daha
+The last one|La dernière|El último|Der letzte|L'ultima|Ostatni|A última|Ultima|Sonuncusu
+Eyes, smile and feelers|Les yeux, le sourire et les antennes|Ojos, sonrisa y antenas|Augen, Lächeln und Fühler|Occhi, sorriso e antenne|Oczy, uśmiech i czułki|Olhos, sorriso e antenas|Ochi, zâmbet și antene|Gözler, gülümseme ve duyargalar
+Lots of little feet|Plein de petits pieds|Muchos piececitos|Viele kleine Füße|Tanti piedini|Dużo małych nóżek|Muitos pezinhos|Multe piciorușe|Bir sürü minik ayak
+A tasty leaf|Une feuille délicieuse|Una hoja muy rica|Ein leckeres Blatt|Una foglia gustosa|Smaczny listek|Uma folha deliciosa|O frunză gustoasă|Lezzetli bir yaprak
+The other legs|Les autres pattes|Las otras patas|Die anderen Beine|Le altre zampe|Pozostałe nogi|As outras patas|Celelalte picioare|Diğer bacaklar
+A flowing mane|Une crinière au vent|Una crin al viento|Eine wehende Mähne|Una criniera al vento|Rozwiana grzywa|Uma crina ao vento|O coamă în vânt|Dalgalanan bir yele
+A long tail|Une longue queue|Una cola larga|Ein langer Schwanz|Una coda lunga|Długi ogon|Uma cauda comprida|O coadă lungă|Uzun bir kuyruk
+Eye, nose and hooves|L'œil, le nez et les sabots|Ojo, nariz y cascos|Auge, Nase und Hufe|Occhio, naso e zoccoli|Oko, nos i kopyta|Olho, nariz e cascos|Ochi, nas și copite|Göz, burun ve toynaklar
+A bridle|Une bride|Una brida|Ein Zaumzeug|Le briglie|Uzda|Uma rédea|Un căpăstru|Bir dizgin
+Hearts|Des cœurs|Corazones|Herzen|I cuori|Serduszka|Corações|Inimi|Kalpler
+A curved rocker|Un patin courbé|Un balancín curvo|Eine gebogene Kufe|Un dondolo curvo|Wygięty biegun|Uma base curva|O talpă curbată|Kavisli bir ayak
+Back and tummy|Le dos et le ventre|El lomo y la barriga|Rücken und Bauch|Schiena e pancia|Grzbiet i brzuch|As costas e a barriga|Spatele și burta|Sırt ve karın
+The legs|Les jambes|Las patas|Die Beine|Le zampe|Nogi|As pernas|Picioarele|Bacaklar
+Mane and tail|La crinière et la queue|La crin y la cola|Mähne und Schweif|Criniera e coda|Grzywa i ogon|A crina e a cauda|Coama și coada|Yele ve kuyruk
+Saddle and eye|La selle et l'œil|La silla y el ojo|Sattel und Auge|Sella e occhio|Siodło i oko|A sela e o olho|Șaua și ochiul|Eyer ve göz
+The outside|L'extérieur|La parte de fuera|Außen|L'esterno|Zewnętrzna linia|A parte de fora|Exteriorul|Dış kısım
+The inside|L'intérieur|La parte de dentro|Innen|L'interno|Wewnętrzna linia|A parte de dentro|Interiorul|İç kısım
+Join the ends|Relie les bouts|Une las puntas|Verbinde die Enden|Unisci le estremità|Połącz końce|Une as pontas|Unește capetele|Uçları birleştir
+Nail holes|Les trous des clous|Agujeros de los clavos|Löcher für die Nägel|I fori dei chiodi|Dziurki na gwoździe|Buracos dos pregos|Găurile pentru cuie|Çivi delikleri
+Flowers and a heart|Des fleurs et un cœur|Flores y un corazón|Blumen und ein Herz|Fiori e un cuore|Kwiaty i serce|Flores e um coração|Flori și o inimă|Çiçekler ve bir kalp
+Neck and head|Le cou et la tête|El cuello y la cabeza|Hals und Kopf|Collo e testa|Szyja i głowa|O pescoço e a cabeça|Gâtul și capul|Boyun ve baş
+Two front and back legs|Une patte avant et une patte arrière|Una pata delantera y una trasera|Ein Vorderbein und ein Hinterbein|Una zampa davanti e una dietro|Przednia i tylna noga|Uma pata da frente e uma de trás|Un picior din față și unul din spate|Bir ön ve bir arka bacak
+Ears and tail|Les oreilles et la queue|Las orejas y la cola|Ohren und Schweif|Orecchie e coda|Uszy i ogon|As orelhas e a cauda|Urechile și coada|Kulaklar ve kuyruk
+Butterfly friend|Un ami papillon|Una mariposa amiga|Ein Schmetterlingsfreund|Una farfalla amica|Przyjaciel motylek|Uma borboleta amiga|Un prieten fluture|Kelebek arkadaş
+Dust clouds|Des nuages de poussière|Nubes de polvo|Staubwolken|Nuvole di polvere|Chmury kurzu|Nuvens de poeira|Nori de praf|Toz bulutları
+The jump|L'obstacle|El obstáculo|Das Hindernis|L'ostacolo|Przeszkoda|O obstáculo|Obstacolul|Engel
+A feathery wing|Une aile de plumes|Un ala de plumas|Ein gefiederter Flügel|Un'ala di piume|Pierzaste skrzydło|Uma asa de penas|O aripă cu pene|Tüylü bir kanat
+A twisty pole|Une barre torsadée|Una barra retorcida|Eine gedrehte Stange|Un palo attorcigliato|Skręcony drążek|Uma barra torcida|O bară răsucită|Burgulu bir direk
+A pretty saddle|Une jolie selle|Una silla bonita|Ein hübscher Sattel|Una bella sella|Ładne siodło|Uma sela bonita|O șa frumoasă|Güzel bir eyer
+A shaggy fringe|Une frange ébouriffée|Un flequillo despeinado|Zottelige Stirnfransen|Una frangia arruffata|Kudłata grzywka|Uma franja desgrenhada|Un breton ciufulit|Dağınık bir kâkül
+Grass and flowers|De l'herbe et des fleurs|Hierba y flores|Gras und Blumen|Erba e fiori|Trawa i kwiaty|Relva e flores|Iarbă și flori|Çimen ve çiçekler
+The nose|Le nez|La nariz|Die Nase|Il naso|Nos|O nariz|Nasul|Burun
+Kind eyes|Des yeux doux|Ojos amables|Liebe Augen|Occhi gentili|Dobre oczy|Olhos meigos|Ochi blânzi|Tatlı gözler
+A swishy fringe|Une frange qui bouge|Un flequillo con movimiento|Schwungvolle Stirnfransen|Una frangia mossa|Falująca grzywka|Uma franja solta|Un breton fluturând|Savrulan bir kâkül
+The neck|Le cou|El cuello|Der Hals|Il collo|Szyja|O pescoço|Gâtul|Boyun
+Magic Potion,Perfume Bottle>The neck|Le goulot|El cuello del frasco|Der Flaschenhals|Il collo della bottiglia|Szyjka butelki|O gargalo|Gâtul sticlei|Şişenin boynu
+A blaze and bridle|Une tache blanche et la bride|Una mancha blanca y la brida|Eine Blesse und das Zaumzeug|Una macchia bianca e le briglie|Biała strzałka i uzda|Uma mancha branca e a rédea|O pată albă și căpăstrul|Beyaz bir leke ve dizgin
+An ear|Une oreille|Una oreja|Ein Ohr|Un orecchio|Ucho|Uma orelha|O ureche|Bir kulak
+A woolly mane|Une crinière en laine|Una crin de lana|Eine wollige Mähne|Una criniera di lana|Wełniana grzywa|Uma crina de lã|O coamă de lână|Yünlü bir yele
+A long stick|Un long bâton|Un palo largo|Ein langer Stock|Un lungo bastone|Długi kij|Um pau comprido|Un băț lung|Uzun bir sopa
+Reins and wheels|Les rênes et les roues|Las riendas y las ruedas|Zügel und Räder|Redini e ruote|Lejce i kółka|As rédeas e as rodas|Hățurile și roțile|Dizginler ve tekerlekler
+The base|Le socle|La base|Der Sockel|La base|Podstawa|A base|Baza|Taban
+The back of the neck|L'arrière du cou|La parte de atrás del cuello|Der Nacken|Il dietro del collo|Tył szyi|A parte de trás do pescoço|Partea din spate a gâtului|Boynun arkası
+The chest|La poitrine|El pecho|Die Brust|Il petto|Pierś|O peito|Pieptul|Göğüs
+An ear and mane|Une oreille et la crinière|Una oreja y la crin|Ein Ohr und die Mähne|Un orecchio e la criniera|Ucho i grzywa|Uma orelha e a crina|O ureche și coama|Bir kulak ve yele
+The cart|La charrette|La carreta|Der Wagen|Il carretto|Wóz|A carroça|Căruța|Araba kasası
+Two big wheels|Deux grandes roues|Dos ruedas grandes|Zwei große Räder|Due grandi ruote|Dwa duże koła|Duas rodas grandes|Două roți mari|İki büyük tekerlek
+Spokes|Les rayons|Los radios|Speichen|I raggi|Szprychy|Os raios|Spițele|Tekerlek telleri
+Hay on top|Du foin dessus|Heno encima|Heu obendrauf|Fieno sopra|Siano na górze|Feno em cima|Fân deasupra|Üstünde saman
+The pole|La barre|La vara|Die Stange|Il palo|Dyszel|A vara|Bara|Direk
+Planks|Les planches|Las tablas|Bretter|Le assi|Deski|As tábuas|Scândurile|Tahtalar
+A lucky horseshoe|Un fer à cheval porte-bonheur|Una herradura de la suerte|Ein Glückshufeisen|Un ferro di cavallo portafortuna|Podkowa na szczęście|Uma ferradura da sorte|O potcoavă norocoasă|Uğurlu bir at nalı
+A big roof|Un grand toit|Un tejado grande|Ein großes Dach|Un grande tetto|Duży dach|Um telhado grande|Un acoperiș mare|Büyük bir çatı
+The opening|L'ouverture|La abertura|Die Öffnung|L'apertura|Otwór|A abertura|Deschizătura|Açıklık
+A horse looking out|Un cheval qui regarde dehors|Un caballo asomado|Ein Pferd schaut heraus|Un cavallo che si affaccia|Koń wygląda na zewnątrz|Um cavalo a espreitar|Un cal care privește afară|Dışarı bakan bir at
+Window and hay|La fenêtre et du foin|La ventana y heno|Fenster und Heu|Finestra e fieno|Okno i siano|A janela e feno|Fereastra și fân|Pencere ve saman
+A horseshoe|Un fer à cheval|Una herradura|Ein Hufeisen|Un ferro di cavallo|Podkowa|Uma ferradura|O potcoavă|Bir at nalı
+The seat|Le siège|El asiento|Der Sitz|Il sedile|Siedzisko|O assento|Șezutul|Oturma yeri
+The strap|La sangle|La correa|Der Riemen|La cinghia|Pasek|A correia|Cureaua|Kayış
+The stirrup|L'étrier|El estribo|Der Steigbügel|La staffa|Strzemię|O estribo|Scara șeii|Üzengi
+A blanket|Une couverture|Una manta|Eine Decke|Una coperta|Koc|Uma manta|O pătură|Bir battaniye
+Stitches|Les coutures|Las puntadas|Nähte|Le cuciture|Szwy|As costuras|Cusăturile|Dikişler
+A round top|Un dessus rond|Una parte de arriba redonda|Ein rundes Oberteil|Una cupola rotonda|Okrągła góra|Uma parte de cima redonda|O parte de sus rotundă|Yuvarlak bir tepe
+The brim|Le bord|El ala del sombrero|Die Krempe|La tesa|Rondo|A aba|Borul|Şapkanın kenarı
+A button on top|Un bouton dessus|Un botón arriba|Ein Knopf obendrauf|Un bottone in cima|Guzik na górze|Um botão em cima|Un nasture în vârf|Tepede bir düğme
+The chin strap|La jugulaire|La correa de la barbilla|Der Kinnriemen|Il sottogola|Pasek pod brodę|A correia do queixo|Cureaua de la bărbie|Çene kayışı
+A little ribbon|Un petit ruban|Una cinta pequeña|Ein kleines Band|Un nastrino|Mała wstążka|Uma fita pequena|O panglică mică|Küçük bir kurdele
+The tall leg|La tige haute|La caña alta|Der hohe Schaft|Il gambale alto|Wysoka cholewka|O cano alto|Carâmbul înalt|Uzun boğaz
+The foot|Le pied|El pie|Der Fuß|Il piede|Stopa|O pé|Piciorul|Ayak
+The sole|La semelle|La suela|Die Sohle|La suola|Podeszwa|A sola|Talpa|Taban altı
+Strap and buckle|La sangle et la boucle|La correa y la hebilla|Riemen und Schnalle|Cinghia e fibbia|Pasek i klamra|A correia e a fivela|Cureaua și catarama|Kayış ve toka
+A spur|Un éperon|Una espuela|Ein Sporn|Uno sperone|Ostroga|Uma espora|Un pinten|Bir mahmuz
+A frilly edge|Un bord à volants|Un borde de volantes|Ein Rüschenrand|Un bordo arricciato|Falbaniasty brzeg|Uma borda com folhos|O margine cu volane|Fırfırlı bir kenar
+Another frill|Encore un volant|Otro volante|Noch eine Rüsche|Un'altra arricciatura|Druga falbanka|Outro folho|Încă un volan|Bir fırfır daha
+Two ribbons|Deux rubans|Dos cintas|Zwei Bänder|Due nastri|Dwie wstążki|Duas fitas|Două panglici|İki kurdele
+Number one|Le numéro un|El número uno|Die Nummer eins|Il numero uno|Numer jeden|O número um|Numărul unu|Bir numara
+Two posts|Deux poteaux|Dos postes|Zwei Pfosten|Due pali|Dwa słupki|Dois postes|Doi stâlpi|İki direk
+Three poles|Trois barres|Tres barras|Drei Stangen|Tre barre|Trzy drążki|Três barras|Trei bare|Üç çubuk
+Flower tubs|Des bacs à fleurs|Macetas de flores|Blumenkübel|Vasi di fiori|Donice z kwiatami|Vasos de flores|Ghivece cu flori|Çiçek saksıları
+One side|Un côté|Un lado|Eine Seite|Un lato|Jedna strona|Um lado|O parte|Bir taraf
+Leafy top|Le feuillage|Las hojas de arriba|Oben Blätter|Le foglie in cima|Liście na górze|As folhas em cima|Frunzele de sus|Yapraklı tepe
+An apple as well|Et aussi une pomme|Y también una manzana|Und noch ein Apfel|E anche una mela|I jeszcze jabłko|E também uma maçã|Și un măr|Bir de elma
+Head and long neck|La tête et un long cou|La cabeza y un cuello largo|Kopf und langer Hals|Testa e collo lungo|Głowa i długa szyja|A cabeça e um pescoço comprido|Capul și gâtul lung|Baş ve uzun boyun
+A humpy back|Un dos bossu|Un lomo con joroba|Ein buckliger Rücken|Una schiena con la gobba|Garbaty grzbiet|Umas costas com bossa|Un spate cocoșat|Kambur bir sırt
+Tail and tummy|La queue et le ventre|La cola y la barriga|Schwanz und Bauch|Coda e pancia|Ogon i brzuch|A cauda e a barriga|Coada și burta|Kuyruk ve karın
+Thick legs|De grosses pattes|Patas gruesas|Dicke Beine|Zampe grosse|Grube nogi|Patas grossas|Picioare groase|Kalın bacaklar
+Spots and toes|Des taches et les orteils|Manchas y dedos|Flecken und Zehen|Macchie e dita|Plamki i palce|Manchas e dedos|Pete și degete|Benekler ve parmaklar
+A huge head|Une tête énorme|Una cabeza enorme|Ein riesiger Kopf|Una testa enorme|Ogromna głowa|Uma cabeça enorme|Un cap uriaș|Kocaman bir baş
+The jaw|La mâchoire|La mandíbula|Der Kiefer|La mascella|Szczęka|A mandíbula|Falca|Çene
+Back and tail|Le dos et la queue|El lomo y la cola|Rücken und Schwanz|Schiena e coda|Grzbiet i ogon|As costas e a cauda|Spatele și coada|Sırt ve kuyruk
+Chest and tummy|La poitrine et le ventre|El pecho y la barriga|Brust und Bauch|Petto e pancia|Pierś i brzuch|O peito e a barriga|Pieptul și burta|Göğüs ve karın
+A strong leg|Une patte costaude|Una pata fuerte|Ein starkes Bein|Una zampa forte|Silna noga|Uma pata forte|Un picior puternic|Güçlü bir bacak
+The other foot|L'autre pied|El otro pie|Der andere Fuß|L'altro piede|Druga stopa|O outro pé|Celălalt picior|Diğer ayak
+Tiny arms|De tout petits bras|Brazos pequeñitos|Winzige Arme|Braccia piccoline|Malutkie rączki|Braços pequeninos|Brațe micuțe|Minicik kollar
+Eye, teeth and stripes|L'œil, les dents et les rayures|Ojo, dientes y rayas|Auge, Zähne und Streifen|Occhio, denti e strisce|Oko, zęby i paski|Olho, dentes e riscas|Ochi, dinți și dungi|Göz, dişler ve çizgiler
+A bony frill|Une collerette en os|Una gola de hueso|Ein Nackenschild|Un collare osseo|Kostna kryza|Uma gola de osso|Un guler osos|Kemikli bir yakalık
+The face|Le visage|La cara|Das Gesicht|Il muso|Pysk|A cara|Fața|Yüz
+Three horns|Trois cornes|Tres cuernos|Drei Hörner|Tre corna|Trzy rogi|Três cornos|Trei coarne|Üç boynuz
+A round back|Un dos rond|Un lomo redondo|Ein runder Rücken|Una schiena rotonda|Okrągły grzbiet|Umas costas redondas|Un spate rotund|Yuvarlak bir sırt
+Sturdy legs|Des pattes solides|Patas robustas|Stämmige Beine|Zampe robuste|Mocne nogi|Patas robustas|Picioare zdravene|Sağlam bacaklar
+Eye and mouth|L'œil et la bouche|El ojo y la boca|Auge und Mund|Occhio e bocca|Oko i pysk|O olho e a boca|Ochiul și gura|Göz ve ağız
+Frill bumps and toes|Les bosses de la collerette et les orteils|Bultos de la gola y dedos|Höcker am Schild und Zehen|Punte del collare e dita|Guzki na kryzie i palce|Altos da gola e dedos|Umflături pe guler și degete|Yakalık çıkıntıları ve parmaklar
+A big arched back|Un grand dos arqué|Un gran lomo arqueado|Ein großer gebogener Rücken|Una grande schiena arcuata|Duży wygięty grzbiet|Umas grandes costas arqueadas|Un spate mare și arcuit|Büyük kemerli bir sırt
+A small head|Une petite tête|Una cabeza pequeña|Ein kleiner Kopf|Una testa piccola|Mała głowa|Uma cabeça pequena|Un cap mic|Küçük bir baş
+Four square legs|Quatre pattes carrées|Cuatro patas cuadradas|Vier eckige Beine|Quattro zampe squadrate|Cztery kwadratowe nogi|Quatro patas quadradas|Patru picioare pătrate|Dört köşeli bacak
+Diamond plates|Des plaques en losange|Placas con forma de rombo|Rautenförmige Platten|Placche a forma di rombo|Płytki w kształcie rombów|Placas em forma de losango|Plăci în formă de romb|Baklava biçimli plakalar
+Tail spikes|Les pointes de la queue|Púas en la cola|Stacheln am Schwanz|Punte sulla coda|Kolce na ogonie|Picos na cauda|Țepi pe coadă|Kuyruk dikenleri
+Eye, smile and toes|L'œil, le sourire et les orteils|Ojo, sonrisa y dedos|Auge, Lächeln und Zehen|Occhio, sorriso e dita|Oko, uśmiech i palce|Olho, sorriso e dedos|Ochi, zâmbet și degete|Göz, gülümseme ve parmaklar
+A long beak and crest|Un long bec et une crête|Un pico largo y una cresta|Ein langer Schnabel und ein Kamm|Un lungo becco e una cresta|Długi dziób i grzebień|Um bico comprido e uma crista|Un cioc lung și o creastă|Uzun bir gaga ve ibik
+Neck and body|Le cou et le corps|El cuello y el cuerpo|Hals und Körper|Collo e corpo|Szyja i ciało|O pescoço e o corpo|Gâtul și corpul|Boyun ve gövde
+The left wing|L'aile gauche|El ala izquierda|Der linke Flügel|L'ala sinistra|Lewe skrzydło|A asa esquerda|Aripa stângă|Sol kanat
+The right wing|L'aile droite|El ala derecha|Der rechte Flügel|L'ala destra|Prawe skrzydło|A asa direita|Aripa dreaptă|Sağ kanat
+Eye and beak line|L'œil et la ligne du bec|El ojo y la línea del pico|Auge und Schnabellinie|Occhio e linea del becco|Oko i linia dzioba|O olho e a linha do bico|Ochiul și linia ciocului|Göz ve gaga çizgisi
+Legs|Les pattes|Las patas|Beine|Le zampe|Nogi|As patas|Picioarele|Bacaklar
+The bottom of an egg|Le bas d'un œuf|La parte de abajo de un huevo|Der untere Teil von einem Ei|Il fondo di un uovo|Dół jajka|A parte de baixo de um ovo|Partea de jos a unui ou|Yumurtanın altı
+The cracked edge|Le bord cassé|El borde roto|Der gezackte Rand|Il bordo rotto|Pęknięty brzeg|A borda partida|Marginea crăpată|Kırık kenar
+A baby head|Une tête de bébé|Una cabeza de bebé|Ein Babykopf|Una testa da cucciolo|Głowa maluszka|Uma cabeça de bebé|Un cap de pui|Bebek başı
+Big eyes and smile|De grands yeux et un sourire|Ojos grandes y sonrisa|Große Augen und Lächeln|Occhi grandi e sorriso|Duże oczy i uśmiech|Olhos grandes e sorriso|Ochi mari și zâmbet|Büyük gözler ve gülümseme
+Little hands|De petites mains|Manos pequeñas|Kleine Hände|Mani piccole|Małe rączki|Mãos pequenas|Mâini mici|Küçük eller
+Spots and a bit of shell|Des taches et un bout de coquille|Manchas y un trozo de cáscara|Flecken und ein Stück Schale|Macchie e un pezzo di guscio|Plamki i kawałek skorupki|Manchas e um pedaço de casca|Pete și o bucată de coajă|Benekler ve bir kabuk parçası
+Back, tummy and tail|Le dos, le ventre et la queue|Lomo, barriga y cola|Rücken, Bauch und Schwanz|Schiena, pancia e coda|Grzbiet, brzuch i ogon|Costas, barriga e cauda|Spate, burtă și coadă|Sırt, karın ve kuyruk
+Two strong legs|Deux pattes costaudes|Dos patas fuertes|Zwei starke Beine|Due zampe forti|Dwie silne nogi|Duas patas fortes|Două picioare puternice|İki güçlü bacak
+Spikes all along|Des pointes tout du long|Púas por todo el lomo|Stacheln am ganzen Rücken|Punte dappertutto|Kolce na całej długości|Picos por todo o lado|Țepi de-a lungul|Boydan boya dikenler
+Bony bumps|Des bosses en os|Bultos de hueso|Knochenhöcker|Gobbe ossute|Kostne guzki|Altos de osso|Umflături osoase|Kemikli çıkıntılar
+A tail like a hammer|Une queue comme un marteau|Una cola como un martillo|Ein Schwanz wie ein Hammer|Una coda come un martello|Ogon jak młotek|Uma cauda como um martelo|O coadă ca un ciocan|Çekiç gibi bir kuyruk
+Leaves to eat|Des feuilles à manger|Hojas para comer|Blätter zum Fressen|Foglie da mangiare|Liście do jedzenia|Folhas para comer|Frunze de mâncat|Yemek için yapraklar
+A big strong leg|Une grosse patte costaude|Una pata grande y fuerte|Ein großes starkes Bein|Una zampa grande e forte|Duża silna noga|Uma pata grande e forte|Un picior mare și puternic|Büyük güçlü bir bacak
+The other leg|L'autre patte|La otra pata|Das andere Bein|L'altra zampa|Druga noga|A outra pata|Celălalt picior|Diğer bacak
+Little arms|De petits bras|Brazos pequeños|Kleine Arme|Braccia piccole|Małe rączki|Braços pequenos|Brațe mici|Küçük kollar
+A big claw|Une grande griffe|Una garra grande|Eine große Kralle|Un grande artiglio|Duży pazur|Uma garra grande|O gheară mare|Büyük bir pençe
+A giant sail|Une voile géante|Una vela gigante|Ein riesiges Segel|Una vela gigante|Ogromny żagiel|Uma vela gigante|O velă uriașă|Dev bir yelken
+Sail lines|Les lignes de la voile|Las líneas de la vela|Linien im Segel|Le linee della vela|Linie na żaglu|As linhas da vela|Liniile velei|Yelken çizgileri
+A long curved crest|Une longue crête courbée|Una cresta larga y curva|Ein langer gebogener Kamm|Una cresta lunga e curva|Długi wygięty grzebień|Uma crista comprida e curva|O creastă lungă și curbată|Uzun kavisli bir ibik
+A row of spikes|Une rangée de pointes|Una fila de púas|Eine Reihe Stacheln|Una fila di punte|Rząd kolców|Uma fila de picos|Un șir de țepi|Bir sıra diken
+A thumbs up|Un pouce levé|Un pulgar arriba|Daumen hoch|Pollice in su|Kciuk w górę|Um polegar para cima|Degetul mare în sus|Başparmak yukarı
+Belly lines|Les lignes du ventre|Líneas en la barriga|Linien am Bauch|Linee sulla pancia|Linie na brzuchu|Linhas na barriga|Linii pe burtă|Karın çizgileri
+A bony dome|Un dôme en os|Una cúpula de hueso|Eine Knochenkuppel|Una cupola di osso|Kostna kopuła|Uma cúpula de osso|O cupolă osoasă|Kemikli bir kubbe
+Bumps|Des bosses|Bultos|Höcker|Le gobbe|Guzki|Altos|Umflături|Çıkıntılar
+A long neck|Un long cou|Un cuello largo|Ein langer Hals|Un collo lungo|Długa szyja|Um pescoço comprido|Un gât lung|Uzun bir boyun
+Body and tail|Le corps et la queue|El cuerpo y la cola|Körper und Schwanz|Corpo e coda|Ciało i ogon|O corpo e a cauda|Corpul și coada|Gövde ve kuyruk
+Big flippers|De grandes nageoires|Aletas grandes|Große Flossen|Grandi pinne|Duże płetwy|Barbatanas grandes|Înotătoare mari|Büyük yüzgeçler
+Bubbles and fish|Des bulles et des poissons|Burbujas y peces|Blasen und Fische|Bolle e pesci|Bąbelki i ryby|Bolhas e peixes|Bule și pești|Baloncuklar ve balıklar
+Seaweed|Des algues|Algas|Seetang|Le alghe|Wodorosty|Algas|Alge|Yosunlar
+A long nose|Un long nez|Una nariz larga|Eine lange Nase|Un naso lungo|Długi nos|Um nariz comprido|Un nas lung|Uzun bir burun
+A smooth body|Un corps lisse|Un cuerpo liso|Ein glatter Körper|Un corpo liscio|Gładkie ciało|Um corpo liso|Un corp neted|Pürüzsüz bir gövde
+A moon shaped tail|Une queue en forme de lune|Una cola con forma de luna|Ein Schwanz wie ein Mond|Una coda a forma di luna|Ogon w kształcie księżyca|Uma cauda em forma de lua|O coadă în formă de lună|Ay şeklinde bir kuyruk
+Fins|Les nageoires|Las aletas|Flossen|Le pinne|Płetwy|As barbatanas|Înotătoarele|Yüzgeçler
+A huge eye|Un œil énorme|Un ojo enorme|Ein riesiges Auge|Un occhio enorme|Ogromne oko|Um olho enorme|Un ochi uriaș|Kocaman bir göz
+Mouth and stripes|La bouche et des rayures|La boca y rayas|Mund und Streifen|Bocca e strisce|Pysk i paski|A boca e riscas|Gura și dungi|Ağız ve çizgiler
+A sail on its back|Une voile sur le dos|Una vela en el lomo|Ein Segel auf dem Rücken|Una vela sulla schiena|Żagiel na grzbiecie|Uma vela nas costas|O velă pe spate|Sırtında bir yelken
+Two horns|Deux cornes|Dos cuernos|Zwei Hörner|Due corna|Dwa rogi|Dois cornos|Două coarne|İki boynuz
+Bumpy skin|Une peau bosselée|Piel con bultos|Bucklige Haut|Pelle bitorzoluta|Guzowata skóra|Pele com altos|Piele cu umflături|Pürüzlü deri
+A spiky frill|Une collerette à pointes|Una gola con púas|Ein stacheliger Nackenschild|Un collare con le punte|Kolczasta kryza|Uma gola com picos|Un guler cu țepi|Dikenli bir yakalık
+A long nose horn|Une longue corne sur le nez|Un cuerno largo en la nariz|Ein langes Horn auf der Nase|Un lungo corno sul naso|Długi róg na nosie|Um corno comprido no nariz|Un corn lung pe nas|Burunda uzun bir boynuz
+A dragonfly|Une libellule|Una libélula|Eine Libelle|Una libellula|Ważka|Uma libélula|O libelulă|Bir yusufçuk
+A big shaggy head|Une grosse tête poilue|Una cabeza grande y peluda|Ein großer zotteliger Kopf|Una grande testa pelosa|Duża kudłata głowa|Uma cabeça grande e peluda|Un cap mare și lățos|Büyük tüylü bir baş
+A long trunk|Une longue trompe|Una trompa larga|Ein langer Rüssel|Una lunga proboscide|Długa trąba|Uma tromba comprida|O trompă lungă|Uzun bir hortum
+Curved tusks|Des défenses courbées|Colmillos curvos|Gebogene Stoßzähne|Zanne curve|Zakrzywione kły|Presas curvas|Colți curbați|Kavisli dişler
+A woolly back|Un dos laineux|Un lomo lanudo|Ein wolliger Rücken|Una schiena lanosa|Wełnisty grzbiet|Umas costas com lã|Un spate lânos|Yünlü bir sırt
+Four thick legs|Quatre grosses pattes|Cuatro patas gruesas|Vier dicke Beine|Quattro zampe grosse|Cztery grube nogi|Quatro patas grossas|Patru picioare groase|Dört kalın bacak
+Ear, eye and hair|L'oreille, l'œil et les poils|Oreja, ojo y pelo|Ohr, Auge und Haare|Orecchio, occhio e pelo|Ucho, oko i włosy|Orelha, olho e pelo|Ureche, ochi și păr|Kulak, göz ve saç
+Woolly lines|Des traits de laine|Líneas de lana|Wollige Linien|Linee di lana|Wełniste kreski|Linhas de lã|Linii lânoase|Yün çizgileri
+The top jaw|La mâchoire du haut|La mandíbula de arriba|Der Oberkiefer|La mascella di sopra|Górna szczęka|O maxilar de cima|Falca de sus|Üst çene
+The bottom jaw|La mâchoire du bas|La mandíbula de abajo|Der Unterkiefer|La mascella di sotto|Dolna szczęka|O maxilar de baixo|Falca de jos|Alt çene
+Eye holes|Les trous des yeux|Los agujeros de los ojos|Augenhöhlen|I buchi degli occhi|Oczodoły|Os buracos dos olhos|Găurile ochilor|Göz delikleri
+Sharp top teeth|Les dents pointues du haut|Dientes afilados arriba|Scharfe Zähne oben|Denti affilati sopra|Ostre górne zęby|Dentes afiados em cima|Dinți ascuțiți sus|Üstte keskin dişler
+Bottom teeth|Les dents du bas|Los dientes de abajo|Zähne unten|I denti di sotto|Dolne zęby|Os dentes de baixo|Dinții de jos|Alt dişler
+The heel|Le talon|El talón|Die Ferse|Il tallone|Pięta|O calcanhar|Călcâiul|Topuk
+The middle toe|Le doigt du milieu|El dedo del medio|Der mittlere Zeh|Il dito centrale|Środkowy palec|O dedo do meio|Degetul din mijloc|Ortadaki parmak
+The side toes|Les doigts de côté|Los dedos de los lados|Die seitlichen Zehen|Le dita laterali|Boczne palce|Os dedos dos lados|Degetele laterale|Yandaki parmaklar
+Cracks in the mud|Des fissures dans la boue|Grietas en el barro|Risse im Schlamm|Crepe nel fango|Pęknięcia w błocie|Fendas na lama|Crăpături în noroi|Çamurda çatlaklar
+Pebbles|Des cailloux|Piedrecitas|Kieselsteine|I sassolini|Kamyki|Pedrinhas|Pietricele|Çakıllar
+The front of the nest|Le devant du nid|La parte de delante del nido|Der vordere Teil vom Nest|Il davanti del nido|Przód gniazda|A frente do ninho|Partea din față a cuibului|Yuvanın önü
+Three big eggs|Trois gros œufs|Tres huevos grandes|Drei große Eier|Tre grandi uova|Trzy duże jajka|Três ovos grandes|Trei ouă mari|Üç büyük yumurta
+A baby popping out|Un bébé qui sort|Un bebé que asoma|Ein Baby schlüpft|Un cucciolo che spunta|Wychodzi maluszek|Um bebé a sair|Un pui care iese|Çıkan bir yavru
+Twigs|Des brindilles|Ramitas|Zweige|I rametti|Gałązki|Galhinhos|Crenguțe|Çalı çırpı
+Two steep sides|Deux pentes raides|Dos laderas empinadas|Zwei steile Seiten|Due lati ripidi|Dwa strome zbocza|Dois lados íngremes|Două laturi abrupte|İki dik yamaç
+Lava running down|La lave qui coule|Lava que baja|Lava fließt herunter|Lava che scende|Spływająca lawa|Lava a escorrer|Lavă care curge|Akan lav
+Whoosh!|Vroum !|¡Zum!|Wusch!|Wush!|Szuuu!|Zum!|Vâjj!|Vızz!
+Flying rocks|Des pierres qui volent|Rocas volando|Fliegende Steine|Rocce volanti|Latające skały|Pedras a voar|Pietre zburătoare|Uçan taşlar
+Smoke|De la fumée|Humo|Rauch|Il fumo|Dym|Fumo|Fum|Duman
+Rocks and cracks|Des pierres et des fissures|Rocas y grietas|Steine und Risse|Rocce e crepe|Skały i pęknięcia|Pedras e fendas|Pietre și crăpături|Taşlar ve çatlaklar
+A big spiral|Une grande spirale|Una gran espiral|Eine große Spirale|Una grande spirale|Duża spirala|Uma espiral grande|O spirală mare|Büyük bir sarmal
+Ridges|Des rainures|Surcos|Rillen|Le scanalature|Prążki|Sulcos|Striații|Oluklar
+Rocking Horse>The legs|Les pattes|Las patas|Die Beine|Le zampe|Nogi|As patas|Picioarele|Bacaklar
+Car,Moon Buggy,Mars Rover,Fire Engine,Digger>The body|La carrosserie|La carrocería|Die Karosserie|La carrozzeria|Nadwozie|A carroçaria|Caroseria|Araç gövdesi
+Magic Lamp,Milkshake>The foot|Le pied|La base|Der Fuß|La base|Podstawka|A base|Baza|Ayak
+Show Jump>Feet|Les pieds|Las bases|Füße|I piedi|Nóżki|As bases|Picioarele|Ayaklar

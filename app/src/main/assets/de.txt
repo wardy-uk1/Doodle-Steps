@@ -1,0 +1,1638 @@
+Trace	Nachmalen
+Free Draw	Frei malen
+My Pictures	Meine Bilder
+Grown-ups	Für Eltern
+Use pen	Stift
+Use finger	Finger
+Your drawings	Deine Bilder
+will go here	kommen hierher
+You can draw with your finger now	Du kannst jetzt mit dem Finger malen
+Only the pen draws now	Jetzt malt nur der Stift
+Back	Zurück
+Favourites	Lieblinge
+Animals	Tiere
+Horses	Pferde
+Dinosaurs	Dinosaurier
+Space	Weltraum
+Fairies and Magic	Feen und Zauber
+Sparkly Things	Glitzersachen
+Nature	Natur
+Vehicles	Fahrzeuge
+Buildings	Gebäude
+Shapes	Formen
+Letters	Buchstaben
+Words	Wörter
+Numbers	Zahlen
+My photos	Meine Fotos
+Use a photo	Foto nehmen
+Easy	Leicht
+Medium	Mittel
+Tricky	Knifflig
+No favourites yet	Noch keine Lieblinge
+Press the heart on a picture to keep it here.	Tippe auf das Herz an einem Bild, um es hier zu behalten.
+Fewer lines	Weniger Linien
+Some lines	Einige Linien
+Lots of lines	Viele Linien
+Trace this one	Dieses nachmalen
+Finding the lines	Linien werden gesucht
+No clear lines in this photo. Try one with a plain background and good light.	Keine klaren Linien in diesem Foto. Nimm eins mit einfachem Hintergrund und gutem Licht.
+Photo {0}	Foto {0}
+Keep it	Behalten
+Throw away	Wegwerfen
+Done	Fertig
+Keep going	Weiter
+Nothing here yet	Hier ist noch nichts
+Pictures you trace or draw are kept here for you.	Deine Bilder werden hier für dich aufbewahrt.
+Throw this picture away for good?	Dieses Bild für immer wegwerfen?
+Draw with a finger	Mit dem Finger malen
+Turn on if the pen is lost or not working. Resting hands will leave marks.	Einschalten, wenn der Stift fehlt oder nicht geht. Aufgelegte Hände hinterlassen Spuren.
+Copy drawings to Photos	Bilder in Fotos kopieren
+Off. Drawings are only kept inside this app.	Aus. Die Bilder bleiben nur in dieser App.
+The last copy didn't work. The tablet may be full.	Die letzte Kopie hat nicht geklappt. Vielleicht ist das Tablet voll.
+Finished drawings are copied by themselves, ready to print or share.	Fertige Bilder werden von selbst kopiert, bereit zum Drucken oder Teilen.
+Copying drawings to Photos	Bilder werden in Fotos kopiert
+Finished drawings are in Photos, in the Doodle Steps folder.	Fertige Bilder sind in Fotos, im Ordner Doodle Steps.
+Yes, remove	Ja, löschen
+Remove	Löschen
+Press again to remove them for good.	Noch einmal drücken, um sie endgültig zu löschen.
+Photo tracings removed. Finished drawings are still in My Pictures.	Fotovorlagen gelöscht. Fertige Bilder sind noch in Meine Bilder.
+Remove photo tracings	Fotovorlagen löschen
+There are none in the Trace list.	Es sind keine in der Liste.
+There is 1 in the Trace list.	Es ist 1 in der Liste.
+There are {0} in the Trace list.	Es sind {0} in der Liste.
+Checking	Wird geprüft
+Update to {0}	Update auf {0}
+Check now	Jetzt prüfen
+You have the newest version.	Sie haben die neueste Version.
+App version {0}	App-Version {0}
+Downloading the update.	Das Update wird geladen.
+A new version is ready.	Eine neue Version ist da.
+New versions appear here.	Neue Versionen erscheinen hier.
+This app never sends drawings or photos anywhere. It only goes online to look for updates.	Diese App verschickt niemals Bilder oder Fotos. Sie geht nur online, um nach Updates zu suchen.
+Android needs your permission first. Press Update to try again.	Android braucht zuerst Ihre Erlaubnis. Drücken Sie noch einmal auf Update.
+No versions have been released yet.	Es gibt noch keine Versionen.
+GitHub is busy. Try again later.	GitHub ist beschäftigt. Versuchen Sie es später.
+No internet. Check the wifi and try again.	Kein Internet. Prüfen Sie das WLAN und versuchen Sie es noch einmal.
+The check didn't work. Try again later.	Die Prüfung hat nicht geklappt. Versuchen Sie es später.
+Allow Doodle Steps to install apps in the tablet's settings, then try again.	Erlauben Sie Doodle Steps in den Einstellungen, Apps zu installieren, und versuchen Sie es noch einmal.
+The download was damaged. Try again.	Der Download war beschädigt. Versuchen Sie es noch einmal.
+The download stopped. Check the wifi and try again.	Der Download wurde unterbrochen. Prüfen Sie das WLAN und versuchen Sie es noch einmal.
+The update didn't install. Try again.	Das Update wurde nicht installiert. Versuchen Sie es noch einmal.
+Press Update when Android asks.	Drücken Sie auf Aktualisieren, wenn Android fragt.
+Updated.	Aktualisiert.
+The update was cancelled.	Das Update wurde abgebrochen.
+The tablet is full. Free some space and try again.	Das Tablet ist voll. Schaffen Sie Platz und versuchen Sie es noch einmal.
+Android couldn't install the update.	Android konnte das Update nicht installieren.
+Use the pen, or pick finger on the home screen	Nimm den Stift oder wähle auf der Startseite den Finger
+You drew your photo!	Du hast dein Foto gemalt!
+You wrote {0}!	Du hast {0} geschrieben!
+{0}. Well done!	{0}. Super gemacht!
+{0}, from memory. Well done!	{0}, aus dem Kopf. Super gemacht!
+Have a good look.	Schau genau hin.
+Have a good look	Schau genau hin
+Change it	Ändern
+Colour it in	Ausmalen
+Try with dots	Mit Punkten
+From memory	Aus dem Kopf
+Draw another	Noch eins
+Undo	Rückgängig
+Voice on	Stimme an
+Voice off	Stimme aus
+This tablet has no {0} voice yet	Das Tablet hat noch keine Stimme für: {0}
+Peek	Gucken
+Finished	Fertig
+Next bit	Weiter
+Draw something first	Mal zuerst etwas
+Show me	Zeig mir
+Do it for me	Mach du es
+Dots	Punkte
+Memory	Merken
+Pencil	Bleistift
+Felt tip	Filzstift
+Paint	Farbe
+Rubber	Radierer
+Fill	Füllen
+Stickers	Sticker
+Blend	Verwischen
+Glitter	Glitzer
+Rub all out	Alles weg
+Rub out the whole picture?	Das ganze Bild wegradieren?
+Mirror	Spiegel
+Simple	Einfach
+Artist	Profi
+Hello!	Hallo!
+Voice: {0}	Stimme: {0}
+Ready. Steps are read out loud.	Bereit. Die Schritte werden vorgelesen.
+Not on this tablet yet. Press to add it.	Noch nicht auf dem Tablet. Zum Hinzufügen drücken.
+Voices	Stimmen
+Open the tablet's settings and look for Text-to-speech.	Öffnen Sie die Einstellungen und suchen Sie nach Sprachausgabe.
+Big {0}	Großes {0}
+Little {0}	Kleines {0}
+Write {0}	Schreib {0}
+Draw {0}	Mal die {0}
+First the {0}	Zuerst die {0}
+Then the {0}	Dann die {0}
+The biggest shapes	Die größten Formen
+More big shapes	Noch mehr große Formen
+Medium lines	Mittlere Linien
+Smaller lines	Kleinere Linien
+Little details	Kleine Details
+The last bits	Die letzten Striche
+Cat	Katze
+Dog	Hund
+Fish	Fisch
+Rabbit	Hase
+Owl	Eule
+Elephant	Elefant
+Turtle	Schildkröte
+Lion	Löwe
+Butterfly	Schmetterling
+Penguin	Pinguin
+Giraffe	Giraffe
+Hedgehog	Igel
+Snail	Schnecke
+Bee	Biene
+Ladybird	Marienkäfer
+Dolphin	Delfin
+Frog	Frosch
+Pig	Schwein
+Bear	Bär
+Panda	Panda
+Koala	Koala
+Monkey	Affe
+Mouse	Maus
+Duck	Ente
+Chick	Küken
+Cow	Kuh
+Sheep	Schaf
+Fox	Fuchs
+Crab	Krabbe
+Octopus	Krake
+Whale	Wal
+Shark	Hai
+Snake	Schlange
+Jellyfish	Qualle
+Flamingo	Flamingo
+Parrot	Papagei
+Squirrel	Eichhörnchen
+Caterpillar	Raupe
+Long Neck	Langhals
+T-Rex	T-Rex
+Triceratops	Triceratops
+Stegosaurus	Stegosaurus
+Pterodactyl	Pterodaktylus
+Baby Dino	Baby-Dino
+Ankylosaurus	Ankylosaurus
+Brachiosaurus	Brachiosaurus
+Velociraptor	Velociraptor
+Spinosaurus	Spinosaurus
+Parasaurolophus	Parasaurolophus
+Diplodocus	Diplodocus
+Iguanodon	Iguanodon
+Pachycephalosaurus	Pachycephalosaurus
+Plesiosaur	Plesiosaurier
+Ichthyosaur	Ichthyosaurier
+Dimetrodon	Dimetrodon
+Carnotaurus	Carnotaurus
+Styracosaurus	Styracosaurus
+Little Compy	Kleiner Compy
+Woolly Mammoth	Wollhaarmammut
+Dinosaur Skull	Dino-Schädel
+Dinosaur Footprint	Dino-Fußabdruck
+Dinosaur Nest	Dino-Nest
+Volcano	Vulkan
+Ammonite	Ammonit
+Car	Auto
+Train	Zug
+Aeroplane	Flugzeug
+Rocket	Rakete
+Tractor	Traktor
+Sailing Boat	Segelboot
+Double Decker Bus	Doppeldeckerbus
+Lorry	Lastwagen
+Fire Engine	Feuerwehrauto
+Police Car	Polizeiauto
+Ambulance	Krankenwagen
+Digger	Bagger
+Helicopter	Hubschrauber
+Hot Air Balloon	Heißluftballon
+Bicycle	Fahrrad
+Motorbike	Motorrad
+Scooter	Roller
+Submarine	U-Boot
+Big Ship	Großes Schiff
+Racing Car	Rennauto
+Ice Cream Van	Eiswagen
+Bin Lorry	Müllauto
+Crane	Kran
+Dumper Truck	Kipplaster
+Caravan	Wohnwagen
+Monster Truck	Monstertruck
+House	Haus
+Castle	Burg
+Lighthouse	Leuchtturm
+Windmill	Windmühle
+Skyscrapers	Wolkenkratzer
+Tent	Zelt
+Igloo	Iglu
+Barn	Scheune
+Church	Kirche
+School	Schule
+Sweet Shop	Süßwarenladen
+Tree House	Baumhaus
+Pyramids	Pyramiden
+Big Bridge	Große Brücke
+Clock Tower	Uhrturm
+Log Cabin	Blockhütte
+Greenhouse	Gewächshaus
+Ancient Temple	Alter Tempel
+Spooky House	Gruselhaus
+Pagoda	Pagode
+Beach Huts	Strandhäuschen
+Bird House	Vogelhaus
+Dog House	Hundehütte
+Airport Control Tower	Flughafenturm
+Flower	Blume
+Sunflower	Sonnenblume
+Tree	Baum
+Toadstool	Fliegenpilz
+Rainbow	Regenbogen
+Sunshine	Sonne
+Cactus	Kaktus
+Autumn Leaf	Herbstblatt
+Rose	Rose
+Tulips	Tulpen
+Daisies	Gänseblümchen
+Dandelion Clock	Pusteblume
+Water Lily	Seerose
+Pine Tree	Tanne
+Desert Island	Einsame Insel
+Acorns	Eicheln
+Apple	Apfel
+Pear	Birne
+Strawberry	Erdbeere
+Cherries	Kirschen
+Pumpkin	Kürbis
+Snowflake	Schneeflocke
+Rain Cloud	Regenwolke
+Mountains	Berge
+Spider Web	Spinnennetz
+Bird's Nest	Vogelnest
+Sea Shell	Muschel
+Campfire	Lagerfeuer
+Fairy	Fee
+Unicorn	Einhorn
+Mermaid	Meerjungfrau
+Dragon	Drache
+Magic Wand	Zauberstab
+Fairy House	Feenhaus
+Wizard Hat	Zauberhut
+Baby Dragon	Baby-Drache
+Wizard	Zauberer
+Friendly Witch	Nette Hexe
+Garden Gnome	Gartenzwerg
+Magic Potion	Zaubertrank
+Crystal Ball	Kristallkugel
+Spell Book	Zauberbuch
+Broomstick	Hexenbesen
+Bubbling Cauldron	Blubbernder Kessel
+Magic Lamp	Wunderlampe
+Flying Carpet	Fliegender Teppich
+Phoenix	Phönix
+Fairy Door	Feentür
+Magic Mirror	Zauberspiegel
+Treasure Chest	Schatztruhe
+Beanstalk	Bohnenranke
+Enchanted Tree	Zauberbaum
+Friendly Sea Monster	Nettes Seeungeheuer
+Baby Unicorn	Baby-Einhorn
+Friendly Ghost	Nettes Gespenst
+Horse	Pferd
+Pony	Pony
+Rocking Horse	Schaukelpferd
+Horseshoe	Hufeisen
+Foal	Fohlen
+Galloping Horse	Galoppierendes Pferd
+Jumping Horse	Springendes Pferd
+Winged Horse	Geflügeltes Pferd
+Carousel Horse	Karussellpferd
+Zebra	Zebra
+Donkey	Esel
+Fluffy Pony	Flauschiges Pony
+Grazing Horse	Grasendes Pferd
+Horse Face	Pferdegesicht
+Hobby Horse	Steckenpferd
+Chess Knight	Springer beim Schach
+Horse Cart	Pferdewagen
+Stable	Stall
+Saddle	Sattel
+Riding Hat	Reithelm
+Riding Boot	Reitstiefel
+Winner's Rosette	Siegerschleife
+Show Jump	Springhindernis
+Crunchy Carrot	Knackige Karotte
+Princess	Prinzessin
+Crown	Krone
+Party Dress	Partykleid
+Ballet Shoes	Ballettschuhe
+Big Bow	Große Schleife
+Handbag	Handtasche
+Cupcake	Cupcake
+Ice Cream	Eis
+Diamond Ring	Diamantring
+Teddy Bear	Teddybär
+Necklace	Halskette
+Perfume Bottle	Parfümflasche
+Nail Varnish	Nagellack
+Lipstick	Lippenstift
+Hairbrush	Haarbürste
+Sparkly Shoe	Glitzerschuh
+Heart Sunglasses	Herz-Sonnenbrille
+Ballet Tutu	Ballett-Tutu
+Birthday Cake	Geburtstagstorte
+Doughnut	Donut
+Lollipop	Lutscher
+Milkshake	Milchshake
+Present	Geschenk
+Heart Balloons	Herzballons
+Charm Bracelet	Bettelarmband
+Love Letter	Liebesbrief
+Snow Globe	Schneekugel
+Fancy Teacup	Feine Teetasse
+Sun Hat	Sonnenhut
+Circle	Kreis
+Square	Quadrat
+Triangle	Dreieck
+Rectangle	Rechteck
+Star	Stern
+Heart	Herz
+Oval	Oval
+Pentagon	Fünfeck
+Hexagon	Sechseck
+Octagon	Achteck
+Diamond	Raute
+Semicircle	Halbkreis
+Crescent	Halbmond
+Cross	Kreuz
+Arrow	Pfeil
+Teardrop	Tropfen
+Trapezium	Trapez
+Parallelogram	Parallelogramm
+Kite	Drachen
+Ring	Ring
+Spiral	Spirale
+Zigzag	Zickzack
+Wavy Line	Wellenlinie
+Cube	Würfel
+Cylinder	Zylinder
+Cone	Kegel
+Astronaut	Astronaut
+Rocket Ship	Raumschiff
+Flying Saucer	Fliegende Untertasse
+Ringed Planet	Ringplanet
+Earth	Die Erde
+The Moon	Der Mond
+Sleepy Moon	Schläfriger Mond
+Shooting Star	Sternschnuppe
+Comet	Komet
+Friendly Alien	Netter Außerirdischer
+Space Station	Raumstation
+Satellite	Satellit
+Moon Buggy	Mondauto
+Telescope	Teleskop
+Space Shuttle	Raumfähre
+Moon Lander	Mondlandefähre
+Spiral Galaxy	Spiralgalaxie
+Solar System	Sonnensystem
+Space Robot	Weltraumroboter
+Space Helmet	Raumhelm
+Space Dog	Weltraumhund
+Stripy Planet	Streifenplanet
+Star Pattern	Sternbild
+Mars Rover	Marsroboter
+Asteroids	Asteroiden
+A big round head	Ein großer runder Kopf
+Two pointy ears	Zwei spitze Ohren
+Eyes, nose and smile	Augen, Nase und Lächeln
+Whiskers	Schnurrhaare
+A curvy body	Ein geschwungener Körper
+Paws and a tail	Pfoten und Schwanz
+The top of the head	Der obere Teil vom Kopf
+Two floppy ears	Zwei Schlappohren
+Cheeks and chin	Wangen und Kinn
+Eyes, nose and mouth	Augen, Nase und Mund
+The body	Der Körper
+Legs, collar and tail	Beine, Halsband und Schwanz
+A big oval body	Ein großer ovaler Körper
+A swishy tail	Eine Schwanzflosse
+Fins, top and bottom	Flossen, oben und unten
+Eye, smile and gill	Auge, Lächeln und Kieme
+Scales	Schuppen
+Bubbles	Blasen
+A round head	Ein runder Kopf
+Two long ears	Zwei lange Ohren
+Eyes, nose and teeth	Augen, Nase und Zähne
+A round body	Ein runder Körper
+Big feet	Große Füße
+Arms and whiskers	Arme und Schnurrhaare
+An egg-shaped body	Ein Körper wie ein Ei
+Two ear tufts	Zwei Federohren
+Great big eyes	Riesengroße Augen
+A pointy beak	Ein spitzer Schnabel
+Two wings	Zwei Flügel
+Feathers	Federn
+Feet on a branch	Füße auf einem Ast
+Head and trunk	Kopf und Rüssel
+A big floppy ear	Ein großes Schlappohr
+A curved back	Ein runder Rücken
+Legs and tummy	Beine und Bauch
+Eye and trunk lines	Auge und Rüsselfalten
+Tail and toes	Schwanz und Zehen
+A dome shell	Ein gewölbter Panzer
+The bottom of the shell	Der untere Rand vom Panzer
+Head and neck	Kopf und Hals
+Legs and tail	Beine und Schwanz
+Shell pattern	Das Muster vom Panzer
+Eye and smile	Auge und Lächeln
+A round face	Ein rundes Gesicht
+A fluffy mane	Eine flauschige Mähne
+Two ears	Zwei Ohren
+Eyes and nose	Augen und Nase
+A smiley mouth	Ein lächelnder Mund
+Whiskers and dots	Schnurrhaare und Punkte
+Head and long body	Kopf und langer Körper
+Top wings	Die oberen Flügel
+Bottom wings	Die unteren Flügel
+Curly feelers	Gekringelte Fühler
+Pretty patterns	Hübsche Muster
+A tall round body	Ein großer runder Körper
+A white tummy	Ein weißer Bauch
+Eyes and beak	Augen und Schnabel
+Two flippers	Zwei Flossen
+A long face	Ein langes Gesicht
+A long, long neck	Ein langer, langer Hals
+Four legs	Vier Beine
+Horns and ear	Hörner und Ohr
+Eye, nose and tail	Auge, Nase und Schwanz
+Spots	Flecken
+A pointy face	Ein spitzes Gesicht
+A spiky back	Ein stacheliger Rücken
+A flat tummy	Ein flacher Bauch
+Eye, nose and smile	Auge, Nase und Lächeln
+An ear and little feet	Ein Ohr und kleine Füße
+More spikes	Noch mehr Stacheln
+A round shell	Ein rundes Haus
+A swirl inside	Innen ein Kringel
+A long foot	Ein langer Fuß
+Two eyes on stalks	Zwei Augen auf Stielen
+A smile and some grass	Ein Lächeln und etwas Gras
+A fat oval body	Ein dicker ovaler Körper
+Stripes	Streifen
+Feelers and sting	Fühler und Stachel
+A loopy trail	Eine Spur mit Schleifen
+A little head	Ein kleiner Kopf
+A line down the middle	Eine Linie in der Mitte
+Eyes and feelers	Augen und Fühler
+Six legs	Sechs Beine
+A long curved back	Ein langer runder Rücken
+The tummy	Der Bauch
+A big tail	Ein großer Schwanz
+Two fins	Zwei Flossen
+Splashy waves	Spritzende Wellen
+A wide head	Ein breiter Kopf
+Two bulging eyes	Zwei Glupschaugen
+A huge smile	Ein riesiges Lächeln
+Back legs	Hinterbeine
+Front legs	Vorderbeine
+A big round nose	Eine große runde Nase
+Eyes	Augen
+A happy mouth	Ein fröhlicher Mund
+Rosy cheeks	Rosige Wangen
+Nose and smile	Nase und Lächeln
+A big body	Ein großer Körper
+A round tummy	Ein runder Bauch
+Arms and feet	Arme und Füße
+Black ears	Schwarze Ohren
+Eye patches	Flecken um die Augen
+Arms and legs	Arme und Beine
+Some bamboo	Etwas Bambus
+Fluffy ears	Flauschige Ohren
+A big nose	Eine große Nase
+The tree	Der Baum
+Leaves	Blätter
+Big ears	Große Ohren
+A heart shaped face	Ein Gesicht wie ein Herz
+Eyes, nose and grin	Augen, Nase und Grinsen
+Long arms	Lange Arme
+Legs and a curly tail	Beine und ein Ringelschwanz
+A banana	Eine Banane
+Two giant ears	Zwei riesige Ohren
+Paws and feet	Pfoten und Füße
+Tail and cheese	Schwanz und Käse
+A flat beak	Ein flacher Schnabel
+A wing	Ein Flügel
+Eye and feathers	Auge und Federn
+Water	Wasser
+A round fluffy body	Ein runder flauschiger Körper
+A tiny beak	Ein winziger Schnabel
+Little wings	Kleine Flügel
+Feathers on top	Federn obendrauf
+Thin legs	Dünne Beine
+A wide pink nose	Eine breite rosa Nase
+Ears and horns	Ohren und Hörner
+Eyes and mouth	Augen und Mund
+A patch	Ein Fleck
+Collar and bell	Halsband und Glocke
+A daisy	Ein Gänseblümchen
+A woolly body	Ein wolliger Körper
+A smooth face	Ein glattes Gesicht
+Woolly hair	Wollige Haare
+Tall ears	Hohe Ohren
+Cheeks and nose	Wangen und Nase
+A sitting body	Ein sitzender Körper
+White chest and legs	Weiße Brust und Beine
+A bushy tail	Ein buschiger Schwanz
+A wide shell	Ein breiter Panzer
+Eyes on stalks	Stielaugen
+Strong arms	Starke Arme
+Snappy claws	Schnappende Scheren
+A happy smile	Ein fröhliches Lächeln
+Friendly eyes	Freundliche Augen
+A smile	Ein Lächeln
+Curly arms	Gekringelte Arme
+More curly arms	Noch mehr gekringelte Arme
+Two in the middle	Zwei in der Mitte
+Suckers	Saugnäpfe
+A huge body	Ein riesiger Körper
+Tummy line	Die Bauchlinie
+Eye and fin	Auge und Flosse
+Tummy stripes	Streifen am Bauch
+Water spout	Die Wasserfontäne
+The tail	Der Schwanz
+A long body	Ein langer Körper
+Aeroplane>A long body	Ein langer Rumpf
+Aeroplane>The tail	Das Heck
+Space Shuttle>The tail	Das Heck
+The big fin	Die große Flosse
+Side fins	Seitenflossen
+Eye and gills	Auge und Kiemen
+Teeth	Zähne
+A wiggly body	Ein Schlängelkörper
+Eyes and tongue	Augen und Zunge
+A smooth dome	Eine glatte Kuppel
+A wavy edge	Ein welliger Rand
+Long wavy arms	Lange wellige Arme
+A sleepy face	Ein schläfriges Gesicht
+A fluffy body	Ein flauschiger Körper
+A long bendy neck	Ein langer gebogener Hals
+A curved beak	Ein gebogener Schnabel
+One long leg	Ein langes Bein
+The tucked up leg	Das angezogene Bein
+Wing and eye	Flügel und Auge
+Head and body	Kopf und Körper
+A hooked beak	Ein krummer Schnabel
+The wing	Der Flügel
+Long tail feathers	Lange Schwanzfedern
+A perch	Eine Stange
+A giant curly tail	Ein riesiger gekringelter Schwanz
+Eye, nose and cheek	Auge, Nase und Wange
+Holding an acorn	Es hält eine Eichel
+Feet	Füße
+Two round bumps	Zwei runde Hügel
+Two more	Noch zwei
+The last one	Der letzte
+Eyes, smile and feelers	Augen, Lächeln und Fühler
+Lots of little feet	Viele kleine Füße
+A tasty leaf	Ein leckeres Blatt
+The other legs	Die anderen Beine
+A flowing mane	Eine wehende Mähne
+A long tail	Ein langer Schwanz
+Eye, nose and hooves	Auge, Nase und Hufe
+A bridle	Ein Zaumzeug
+Hearts	Herzen
+A curved rocker	Eine gebogene Kufe
+Back and tummy	Rücken und Bauch
+The legs	Die Beine
+Mane and tail	Mähne und Schweif
+Saddle and eye	Sattel und Auge
+The outside	Außen
+The inside	Innen
+Join the ends	Verbinde die Enden
+Nail holes	Löcher für die Nägel
+Flowers and a heart	Blumen und ein Herz
+Neck and head	Hals und Kopf
+Two front and back legs	Ein Vorderbein und ein Hinterbein
+Ears and tail	Ohren und Schweif
+Butterfly friend	Ein Schmetterlingsfreund
+Dust clouds	Staubwolken
+The jump	Das Hindernis
+A feathery wing	Ein gefiederter Flügel
+A twisty pole	Eine gedrehte Stange
+A pretty saddle	Ein hübscher Sattel
+A shaggy fringe	Zottelige Stirnfransen
+Grass and flowers	Gras und Blumen
+The nose	Die Nase
+Kind eyes	Liebe Augen
+A swishy fringe	Schwungvolle Stirnfransen
+The neck	Der Hals
+Magic Potion>The neck	Der Flaschenhals
+Perfume Bottle>The neck	Der Flaschenhals
+A blaze and bridle	Eine Blesse und das Zaumzeug
+An ear	Ein Ohr
+A woolly mane	Eine wollige Mähne
+A long stick	Ein langer Stock
+Reins and wheels	Zügel und Räder
+The base	Der Sockel
+The back of the neck	Der Nacken
+The chest	Die Brust
+An ear and mane	Ein Ohr und die Mähne
+The cart	Der Wagen
+Two big wheels	Zwei große Räder
+Spokes	Speichen
+Hay on top	Heu obendrauf
+The pole	Die Stange
+Planks	Bretter
+A lucky horseshoe	Ein Glückshufeisen
+A big roof	Ein großes Dach
+The opening	Die Öffnung
+A horse looking out	Ein Pferd schaut heraus
+Window and hay	Fenster und Heu
+A horseshoe	Ein Hufeisen
+The seat	Der Sitz
+The strap	Der Riemen
+The stirrup	Der Steigbügel
+A blanket	Eine Decke
+Stitches	Nähte
+A round top	Ein rundes Oberteil
+The brim	Die Krempe
+A button on top	Ein Knopf obendrauf
+The chin strap	Der Kinnriemen
+A little ribbon	Ein kleines Band
+The tall leg	Der hohe Schaft
+The foot	Der Fuß
+The sole	Die Sohle
+Strap and buckle	Riemen und Schnalle
+A spur	Ein Sporn
+A frilly edge	Ein Rüschenrand
+Another frill	Noch eine Rüsche
+Two ribbons	Zwei Bänder
+Number one	Die Nummer eins
+Two posts	Zwei Pfosten
+Three poles	Drei Stangen
+Flower tubs	Blumenkübel
+One side	Eine Seite
+Leafy top	Oben Blätter
+An apple as well	Und noch ein Apfel
+Head and long neck	Kopf und langer Hals
+A humpy back	Ein buckliger Rücken
+Tail and tummy	Schwanz und Bauch
+Thick legs	Dicke Beine
+Spots and toes	Flecken und Zehen
+A huge head	Ein riesiger Kopf
+The jaw	Der Kiefer
+Back and tail	Rücken und Schwanz
+Chest and tummy	Brust und Bauch
+A strong leg	Ein starkes Bein
+The other foot	Der andere Fuß
+Tiny arms	Winzige Arme
+Eye, teeth and stripes	Auge, Zähne und Streifen
+A bony frill	Ein Nackenschild
+The face	Das Gesicht
+Three horns	Drei Hörner
+A round back	Ein runder Rücken
+Sturdy legs	Stämmige Beine
+Eye and mouth	Auge und Mund
+Frill bumps and toes	Höcker am Schild und Zehen
+A big arched back	Ein großer gebogener Rücken
+A small head	Ein kleiner Kopf
+Four square legs	Vier eckige Beine
+Diamond plates	Rautenförmige Platten
+Tail spikes	Stacheln am Schwanz
+Eye, smile and toes	Auge, Lächeln und Zehen
+A long beak and crest	Ein langer Schnabel und ein Kamm
+Neck and body	Hals und Körper
+The left wing	Der linke Flügel
+The right wing	Der rechte Flügel
+Eye and beak line	Auge und Schnabellinie
+Legs	Beine
+The bottom of an egg	Der untere Teil von einem Ei
+The cracked edge	Der gezackte Rand
+A baby head	Ein Babykopf
+Big eyes and smile	Große Augen und Lächeln
+Little hands	Kleine Hände
+Spots and a bit of shell	Flecken und ein Stück Schale
+Back, tummy and tail	Rücken, Bauch und Schwanz
+Two strong legs	Zwei starke Beine
+Spikes all along	Stacheln am ganzen Rücken
+Bony bumps	Knochenhöcker
+A tail like a hammer	Ein Schwanz wie ein Hammer
+Leaves to eat	Blätter zum Fressen
+A big strong leg	Ein großes starkes Bein
+The other leg	Das andere Bein
+Little arms	Kleine Arme
+A big claw	Eine große Kralle
+A giant sail	Ein riesiges Segel
+Sail lines	Linien im Segel
+A long curved crest	Ein langer gebogener Kamm
+A row of spikes	Eine Reihe Stacheln
+A thumbs up	Daumen hoch
+Belly lines	Linien am Bauch
+A bony dome	Eine Knochenkuppel
+Bumps	Höcker
+A long neck	Ein langer Hals
+Body and tail	Körper und Schwanz
+Big flippers	Große Flossen
+Bubbles and fish	Blasen und Fische
+Seaweed	Seetang
+A long nose	Eine lange Nase
+A smooth body	Ein glatter Körper
+A moon shaped tail	Ein Schwanz wie ein Mond
+Fins	Flossen
+A huge eye	Ein riesiges Auge
+Mouth and stripes	Mund und Streifen
+A sail on its back	Ein Segel auf dem Rücken
+Two horns	Zwei Hörner
+Bumpy skin	Bucklige Haut
+A spiky frill	Ein stacheliger Nackenschild
+A long nose horn	Ein langes Horn auf der Nase
+A dragonfly	Eine Libelle
+A big shaggy head	Ein großer zotteliger Kopf
+A long trunk	Ein langer Rüssel
+Curved tusks	Gebogene Stoßzähne
+A woolly back	Ein wolliger Rücken
+Four thick legs	Vier dicke Beine
+Ear, eye and hair	Ohr, Auge und Haare
+Woolly lines	Wollige Linien
+The top jaw	Der Oberkiefer
+The bottom jaw	Der Unterkiefer
+Eye holes	Augenhöhlen
+Sharp top teeth	Scharfe Zähne oben
+Bottom teeth	Zähne unten
+The heel	Die Ferse
+The middle toe	Der mittlere Zeh
+The side toes	Die seitlichen Zehen
+Cracks in the mud	Risse im Schlamm
+Pebbles	Kieselsteine
+The front of the nest	Der vordere Teil vom Nest
+Three big eggs	Drei große Eier
+A baby popping out	Ein Baby schlüpft
+Twigs	Zweige
+Two steep sides	Zwei steile Seiten
+Lava running down	Lava fließt herunter
+Whoosh!	Wusch!
+Flying rocks	Fliegende Steine
+Smoke	Rauch
+Rocks and cracks	Steine und Risse
+A big spiral	Eine große Spirale
+Ridges	Rillen
+Rocking Horse>The legs	Die Beine
+Car>The body	Die Karosserie
+Moon Buggy>The body	Die Karosserie
+Mars Rover>The body	Die Karosserie
+Fire Engine>The body	Die Karosserie
+Digger>The body	Die Karosserie
+Magic Lamp>The foot	Der Fuß
+Milkshake>The foot	Der Fuß
+Show Jump>Feet	Füße
+The roof	Das Dach
+Two wheels	Zwei Räder
+Hubcaps	Radkappen
+Windows	Fenster
+Lights and handle	Lichter und Türgriff
+The boiler	Der Kessel
+The cab	Das Führerhaus
+Chimney and dome	Schornstein und Kuppel
+Wheels	Räder
+Window and buffer	Fenster und Puffer
+Puffs of steam	Dampfwolken
+The track	Die Schienen
+The big wing	Der große Flügel
+The far wing	Der hintere Flügel
+A little cloud	Eine kleine Wolke
+A pointy body	Ein spitzer Körper
+A round window	Ein rundes Fenster
+The engine	Der Motor
+Whoosh! Flames	Wusch! Flammen
+Stripe and stars	Streifen und Sterne
+A huge back wheel	Ein riesiges Hinterrad
+A small front wheel	Ein kleines Vorderrad
+The bonnet	Die Motorhaube
+Window and chimney	Fenster und Auspuff
+Grille and light	Kühlergrill und Licht
+The hull	Der Rumpf
+A tall mast	Ein hoher Mast
+A big sail	Ein großes Segel
+A small sail	Ein kleines Segel
+A flag and portholes	Eine Fahne und Bullaugen
+Waves	Wellen
+A long trailer	Ein langer Anhänger
+Lots of wheels	Viele Räder
+Light, handle and pattern	Licht, Griff und Muster
+The big body	Der große Aufbau
+The top windows	Die oberen Fenster
+The bottom windows	Die unteren Fenster
+Driver and stripe	Fahrer und Streifen
+Lights and sign	Lichter und Schild
+The cab windows	Die Fenster vom Führerhaus
+A long ladder	Eine lange Leiter
+Flashing light	Das Blinklicht
+Flashing lights	Blinklichter
+Doors and hose	Türen und Schlauch
+Stripe and lights	Streifen und Lichter
+The bottom of the car	Der untere Teil vom Auto
+Checks and lights	Karos und Lichter
+The back	Hinten
+The front	Vorne
+Window and door	Fenster und Tür
+A big cross	Ein großes Kreuz
+The tracks	Die Ketten
+Little wheels	Kleine Räder
+A long arm	Ein langer Arm
+The bucket	Die Schaufel
+A pile of mud	Ein Haufen Matsch
+Exhaust and bolts	Auspuff und Schrauben
+The big window	Das große Fenster
+The top blades	Die Rotorblätter oben
+The tail blades	Die Rotorblätter am Heck
+Landing skids	Die Landekufen
+Door and stripe	Tür und Streifen
+A giant balloon	Ein riesiger Ballon
+Curvy stripes	Gebogene Streifen
+The ropes	Die Seile
+The basket	Der Korb
+Basket weave	Das Korbmuster
+Clouds and birds	Wolken und Vögel
+The frame	Der Rahmen
+The front fork	Die Vordergabel
+Handlebars and seat	Lenker und Sattel
+Pedals	Pedale
+A bell and basket	Eine Klingel und ein Korb
+Two fat wheels	Zwei dicke Räder
+Inside the wheels	In den Rädern
+The tank and seat	Tank und Sitz
+Light and mudguard	Licht und Schutzblech
+Flames on the tank	Flammen auf dem Tank
+Two small wheels	Zwei kleine Räder
+The board	Das Trittbrett
+The tall pole	Die hohe Stange
+The handlebars	Der Lenker
+Back brake and stars	Hintere Bremse und Sterne
+The path	Der Weg
+A long round body	Ein langer runder Körper
+The periscope	Das Periskop
+Portholes	Bullaugen
+The propeller	Der Propeller
+Fish and seaweed	Fische und Seetang
+The first deck	Das erste Deck
+The second deck	Das zweite Deck
+Two funnels	Zwei Schornsteine
+Puffs of smoke	Rauchwolken
+Lots of windows	Viele Fenster
+The anchor	Der Anker
+A low body	Eine flache Karosserie
+The driver	Der Fahrer
+The back wing	Der Heckflügel
+Number and stripes	Nummer und Streifen
+A chequered flag	Eine Zielflagge
+Wheel middles	Die Mitte der Räder
+The van	Der Wagen
+The serving window	Das Verkaufsfenster
+The front window	Die Windschutzscheibe
+A giant ice cream	Ein riesiges Eis
+Hearts and light	Herzen und Licht
+The big back	Der große hintere Teil
+Window and light	Fenster und Licht
+Lines on the back	Linien hinten
+The lifting arms	Die Hebearme
+A wheelie bin	Eine Mülltonne
+A recycling sign	Ein Recyclingzeichen
+The tall tower	Der hohe Turm
+Zigzag inside	Zickzack innen
+The long arm	Der lange Arm
+Zigzag on the arm	Zickzack am Arm
+The hook	Der Haken
+Lifting a box	Er hebt eine Kiste
+Weight and ground	Gewicht und Boden
+The tipping back	Die Kippmulde
+Three huge wheels	Drei riesige Räder
+A pile of rocks	Ein Haufen Steine
+Lines and light	Linien und Licht
+The caravan	Der Wohnwagen
+One wheel	Ein Rad
+The hubcap	Die Radkappe
+The windows	Die Fenster
+Curtains	Vorhänge
+Stripe and tow bar	Streifen und Deichsel
+Bunting and grass	Wimpel und Gras
+Two enormous wheels	Zwei gigantische Räder
+Chunky tyres	Dicke Reifen
+The truck body	Die Karosserie
+Springs	Federn vom Fahrwerk
+Flames	Flammen
+Lights on top	Lichter auf dem Dach
+A big square	Ein großes Quadrat
+A pointy roof	Ein spitzes Dach
+The door	Die Tür
+Two windows	Zwei Fenster
+A chimney	Ein Schornstein
+Smoke and flowers	Rauch und Blumen
+Two tall towers	Zwei hohe Türme
+Pointy tower roofs	Spitze Turmdächer
+The wall	Die Mauer
+The big gate	Das große Tor
+Flags	Fahnen
+A tall tower	Ein hoher Turm
+The balcony	Der Balkon
+The light room	Der Lampenraum
+Stripes and door	Streifen und Tür
+Light beams	Lichtstrahlen
+Rocks and sea	Felsen und Meer
+The tower	Der Turm
+The dome top	Das Kuppeldach
+The middle	Die Mitte
+Two sails	Zwei Flügel
+Two more sails	Noch zwei Flügel
+Door and windows	Tür und Fenster
+Hills	Hügel
+The tallest one	Der höchste
+The pointy top	Die Spitze
+Two shorter ones	Zwei kleinere
+Windows in the middle	Fenster in der Mitte
+Windows each side	Fenster an den Seiten
+Doors	Türen
+The street	Die Straße
+A big triangle	Ein großes Dreieck
+The poles	Die Stangen
+Ropes and pegs	Schnüre und Heringe
+Trees behind	Bäume dahinter
+A campfire	Ein Lagerfeuer
+A big dome	Eine große Kuppel
+The doorway	Der Eingang
+Curved lines	Gebogene Linien
+Snow bricks	Schneeziegel
+The snowy ground	Der verschneite Boden
+Snowy ground	Verschneiter Boden
+A penguin friend	Ein Pinguinfreund
+Snowflakes	Schneeflocken
+A bendy roof	Ein geknicktes Dach
+Big doors	Große Türen
+Crosses on the doors	Kreuze auf den Türen
+The hay loft	Der Heuboden
+A fence	Ein Zaun
+Ground and a weather vane	Boden und ein Wetterhahn
+The walls	Die Wände
+The hall	Das Kirchenschiff
+The hall roof	Das Dach vom Kirchenschiff
+The steeple	Die Turmspitze
+A cross and clock	Ein Kreuz und eine Uhr
+Arched windows	Bogenfenster
+The path and trees	Der Weg und Bäume
+The big middle	Die große Mitte
+The two sides	Die zwei Seiten
+Roofs	Dächer
+The bell	Die Glocke
+Double doors	Eine Doppeltür
+The sign	Das Schild
+A flag and path	Eine Fahne und ein Weg
+The shop	Der Laden
+A stripy awning	Eine gestreifte Markise
+Wavy edge	Welliger Rand
+Sweets in the window	Süßigkeiten im Fenster
+Pavement and flowers	Gehweg und Blumen
+The house	Das Haus
+The floor	Der Boden
+A ladder	Eine Leiter
+A swing	Eine Schaukel
+Door and window	Tür und Fenster
+The biggest pyramid	Die größte Pyramide
+Another behind	Noch eine dahinter
+Stone lines	Steinlinien
+Little bricks	Kleine Ziegel
+A camel	Ein Kamel
+Desert sand	Wüstensand
+The sun	Die Sonne
+The road	Die Straße
+The big curve	Der große Bogen
+The side curves	Die seitlichen Bögen
+Straight cables	Gerade Seile
+Cars	Autos
+Water and a boat	Wasser und ein Boot
+The clock part	Der Teil mit der Uhr
+The clock	Die Uhr
+Long windows	Lange Fenster
+The town	Die Stadt
+Birds	Vögel
+The snowy roof	Das verschneite Dach
+Log lines	Baumstammlinien
+Log ends	Die Enden der Baumstämme
+Chimney and smoke	Schornstein und Rauch
+Trees and ground	Bäume und Boden
+Glass panes	Glasscheiben
+Plants inside	Pflanzen drinnen
+Pots outside	Töpfe draußen
+Watering can	Eine Gießkanne
+Ground and sun	Boden und Sonne
+The top beam	Der obere Balken
+Tall columns	Hohe Säulen
+Lines on the columns	Linien auf den Säulen
+The steps	Die Stufen
+Trees and sun	Bäume und Sonne
+A pattern	Ein Muster
+The wonky walls	Die schiefen Wände
+The big roof	Das große Dach
+The creaky door	Die knarrende Tür
+Bats	Fledermäuse
+A twisty tree	Ein krummer Baum
+Fence and ground	Zaun und Boden
+The bottom roof	Das untere Dach
+The middle roof	Das mittlere Dach
+The top roof	Das obere Dach
+The spike	Die Spitze
+Doors and windows	Türen und Fenster
+Lanterns	Laternen
+Blossom and ground	Blüten und Boden
+Three huts	Drei Häuschen
+Three roofs	Drei Dächer
+The doors	Die Türen
+Pictures on top	Bilder oben
+Steps and sand	Stufen und Sand
+Beach things	Strandsachen
+Bunting	Wimpel
+A round hole	Ein rundes Loch
+The perch	Die Sitzstange
+The post	Der Pfosten
+A little bird	Ein kleiner Vogel
+Flowers and heart	Blumen und Herz
+Lines of wood	Holzlinien
+A sleepy dog	Ein schläfriger Hund
+The name sign	Das Namensschild
+A bone	Ein Knochen
+A bowl	Ein Napf
+The ground	Der Boden
+The viewing room	Der Aussichtsraum
+Windows all around	Rundherum Fenster
+The roof and ring	Dach und Ring
+An aerial and dish	Antenne und Schüssel
+An aeroplane	Ein Flugzeug
+The runway	Die Landebahn
+A round middle	Eine runde Mitte
+Six petals	Sechs Blütenblätter
+A long stem	Ein langer Stiel
+Two leaves	Zwei Blätter
+Dots in the middle	Punkte in der Mitte
+A big round middle	Eine große runde Mitte
+Lots of petals	Viele Blütenblätter
+A tall stem	Ein hoher Stiel
+Big leaves	Große Blätter
+Criss-cross seeds	Kreuz und quer Kerne
+A thick trunk	Ein dicker Stamm
+A leafy top	Eine blättrige Krone
+Branches	Äste
+Apples	Äpfel
+Grass	Gras
+A big cap	Ein großer Hut
+The stalk	Der Stiel
+Toadstool>The stalk	Der Stiel
+A frilly ring	Ein gerüschter Ring
+A baby one	Ein kleiner daneben
+One big arch	Ein großer Bogen
+Another inside	Noch einer innen
+And two more	Und noch zwei
+A cloud on the left	Eine Wolke links
+A cloud on the right	Eine Wolke rechts
+A sunny face	Ein Sonnengesicht
+A big circle	Ein großer Kreis
+Sunny rays	Sonnenstrahlen
+Two eyes	Zwei Augen
+A big smile	Ein großes Lächeln
+A tall middle	Eine hohe Mitte
+The left arm	Der linke Arm
+The right arm	Der rechte Arm
+A flower pot	Ein Blumentopf
+A flower on top	Eine Blume obendrauf
+Prickles	Stacheln
+One side of the leaf	Eine Seite vom Blatt
+The other side	Die andere Seite
+The stem	Der Stiel
+Autumn Leaf>The stem	Der Stiel
+Veins	Blattadern
+Falling leaves	Fallende Blätter
+The middle swirl	Der Kringel in der Mitte
+Curly petals	Gewellte Blütenblätter
+Outside petals	Die äußeren Blütenblätter
+Green bits	Die grünen Teile
+Thorns	Dornen
+The big flower	Die große Blume
+Two more flowers	Noch zwei Blumen
+Long stems	Lange Stiele
+Tall leaves	Hohe Blätter
+A butterfly	Ein Schmetterling
+Long thin petals	Lange dünne Blütenblätter
+A little daisy	Ein kleines Gänseblümchen
+Stems	Stiele
+A ladybird	Ein Marienkäfer
+Lots of thin lines	Viele dünne Linien
+Fluffy ends	Flauschige Enden
+Jagged leaves	Gezackte Blätter
+Seeds blowing away	Samen fliegen davon
+The middle petal	Das mittlere Blütenblatt
+Petals each side	Blütenblätter an den Seiten
+A big lily pad	Ein großes Seerosenblatt
+A frog friend	Ein Froschfreund
+Ripples	Kleine Wellen
+Pad lines	Linien auf dem Blatt
+Snowy bits	Etwas Schnee
+Little trees	Kleine Bäume
+A sandy island	Eine Sandinsel
+A bendy trunk	Ein gebogener Stamm
+Big palm leaves	Große Palmenblätter
+Coconuts	Kokosnüsse
+A crab and the sun	Eine Krabbe und die Sonne
+Lines on the trunk	Linien am Stamm
+The nut	Die Eichel
+Criss-cross pattern	Kreuzmuster
+A little acorn	Eine kleine Eichel
+An oak leaf	Ein Eichenblatt
+The round apple	Der runde Apfel
+A leaf	Ein Blatt
+A friendly worm	Ein netter Wurm
+The pear shape	Die Birnenform
+Little spots	Kleine Punkte
+The strawberry	Die Erdbeere
+The green top	Das Grüne obendrauf
+Lots of seeds	Viele Kerne
+Two round cherries	Zwei runde Kirschen
+The stalks	Die Stiele
+A little dip	Eine kleine Mulde
+Happy faces	Fröhliche Gesichter
+Bumps each side	Rundungen an den Seiten
+The outside bumps	Die äußeren Rundungen
+A curly vine	Eine geringelte Ranke
+Six long lines	Sechs lange Linien
+Little arrows	Kleine Pfeile
+More arrows	Noch mehr Pfeile
+Tiny snowflakes	Winzige Schneeflocken
+A fluffy cloud	Eine flauschige Wolke
+Big raindrops	Große Regentropfen
+More raindrops	Noch mehr Regentropfen
+A lightning flash	Ein Blitz
+Puddles	Pfützen
+The tallest mountain	Der höchste Berg
+Snowy tops	Verschneite Gipfel
+The ground and trees	Boden und Bäume
+Sun and clouds	Sonne und Wolken
+A little path	Ein kleiner Weg
+Lines from the middle	Linien aus der Mitte
+A little ring	Ein kleiner Ring
+A bigger ring	Ein größerer Ring
+The biggest ring	Der größte Ring
+A friendly spider	Eine nette Spinne
+Three baby birds	Drei Vogelbabys
+Open beaks	Offene Schnäbel
+Eyes and fluff	Augen und Flaum
+A branch	Ein Ast
+A fan shape	Eine Fächerform
+Lines like a fan	Linien wie ein Fächer
+Curved stripes	Gebogene Streifen
+Bubbles and a starfish	Blasen und ein Seestern
+Sand	Sand
+Two crossed logs	Zwei gekreuzte Holzscheite
+The big flame	Die große Flamme
+The little flame	Die kleine Flamme
+Stones	Steine
+Sparks	Funken
+Marshmallows	Marshmallows
+Round and round	Rundherum
+Four straight sides	Vier gerade Seiten
+Three straight sides	Drei gerade Seiten
+Two long, two short	Zwei lange, zwei kurze
+Down one side, down the other	Auf einer Seite runter, dann auf der anderen
+Five points	Fünf Zacken
+A stretched circle	Ein gestreckter Kreis
+Five straight sides	Fünf gerade Seiten
+Six straight sides	Sechs gerade Seiten
+Eight straight sides	Acht gerade Seiten
+Four slanted sides	Vier schräge Seiten
+The curved top	Oben der Bogen
+The flat bottom	Unten die gerade Linie
+The outside curve	Der äußere Bogen
+The inside curve	Der innere Bogen
+Twelve sides, all the way round	Zwölf Seiten, rundherum
+The long part	Der lange Teil
+The pointy part	Der spitze Teil
+Pointy at the top, round at the bottom	Oben spitz, unten rund
+Short top, long bottom	Oben kurz, unten lang
+A rectangle leaning over	Ein schiefes Rechteck
+Four sides	Vier Seiten
+The cross in the middle	Das Kreuz in der Mitte
+A curly tail	Ein gekringelter Schwanz
+The outside circle	Der äußere Kreis
+The inside circle	Der innere Kreis
+Start in the middle and go round	Fang in der Mitte an und geh rundherum
+Up and down, up and down	Rauf und runter, rauf und runter
+A smaller one	Ein kleinerer
+Like the sea	Wie das Meer
+Smaller waves	Kleinere Wellen
+The front square	Das vordere Quadrat
+Three slanted lines	Drei schräge Linien
+The back edges	Die hinteren Kanten
+The round top	Oben rund
+Two straight sides	Zwei gerade Seiten
+The curved bottom	Unten der Bogen
+Two slanted sides	Zwei schräge Seiten
+The round bottom	Unten rund
+Flowing hair	Wehende Haare
+A flower dress	Ein Blütenkleid
+Big wings	Große Flügel
+Arms and a wand	Arme und ein Zauberstab
+Legs and shoes	Beine und Schuhe
+A happy face	Ein fröhliches Gesicht
+Fairy dust	Feenstaub
+Neck and chest	Hals und Brust
+A magic horn	Ein magisches Horn
+A wavy mane	Eine wellige Mähne
+Mane swirls and stars	Mähnenlocken und Sterne
+Long wavy hair	Lange wellige Haare
+Body and arms	Körper und Arme
+A shell top	Ein Muscheloberteil
+A fishy tail	Ein Fischschwanz
+The tail fin	Die Schwanzflosse
+Scales and bubbles	Schuppen und Blasen
+The head	Der Kopf
+Neck and back	Hals und Rücken
+Tummy and legs	Bauch und Beine
+A great big wing	Ein riesiger Flügel
+Horns and spikes	Hörner und Zacken
+Eye, smile and tummy lines	Auge, Lächeln und Bauchlinien
+A puff of fire	Ein bisschen Feuer
+A big star	Ein großer Stern
+A long handle	Ein langer Stiel
+Ribbons	Bänder
+A smiley face	Ein lachendes Gesicht
+Sparkles	Funkeln
+A toadstool roof	Ein Pilzdach
+A little round door	Eine kleine runde Tür
+Roof spots	Punkte auf dem Dach
+Chimney and flowers	Schornstein und Blumen
+A bendy point	Eine krumme Spitze
+A wide brim	Eine breite Krempe
+The hat band	Das Hutband
+A buckle	Eine Schnalle
+Stars and moon	Sterne und Mond
+A crown	Eine Krone
+Curly hair	Lockige Haare
+The top of the dress	Das Oberteil vom Kleid
+Puffy sleeves and arms	Puffärmel und Arme
+A great big skirt	Ein riesiger Rock
+Bows and hearts	Schleifen und Herzen
+The bottom band	Das untere Band
+Balls on top	Kugeln obendrauf
+Jewels	Juwelen
+Dots and sparkles	Punkte und Funkeln
+The top	Der obere Teil
+A twirly skirt	Ein schwingender Rock
+Folds	Falten
+A bow	Eine Schleife
+Straps and stars	Träger und Sterne
+The left shoe	Der linke Schuh
+The right shoe	Der rechte Schuh
+The openings	Die Öffnungen
+Long ribbons	Lange Bänder
+Little bows	Kleine Schleifen
+The knot	Der Knoten
+Two loops	Zwei Schlaufen
+Two tails	Zwei Bandenden
+Creases	Fältchen
+The bag	Die Tasche
+A curved handle	Ein gebogener Henkel
+The flap	Die Klappe
+A heart clasp	Ein Herzverschluss
+Flowers	Blumen
+The paper case	Das Papierförmchen
+Swirly icing	Gekringelte Creme
+A cherry on top	Eine Kirsche obendrauf
+Swirls	Kringel
+Case lines	Linien am Förmchen
+Sprinkles	Zuckerstreusel
+The cone	Die Waffel
+A big scoop	Eine große Kugel
+Another scoop	Noch eine Kugel
+Waffle lines	Waffellinien
+A flake and sprinkles	Ein Schokostab und Streusel
+A big diamond	Ein großer Diamant
+Cut lines	Schlifflinien
+One star to count	Ein Stern zum Zählen
+Two stars to count	Zwei Sterne zum Zählen
+Three stars to count	Drei Sterne zum Zählen
+Four stars to count	Vier Sterne zum Zählen
+Five stars to count	Fünf Sterne zum Zählen
+Six stars to count	Sechs Sterne zum Zählen
+Seven stars to count	Sieben Sterne zum Zählen
+Eight stars to count	Acht Sterne zum Zählen
+Nine stars to count	Neun Sterne zum Zählen
+Horns and ears	Hörner und Ohren
+A chubby body	Ein pummeliger Körper
+Tail and feet	Schwanz und Füße
+Arms and tummy lines	Arme und Bauchlinien
+A tall hat	Ein hoher Hut
+Face and nose	Gesicht und Nase
+A long beard	Ein langer Bart
+The robe	Der Umhang
+Wide sleeves	Weite Ärmel
+A magic staff	Ein Zauberstock
+Stars	Sterne
+A pointy hat	Ein spitzer Hut
+Long hair	Lange Haare
+A dress	Ein Kleid
+Arms	Arme
+Face, buttons and boots	Gesicht, Knöpfe und Stiefel
+A little cat	Eine kleine Katze
+A round nose	Eine runde Nase
+A big beard	Ein großer Bart
+Belt and boots	Gürtel und Stiefel
+Moustache and eyes	Schnurrbart und Augen
+Hat patches	Flicken am Hut
+A round bottle	Eine runde Flasche
+The cork	Der Korken
+The potion	Der Zaubertrank
+Label and sparkles	Etikett und Funkeln
+A perfect ball	Eine perfekte Kugel
+The stand	Der Ständer
+A shiny curve	Ein glänzender Bogen
+What can you see?	Was siehst du?
+Swirly mist	Wirbelnder Nebel
+Jewels and sparkles	Juwelen und Funkeln
+The left page	Die linke Seite
+The right page	Die rechte Seite
+The middle and cover	Die Mitte und der Umschlag
+Magic writing	Zauberschrift
+A star spell	Ein Sternenzauber
+Magic floating out	Zauber schwebt heraus
+The band	Das Band
+Bushy bristles	Buschige Borsten
+Bristle lines	Borstenlinien
+The rim	Der Rand
+A fat pot	Ein dicker Topf
+Feet and handles	Füße und Griffe
+A big spoon	Ein großer Löffel
+A moon on the pot	Ein Mond auf dem Topf
+The bowl	Die Schale
+The spout	Die Tülle
+The lid	Der Deckel
+The handle	Der Griff
+Magic smoke	Zauberrauch
+Jewels and stars	Juwelen und Sterne
+A wavy carpet	Ein welliger Teppich
+A border	Eine Umrandung
+Tassels	Quasten
+A diamond pattern	Ein Rautenmuster
+Clouds	Wolken
+Moon and stars	Mond und Sterne
+A fiery crest	Ein feuriger Kamm
+Great big wings	Riesige Flügel
+A flaming tail	Ein flammender Schweif
+Face	Das Gesicht
+An arched door	Eine Bogentür
+The tree trunk	Der Baumstamm
+Planks and handle	Bretter und Griff
+A heart window	Ein Herzfenster
+A stone step	Eine Steinstufe
+Toadstools	Fliegenpilze
+A lantern and stars	Eine Laterne und Sterne
+The glass	Das Glas
+A fancy frame	Ein schöner Rahmen
+Curly top	Oben verschnörkelt
+A shiny sparkle	Ein heller Glanz
+The box	Die Kiste
+The open lid	Der offene Deckel
+Straps	Riemen
+Ballet Tutu>Straps	Träger
+The lock	Das Schloss
+Piles of gold	Berge von Gold
+A crown and jewels	Eine Krone und Juwelen
+Spilled coins	Verstreute Münzen
+A twisty stalk	Ein gedrehter Stängel
+Leaf lines	Blattlinien
+A cloud on top	Eine Wolke obendrauf
+Beans	Bohnen
+The trunk	Der Stamm
+A kind face	Ein liebes Gesicht
+Two branch arms	Zwei Astarme
+Stars and apples	Sterne und Äpfel
+The neck and head	Hals und Kopf
+Two humps	Zwei Buckel
+Spikes	Zacken
+The sea	Das Meer
+Hearts and stars	Herzen und Sterne
+A tall round top	Oben hoch und rund
+A wavy bottom	Unten wellig
+Big eyes	Große Augen
+Waving arms	Winkende Arme
+A bow tie	Eine Fliege
+A big round helmet	Ein großer runder Helm
+The window	Das Fenster
+Astronaut>The window	Das Visier
+Space Helmet>The window	Das Visier
+The space suit	Der Raumanzug
+Two puffy arms	Zwei dicke Arme
+Legs and boots	Beine und Stiefel
+A backpack	Ein Rucksack
+Buttons and stars	Knöpfe und Sterne
+A tall body	Ein hoher Rumpf
+Three fins	Drei Flossen
+Fire!	Feuer!
+Stars and a planet	Sterne und ein Planet
+The saucer	Die Untertasse
+Flying Saucer>The saucer	Die Untertasse
+A glass dome	Eine Glaskuppel
+An alien driver	Ein außerirdischer Fahrer
+Round lights	Runde Lichter
+A light beam	Ein Lichtstrahl
+A big planet	Ein großer Planet
+The front of the ring	Der vordere Teil vom Ring
+The back of the ring	Der hintere Teil vom Ring
+Little moons	Kleine Monde
+A round world	Eine runde Welt
+America	Amerika
+Africa and Europe	Afrika und Europa
+Icy top and bottom	Eis oben und unten
+The moon	Der Mond
+A giant circle	Ein riesiger Kreis
+Big craters	Große Krater
+Small craters	Kleine Krater
+Crater shadows	Kraterschatten
+A nightcap	Eine Schlafmütze
+Zzz	Zzz
+Swooshes	Schwungvolle Linien
+Little stars	Kleine Sterne
+A rocky ball	Eine Felskugel
+Craters	Krater
+An icy glow	Ein eisiges Leuchten
+Streaming tail	Ein wehender Schweif
+Tail streaks	Streifen im Schweif
+A big head	Ein großer Kopf
+Three eyes	Drei Augen
+Feelers	Fühler
+A cheeky grin	Ein freches Grinsen
+Spots and stars	Punkte und Sterne
+Two tubes	Zwei Röhren
+Solar panels	Solarmodule
+Panel lines	Linien auf den Modulen
+Top and bottom	Oben und unten
+Windows and aerial	Fenster und Antenne
+Two arms	Zwei Arme
+Two panels	Zwei Module
+A dish	Eine Schüssel
+Beep beep!	Piep, piep!
+Seats and wheel	Sitze und Lenkrad
+A flag	Eine Fahne
+Moon ground	Der Mondboden
+A long tube	Ein langes Rohr
+The big end	Das große Ende
+The eyepiece	Das Okular
+Three legs	Drei Beine
+The joint	Das Gelenk
+Bands	Ringe am Rohr
+Two boosters	Zwei Zusatzraketen
+Windows and doors	Fenster und Türen
+Blast off!	Abflug!
+The bottom	Der untere Teil
+Bent legs	Gebeugte Beine
+Flat feet	Flache Füße
+Rocket and dish	Triebwerk und Schüssel
+The bright middle	Die helle Mitte
+One long arm	Ein langer Arm
+The other arm	Der andere Arm
+Sparkly stars	Funkelnde Sterne
+More stars	Noch mehr Sterne
+Sun rays	Die Sonnenstrahlen
+Small planets	Kleine Planeten
+Our moon	Unser Mond
+A stripy giant	Ein gestreifter Riese
+A planet with rings	Ein Planet mit Ringen
+Two far away	Zwei weit weg
+A square head	Ein eckiger Kopf
+An aerial	Eine Antenne
+Bendy arms	Biegsame Arme
+Legs and wheels	Beine und Räder
+Buttons and dials	Knöpfe und Regler
+A round helmet	Ein runder Helm
+The neck ring	Der Halsring
+Shiny lines	Glanzlinien
+Earpieces	Kopfhörer
+Aerial and shoulders	Antenne und Schultern
+A planet and star in the window	Ein Planet und ein Stern im Visier
+A see-through helmet	Ein durchsichtiger Helm
+A dog's face	Ein Hundegesicht
+Floppy ears	Schlappohren
+Eyes, nose and tongue	Augen, Nase und Zunge
+Paws and badge	Pfoten und Abzeichen
+Wavy stripes	Wellige Streifen
+A big spot	Ein großer Fleck
+Three moons	Drei Monde
+Moon craters	Mondkrater
+Seven stars	Sieben Sterne
+Join them up	Verbinde sie
+A sleepy hill	Ein schläfriger Hügel
+Three wheels	Drei Räder
+Wheel arms	Die Radarme
+A camera on a pole	Eine Kamera auf einer Stange
+A robot arm	Ein Roboterarm
+Solar panel and aerial	Solarmodul und Antenne
+Rocks and stars	Steine und Sterne
+A huge rock	Ein riesiger Felsen
+Smaller craters	Kleinere Krater
+Little rocks	Kleine Felsen
+Tiny rocks	Winzige Felsen
+A big bow tie	Eine große Fliege
+A cuddly body	Ein kuscheliger Körper
+A heart on the tummy	Ein Herz auf dem Bauch
+Two chains	Zwei Ketten
+A big heart	Ein großes Herz
+Beads	Perlen
+The clasp	Der Verschluss
+The bottle	Die Flasche
+A fancy stopper	Ein schöner Stöpsel
+A puffer	Ein Zerstäuber
+The perfume	Das Parfüm
+A flower label	Ein Blumenetikett
+Spritz!	Pfft!
+The varnish	Der Lack
+A shiny line	Eine Glanzlinie
+A flower	Eine Blume
+A spill of colour	Ein Farbklecks
+The case	Die Hülse
+The gold band	Das goldene Band
+The lipstick	Der Lippenstift
+Lines and a heart	Linien und ein Herz
+A big kiss	Ein dicker Kuss
+The brush	Die Bürste
+The cushion	Das Kissen
+Lots of bristles	Viele Borsten
+A heart and stripes	Ein Herz und Streifen
+A hair bobble and clip	Ein Haargummi und eine Spange
+The top of the shoe	Der obere Teil vom Schuh
+The bottom of the shoe	Der untere Teil vom Schuh
+The back and heel	Hinten und der Absatz
+A big bow	Eine große Schleife
+Two hearts	Zwei Herzen
+Two smaller hearts	Zwei kleinere Herzen
+The bridge	Der Steg
+The arms	Die Bügel
+Little flowers	Kleine Blumen
+The top frill	Die obere Rüsche
+The middle frill	Die mittlere Rüsche
+The bottom frill	Die untere Rüsche
+Stars and hearts	Sterne und Herzen
+The bottom layer	Die untere Schicht
+The top layer	Die obere Schicht
+Dripping icing	Tropfender Zuckerguss
+Three candles	Drei Kerzen
+Little flames	Kleine Flammen
+A plate	Ein Teller
+Hearts and dots	Herzen und Punkte
+Stripes on the candles	Streifen auf den Kerzen
+A big ring	Ein großer Ring
+The hole	Das Loch
+Wavy icing	Wellige Glasur
+A bite mark	Ein Biss
+A twirly swirl	Ein gedrehter Kringel
+Sweets	Bonbons
+A tall glass	Ein hohes Glas
+Whipped cream	Schlagsahne
+A cherry	Eine Kirsche
+A stripy straw	Ein gestreifter Strohhalm
+The milkshake	Der Milchshake
+Hearts and sprinkles	Herzen und Streusel
+A big box	Eine große Schachtel
+The ribbon	Das Band
+Bow loops	Schleifenschlaufen
+The big balloon	Der große Ballon
+Two more balloons	Noch zwei Ballons
+The knots	Die Knoten
+Long strings	Lange Schnüre
+Shiny curves	Glänzende Bögen
+The chain	Die Kette
+Links	Kettenglieder
+A heart and star	Ein Herz und ein Stern
+A moon and flower	Ein Mond und eine Blume
+A key	Ein Schlüssel
+The envelope	Der Umschlag
+The folds	Die Falten
+A heart seal	Ein Herzsiegel
+Hearts flying out	Herzen fliegen heraus
+Little lines	Kleine Linien
+A glass ball	Eine Glaskugel
+A little house	Ein kleines Haus
+A snowy tree	Ein verschneiter Baum
+Falling snow	Fallender Schnee
+Stars on the base	Sterne auf dem Sockel
+The cup	Die Tasse
+Acorns>The cup	Der Becher
+Steam	Dampf
+A biscuit	Ein Keks
+Tea	Tee
+A wide floppy brim	Eine breite weiche Krempe
+Straw lines	Strohlinien
+Rocket Ship>The nose	Die Spitze
+Lines	Linien

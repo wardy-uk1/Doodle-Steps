@@ -1,0 +1,449 @@
+# What each step says: vehicles, buildings, nature and shapes.
+en|fr|es|de|it|pl|pt|ro|tr
+The roof|Le toit|El techo|Das Dach|Il tetto|Dach|O telhado|Acoperișul|Çatı
+Two wheels|Deux roues|Dos ruedas|Zwei Räder|Due ruote|Dwa koła|Duas rodas|Două roți|İki tekerlek
+Hubcaps|Les enjoliveurs|Los tapacubos|Radkappen|I copricerchi|Kołpaki|Os tampões das rodas|Capacele de roți|Jant kapakları
+Windows|Les fenêtres|Las ventanas|Fenster|Le finestre|Okna|As janelas|Ferestrele|Pencereler
+Lights and handle|Les phares et la poignée|Las luces y el tirador|Lichter und Türgriff|Fari e maniglia|Światła i klamka|As luzes e o puxador|Farurile și mânerul|Farlar ve kapı kolu
+The boiler|La chaudière|La caldera|Der Kessel|La caldaia|Kocioł|A caldeira|Cazanul|Kazan
+The cab|La cabine|La cabina|Das Führerhaus|La cabina|Kabina|A cabine|Cabina|Sürücü kabini
+Chimney and dome|La cheminée et le dôme|La chimenea y la cúpula|Schornstein und Kuppel|Camino e cupola|Komin i kopuła|A chaminé e a cúpula|Coșul și cupola|Baca ve kubbe
+Wheels|Les roues|Las ruedas|Räder|Le ruote|Koła|As rodas|Roțile|Tekerlekler
+Window and buffer|La fenêtre et le tampon|La ventana y el tope|Fenster und Puffer|Finestra e respingente|Okno i zderzak|A janela e o para-choques|Fereastra și tamponul|Pencere ve tampon
+Puffs of steam|Des nuages de vapeur|Nubes de vapor|Dampfwolken|Sbuffi di vapore|Kłęby pary|Nuvens de vapor|Rotocoale de abur|Buhar bulutları
+The track|Les rails|La vía|Die Schienen|I binari|Tory|Os carris|Șinele|Raylar
+The big wing|La grande aile|El ala grande|Der große Flügel|L'ala grande|Duże skrzydło|A asa grande|Aripa mare|Büyük kanat
+The far wing|L'aile de l'autre côté|El ala del otro lado|Der hintere Flügel|L'ala dall'altra parte|Dalsze skrzydło|A asa do outro lado|Aripa din spate|Arkadaki kanat
+A little cloud|Un petit nuage|Una nube pequeña|Eine kleine Wolke|Una nuvoletta|Mała chmurka|Uma nuvem pequena|Un norișor|Küçük bir bulut
+A pointy body|Un corps pointu|Un cuerpo puntiagudo|Ein spitzer Körper|Un corpo a punta|Spiczasty kadłub|Um corpo pontiagudo|Un corp ascuțit|Sivri bir gövde
+A round window|Un hublot rond|Una ventana redonda|Ein rundes Fenster|Una finestra rotonda|Okrągłe okno|Uma janela redonda|O fereastră rotundă|Yuvarlak bir pencere
+The engine|Le moteur|El motor|Der Motor|Il motore|Silnik|O motor|Motorul|Motor
+Whoosh! Flames|Vroum ! Des flammes|¡Zum! Llamas|Wusch! Flammen|Wush! Le fiamme|Szuuu! Płomienie|Zum! Chamas|Vâjj! Flăcări|Vızz! Alevler
+Stripe and stars|Une bande et des étoiles|Una raya y estrellas|Streifen und Sterne|Una striscia e le stelle|Pasek i gwiazdki|Uma risca e estrelas|O dungă și stele|Bir şerit ve yıldızlar
+A huge back wheel|Une énorme roue arrière|Una rueda trasera enorme|Ein riesiges Hinterrad|Un'enorme ruota dietro|Ogromne tylne koło|Uma roda traseira enorme|O roată uriașă în spate|Kocaman bir arka tekerlek
+A small front wheel|Une petite roue avant|Una rueda delantera pequeña|Ein kleines Vorderrad|Una piccola ruota davanti|Małe przednie koło|Uma roda da frente pequena|O roată mică în față|Küçük bir ön tekerlek
+The bonnet|Le capot|El capó|Die Motorhaube|Il cofano|Maska|O capô|Capota|Kaput
+Window and chimney|La fenêtre et le pot d'échappement|La ventana y el tubo de escape|Fenster und Auspuff|Finestra e tubo di scarico|Okno i komin|A janela e a chaminé|Fereastra și coșul|Pencere ve baca
+Grille and light|La grille et le phare|La rejilla y la luz|Kühlergrill und Licht|Griglia e faro|Kratka i światło|A grelha e a luz|Grila și farul|Izgara ve far
+The hull|La coque|El casco|Der Rumpf|Lo scafo|Kadłub|O casco|Coca|Tekne gövdesi
+A tall mast|Un grand mât|Un mástil alto|Ein hoher Mast|Un albero alto|Wysoki maszt|Um mastro alto|Un catarg înalt|Uzun bir direk
+A big sail|Une grande voile|Una vela grande|Ein großes Segel|Una vela grande|Duży żagiel|Uma vela grande|O pânză mare|Büyük bir yelken
+A small sail|Une petite voile|Una vela pequeña|Ein kleines Segel|Una vela piccola|Mały żagiel|Uma vela pequena|O pânză mică|Küçük bir yelken
+A flag and portholes|Un drapeau et des hublots|Una bandera y ojos de buey|Eine Fahne und Bullaugen|Una bandiera e gli oblò|Flaga i bulaje|Uma bandeira e vigias|Un steag și hublouri|Bir bayrak ve lombozlar
+Waves|Des vagues|Olas|Wellen|Le onde|Fale|Ondas|Valuri|Dalgalar
+A long trailer|Une longue remorque|Un remolque largo|Ein langer Anhänger|Un lungo rimorchio|Długa naczepa|Um reboque comprido|O remorcă lungă|Uzun bir dorse
+Lots of wheels|Beaucoup de roues|Muchas ruedas|Viele Räder|Tante ruote|Dużo kół|Muitas rodas|Multe roți|Bir sürü tekerlek
+Light, handle and pattern|Le phare, la poignée et un motif|Luz, tirador y dibujo|Licht, Griff und Muster|Faro, maniglia e disegno|Światło, klamka i wzór|Luz, puxador e padrão|Far, mâner și model|Far, kapı kolu ve desen
+The big body|La grande carrosserie|La carrocería grande|Der große Aufbau|La grande carrozzeria|Duże nadwozie|A carroçaria grande|Caroseria mare|Büyük gövde
+The top windows|Les fenêtres du haut|Las ventanas de arriba|Die oberen Fenster|Le finestre di sopra|Górne okna|As janelas de cima|Ferestrele de sus|Üst pencereler
+The bottom windows|Les fenêtres du bas|Las ventanas de abajo|Die unteren Fenster|Le finestre di sotto|Dolne okna|As janelas de baixo|Ferestrele de jos|Alt pencereler
+Driver and stripe|Le chauffeur et une bande|El conductor y una raya|Fahrer und Streifen|Autista e striscia|Kierowca i pasek|O condutor e uma risca|Șoferul și o dungă|Sürücü ve şerit
+Lights and sign|Les phares et le panneau|Las luces y el letrero|Lichter und Schild|Fari e cartello|Światła i tablica|As luzes e o letreiro|Farurile și indicatorul|Farlar ve tabela
+The cab windows|Les vitres de la cabine|Las ventanas de la cabina|Die Fenster vom Führerhaus|I finestrini della cabina|Okna kabiny|As janelas da cabine|Ferestrele cabinei|Kabin pencereleri
+A long ladder|Une longue échelle|Una escalera larga|Eine lange Leiter|Una lunga scala|Długa drabina|Uma escada comprida|O scară lungă|Uzun bir merdiven
+Flashing light|Le gyrophare|La luz que parpadea|Das Blinklicht|La luce lampeggiante|Migające światło|A luz a piscar|Lumina care clipește|Yanıp sönen ışık
+Flashing lights|Les gyrophares|Las luces que parpadean|Blinklichter|Le luci lampeggianti|Migające światła|As luzes a piscar|Luminile care clipesc|Yanıp sönen ışıklar
+Doors and hose|Les portes et le tuyau|Las puertas y la manguera|Türen und Schlauch|Porte e tubo dell'acqua|Drzwi i wąż|As portas e a mangueira|Ușile și furtunul|Kapılar ve hortum
+Stripe and lights|Une bande et les phares|Una raya y las luces|Streifen und Lichter|Striscia e fari|Pasek i światła|Uma risca e as luzes|O dungă și farurile|Şerit ve farlar
+The bottom of the car|Le bas de la voiture|La parte de abajo del coche|Der untere Teil vom Auto|La parte bassa della macchina|Dół samochodu|A parte de baixo do carro|Partea de jos a mașinii|Arabanın altı
+Checks and lights|Les carreaux et les phares|Los cuadros y las luces|Karos und Lichter|Quadretti e fari|Kratka i światła|Os quadrados e as luzes|Pătrățelele și farurile|Kareler ve farlar
+The back|L'arrière|La parte de atrás|Hinten|Il dietro|Tył|A parte de trás|Spatele|Arka kısım
+The front|L'avant|La parte de delante|Vorne|Il davanti|Przód|A frente|Fața|Ön kısım
+Window and door|La fenêtre et la porte|La ventana y la puerta|Fenster und Tür|Finestra e porta|Okno i drzwi|A janela e a porta|Fereastra și ușa|Pencere ve kapı
+A big cross|Une grande croix|Una cruz grande|Ein großes Kreuz|Una grande croce|Duży krzyż|Uma cruz grande|O cruce mare|Büyük bir artı
+The tracks|Les chenilles|Las orugas|Die Ketten|I cingoli|Gąsienice|As lagartas|Șenilele|Paletler
+Little wheels|De petites roues|Ruedas pequeñas|Kleine Räder|Ruote piccole|Małe kółka|Rodas pequenas|Roți mici|Küçük tekerlekler
+A long arm|Un long bras|Un brazo largo|Ein langer Arm|Un braccio lungo|Długie ramię|Um braço comprido|Un braț lung|Uzun bir kol
+The bucket|Le godet|La pala|Die Schaufel|La pala|Łyżka|A pá|Cupa|Kova
+A pile of mud|Un tas de boue|Un montón de barro|Ein Haufen Matsch|Un mucchio di fango|Kupa błota|Um monte de lama|O grămadă de noroi|Bir çamur yığını
+Exhaust and bolts|Le pot d'échappement et les boulons|El tubo de escape y los tornillos|Auspuff und Schrauben|Tubo di scarico e bulloni|Rura wydechowa i śruby|O tubo de escape e os parafusos|Țeava și șuruburile|Egzoz ve cıvatalar
+The big window|La grande vitre|La ventana grande|Das große Fenster|La finestra grande|Duże okno|A janela grande|Fereastra mare|Büyük pencere
+The top blades|Les pales du haut|Las hélices de arriba|Die Rotorblätter oben|Le pale di sopra|Górne śmigło|As hélices de cima|Elicea de sus|Üst pervane
+The tail blades|Les pales de la queue|Las hélices de la cola|Die Rotorblätter am Heck|Le pale della coda|Śmigło ogonowe|As hélices da cauda|Elicea din coadă|Kuyruk pervanesi
+Landing skids|Les patins|Los patines|Die Landekufen|I pattini|Płozy|Os patins|Tălpile de aterizare|İniş kızakları
+Door and stripe|La porte et une bande|La puerta y una raya|Tür und Streifen|Porta e striscia|Drzwi i pasek|A porta e uma risca|Ușa și o dungă|Kapı ve şerit
+A giant balloon|Un ballon géant|Un globo gigante|Ein riesiger Ballon|Un pallone gigante|Ogromny balon|Um balão gigante|Un balon uriaș|Dev bir balon
+Curvy stripes|Des rayures courbées|Rayas curvas|Gebogene Streifen|Strisce curve|Wygięte paski|Riscas curvas|Dungi curbate|Kavisli çizgiler
+The ropes|Les cordes|Las cuerdas|Die Seile|Le corde|Liny|As cordas|Frânghiile|İpler
+The basket|Le panier|La cesta|Der Korb|Il cesto|Kosz|O cesto|Coșul|Sepet
+Basket weave|Le tressage du panier|El trenzado de la cesta|Das Korbmuster|L'intreccio del cesto|Splot kosza|O entrançado do cesto|Împletitura coșului|Sepet örgüsü
+Clouds and birds|Des nuages et des oiseaux|Nubes y pájaros|Wolken und Vögel|Nuvole e uccelli|Chmury i ptaki|Nuvens e pássaros|Nori și păsări|Bulutlar ve kuşlar
+The frame|Le cadre|El armazón|Der Rahmen|Il telaio|Rama|A estrutura|Cadrul|İskelet
+The front fork|La fourche avant|La horquilla de delante|Die Vordergabel|La forcella davanti|Przedni widelec|A forquilha da frente|Furca din față|Ön çatal
+Handlebars and seat|Le guidon et la selle|El manillar y el sillín|Lenker und Sattel|Manubrio e sellino|Kierownica i siodełko|O guiador e o selim|Ghidonul și șaua|Gidon ve sele
+Pedals|Les pédales|Los pedales|Pedale|I pedali|Pedały|Os pedais|Pedalele|Pedallar
+A bell and basket|Une sonnette et un panier|Un timbre y una cesta|Eine Klingel und ein Korb|Un campanello e un cestino|Dzwonek i koszyk|Uma campainha e um cesto|O sonerie și un coș|Bir zil ve sepet
+Two fat wheels|Deux grosses roues|Dos ruedas gordas|Zwei dicke Räder|Due ruote grosse|Dwa grube koła|Duas rodas grossas|Două roți groase|İki kalın tekerlek
+Inside the wheels|L'intérieur des roues|Dentro de las ruedas|In den Rädern|Dentro le ruote|Środek kół|Dentro das rodas|În interiorul roților|Tekerleklerin içi
+The tank and seat|Le réservoir et la selle|El depósito y el asiento|Tank und Sitz|Serbatoio e sella|Zbiornik i siedzenie|O depósito e o assento|Rezervorul și șaua|Depo ve sele
+Light and mudguard|Le phare et le garde-boue|La luz y el guardabarros|Licht und Schutzblech|Faro e parafango|Światło i błotnik|A luz e o guarda-lamas|Farul și aripa|Far ve çamurluk
+Flames on the tank|Des flammes sur le réservoir|Llamas en el depósito|Flammen auf dem Tank|Fiamme sul serbatoio|Płomienie na zbiorniku|Chamas no depósito|Flăcări pe rezervor|Depoda alevler
+Two small wheels|Deux petites roues|Dos ruedas pequeñas|Zwei kleine Räder|Due ruote piccole|Dwa małe koła|Duas rodas pequenas|Două roți mici|İki küçük tekerlek
+The board|Le plateau|La tabla|Das Trittbrett|La pedana|Podest|A prancha|Platforma|Ayak basma yeri
+The tall pole|La longue barre|El palo alto|Die hohe Stange|Il palo alto|Wysoki drążek|O tubo alto|Bara înaltă|Uzun direk
+The handlebars|Le guidon|El manillar|Der Lenker|Il manubrio|Kierownica|O guiador|Ghidonul|Gidon
+Back brake and stars|Le frein arrière et des étoiles|El freno de atrás y estrellas|Hintere Bremse und Sterne|Freno dietro e stelle|Tylny hamulec i gwiazdki|O travão de trás e estrelas|Frâna din spate și stele|Arka fren ve yıldızlar
+The path|Le chemin|El camino|Der Weg|Il sentiero|Ścieżka|O caminho|Aleea|Yol
+A long round body|Un long corps rond|Un cuerpo largo y redondo|Ein langer runder Körper|Un corpo lungo e rotondo|Długi okrągły kadłub|Um corpo comprido e redondo|Un corp lung și rotund|Uzun yuvarlak bir gövde
+The periscope|Le périscope|El periscopio|Das Periskop|Il periscopio|Peryskop|O periscópio|Periscopul|Periskop
+Portholes|Les hublots|Los ojos de buey|Bullaugen|Gli oblò|Bulaje|As vigias|Hublourile|Lombozlar
+The propeller|L'hélice|La hélice|Der Propeller|L'elica|Śruba napędowa|A hélice|Elicea|Pervane
+Fish and seaweed|Des poissons et des algues|Peces y algas|Fische und Seetang|Pesci e alghe|Ryby i wodorosty|Peixes e algas|Pești și alge|Balıklar ve yosunlar
+The first deck|Le premier pont|La primera cubierta|Das erste Deck|Il primo ponte|Pierwszy pokład|O primeiro convés|Prima punte|Birinci güverte
+The second deck|Le deuxième pont|La segunda cubierta|Das zweite Deck|Il secondo ponte|Drugi pokład|O segundo convés|A doua punte|İkinci güverte
+Two funnels|Deux cheminées|Dos chimeneas|Zwei Schornsteine|Due fumaioli|Dwa kominy|Duas chaminés|Două coșuri|İki baca
+Puffs of smoke|Des nuages de fumée|Nubes de humo|Rauchwolken|Sbuffi di fumo|Kłęby dymu|Nuvens de fumo|Rotocoale de fum|Duman bulutları
+Lots of windows|Beaucoup de fenêtres|Muchas ventanas|Viele Fenster|Tante finestre|Dużo okien|Muitas janelas|Multe ferestre|Bir sürü pencere
+The anchor|L'ancre|El ancla|Der Anker|L'ancora|Kotwica|A âncora|Ancora|Çapa
+A low body|Une carrosserie basse|Una carrocería baja|Eine flache Karosserie|Una carrozzeria bassa|Niskie nadwozie|Uma carroçaria baixa|O caroserie joasă|Alçak bir gövde
+The driver|Le pilote|El piloto|Der Fahrer|Il pilota|Kierowca|O piloto|Pilotul|Sürücü
+The back wing|L'aileron arrière|El alerón trasero|Der Heckflügel|L'alettone|Tylny spoiler|O aileron traseiro|Eleronul din spate|Arka kanat
+Number and stripes|Le numéro et des bandes|El número y rayas|Nummer und Streifen|Numero e strisce|Numer i paski|O número e riscas|Numărul și dungi|Numara ve şeritler
+A chequered flag|Un drapeau à damier|Una bandera a cuadros|Eine Zielflagge|Una bandiera a scacchi|Flaga w szachownicę|Uma bandeira aos quadrados|Un steag în carouri|Damalı bir bayrak
+Wheel middles|Le milieu des roues|El centro de las ruedas|Die Mitte der Räder|Il centro delle ruote|Środki kół|O centro das rodas|Mijlocul roților|Tekerlek ortaları
+The van|La camionnette|La furgoneta|Der Wagen|Il furgone|Furgonetka|A carrinha|Furgoneta|Kamyonet
+The serving window|Le comptoir|La ventanilla|Das Verkaufsfenster|Lo sportello|Okienko sprzedaży|A janela de venda|Ghișeul|Satış penceresi
+The front window|Le pare-brise|El parabrisas|Die Windschutzscheibe|Il parabrezza|Przednia szyba|O para-brisas|Parbrizul|Ön cam
+A giant ice cream|Une glace géante|Un helado gigante|Ein riesiges Eis|Un gelato gigante|Ogromny lód|Um gelado gigante|O înghețată uriașă|Dev bir dondurma
+Hearts and light|Des cœurs et le phare|Corazones y la luz|Herzen und Licht|Cuori e faro|Serduszka i światło|Corações e a luz|Inimi și farul|Kalpler ve far
+The big back|Le grand arrière|La gran parte de atrás|Der große hintere Teil|Il grande retro|Duży tył|A grande parte de trás|Partea mare din spate|Büyük arka kısım
+Window and light|La fenêtre et le phare|La ventana y la luz|Fenster und Licht|Finestrino e faro|Okno i światło|A janela e a luz|Fereastra și farul|Pencere ve far
+Lines on the back|Des lignes à l'arrière|Líneas en la parte de atrás|Linien hinten|Linee sul retro|Linie z tyłu|Linhas na parte de trás|Linii pe spate|Arkadaki çizgiler
+The lifting arms|Les bras de levage|Los brazos elevadores|Die Hebearme|I bracci che sollevano|Ramiona podnoszące|Os braços elevadores|Brațele care ridică|Kaldıran kollar
+A wheelie bin|Une poubelle à roulettes|Un cubo de basura con ruedas|Eine Mülltonne|Un bidone con le ruote|Kosz na kółkach|Um caixote com rodas|O pubelă cu roți|Tekerlekli bir çöp kutusu
+A recycling sign|Un signe de recyclage|Un símbolo de reciclaje|Ein Recyclingzeichen|Il simbolo del riciclo|Znak recyklingu|Um símbolo de reciclagem|Un semn de reciclare|Geri dönüşüm işareti
+The tall tower|La haute tour|La torre alta|Der hohe Turm|La torre alta|Wysoka wieża|A torre alta|Turnul înalt|Yüksek kule
+Zigzag inside|Un zigzag à l'intérieur|Zigzag por dentro|Zickzack innen|Zigzag dentro|Zygzak w środku|Ziguezague por dentro|Zigzag înăuntru|İçinde zikzak
+The long arm|Le long bras|El brazo largo|Der lange Arm|Il braccio lungo|Długie ramię|O braço comprido|Brațul lung|Uzun kol
+Zigzag on the arm|Un zigzag sur le bras|Zigzag en el brazo|Zickzack am Arm|Zigzag sul braccio|Zygzak na ramieniu|Ziguezague no braço|Zigzag pe braț|Kolda zikzak
+The hook|Le crochet|El gancho|Der Haken|Il gancio|Hak|O gancho|Cârligul|Kanca
+Lifting a box|Il soulève une caisse|Levanta una caja|Er hebt eine Kiste|Solleva una cassa|Podnosi skrzynię|Levanta uma caixa|Ridică o ladă|Bir kutu kaldırıyor
+Weight and ground|Le contrepoids et le sol|El contrapeso y el suelo|Gewicht und Boden|Peso e terreno|Ciężarek i ziemia|O contrapeso e o chão|Greutatea și pământul|Ağırlık ve zemin
+The tipping back|La benne qui bascule|El volquete|Die Kippmulde|Il cassone ribaltabile|Wywracana skrzynia|A caixa basculante|Bena basculantă|Devrilen kasa
+Three huge wheels|Trois énormes roues|Tres ruedas enormes|Drei riesige Räder|Tre ruote enormi|Trzy ogromne koła|Três rodas enormes|Trei roți uriașe|Üç kocaman tekerlek
+A pile of rocks|Un tas de pierres|Un montón de rocas|Ein Haufen Steine|Un mucchio di rocce|Kupa kamieni|Um monte de pedras|O grămadă de pietre|Bir taş yığını
+Lines and light|Des lignes et le phare|Líneas y la luz|Linien und Licht|Linee e faro|Linie i światło|Linhas e a luz|Linii și farul|Çizgiler ve far
+The caravan|La caravane|La caravana|Der Wohnwagen|La roulotte|Przyczepa|A caravana|Rulota|Karavan
+One wheel|Une roue|Una rueda|Ein Rad|Una ruota|Jedno koło|Uma roda|O roată|Bir tekerlek
+The hubcap|L'enjoliveur|El tapacubos|Die Radkappe|Il copricerchio|Kołpak|O tampão da roda|Capacul roții|Jant kapağı
+The windows|Les fenêtres|Las ventanas|Die Fenster|Le finestre|Okna|As janelas|Ferestrele|Pencereler
+Curtains|Les rideaux|Las cortinas|Vorhänge|Le tende|Zasłonki|As cortinas|Perdelele|Perdeler
+Stripe and tow bar|Une bande et l'attelage|Una raya y el enganche|Streifen und Deichsel|Striscia e gancio di traino|Pasek i hak|Uma risca e o engate|O dungă și cârligul de remorcare|Şerit ve çeki demiri
+Bunting and grass|Des fanions et de l'herbe|Banderines y hierba|Wimpel und Gras|Bandierine ed erba|Chorągiewki i trawa|Bandeirinhas e relva|Stegulețe și iarbă|Flamalar ve çimen
+Two enormous wheels|Deux roues gigantesques|Dos ruedas gigantes|Zwei gigantische Räder|Due ruote gigantesche|Dwa gigantyczne koła|Duas rodas gigantescas|Două roți gigantice|İki devasa tekerlek
+Chunky tyres|De gros pneus|Neumáticos gruesos|Dicke Reifen|Gomme massicce|Grube opony|Pneus grossos|Anvelope groase|Kalın lastikler
+The truck body|La carrosserie|La carrocería|Die Karosserie|La carrozzeria|Nadwozie|A carroçaria|Caroseria|Kamyon gövdesi
+Springs|Les ressorts|Los muelles|Federn vom Fahrwerk|Le molle|Sprężyny|As molas|Arcurile|Yaylar
+Flames|Des flammes|Llamas|Flammen|Le fiamme|Płomienie|Chamas|Flăcări|Alevler
+Lights on top|Des phares sur le toit|Luces en el techo|Lichter auf dem Dach|Fari sul tetto|Światła na dachu|Luzes no tejadilho|Lumini pe acoperiș|Tepede farlar
+A big square|Un grand carré|Un cuadrado grande|Ein großes Quadrat|Un grande quadrato|Duży kwadrat|Um quadrado grande|Un pătrat mare|Büyük bir kare
+A pointy roof|Un toit pointu|Un tejado puntiagudo|Ein spitzes Dach|Un tetto a punta|Spiczasty dach|Um telhado pontiagudo|Un acoperiș ascuțit|Sivri bir çatı
+The door|La porte|La puerta|Die Tür|La porta|Drzwi|A porta|Ușa|Kapı
+Two windows|Deux fenêtres|Dos ventanas|Zwei Fenster|Due finestre|Dwa okna|Duas janelas|Două ferestre|İki pencere
+A chimney|Une cheminée|Una chimenea|Ein Schornstein|Un camino|Komin|Uma chaminé|Un coș|Bir baca
+Smoke and flowers|De la fumée et des fleurs|Humo y flores|Rauch und Blumen|Fumo e fiori|Dym i kwiaty|Fumo e flores|Fum și flori|Duman ve çiçekler
+Two tall towers|Deux hautes tours|Dos torres altas|Zwei hohe Türme|Due torri alte|Dwie wysokie wieże|Duas torres altas|Două turnuri înalte|İki yüksek kule
+Pointy tower roofs|Des toits pointus sur les tours|Tejados puntiagudos en las torres|Spitze Turmdächer|Tetti a punta sulle torri|Spiczaste dachy wież|Telhados pontiagudos nas torres|Acoperișuri ascuțite la turnuri|Sivri kule çatıları
+The wall|Le mur|La muralla|Die Mauer|Il muro|Mur|A muralha|Zidul|Duvar
+The big gate|La grande porte|La puerta grande|Das große Tor|Il portone|Duża brama|O portão grande|Poarta mare|Büyük kapı
+Flags|Des drapeaux|Banderas|Fahnen|Le bandiere|Flagi|Bandeiras|Steaguri|Bayraklar
+A tall tower|Une haute tour|Una torre alta|Ein hoher Turm|Una torre alta|Wysoka wieża|Uma torre alta|Un turn înalt|Yüksek bir kule
+The balcony|Le balcon|El balcón|Der Balkon|Il balcone|Balkon|A varanda|Balconul|Balkon
+The light room|La lanterne du phare|El cuarto de la luz|Der Lampenraum|La stanza della luce|Pokój ze światłem|A sala da luz|Camera luminii|Işık odası
+Stripes and door|Des rayures et la porte|Rayas y la puerta|Streifen und Tür|Strisce e porta|Paski i drzwi|Riscas e a porta|Dungi și ușa|Çizgiler ve kapı
+Light beams|Les rayons de lumière|Los rayos de luz|Lichtstrahlen|I raggi di luce|Promienie światła|Os raios de luz|Razele de lumină|Işık huzmeleri
+Rocks and sea|Des rochers et la mer|Rocas y mar|Felsen und Meer|Scogli e mare|Skały i morze|Rochas e mar|Stânci și mare|Kayalar ve deniz
+The tower|La tour|La torre|Der Turm|La torre|Wieża|A torre|Turnul|Kule
+The dome top|Le toit en dôme|La cúpula|Das Kuppeldach|La cupola|Kopuła na górze|A cúpula|Vârful rotund|Kubbeli tepe
+The middle|Le milieu|El centro|Die Mitte|Il centro|Środek|O meio|Mijlocul|Orta
+Two sails|Deux ailes|Dos aspas|Zwei Flügel|Due pale|Dwa skrzydła|Duas velas|Două aripi|İki kanat
+Two more sails|Encore deux ailes|Dos aspas más|Noch zwei Flügel|Altre due pale|Jeszcze dwa skrzydła|Mais duas velas|Încă două aripi|İki kanat daha
+Door and windows|La porte et les fenêtres|La puerta y las ventanas|Tür und Fenster|Porta e finestre|Drzwi i okna|A porta e as janelas|Ușa și ferestrele|Kapı ve pencereler
+Hills|Des collines|Colinas|Hügel|Le colline|Wzgórza|Colinas|Dealuri|Tepeler
+The tallest one|Le plus haut|El más alto|Der höchste|Il più alto|Najwyższy|O mais alto|Cel mai înalt|En uzunu
+The pointy top|Le sommet pointu|La punta|Die Spitze|La punta in cima|Spiczasty szczyt|O topo pontiagudo|Vârful ascuțit|Sivri tepe
+Two shorter ones|Deux plus petits|Dos más bajos|Zwei kleinere|Due più bassi|Dwa niższe|Dois mais baixos|Două mai scunde|İki kısa olan
+Windows in the middle|Les fenêtres du milieu|Ventanas en el centro|Fenster in der Mitte|Finestre al centro|Okna w środku|Janelas no meio|Ferestre la mijloc|Ortadaki pencereler
+Windows each side|Les fenêtres de chaque côté|Ventanas a los lados|Fenster an den Seiten|Finestre ai lati|Okna po bokach|Janelas dos lados|Ferestre pe laterale|Yanlardaki pencereler
+Doors|Les portes|Las puertas|Türen|Le porte|Drzwi|As portas|Ușile|Kapılar
+The street|La rue|La calle|Die Straße|La strada|Ulica|A rua|Strada|Sokak
+A big triangle|Un grand triangle|Un triángulo grande|Ein großes Dreieck|Un grande triangolo|Duży trójkąt|Um triângulo grande|Un triunghi mare|Büyük bir üçgen
+The poles|Les piquets|Los palos|Die Stangen|I pali|Tyczki|Os paus|Bețele|Direkler
+Ropes and pegs|Les cordes et les sardines|Las cuerdas y las clavijas|Schnüre und Heringe|Corde e picchetti|Linki i śledzie|As cordas e as estacas|Sforile și țărușii|İpler ve kazıklar
+Trees behind|Des arbres derrière|Árboles detrás|Bäume dahinter|Alberi dietro|Drzewa z tyłu|Árvores atrás|Copaci în spate|Arkada ağaçlar
+A campfire|Un feu de camp|Una hoguera|Ein Lagerfeuer|Un falò|Ognisko|Uma fogueira|Un foc de tabără|Bir kamp ateşi
+A big dome|Un grand dôme|Una cúpula grande|Eine große Kuppel|Una grande cupola|Duża kopuła|Uma cúpula grande|O cupolă mare|Büyük bir kubbe
+The doorway|L'entrée|La entrada|Der Eingang|L'ingresso|Wejście|A entrada|Intrarea|Giriş
+Curved lines|Des lignes courbes|Líneas curvas|Gebogene Linien|Linee curve|Zakrzywione linie|Linhas curvas|Linii curbate|Kavisli çizgiler
+Snow bricks|Des briques de neige|Ladrillos de nieve|Schneeziegel|Mattoni di neve|Śnieżne cegły|Tijolos de neve|Cărămizi de zăpadă|Kar tuğlaları
+The snowy ground|Le sol enneigé|El suelo nevado|Der verschneite Boden|Il terreno innevato|Zaśnieżona ziemia|O chão com neve|Pământul înzăpezit|Karlı zemin
+Snowy ground|Un sol enneigé|Suelo nevado|Verschneiter Boden|Terreno innevato|Zaśnieżona ziemia|Chão com neve|Pământ înzăpezit|Karlı zemin
+A penguin friend|Un ami pingouin|Un pingüino amigo|Ein Pinguinfreund|Un amico pinguino|Przyjaciel pingwin|Um amigo pinguim|Un prieten pinguin|Penguen arkadaş
+Snowflakes|Des flocons|Copos de nieve|Schneeflocken|I fiocchi di neve|Płatki śniegu|Flocos de neve|Fulgi de nea|Kar taneleri
+A bendy roof|Un toit courbé|Un tejado curvo|Ein geknicktes Dach|Un tetto spiovente|Łamany dach|Um telhado curvo|Un acoperiș îndoit|Kıvrık bir çatı
+Big doors|De grandes portes|Puertas grandes|Große Türen|Grandi porte|Duże drzwi|Portas grandes|Uși mari|Büyük kapılar
+Crosses on the doors|Des croix sur les portes|Cruces en las puertas|Kreuze auf den Türen|Croci sulle porte|Krzyżyki na drzwiach|Cruzes nas portas|Cruci pe uși|Kapılarda çarpılar
+The hay loft|Le grenier à foin|El pajar|Der Heuboden|Il fienile di sopra|Strych na siano|O palheiro|Podul cu fân|Samanlık
+A fence|Une clôture|Una valla|Ein Zaun|Uno steccato|Płot|Uma cerca|Un gard|Bir çit
+Ground and a weather vane|Le sol et une girouette|El suelo y una veleta|Boden und ein Wetterhahn|Terreno e una banderuola|Ziemia i wiatrowskaz|O chão e um cata-vento|Pământul și o giruetă|Zemin ve rüzgâr gülü
+The walls|Les murs|Las paredes|Die Wände|I muri|Ściany|As paredes|Pereții|Duvarlar
+The hall|La grande salle|La nave|Das Kirchenschiff|La navata|Nawa|A nave|Sala|Ana bina
+The hall roof|Le toit de la grande salle|El tejado de la nave|Das Dach vom Kirchenschiff|Il tetto della navata|Dach nawy|O telhado da nave|Acoperișul sălii|Ana binanın çatısı
+The steeple|Le clocher|El campanario|Die Turmspitze|Il campanile|Iglica wieży|O campanário|Clopotnița|Çan kulesi
+A cross and clock|Une croix et une horloge|Una cruz y un reloj|Ein Kreuz und eine Uhr|Una croce e un orologio|Krzyż i zegar|Uma cruz e um relógio|O cruce și un ceas|Bir haç ve saat
+Arched windows|Des fenêtres en arc|Ventanas con arco|Bogenfenster|Finestre ad arco|Łukowe okna|Janelas em arco|Ferestre arcuite|Kemerli pencereler
+The path and trees|Le chemin et des arbres|El camino y árboles|Der Weg und Bäume|Il sentiero e gli alberi|Ścieżka i drzewa|O caminho e árvores|Aleea și copaci|Yol ve ağaçlar
+The big middle|Le grand milieu|La gran parte central|Die große Mitte|La grande parte centrale|Duży środek|A grande parte do meio|Mijlocul mare|Büyük orta kısım
+The two sides|Les deux côtés|Los dos lados|Die zwei Seiten|I due lati|Dwa boki|Os dois lados|Cele două părți|İki yan
+Roofs|Les toits|Los tejados|Dächer|I tetti|Dachy|Os telhados|Acoperișurile|Çatılar
+The bell|La cloche|La campana|Die Glocke|La campana|Dzwon|O sino|Clopotul|Zil
+Double doors|Une double porte|Puertas dobles|Eine Doppeltür|Una porta doppia|Podwójne drzwi|Portas duplas|Uși duble|Çift kapı
+The sign|Le panneau|El letrero|Das Schild|L'insegna|Szyld|O letreiro|Firma|Tabela
+A flag and path|Un drapeau et un chemin|Una bandera y un camino|Eine Fahne und ein Weg|Una bandiera e un sentiero|Flaga i ścieżka|Uma bandeira e um caminho|Un steag și o alee|Bir bayrak ve yol
+The shop|Le magasin|La tienda|Der Laden|Il negozio|Sklep|A loja|Magazinul|Dükkân
+A stripy awning|Un store à rayures|Un toldo a rayas|Eine gestreifte Markise|Una tenda a strisce|Markiza w paski|Um toldo às riscas|O copertină în dungi|Çizgili bir tente
+Wavy edge|Un bord ondulé|Borde ondulado|Welliger Rand|Bordo ondulato|Falisty brzeg|Borda ondulada|Margine ondulată|Dalgalı kenar
+Sweets in the window|Des bonbons en vitrine|Dulces en el escaparate|Süßigkeiten im Fenster|Caramelle in vetrina|Słodycze na wystawie|Doces na montra|Dulciuri în vitrină|Vitrinde şekerler
+Pavement and flowers|Le trottoir et des fleurs|La acera y flores|Gehweg und Blumen|Marciapiede e fiori|Chodnik i kwiaty|O passeio e flores|Trotuarul și flori|Kaldırım ve çiçekler
+The house|La maison|La casa|Das Haus|La casa|Dom|A casa|Casa|Ev
+The floor|Le plancher|El suelo|Der Boden|Il pavimento|Podłoga|O chão|Podeaua|Zemin
+A ladder|Une échelle|Una escalera|Eine Leiter|Una scala|Drabina|Uma escada|O scară|Bir merdiven
+A swing|Une balançoire|Un columpio|Eine Schaukel|Un'altalena|Huśtawka|Um baloiço|Un leagăn|Bir salıncak
+Door and window|La porte et la fenêtre|La puerta y la ventana|Tür und Fenster|Porta e finestra|Drzwi i okno|A porta e a janela|Ușa și fereastra|Kapı ve pencere
+The biggest pyramid|La plus grande pyramide|La pirámide más grande|Die größte Pyramide|La piramide più grande|Największa piramida|A pirâmide maior|Cea mai mare piramidă|En büyük piramit
+Another behind|Une autre derrière|Otra detrás|Noch eine dahinter|Un'altra dietro|Jeszcze jedna z tyłu|Outra atrás|Încă una în spate|Arkada bir tane daha
+Stone lines|Les lignes des pierres|Líneas de piedra|Steinlinien|Le linee delle pietre|Linie kamieni|Linhas de pedra|Linii de piatră|Taş çizgileri
+Little bricks|De petites briques|Ladrillos pequeños|Kleine Ziegel|Mattoncini|Małe cegiełki|Tijolos pequenos|Cărămizi mici|Küçük tuğlalar
+A camel|Un chameau|Un camello|Ein Kamel|Un cammello|Wielbłąd|Um camelo|O cămilă|Bir deve
+Desert sand|Le sable du désert|Arena del desierto|Wüstensand|La sabbia del deserto|Piasek pustyni|Areia do deserto|Nisipul deșertului|Çöl kumu
+The sun|Le soleil|El sol|Die Sonne|Il sole|Słońce|O sol|Soarele|Güneş
+The road|La route|La carretera|Die Straße|La strada|Droga|A estrada|Drumul|Yol
+The big curve|La grande courbe|La curva grande|Der große Bogen|La curva grande|Duży łuk|A curva grande|Curba mare|Büyük kavis
+The side curves|Les courbes de côté|Las curvas de los lados|Die seitlichen Bögen|Le curve ai lati|Boczne łuki|As curvas dos lados|Curbele laterale|Yan kavisler
+Straight cables|Des câbles droits|Cables rectos|Gerade Seile|Cavi dritti|Proste liny|Cabos direitos|Cabluri drepte|Düz halatlar
+Cars|Des voitures|Coches|Autos|Le macchine|Samochody|Carros|Mașini|Arabalar
+Water and a boat|De l'eau et un bateau|Agua y un barco|Wasser und ein Boot|Acqua e una barca|Woda i łódka|Água e um barco|Apă și o barcă|Su ve bir tekne
+The clock part|La partie de l'horloge|La parte del reloj|Der Teil mit der Uhr|La parte dell'orologio|Część z zegarem|A parte do relógio|Partea cu ceasul|Saat bölümü
+The clock|L'horloge|El reloj|Die Uhr|L'orologio|Zegar|O relógio|Ceasul|Saat
+Long windows|De longues fenêtres|Ventanas largas|Lange Fenster|Finestre lunghe|Długie okna|Janelas compridas|Ferestre lungi|Uzun pencereler
+The town|La ville|La ciudad|Die Stadt|La città|Miasto|A cidade|Orașul|Şehir
+Birds|Des oiseaux|Pájaros|Vögel|Gli uccelli|Ptaki|Pássaros|Păsări|Kuşlar
+The snowy roof|Le toit enneigé|El tejado nevado|Das verschneite Dach|Il tetto innevato|Zaśnieżony dach|O telhado com neve|Acoperișul înzăpezit|Karlı çatı
+Log lines|Les lignes des rondins|Las líneas de los troncos|Baumstammlinien|Le linee dei tronchi|Linie bali|As linhas dos troncos|Liniile buștenilor|Kütük çizgileri
+Log ends|Les bouts des rondins|Las puntas de los troncos|Die Enden der Baumstämme|Le estremità dei tronchi|Końce bali|As pontas dos troncos|Capetele buștenilor|Kütük uçları
+Chimney and smoke|La cheminée et la fumée|La chimenea y humo|Schornstein und Rauch|Camino e fumo|Komin i dym|A chaminé e fumo|Coșul și fumul|Baca ve duman
+Trees and ground|Des arbres et le sol|Árboles y suelo|Bäume und Boden|Alberi e terreno|Drzewa i ziemia|Árvores e chão|Copaci și pământ|Ağaçlar ve zemin
+Glass panes|Les vitres|Los cristales|Glasscheiben|I vetri|Szyby|Os vidros|Geamurile|Camlar
+Plants inside|Des plantes à l'intérieur|Plantas dentro|Pflanzen drinnen|Piante dentro|Rośliny w środku|Plantas lá dentro|Plante înăuntru|İçeride bitkiler
+Pots outside|Des pots dehors|Macetas fuera|Töpfe draußen|Vasi fuori|Doniczki na zewnątrz|Vasos lá fora|Ghivece afară|Dışarıda saksılar
+Watering can|Un arrosoir|Una regadera|Eine Gießkanne|Un annaffiatoio|Konewka|Um regador|O stropitoare|Sulama kabı
+Ground and sun|Le sol et le soleil|El suelo y el sol|Boden und Sonne|Terreno e sole|Ziemia i słońce|O chão e o sol|Pământul și soarele|Zemin ve güneş
+The top beam|La poutre du haut|La viga de arriba|Der obere Balken|La trave in alto|Górna belka|A viga de cima|Grinda de sus|Üst kiriş
+Tall columns|De hautes colonnes|Columnas altas|Hohe Säulen|Colonne alte|Wysokie kolumny|Colunas altas|Coloane înalte|Yüksek sütunlar
+Lines on the columns|Des lignes sur les colonnes|Líneas en las columnas|Linien auf den Säulen|Linee sulle colonne|Linie na kolumnach|Linhas nas colunas|Linii pe coloane|Sütunlarda çizgiler
+The steps|Les marches|Los escalones|Die Stufen|I gradini|Schody|Os degraus|Treptele|Basamaklar
+Trees and sun|Des arbres et le soleil|Árboles y el sol|Bäume und Sonne|Alberi e sole|Drzewa i słońce|Árvores e o sol|Copaci și soarele|Ağaçlar ve güneş
+A pattern|Un motif|Un dibujo|Ein Muster|Una decorazione|Wzór|Um padrão|Un model|Bir desen
+The wonky walls|Les murs de travers|Las paredes torcidas|Die schiefen Wände|I muri storti|Krzywe ściany|As paredes tortas|Pereții strâmbi|Yamuk duvarlar
+The big roof|Le grand toit|El tejado grande|Das große Dach|Il grande tetto|Duży dach|O telhado grande|Acoperișul mare|Büyük çatı
+The creaky door|La porte qui grince|La puerta que cruje|Die knarrende Tür|La porta che cigola|Skrzypiące drzwi|A porta que range|Ușa care scârțâie|Gıcırdayan kapı
+Bats|Des chauves-souris|Murciélagos|Fledermäuse|I pipistrelli|Nietoperze|Morcegos|Lilieci|Yarasalar
+A twisty tree|Un arbre tordu|Un árbol retorcido|Ein krummer Baum|Un albero contorto|Pokręcone drzewo|Uma árvore retorcida|Un copac răsucit|Eğri büğrü bir ağaç
+Fence and ground|La clôture et le sol|La valla y el suelo|Zaun und Boden|Steccato e terreno|Płot i ziemia|A cerca e o chão|Gardul și pământul|Çit ve zemin
+The bottom roof|Le toit du bas|El tejado de abajo|Das untere Dach|Il tetto di sotto|Dolny dach|O telhado de baixo|Acoperișul de jos|Alt çatı
+The middle roof|Le toit du milieu|El tejado del medio|Das mittlere Dach|Il tetto di mezzo|Środkowy dach|O telhado do meio|Acoperișul din mijloc|Orta çatı
+The top roof|Le toit du haut|El tejado de arriba|Das obere Dach|Il tetto di sopra|Górny dach|O telhado de cima|Acoperișul de sus|Üst çatı
+The spike|La pointe|La aguja|Die Spitze|La guglia|Szpic|A ponta|Vârful|Sivri uç
+Doors and windows|Les portes et les fenêtres|Las puertas y las ventanas|Türen und Fenster|Porte e finestre|Drzwi i okna|As portas e as janelas|Ușile și ferestrele|Kapılar ve pencereler
+Lanterns|Des lanternes|Farolillos|Laternen|Le lanterne|Lampiony|Lanternas|Felinare|Fenerler
+Blossom and ground|Des fleurs d'arbre et le sol|Flores de árbol y suelo|Blüten und Boden|Fiori d'albero e terreno|Kwitnące gałęzie i ziemia|Flores de árvore e chão|Flori de copac și pământ|Ağaç çiçekleri ve zemin
+Three huts|Trois cabines|Tres casetas|Drei Häuschen|Tre cabine|Trzy domki|Três barracas|Trei căsuțe|Üç kulübe
+Three roofs|Trois toits|Tres tejados|Drei Dächer|Tre tetti|Trzy dachy|Três telhados|Trei acoperișuri|Üç çatı
+The doors|Les portes|Las puertas|Die Türen|Le porte|Drzwi|As portas|Ușile|Kapılar
+Pictures on top|Des dessins en haut|Dibujos arriba|Bilder oben|Disegni in alto|Obrazki na górze|Desenhos em cima|Desene sus|Tepede resimler
+Steps and sand|Des marches et du sable|Escalones y arena|Stufen und Sand|Gradini e sabbia|Schodki i piasek|Degraus e areia|Trepte și nisip|Basamaklar ve kum
+Beach things|Des jeux de plage|Cosas de playa|Strandsachen|Cose da spiaggia|Rzeczy na plażę|Coisas de praia|Lucruri de plajă|Plaj eşyaları
+Bunting|Des fanions|Banderines|Wimpel|Le bandierine|Chorągiewki|Bandeirinhas|Stegulețe|Flamalar
+A round hole|Un trou rond|Un agujero redondo|Ein rundes Loch|Un buco rotondo|Okrągła dziurka|Um buraco redondo|O gaură rotundă|Yuvarlak bir delik
+The perch|Le perchoir|La percha|Die Sitzstange|Il posatoio|Żerdka|O poleiro|Stinghia|Tünek
+The post|Le poteau|El poste|Der Pfosten|Il palo|Słupek|O poste|Stâlpul|Direk
+A little bird|Un petit oiseau|Un pajarito|Ein kleiner Vogel|Un uccellino|Mały ptaszek|Um passarinho|O păsărică|Küçük bir kuş
+Flowers and heart|Des fleurs et un cœur|Flores y corazón|Blumen und Herz|Fiori e cuore|Kwiaty i serce|Flores e coração|Flori și inimă|Çiçekler ve kalp
+Lines of wood|Les lignes du bois|Líneas de madera|Holzlinien|Le linee del legno|Linie drewna|Linhas de madeira|Linii de lemn|Tahta çizgileri
+A sleepy dog|Un chien endormi|Un perro con sueño|Ein schläfriger Hund|Un cane assonnato|Śpiący pies|Um cão com sono|Un câine somnoros|Uykulu bir köpek
+The name sign|Le panneau avec le nom|El cartel con el nombre|Das Namensschild|La targhetta col nome|Tabliczka z imieniem|A placa com o nome|Plăcuța cu numele|İsim tabelası
+A bone|Un os|Un hueso|Ein Knochen|Un osso|Kość|Um osso|Un os|Bir kemik
+A bowl|Une gamelle|Un cuenco|Ein Napf|Una ciotola|Miska|Uma tigela|Un castron|Bir kap
+The ground|Le sol|El suelo|Der Boden|Il terreno|Ziemia|O chão|Pământul|Zemin
+The viewing room|La salle vitrée|La sala de observación|Der Aussichtsraum|La sala con le vetrate|Pokój obserwacyjny|A sala de observação|Camera de observare|Gözlem odası
+Windows all around|Des fenêtres tout autour|Ventanas alrededor|Rundherum Fenster|Finestre tutt'intorno|Okna dookoła|Janelas a toda a volta|Ferestre de jur împrejur|Her yanda pencereler
+The roof and ring|Le toit et l'anneau|El techo y el anillo|Dach und Ring|Il tetto e l'anello|Dach i pierścień|O telhado e o anel|Acoperișul și inelul|Çatı ve halka
+An aerial and dish|Une antenne et une parabole|Una antena y una parabólica|Antenne und Schüssel|Un'antenna e una parabola|Antena i talerz|Uma antena e uma parabólica|O antenă și o parabolă|Bir anten ve çanak
+An aeroplane|Un avion|Un avión|Ein Flugzeug|Un aeroplano|Samolot|Um avião|Un avion|Bir uçak
+The runway|La piste|La pista|Die Landebahn|La pista|Pas startowy|A pista|Pista|Pist
+A round middle|Un milieu rond|Un centro redondo|Eine runde Mitte|Un centro rotondo|Okrągły środek|Um meio redondo|Un mijloc rotund|Yuvarlak bir orta
+Six petals|Six pétales|Seis pétalos|Sechs Blütenblätter|Sei petali|Sześć płatków|Seis pétalas|Șase petale|Altı yaprak
+A long stem|Une longue tige|Un tallo largo|Ein langer Stiel|Un lungo gambo|Długa łodyga|Um caule comprido|O tulpină lungă|Uzun bir sap
+Two leaves|Deux feuilles|Dos hojas|Zwei Blätter|Due foglie|Dwa liście|Duas folhas|Două frunze|İki yaprak
+Dots in the middle|Des points au milieu|Puntos en el centro|Punkte in der Mitte|Puntini al centro|Kropki w środku|Pontos no meio|Puncte la mijloc|Ortada noktalar
+A big round middle|Un grand milieu rond|Un centro grande y redondo|Eine große runde Mitte|Un grande centro rotondo|Duży okrągły środek|Um meio grande e redondo|Un mijloc mare și rotund|Büyük yuvarlak bir orta
+Lots of petals|Beaucoup de pétales|Muchos pétalos|Viele Blütenblätter|Tanti petali|Dużo płatków|Muitas pétalas|Multe petale|Bir sürü taç yaprak
+A tall stem|Une haute tige|Un tallo alto|Ein hoher Stiel|Un gambo alto|Wysoka łodyga|Um caule alto|O tulpină înaltă|Uzun bir sap
+Big leaves|De grandes feuilles|Hojas grandes|Große Blätter|Foglie grandi|Duże liście|Folhas grandes|Frunze mari|Büyük yapraklar
+Criss-cross seeds|Des graines en croisillons|Semillas entrecruzadas|Kreuz und quer Kerne|Semi a griglia|Nasiona w kratkę|Sementes entrecruzadas|Semințe încrucișate|Çapraz çizgili çekirdekler
+A thick trunk|Un gros tronc|Un tronco grueso|Ein dicker Stamm|Un tronco grosso|Gruby pień|Um tronco grosso|Un trunchi gros|Kalın bir gövde
+A leafy top|Un feuillage touffu|Una copa con hojas|Eine blättrige Krone|Una chioma di foglie|Liściasta korona|Uma copa com folhas|O coroană cu frunze|Yapraklı bir tepe
+Branches|Les branches|Las ramas|Äste|I rami|Gałęzie|Os ramos|Crengile|Dallar
+Apples|Des pommes|Manzanas|Äpfel|Le mele|Jabłka|Maçãs|Mere|Elmalar
+Grass|De l'herbe|Hierba|Gras|L'erba|Trawa|Relva|Iarbă|Çimen
+A big cap|Un grand chapeau|Un sombrero grande|Ein großer Hut|Un grande cappello|Duży kapelusz|Um chapéu grande|O pălărie mare|Büyük bir şapka
+The stalk|La tige|El tallo|Der Stiel|Il gambo|Szypułka|O pé|Codița|Sap
+Toadstool>The stalk|Le pied|El pie|Der Stiel|Il gambo|Nóżka|O pé|Piciorul|Sap
+A frilly ring|Un anneau à volants|Un anillo con volantes|Ein gerüschter Ring|Un anello arricciato|Falbaniasty pierścień|Um anel com folhos|Un inel cu volane|Fırfırlı bir halka
+A baby one|Un tout petit|Uno pequeñito|Ein kleiner daneben|Uno piccolino|Mały grzybek|Um pequenino|Una mică|Minik bir tane
+One big arch|Un grand arc|Un arco grande|Ein großer Bogen|Un grande arco|Jeden duży łuk|Um arco grande|Un arc mare|Büyük bir kemer
+Another inside|Un autre à l'intérieur|Otro por dentro|Noch einer innen|Un altro dentro|Drugi w środku|Outro por dentro|Încă unul înăuntru|İçinde bir tane daha
+And two more|Et encore deux|Y dos más|Und noch zwei|E altri due|I jeszcze dwa|E mais dois|Și încă două|Ve iki tane daha
+A cloud on the left|Un nuage à gauche|Una nube a la izquierda|Eine Wolke links|Una nuvola a sinistra|Chmura po lewej|Uma nuvem à esquerda|Un nor la stânga|Solda bir bulut
+A cloud on the right|Un nuage à droite|Una nube a la derecha|Eine Wolke rechts|Una nuvola a destra|Chmura po prawej|Uma nuvem à direita|Un nor la dreapta|Sağda bir bulut
+A sunny face|Un soleil qui sourit|Un sol con cara|Ein Sonnengesicht|Un sole con la faccina|Słoneczna buzia|Um sol com cara|Un soare cu față|Güneşli bir yüz
+A big circle|Un grand cercle|Un círculo grande|Ein großer Kreis|Un grande cerchio|Duże koło|Um círculo grande|Un cerc mare|Büyük bir daire
+Sunny rays|Des rayons de soleil|Rayos de sol|Sonnenstrahlen|Raggi di sole|Promienie słońca|Raios de sol|Raze de soare|Güneş ışınları
+Two eyes|Deux yeux|Dos ojos|Zwei Augen|Due occhi|Dwoje oczu|Dois olhos|Doi ochi|İki göz
+A big smile|Un grand sourire|Una gran sonrisa|Ein großes Lächeln|Un grande sorriso|Duży uśmiech|Um grande sorriso|Un zâmbet mare|Büyük bir gülümseme
+A tall middle|Un grand milieu|Un centro alto|Eine hohe Mitte|Un centro alto|Wysoki środek|Um meio alto|Un mijloc înalt|Uzun bir orta
+The left arm|Le bras gauche|El brazo izquierdo|Der linke Arm|Il braccio sinistro|Lewe ramię|O braço esquerdo|Brațul stâng|Sol kol
+The right arm|Le bras droit|El brazo derecho|Der rechte Arm|Il braccio destro|Prawe ramię|O braço direito|Brațul drept|Sağ kol
+A flower pot|Un pot de fleurs|Una maceta|Ein Blumentopf|Un vaso|Doniczka|Um vaso|Un ghiveci|Bir saksı
+A flower on top|Une fleur au sommet|Una flor arriba|Eine Blume obendrauf|Un fiore in cima|Kwiatek na górze|Uma flor em cima|O floare în vârf|Tepede bir çiçek
+Prickles|Des piquants|Pinchos|Stacheln|Le spine|Kolce|Picos|Ghimpi|Dikenler
+One side of the leaf|Un côté de la feuille|Un lado de la hoja|Eine Seite vom Blatt|Un lato della foglia|Jedna strona liścia|Um lado da folha|O parte a frunzei|Yaprağın bir tarafı
+The other side|L'autre côté|El otro lado|Die andere Seite|L'altro lato|Druga strona|O outro lado|Cealaltă parte|Diğer taraf
+The stem|La tige|El tallo|Der Stiel|Il gambo|Łodyga|O caule|Tulpina|Sap
+Autumn Leaf>The stem|La tige|El rabillo|Der Stiel|Il picciolo|Ogonek|O pé|Codița|Sap
+Veins|Les nervures|Los nervios|Blattadern|Le venature|Żyłki|As nervuras|Nervurile|Damarlar
+Falling leaves|Des feuilles qui tombent|Hojas que caen|Fallende Blätter|Foglie che cadono|Spadające liście|Folhas a cair|Frunze care cad|Düşen yapraklar
+The middle swirl|La spirale du milieu|La espiral del centro|Der Kringel in der Mitte|La spirale al centro|Zawijas w środku|A espiral do meio|Spirala din mijloc|Ortadaki sarmal
+Curly petals|Des pétales enroulés|Pétalos rizados|Gewellte Blütenblätter|Petali arricciati|Zakręcone płatki|Pétalas enroladas|Petale răsucite|Kıvrık taç yapraklar
+Outside petals|Les pétales extérieurs|Los pétalos de fuera|Die äußeren Blütenblätter|I petali esterni|Zewnętrzne płatki|As pétalas de fora|Petalele din exterior|Dıştaki taç yapraklar
+Green bits|Les parties vertes|Las partes verdes|Die grünen Teile|Le parti verdi|Zielone części|As partes verdes|Părțile verzi|Yeşil kısımlar
+Thorns|Des épines|Espinas|Dornen|Le spine|Kolce|Espinhos|Spini|Dikenler
+The big flower|La grande fleur|La flor grande|Die große Blume|Il fiore grande|Duży kwiat|A flor grande|Floarea mare|Büyük çiçek
+Two more flowers|Encore deux fleurs|Dos flores más|Noch zwei Blumen|Altri due fiori|Jeszcze dwa kwiaty|Mais duas flores|Încă două flori|İki çiçek daha
+Long stems|De longues tiges|Tallos largos|Lange Stiele|Gambi lunghi|Długie łodygi|Caules compridos|Tulpini lungi|Uzun saplar
+Tall leaves|De hautes feuilles|Hojas altas|Hohe Blätter|Foglie alte|Wysokie liście|Folhas altas|Frunze înalte|Uzun yapraklar
+A butterfly|Un papillon|Una mariposa|Ein Schmetterling|Una farfalla|Motyl|Uma borboleta|Un fluture|Bir kelebek
+Long thin petals|De longs pétales fins|Pétalos largos y finos|Lange dünne Blütenblätter|Petali lunghi e sottili|Długie cienkie płatki|Pétalas compridas e finas|Petale lungi și subțiri|Uzun ince taç yapraklar
+A little daisy|Une petite marguerite|Una margarita pequeña|Ein kleines Gänseblümchen|Una piccola margherita|Mała stokrotka|Uma margarida pequena|O margaretă mică|Küçük bir papatya
+Stems|Les tiges|Los tallos|Stiele|I gambi|Łodygi|Os caules|Tulpinile|Saplar
+A ladybird|Une coccinelle|Una mariquita|Ein Marienkäfer|Una coccinella|Biedronka|Uma joaninha|O buburuză|Bir uğur böceği
+Lots of thin lines|Beaucoup de traits fins|Muchas líneas finas|Viele dünne Linien|Tante linee sottili|Dużo cienkich linii|Muitas linhas finas|Multe linii subțiri|Bir sürü ince çizgi
+Fluffy ends|Des bouts tout doux|Puntas esponjosas|Flauschige Enden|Punte soffici|Puszyste końcówki|Pontas fofas|Capete pufoase|Pofuduk uçlar
+Jagged leaves|Des feuilles dentelées|Hojas dentadas|Gezackte Blätter|Foglie seghettate|Postrzępione liście|Folhas recortadas|Frunze zimțate|Tırtıklı yapraklar
+Seeds blowing away|Des graines qui s'envolent|Semillas que vuelan|Samen fliegen davon|Semi che volano via|Odlatujące nasionka|Sementes a voar|Semințe care zboară|Uçuşan tohumlar
+The middle petal|Le pétale du milieu|El pétalo del centro|Das mittlere Blütenblatt|Il petalo centrale|Środkowy płatek|A pétala do meio|Petala din mijloc|Ortadaki taç yaprak
+Petals each side|Des pétales de chaque côté|Pétalos a los lados|Blütenblätter an den Seiten|Petali ai lati|Płatki po bokach|Pétalas dos lados|Petale pe laterale|Yanlarda taç yapraklar
+A big lily pad|Une grande feuille de nénuphar|Una hoja grande de nenúfar|Ein großes Seerosenblatt|Una grande foglia di ninfea|Duży liść lilii wodnej|Uma folha grande de nenúfar|O frunză mare de nufăr|Büyük bir nilüfer yaprağı
+A frog friend|Une amie grenouille|Una rana amiga|Ein Froschfreund|Una rana amica|Przyjaciółka żabka|Uma rã amiga|O broscuță prietenă|Kurbağa arkadaş
+Ripples|Des ronds dans l'eau|Ondas en el agua|Kleine Wellen|Increspature|Kręgi na wodzie|Ondinhas|Unduiri|Su halkaları
+Pad lines|Les lignes de la feuille|Las líneas de la hoja|Linien auf dem Blatt|Le linee della foglia|Linie na liściu|As linhas da folha|Liniile frunzei|Yaprak çizgileri
+Snowy bits|Un peu de neige|Un poco de nieve|Etwas Schnee|Un po' di neve|Trochę śniegu|Um pouco de neve|Puțină zăpadă|Karlı yerler
+Little trees|De petits arbres|Árboles pequeños|Kleine Bäume|Alberelli|Małe drzewka|Árvores pequenas|Copăcei|Küçük ağaçlar
+A sandy island|Une île de sable|Una isla de arena|Eine Sandinsel|Un'isola di sabbia|Piaszczysta wyspa|Uma ilha de areia|O insulă de nisip|Kumlu bir ada
+A bendy trunk|Un tronc penché|Un tronco curvo|Ein gebogener Stamm|Un tronco curvo|Wygięty pień|Um tronco curvo|Un trunchi îndoit|Eğik bir gövde
+Big palm leaves|De grandes feuilles de palmier|Hojas grandes de palmera|Große Palmenblätter|Grandi foglie di palma|Duże liście palmy|Folhas grandes de palmeira|Frunze mari de palmier|Büyük palmiye yaprakları
+Coconuts|Des noix de coco|Cocos|Kokosnüsse|Le noci di cocco|Kokosy|Cocos|Nuci de cocos|Hindistan cevizleri
+A crab and the sun|Un crabe et le soleil|Un cangrejo y el sol|Eine Krabbe und die Sonne|Un granchio e il sole|Krab i słońce|Um caranguejo e o sol|Un crab și soarele|Bir yengeç ve güneş
+Lines on the trunk|Des lignes sur le tronc|Líneas en el tronco|Linien am Stamm|Linee sul tronco|Linie na pniu|Linhas no tronco|Linii pe trunchi|Gövdede çizgiler
+The nut|Le gland|La bellota|Die Eichel|La ghianda|Żołądź|A bolota|Ghinda|Palamut
+Criss-cross pattern|Un motif croisé|Dibujo entrecruzado|Kreuzmuster|Motivo a griglia|Wzór w kratkę|Padrão entrecruzado|Model încrucișat|Çapraz desen
+A little acorn|Un petit gland|Una bellota pequeña|Eine kleine Eichel|Una piccola ghianda|Mały żołądź|Uma bolota pequena|O ghindă mică|Küçük bir palamut
+An oak leaf|Une feuille de chêne|Una hoja de roble|Ein Eichenblatt|Una foglia di quercia|Liść dębu|Uma folha de carvalho|O frunză de stejar|Bir meşe yaprağı
+The round apple|La pomme ronde|La manzana redonda|Der runde Apfel|La mela rotonda|Okrągłe jabłko|A maçã redonda|Mărul rotund|Yuvarlak elma
+A leaf|Une feuille|Una hoja|Ein Blatt|Una foglia|Listek|Uma folha|O frunză|Bir yaprak
+A friendly worm|Un gentil ver|Un gusano simpático|Ein netter Wurm|Un verme simpatico|Miły robaczek|Uma minhoca simpática|Un vierme prietenos|Sevimli bir kurtçuk
+The pear shape|La forme de la poire|La forma de la pera|Die Birnenform|La forma della pera|Kształt gruszki|A forma da pera|Forma perei|Armut şekli
+Little spots|De petites taches|Manchitas|Kleine Punkte|Macchioline|Małe plamki|Pintinhas|Pete mici|Küçük benekler
+The strawberry|La fraise|La fresa|Die Erdbeere|La fragola|Truskawka|O morango|Căpșuna|Çilek
+The green top|Le haut vert|La parte verde de arriba|Das Grüne obendrauf|Il ciuffo verde|Zielony czubek|A parte verde de cima|Partea verde de sus|Yeşil tepe
+Lots of seeds|Beaucoup de graines|Muchas semillas|Viele Kerne|Tanti semini|Dużo pestek|Muitas sementes|Multe semințe|Bir sürü çekirdek
+Two round cherries|Deux cerises rondes|Dos cerezas redondas|Zwei runde Kirschen|Due ciliegie rotonde|Dwie okrągłe wiśnie|Duas cerejas redondas|Două cireșe rotunde|İki yuvarlak kiraz
+The stalks|Les queues|Los rabillos|Die Stiele|I gambi|Ogonki|Os pés|Codițele|Saplar
+A little dip|Un petit creux|Un huequito|Eine kleine Mulde|Una piccola conca|Małe wgłębienie|Uma covinha|O mică adâncitură|Küçük bir çukur
+Happy faces|Des visages joyeux|Caras felices|Fröhliche Gesichter|Faccine felici|Wesołe buzie|Caras felizes|Fețe vesele|Mutlu yüzler
+Bumps each side|Des bosses de chaque côté|Curvas a los lados|Rundungen an den Seiten|Curve ai lati|Wybrzuszenia po bokach|Curvas dos lados|Umflături pe laterale|Yanlarda bombeler
+The outside bumps|Les bosses extérieures|Las curvas de fuera|Die äußeren Rundungen|Le curve esterne|Zewnętrzne wybrzuszenia|As curvas de fora|Umflăturile din exterior|Dıştaki bombeler
+A curly vine|Une vrille en spirale|Un zarcillo rizado|Eine geringelte Ranke|Un viticcio arricciato|Zakręcony pęd|Uma gavinha enrolada|Un cârcel răsucit|Kıvrık bir asma
+Six long lines|Six longues lignes|Seis líneas largas|Sechs lange Linien|Sei linee lunghe|Sześć długich linii|Seis linhas compridas|Șase linii lungi|Altı uzun çizgi
+Little arrows|De petites flèches|Flechas pequeñas|Kleine Pfeile|Freccette|Małe strzałki|Setas pequenas|Săgeți mici|Küçük oklar
+More arrows|Encore des flèches|Más flechas|Noch mehr Pfeile|Altre frecce|Więcej strzałek|Mais setas|Mai multe săgeți|Daha çok ok
+Tiny snowflakes|De tout petits flocons|Copos pequeñitos|Winzige Schneeflocken|Fiocchetti di neve|Malutkie płatki śniegu|Flocos pequeninos|Fulgi micuți|Minicik kar taneleri
+A fluffy cloud|Un nuage tout doux|Una nube esponjosa|Eine flauschige Wolke|Una nuvola soffice|Puszysta chmura|Uma nuvem fofa|Un nor pufos|Pofuduk bir bulut
+Big raindrops|De grosses gouttes|Gotas grandes|Große Regentropfen|Grandi gocce|Duże krople|Gotas grandes|Picături mari|Büyük damlalar
+More raindrops|Encore des gouttes|Más gotas|Noch mehr Regentropfen|Altre gocce|Więcej kropli|Mais gotas|Mai multe picături|Daha çok damla
+A lightning flash|Un éclair|Un rayo|Ein Blitz|Un fulmine|Błyskawica|Um relâmpago|Un fulger|Bir şimşek
+Puddles|Des flaques|Charcos|Pfützen|Le pozzanghere|Kałuże|Poças|Bălți|Su birikintileri
+The tallest mountain|La plus haute montagne|La montaña más alta|Der höchste Berg|La montagna più alta|Najwyższa góra|A montanha mais alta|Cel mai înalt munte|En yüksek dağ
+Snowy tops|Des sommets enneigés|Cimas nevadas|Verschneite Gipfel|Cime innevate|Zaśnieżone szczyty|Picos com neve|Vârfuri înzăpezite|Karlı zirveler
+The ground and trees|Le sol et des arbres|El suelo y árboles|Boden und Bäume|Il terreno e gli alberi|Ziemia i drzewa|O chão e árvores|Pământul și copaci|Zemin ve ağaçlar
+Sun and clouds|Le soleil et des nuages|Sol y nubes|Sonne und Wolken|Sole e nuvole|Słońce i chmury|Sol e nuvens|Soare și nori|Güneş ve bulutlar
+A little path|Un petit chemin|Un caminito|Ein kleiner Weg|Un sentierino|Mała ścieżka|Um caminho pequeno|O cărare mică|Küçük bir yol
+Lines from the middle|Des lignes depuis le milieu|Líneas desde el centro|Linien aus der Mitte|Linee dal centro|Linie od środka|Linhas a partir do meio|Linii din mijloc|Ortadan çıkan çizgiler
+A little ring|Un petit cercle|Un anillo pequeño|Ein kleiner Ring|Un anello piccolo|Mały krąg|Um anel pequeno|Un cerc mic|Küçük bir halka
+A bigger ring|Un cercle plus grand|Un anillo más grande|Ein größerer Ring|Un anello più grande|Większy krąg|Um anel maior|Un cerc mai mare|Daha büyük bir halka
+The biggest ring|Le plus grand cercle|El anillo más grande|Der größte Ring|L'anello più grande|Największy krąg|O anel maior de todos|Cel mai mare cerc|En büyük halka
+A friendly spider|Une gentille araignée|Una araña simpática|Eine nette Spinne|Un ragno simpatico|Miły pająk|Uma aranha simpática|Un păianjen prietenos|Sevimli bir örümcek
+Three baby birds|Trois oisillons|Tres pajaritos|Drei Vogelbabys|Tre uccellini|Trzy pisklęta|Três passarinhos|Trei puișori|Üç yavru kuş
+Open beaks|Des becs ouverts|Picos abiertos|Offene Schnäbel|Becchi aperti|Otwarte dzioby|Bicos abertos|Ciocuri deschise|Açık gagalar
+Eyes and fluff|Les yeux et le duvet|Ojos y plumón|Augen und Flaum|Occhi e piumino|Oczy i puszek|Olhos e penugem|Ochi și puf|Gözler ve tüycükler
+A branch|Une branche|Una rama|Ein Ast|Un ramo|Gałąź|Um ramo|O creangă|Bir dal
+A fan shape|Une forme d'éventail|Forma de abanico|Eine Fächerform|Una forma a ventaglio|Kształt wachlarza|Uma forma de leque|O formă de evantai|Yelpaze şekli
+Lines like a fan|Des lignes en éventail|Líneas como un abanico|Linien wie ein Fächer|Linee a ventaglio|Linie jak wachlarz|Linhas como um leque|Linii ca un evantai|Yelpaze gibi çizgiler
+Curved stripes|Des rayures arrondies|Rayas curvadas|Gebogene Streifen|Strisce curve|Zakrzywione paski|Riscas curvas|Dungi curbate|Kavisli şeritler
+Bubbles and a starfish|Des bulles et une étoile de mer|Burbujas y una estrella de mar|Blasen und ein Seestern|Bolle e una stella marina|Bąbelki i rozgwiazda|Bolhas e uma estrela-do-mar|Bule și o stea de mare|Baloncuklar ve bir denizyıldızı
+Sand|Du sable|Arena|Sand|La sabbia|Piasek|Areia|Nisip|Kum
+Two crossed logs|Deux bûches croisées|Dos troncos cruzados|Zwei gekreuzte Holzscheite|Due ceppi incrociati|Dwa skrzyżowane polana|Dois troncos cruzados|Doi bușteni încrucișați|Çapraz iki kütük
+The big flame|La grande flamme|La llama grande|Die große Flamme|La fiamma grande|Duży płomień|A chama grande|Flacăra mare|Büyük alev
+The little flame|La petite flamme|La llama pequeña|Die kleine Flamme|La fiamma piccola|Mały płomień|A chama pequena|Flacăra mică|Küçük alev
+Stones|Des pierres|Piedras|Steine|Le pietre|Kamienie|Pedras|Pietre|Taşlar
+Sparks|Des étincelles|Chispas|Funken|Le scintille|Iskry|Faíscas|Scântei|Kıvılcımlar
+Marshmallows|Des guimauves|Malvaviscos|Marshmallows|I marshmallow|Pianki|Marshmallows|Bezele|Marşmelovlar
+Round and round|On tourne en rond|Vuelta completa|Rundherum|Tutto intorno|Dookoła|À volta|De jur împrejur|Döne döne
+Four straight sides|Quatre côtés droits|Cuatro lados rectos|Vier gerade Seiten|Quattro lati dritti|Cztery proste boki|Quatro lados direitos|Patru laturi drepte|Dört düz kenar
+Three straight sides|Trois côtés droits|Tres lados rectos|Drei gerade Seiten|Tre lati dritti|Trzy proste boki|Três lados direitos|Trei laturi drepte|Üç düz kenar
+Two long, two short|Deux longs, deux courts|Dos largos y dos cortos|Zwei lange, zwei kurze|Due lunghi, due corti|Dwa długie, dwa krótkie|Dois compridos, dois curtos|Două lungi, două scurte|İki uzun, iki kısa
+Down one side, down the other|On descend d'un côté, puis de l'autre|Baja por un lado y luego por el otro|Auf einer Seite runter, dann auf der anderen|Giù da un lato, poi dall'altro|W dół jedną stroną, potem drugą|Desce por um lado, depois pelo outro|În jos pe o parte, apoi pe cealaltă|Bir taraftan aşağı, sonra diğerinden
+Five points|Cinq pointes|Cinco puntas|Fünf Zacken|Cinque punte|Pięć ramion|Cinco pontas|Cinci colțuri|Beş köşe
+A stretched circle|Un cercle étiré|Un círculo estirado|Ein gestreckter Kreis|Un cerchio allungato|Rozciągnięte koło|Um círculo esticado|Un cerc întins|Uzatılmış bir daire
+Five straight sides|Cinq côtés droits|Cinco lados rectos|Fünf gerade Seiten|Cinque lati dritti|Pięć prostych boków|Cinco lados direitos|Cinci laturi drepte|Beş düz kenar
+Six straight sides|Six côtés droits|Seis lados rectos|Sechs gerade Seiten|Sei lati dritti|Sześć prostych boków|Seis lados direitos|Șase laturi drepte|Altı düz kenar
+Eight straight sides|Huit côtés droits|Ocho lados rectos|Acht gerade Seiten|Otto lati dritti|Osiem prostych boków|Oito lados direitos|Opt laturi drepte|Sekiz düz kenar
+Four slanted sides|Quatre côtés penchés|Cuatro lados inclinados|Vier schräge Seiten|Quattro lati obliqui|Cztery ukośne boki|Quatro lados inclinados|Patru laturi înclinate|Dört eğik kenar
+The curved top|Le haut arrondi|La parte curva de arriba|Oben der Bogen|La parte curva in alto|Zaokrąglona góra|A parte curva de cima|Partea curbată de sus|Kavisli üst
+The flat bottom|Le bas tout droit|La parte recta de abajo|Unten die gerade Linie|La base dritta|Prosty dół|A parte direita de baixo|Partea dreaptă de jos|Düz alt
+The outside curve|La courbe extérieure|La curva de fuera|Der äußere Bogen|La curva esterna|Zewnętrzny łuk|A curva de fora|Curba din exterior|Dış kavis
+The inside curve|La courbe intérieure|La curva de dentro|Der innere Bogen|La curva interna|Wewnętrzny łuk|A curva de dentro|Curba din interior|İç kavis
+Twelve sides, all the way round|Douze côtés, tout autour|Doce lados, todo alrededor|Zwölf Seiten, rundherum|Dodici lati, tutto intorno|Dwanaście boków dookoła|Doze lados, a toda a volta|Douăsprezece laturi, de jur împrejur|Çepeçevre on iki kenar
+The long part|La partie longue|La parte larga|Der lange Teil|La parte lunga|Długa część|A parte comprida|Partea lungă|Uzun kısım
+The pointy part|La partie pointue|La parte de la punta|Der spitze Teil|La parte a punta|Spiczasta część|A parte pontiaguda|Partea ascuțită|Sivri kısım
+Pointy at the top, round at the bottom|Pointu en haut, rond en bas|Con punta arriba y redonda abajo|Oben spitz, unten rund|A punta sopra, rotonda sotto|U góry spiczasta, na dole okrągła|Pontiaguda em cima, redonda em baixo|Ascuțită sus, rotundă jos|Üstü sivri, altı yuvarlak
+Short top, long bottom|Petit en haut, grand en bas|Corto arriba, largo abajo|Oben kurz, unten lang|Corto sopra, lungo sotto|Krótka góra, długi dół|Curto em cima, comprido em baixo|Scurt sus, lung jos|Üstü kısa, altı uzun
+A rectangle leaning over|Un rectangle penché|Un rectángulo inclinado|Ein schiefes Rechteck|Un rettangolo inclinato|Pochylony prostokąt|Um retângulo inclinado|Un dreptunghi înclinat|Yana yatmış bir dikdörtgen
+Four sides|Quatre côtés|Cuatro lados|Vier Seiten|Quattro lati|Cztery boki|Quatro lados|Patru laturi|Dört kenar
+The cross in the middle|La croix au milieu|La cruz del centro|Das Kreuz in der Mitte|La croce al centro|Krzyżyk w środku|A cruz no meio|Crucea din mijloc|Ortadaki çarpı
+A curly tail|Une queue en spirale|Una cola rizada|Ein gekringelter Schwanz|Una coda arricciata|Zakręcony ogon|Uma cauda enrolada|O coadă răsucită|Kıvrık bir kuyruk
+The outside circle|Le cercle extérieur|El círculo de fuera|Der äußere Kreis|Il cerchio esterno|Zewnętrzne koło|O círculo de fora|Cercul din exterior|Dış daire
+The inside circle|Le cercle intérieur|El círculo de dentro|Der innere Kreis|Il cerchio interno|Wewnętrzne koło|O círculo de dentro|Cercul din interior|İç daire
+Start in the middle and go round|Commence au milieu et tourne|Empieza en el centro y da vueltas|Fang in der Mitte an und geh rundherum|Parti dal centro e gira|Zacznij w środku i kręć się dookoła|Começa no meio e dá voltas|Începe din mijloc și rotește|Ortadan başla ve dön
+Up and down, up and down|En haut, en bas, en haut, en bas|Arriba y abajo, arriba y abajo|Rauf und runter, rauf und runter|Su e giù, su e giù|W górę i w dół, w górę i w dół|Para cima e para baixo, outra e outra vez|Sus și jos, sus și jos|Yukarı aşağı, yukarı aşağı
+A smaller one|Un plus petit|Uno más pequeño|Ein kleinerer|Uno più piccolo|Mniejszy|Um mais pequeno|Unul mai mic|Daha küçük bir tane
+Like the sea|Comme la mer|Como el mar|Wie das Meer|Come il mare|Jak morze|Como o mar|Ca marea|Deniz gibi
+Smaller waves|Des vagues plus petites|Olas más pequeñas|Kleinere Wellen|Onde più piccole|Mniejsze fale|Ondas mais pequenas|Valuri mai mici|Daha küçük dalgalar
+The front square|Le carré de devant|El cuadrado de delante|Das vordere Quadrat|Il quadrato davanti|Przedni kwadrat|O quadrado da frente|Pătratul din față|Ön kare
+Three slanted lines|Trois lignes penchées|Tres líneas inclinadas|Drei schräge Linien|Tre linee oblique|Trzy ukośne linie|Três linhas inclinadas|Trei linii înclinate|Üç eğik çizgi
+The back edges|Les bords de derrière|Los bordes de atrás|Die hinteren Kanten|I bordi dietro|Tylne krawędzie|As arestas de trás|Marginile din spate|Arka kenarlar
+The round top|Le dessus rond|La parte redonda de arriba|Oben rund|La parte rotonda in alto|Okrągła góra|A parte redonda de cima|Partea rotundă de sus|Yuvarlak üst
+Two straight sides|Deux côtés droits|Dos lados rectos|Zwei gerade Seiten|Due lati dritti|Dwa proste boki|Dois lados direitos|Două laturi drepte|İki düz kenar
+The curved bottom|Le bas arrondi|La parte curva de abajo|Unten der Bogen|La base curva|Zaokrąglony dół|A parte curva de baixo|Partea curbată de jos|Kavisli alt
+Two slanted sides|Deux côtés penchés|Dos lados inclinados|Zwei schräge Seiten|Due lati obliqui|Dwa ukośne boki|Dois lados inclinados|Două laturi înclinate|İki eğik kenar
+The round bottom|Le bas rond|La parte redonda de abajo|Unten rund|La base rotonda|Okrągły dół|A parte redonda de baixo|Partea rotundă de jos|Yuvarlak alt
