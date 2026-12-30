@@ -2,7 +2,7 @@
 import sys, os, re, importlib
 sys.path.insert(0,os.path.dirname(__file__)); sys.dont_write_bytecode=True
 from pics import P, ST
-for m in ("more_animals","more_worlds","more_things","more_places","more_learning","other_letters","more_food","more_sport","more_sea","more_holidays","more_people","more_pets","more_jungle","more_monsters","more_faces"):
+for m in ("more_animals","more_worlds","more_things","more_places","more_learning","other_letters","more_food","more_sport","more_sea","more_holidays","more_people","more_pets","more_jungle","more_monsters","more_faces","more_music","more_toys","more_famous","more_patterns","more_3d"):
     if os.path.exists(os.path.join(os.path.dirname(__file__),m+".py")): importlib.import_module(m)
 ids=[p[0] for p in P]; assert len(ids)==len(set(ids)),[i for i in ids if ids.count(i)>1]
 for i,n,g_,lv,st,*w in P:

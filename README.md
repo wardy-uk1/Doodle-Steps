@@ -2,7 +2,7 @@
 
 A learn-to-draw app for Android tablets with a pen. Trace a picture one step at a time, or draw freely.
 
-- 574 pictures in 22 groups, plus tracing from your own photos
+- 692 pictures in 27 groups, plus tracing from your own photos
 - Nine languages: English, French, Spanish, German, Italian, Polish, Portuguese, Romanian and Turkish, each with its own letters and short words to trace
 - Three levels for every picture: trace the lines, join a few dots, or draw from memory
 - Reads each step out loud with the tablet's own voice

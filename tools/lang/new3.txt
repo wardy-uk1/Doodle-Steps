@@ -1,0 +1,377 @@
+# Music, toys, famous places, patterns and 3D drawing.
+en|fr|es|de|it|pl|pt|ro|tr
+Guitar|Guitare|Guitarra|Gitarre|Chitarra|Gitara|Guitarra|Chitară|Gitar
+Electric Guitar|Guitare électrique|Guitarra eléctrica|E-Gitarre|Chitarra elettrica|Gitara elektryczna|Guitarra elétrica|Chitară electrică|Elektro gitar
+Drum Kit|Batterie|Batería|Schlagzeug|Batteria|Perkusja|Bateria|Set de tobe|Bateri
+Marching Drum|Tambour|Tambor|Trommel|Tamburo|Bęben|Tambor|Tobă|Davul
+Grand Piano|Piano à queue|Piano de cola|Flügel|Pianoforte a coda|Fortepian|Piano de cauda|Pian cu coadă|Kuyruklu piyano
+Keyboard|Clavier|Teclado|Keyboard|Tastiera|Keyboard|Teclado|Orgă electronică|Org
+Trumpet|Trompette|Trompeta|Trompete|Tromba|Trąbka|Trompete|Trompetă|Trompet
+Saxophone|Saxophone|Saxofón|Saxofon|Sassofono|Saksofon|Saxofone|Saxofon|Saksafon
+Violin|Violon|Violín|Geige|Violino|Skrzypce|Violino|Vioară|Keman
+Flute|Flûte|Flauta|Flöte|Flauto|Flet|Flauta|Flaut|Flüt
+Harp|Harpe|Arpa|Harfe|Arpa|Harfa|Harpa|Harpă|Arp
+Maracas|Maracas|Maracas|Rumbarasseln|Maracas|Marakasy|Maracas|Maracas|Marakas
+Tambourine|Tambourin|Pandereta|Tamburin|Tamburello|Tamburyn|Pandeireta|Tamburină|Tef
+Xylophone|Xylophone|Xilófono|Xylophon|Xilofono|Ksylofon|Xilofone|Xilofon|Ksilofon
+Accordion|Accordéon|Acordeón|Akkordeon|Fisarmonica|Akordeon|Acordeão|Acordeon|Akordeon
+Bagpipes|Cornemuse|Gaita|Dudelsack|Cornamusa|Dudy|Gaita de foles|Cimpoi|Gayda
+Microphone|Micro|Micrófono|Mikrofon|Microfono|Mikrofon|Microfone|Microfon|Mikrofon
+Headphones|Casque audio|Auriculares|Kopfhörer|Cuffie|Słuchawki|Auscultadores|Căști|Kulaklık
+Radio|Radio|Radio|Radio|Radio|Radio|Rádio|Radio|Radyo
+Record Player|Tourne-disque|Tocadiscos|Plattenspieler|Giradischi|Gramofon|Gira-discos|Pick-up|Pikap
+Treble Clef|Clé de sol|Clave de sol|Violinschlüssel|Chiave di violino|Klucz wiolinowy|Clave de sol|Cheia sol|Sol anahtarı
+Dancing Notes|Notes qui dansent|Notas bailarinas|Tanzende Noten|Note ballerine|Tańczące nutki|Notas dançarinas|Note dansatoare|Dans eden notalar
+Hand Bell|Clochette|Campanilla|Handglocke|Campanella|Dzwonek ręczny|Sineta|Clopoțel|El zili
+Pop Star Stage|Scène de concert|Escenario|Popstar-Bühne|Palco da popstar|Scena gwiazdy|Palco de concerto|Scenă de concert|Konser sahnesi
+Games Controller|Manette de jeu|Mando de videojuegos|Gamecontroller|Controller|Pad do gier|Comando de jogos|Controler de jocuri|Oyun kolu
+Building Blocks|Cubes en bois|Bloques de letras|Bauklötze|Cubi di legno|Klocki|Cubos de letras|Cuburi|Harfli küpler
+Yo-yo|Yo-yo|Yoyó|Jo-Jo|Yo-yo|Jojo|Ioiô|Yo-yo|Yoyo
+Spinning Top|Toupie|Peonza|Kreisel|Trottola|Bączek|Pião|Titirez|Topaç
+Puzzle Piece|Pièce de puzzle|Pieza de puzle|Puzzleteil|Pezzo di puzzle|Element puzzli|Peça de puzzle|Piesă de puzzle|Yapboz parçası
+Two Dice|Deux dés|Dos dados|Zwei Würfel|Due dadi|Dwie kostki do gry|Dois dados|Două zaruri|İki zar
+Playing Cards|Cartes à jouer|Cartas|Spielkarten|Carte da gioco|Karty do gry|Cartas de jogar|Cărți de joc|Oyun kartları
+Rag Doll|Poupée de chiffon|Muñeca de trapo|Stoffpuppe|Bambola di pezza|Szmaciana lalka|Boneca de trapos|Păpușă de cârpă|Bez bebek
+Jack in the Box|Diable en boîte|Caja sorpresa|Springteufel|Pupazzo a molla|Pajacyk w pudełku|Caixa surpresa|Clovn din cutie|Kutudan çıkan palyaço
+Toy Train|Petit train|Tren de juguete|Spielzeugzug|Trenino|Pociąg zabawka|Comboio de brincar|Trenuleț|Oyuncak tren
+Paper Aeroplane|Avion en papier|Avión de papel|Papierflieger|Aeroplano di carta|Papierowy samolot|Avião de papel|Avion de hârtie|Kâğıt uçak
+Flying Kite|Cerf-volant dans le ciel|Cometa volando|Fliegender Drachen|Aquilone in volo|Latawiec na niebie|Papagaio a voar|Zmeu zburător|Uçan uçurtma
+Toy Soldier|Petit soldat|Soldadito|Spielzeugsoldat|Soldatino|Żołnierzyk|Soldadinho|Soldățel|Oyuncak asker
+Rubber Duck|Canard en plastique|Patito de goma|Quietscheente|Paperella di gomma|Gumowa kaczuszka|Patinho de borracha|Rățușcă de cauciuc|Lastik ördek
+Toy Boat|Petit bateau|Barco de juguete|Spielzeugboot|Barchetta|Łódka zabawka|Barquinho|Bărcuță|Oyuncak tekne
+Pull-Along Dog|Chien à tirer|Perro con ruedas|Nachziehhund|Cane da tirare|Piesek na kółkach|Cão de puxar|Cățel pe roți|Tekerlekli köpek
+Sandcastle Set|Seau et pelle|Cubo y pala|Eimer und Schaufel|Secchiello e paletta|Wiaderko i łopatka|Balde e pá|Găletușă și lopățică|Kova ve kürek
+Nesting Dolls|Poupées russes|Muñecas rusas|Matroschkas|Matrioske|Matrioszki|Matrioscas|Păpuși Matrioșka|Matruşkalar
+Toy Tea Set|Dînette|Juego de té|Teeservice|Servizio da tè|Serwis do herbaty|Serviço de chá|Set de ceai|Oyuncak çay takımı
+Marbles|Billes|Canicas|Murmeln|Biglie|Szklane kulki|Berlindes|Bile de sticlă|Misketler
+Ring Toss|Jeu d'anneaux|Juego de aros|Ringwurfspiel|Gioco degli anelli|Rzucanie kółkami|Jogo das argolas|Aruncat inele|Halka oyunu
+Skipping Rope|Corde à sauter|Comba|Springseil|Corda per saltare|Skakanka|Corda de saltar|Coardă de sărit|Atlama ipi
+Slide and Ladder|Toboggan|Tobogán|Rutsche|Scivolo|Zjeżdżalnia|Escorrega|Tobogan|Kaydırak
+Big Ben|Big Ben|Big Ben|Big Ben|Big Ben|Big Ben|Big Ben|Big Ben|Big Ben
+Tower Bridge|Tower Bridge|Puente de la Torre|Tower Bridge|Tower Bridge|Tower Bridge|Ponte da Torre|Tower Bridge|Kule Köprüsü
+London Eye|London Eye|London Eye|London Eye|London Eye|London Eye|London Eye|London Eye|London Eye
+Buckingham Palace|Palais de Buckingham|Palacio de Buckingham|Buckingham-Palast|Palazzo di Buckingham|Pałac Buckingham|Palácio de Buckingham|Palatul Buckingham|Buckingham Sarayı
+Stonehenge|Stonehenge|Stonehenge|Stonehenge|Stonehenge|Stonehenge|Stonehenge|Stonehenge|Stonehenge
+Edinburgh Castle|Château d'Édimbourg|Castillo de Edimburgo|Edinburgh Castle|Castello di Edimburgo|Zamek w Edynburgu|Castelo de Edimburgo|Castelul Edinburgh|Edinburgh Kalesi
+Eiffel Tower|Tour Eiffel|Torre Eiffel|Eiffelturm|Torre Eiffel|Wieża Eiffla|Torre Eiffel|Turnul Eiffel|Eyfel Kulesi
+Arc de Triomphe|Arc de Triomphe|Arco del Triunfo|Triumphbogen|Arco di Trionfo|Łuk Triumfalny|Arco do Triunfo|Arcul de Triumf|Zafer Takı
+Leaning Tower of Pisa|Tour de Pise|Torre de Pisa|Schiefer Turm von Pisa|Torre di Pisa|Krzywa Wieża w Pizie|Torre de Pisa|Turnul din Pisa|Pisa Kulesi
+Colosseum|Colisée|Coliseo|Kolosseum|Colosseo|Koloseum|Coliseu|Colosseum|Kolezyum
+Parthenon|Parthénon|Partenón|Parthenon|Partenone|Partenon|Partenon|Partenon|Parthenon
+Brandenburg Gate|Porte de Brandebourg|Puerta de Brandeburgo|Brandenburger Tor|Porta di Brandeburgo|Brama Brandenburska|Porta de Brandemburgo|Poarta Brandenburg|Brandenburg Kapısı
+Dutch Windmill|Moulin hollandais|Molino holandés|Holländische Windmühle|Mulino olandese|Holenderski wiatrak|Moinho holandês|Moară olandeză|Hollanda yel değirmeni
+Onion Dome Cathedral|Cathédrale à bulbes|Catedral con cúpulas|Zwiebelturmkirche|Cattedrale a cipolla|Cerkiew z kopułami|Catedral com cúpulas|Catedrală cu cupole|Soğan kubbeli katedral
+Great Sphinx|Grand Sphinx|Gran Esfinge|Große Sphinx|Grande Sfinge|Wielki Sfinks|Grande Esfinge|Marele Sfinx|Büyük Sfenks
+Taj Mahal|Taj Mahal|Taj Mahal|Taj Mahal|Taj Mahal|Tadż Mahal|Taj Mahal|Taj Mahal|Tac Mahal
+Great Wall of China|Grande Muraille de Chine|Gran Muralla china|Chinesische Mauer|Grande Muraglia cinese|Wielki Mur Chiński|Grande Muralha da China|Marele Zid Chinezesc|Çin Seddi
+Mount Fuji|Mont Fuji|Monte Fuji|Berg Fuji|Monte Fuji|Góra Fudżi|Monte Fuji|Muntele Fuji|Fuji Dağı
+Sydney Opera House|Opéra de Sydney|Ópera de Sídney|Opernhaus von Sydney|Opera di Sydney|Opera w Sydney|Ópera de Sydney|Opera din Sydney|Sidney Opera Binası
+Statue of Liberty|Statue de la Liberté|Estatua de la Libertad|Freiheitsstatue|Statua della Libertà|Statua Wolności|Estátua da Liberdade|Statuia Libertății|Özgürlük Heykeli
+Golden Gate Bridge|Pont du Golden Gate|Puente Golden Gate|Golden Gate Bridge|Ponte Golden Gate|Most Golden Gate|Ponte Golden Gate|Podul Golden Gate|Golden Gate Köprüsü
+Easter Island Heads|Statues de l'île de Pâques|Moáis de Pascua|Köpfe der Osterinsel|Teste dell'Isola di Pasqua|Posągi z Wyspy Wielkanocnej|Estátuas da Ilha da Páscoa|Statuile din Insula Paștelui|Paskalya Adası heykelleri
+Niagara Falls|Chutes du Niagara|Cataratas del Niágara|Niagarafälle|Cascate del Niagara|Wodospad Niagara|Cataratas do Niágara|Cascada Niagara|Niagara Şelalesi
+Grand Canyon|Grand Canyon|Gran Cañón|Grand Canyon|Grand Canyon|Wielki Kanion|Grand Canyon|Marele Canion|Büyük Kanyon
+Flower Mandala|Mandala fleur|Mandala de flor|Blumen-Mandala|Mandala fiore|Mandala kwiat|Mandala de flor|Mandala floare|Çiçek mandala
+Star Mandala|Mandala étoile|Mandala de estrella|Sternen-Mandala|Mandala stella|Mandala gwiazda|Mandala de estrela|Mandala stea|Yıldız mandala
+Heart Mandala|Mandala cœur|Mandala de corazones|Herz-Mandala|Mandala cuore|Mandala serce|Mandala de corações|Mandala inimă|Kalp mandala
+Sun Mandala|Mandala soleil|Mandala de sol|Sonnen-Mandala|Mandala sole|Mandala słońce|Mandala de sol|Mandala soare|Güneş mandala
+Lotus Mandala|Mandala lotus|Mandala de loto|Lotus-Mandala|Mandala loto|Mandala lotos|Mandala de lótus|Mandala lotus|Lotus mandala
+Snow Mandala|Mandala de neige|Mandala de nieve|Schnee-Mandala|Mandala di neve|Mandala śnieżna|Mandala de neve|Mandala de zăpadă|Kar mandala
+Butterfly Mandala|Mandala papillon|Mandala de mariposas|Schmetterlings-Mandala|Mandala farfalla|Mandala motyl|Mandala de borboletas|Mandala fluture|Kelebek mandala
+Ocean Waves|Vagues de l'océan|Olas del mar|Meereswellen|Onde del mare|Fale oceanu|Ondas do mar|Valuri de ocean|Okyanus dalgaları
+Mermaid Scales|Écailles de sirène|Escamas de sirena|Meerjungfrauenschuppen|Squame di sirena|Łuski syrenki|Escamas de sereia|Solzi de sirenă|Deniz kızı pulları
+Zigzag Pattern|Motif en zigzag|Patrón de zigzag|Zickzackmuster|Motivo a zigzag|Wzór w zygzaki|Padrão em ziguezague|Model în zigzag|Zikzak deseni
+Tile Pattern|Motif de carrelage|Patrón de azulejos|Fliesenmuster|Motivo a piastrelle|Wzór kafelków|Padrão de azulejos|Model de faianță|Çini deseni
+Basket Weave|Motif de panier|Trenzado de cesta|Korbgeflecht|Intreccio di vimini|Plecionka|Entrançado de cesto|Împletitură|Sepet örgüsü
+Honeycomb|Rayon de miel|Panal|Honigwabe|Nido d'ape|Plaster miodu|Favo de mel|Fagure|Bal peteği
+Swirly Pattern|Motif en spirales|Patrón de espirales|Kringelmuster|Motivo a spirali|Wzór w zawijasy|Padrão de espirais|Model cu spirale|Sarmal desen
+Paisley Pattern|Motif cachemire|Cachemira|Paisleymuster|Motivo cashmere|Wzór paisley|Padrão caxemira|Model paisley|Şal deseni
+Patterned Feather|Plume à motifs|Pluma decorada|Gemusterte Feder|Piuma decorata|Wzorzyste pióro|Pena decorada|Pană cu modele|Desenli tüy
+Patterned Owl|Hibou à motifs|Búho decorado|Gemusterte Eule|Gufo decorato|Wzorzysta sowa|Coruja decorada|Bufniță cu modele|Desenli baykuş
+Patterned Elephant|Éléphant à motifs|Elefante decorado|Gemusterter Elefant|Elefante decorato|Wzorzysty słoń|Elefante decorado|Elefant cu modele|Desenli fil
+Patterned Turtle|Tortue à motifs|Tortuga decorada|Gemusterte Schildkröte|Tartaruga decorata|Wzorzysty żółw|Tartaruga decorada|Țestoasă cu modele|Desenli kaplumbağa
+Patterned Heart|Cœur à motifs|Corazón decorado|Gemustertes Herz|Cuore decorato|Wzorzyste serce|Coração decorado|Inimă cu modele|Desenli kalp
+Patterned Toadstool|Champignon à motifs|Seta decorada|Gemusterter Pilz|Fungo decorato|Wzorzysty muchomor|Cogumelo decorado|Ciupercă cu modele|Desenli mantar
+Rainbow Pattern|Arc-en-ciel à motifs|Arcoíris decorado|Gemusterter Regenbogen|Arcobaleno decorato|Wzorzysta tęcza|Arco-íris decorado|Curcubeu cu modele|Desenli gökkuşağı
+Circle Pattern|Motif de cercles|Patrón de círculos|Kreismuster|Motivo a cerchi|Wzór w koła|Padrão de círculos|Model cu cercuri|Daire deseni
+Solid Box|Boîte en relief|Caja sólida|3D-Kiste|Scatola solida|Bryła pudełka|Caixa sólida|Cutie în relief|Üç boyutlu kutu
+3D Present|Cadeau en 3D|Regalo en 3D|3D-Geschenk|Regalo in 3D|Prezent 3D|Presente em 3D|Cadou 3D|3B hediye
+Tin Can|Boîte de conserve|Lata|Konservendose|Barattolo di latta|Puszka|Lata|Conservă|Teneke kutu
+Shiny Ball|Boule brillante|Bola brillante|Glänzende Kugel|Palla lucida|Błyszcząca kula|Bola brilhante|Bilă lucioasă|Parlak top
+Ice Cream Cone|Cornet de glace|Cucurucho de helado|Eiswaffel|Cono gelato|Lód w wafelku|Cone de gelado|Cornet de înghețată|Külahta dondurma
+Pyramid|Pyramide|Pirámide|Pyramide|Piramide|Piramida|Pirâmide|Piramidă|Piramit
+Road to the Mountains|Route vers les montagnes|Camino a las montañas|Straße in die Berge|Strada verso i monti|Droga w góry|Estrada para as montanhas|Drumul spre munți|Dağlara giden yol
+City Street|Rue de la ville|Calle de la ciudad|Straße in der Stadt|Strada di città|Ulica w mieście|Rua da cidade|Stradă din oraș|Şehir sokağı
+A Room|Une chambre|Una habitación|Ein Zimmer|Una stanza|Pokój|Um quarto|O cameră|Bir oda
+3D House|Maison en 3D|Casa en 3D|3D-Haus|Casa in 3D|Dom 3D|Casa em 3D|Casă 3D|3B ev
+Steps|Escalier|Escalera|Treppe|Scalini|Schody|Escadas|Scări|Merdivenler
+Stack of Cubes|Pile de cubes|Montón de cubos|Würfelstapel|Pila di cubi|Stos kostek|Pilha de cubos|Turn de cuburi|Küp yığını
+3D Letter A|Lettre A en 3D|Letra A en 3D|3D-Buchstabe A|Lettera A in 3D|Litera A 3D|Letra A em 3D|Litera A 3D|3B A harfi
+3D Star|Étoile en 3D|Estrella en 3D|3D-Stern|Stella in 3D|Gwiazda 3D|Estrela em 3D|Stea 3D|3B yıldız
+3D Heart|Cœur en 3D|Corazón en 3D|3D-Herz|Cuore in 3D|Serce 3D|Coração em 3D|Inimă 3D|3B kalp
+Open Book|Livre ouvert|Libro abierto|Offenes Buch|Libro aperto|Otwarta książka|Livro aberto|Carte deschisă|Açık kitap
+Table and Mug|Table et tasse|Mesa y taza|Tisch und Becher|Tavolo e tazza|Stół i kubek|Mesa e caneca|Masă și cană|Masa ve kupa
+Railway Tunnel|Tunnel de train|Túnel de tren|Eisenbahntunnel|Galleria del treno|Tunel kolejowy|Túnel de comboio|Tunel de tren|Tren tüneli
+3D Tower|Tour en 3D|Torre en 3D|3D-Turm|Torre in 3D|Wieża 3D|Torre em 3D|Turn 3D|3B kule
+3D Car|Voiture en 3D|Coche en 3D|3D-Auto|Macchina in 3D|Samochód 3D|Carro em 3D|Mașină 3D|3B araba
+Magic Hole|Trou magique|Agujero mágico|Magisches Loch|Buco magico|Magiczna dziura|Buraco mágico|Gaură magică|Sihirli delik
+Pencil and Shadow|Crayon et ombre|Lápiz y sombra|Stift mit Schatten|Matita e ombra|Ołówek i cień|Lápis e sombra|Creion și umbră|Kalem ve gölgesi
+Sparkling Gem|Pierre précieuse|Gema brillante|Funkelnder Edelstein|Gemma scintillante|Błyszczący klejnot|Pedra preciosa|Piatră prețioasă|Işıltılı mücevher
+Cheese Wedge|Part de fromage|Trozo de queso|Stück Käse|Fetta di formaggio|Kawałek sera|Fatia de queijo|Bucată de brânză|Peynir dilimi
+The sound hole|La rosace|El agujero|Das Schallloch|Il foro|Otwór|O buraco|Gaura de rezonanță|Ses deliği
+Strings|Les cordes|Las cuerdas|Saiten|Le corde|Struny|As cordas|Corzile|Teller
+The big drum|La grosse caisse|El tambor grande|Die große Trommel|Il tamburo grande|Duży bęben|O tambor grande|Toba mare|Büyük davul
+Two small drums|Deux petits tambours|Dos tambores pequeños|Zwei kleine Trommeln|Due tamburi piccoli|Dwa małe bębny|Dois tambores pequenos|Două tobe mici|İki küçük davul
+The side drum|Le tambour de côté|El tambor del lado|Die Trommel an der Seite|Il tamburo di lato|Bęben z boku|O tambor do lado|Toba din lateral|Yandaki davul
+Two cymbals|Deux cymbales|Dos platillos|Zwei Becken|Due piatti|Dwa talerze|Dois pratos|Două talgere|İki zil
+The sides|Les côtés|Los lados|Die Seiten|I lati|Boki|Os lados|Părțile laterale|Yanlar
+Two drumsticks|Deux baguettes|Dos baquetas|Zwei Trommelstöcke|Due bacchette|Dwie pałeczki|Duas baquetas|Două bețe de tobă|İki baget
+The keys|Les touches|Las teclas|Die Tasten|I tasti|Klawisze|As teclas|Clapele|Tuşlar
+Black keys|Les touches noires|Teclas negras|Schwarze Tasten|Tasti neri|Czarne klawisze|Teclas pretas|Clape negre|Siyah tuşlar
+The stool|Le tabouret|La banqueta|Der Hocker|Lo sgabello|Stołek|O banco|Scaunul|Tabure
+A long box|Une longue boîte|Una caja larga|Ein langer Kasten|Una lunga scatola|Długie pudełko|Uma caixa comprida|O cutie lungă|Uzun bir kutu
+White keys|Les touches blanches|Teclas blancas|Weiße Tasten|Tasti bianchi|Białe klawisze|Teclas brancas|Clape albe|Beyaz tuşlar
+The long tube|Le long tube|El tubo largo|Das lange Rohr|Il tubo lungo|Długa rurka|O tubo comprido|Tubul lung|Uzun boru
+The loop|La boucle|El bucle|Die Schleife|L'ansa|Pętla|A volta|Bucla|Halka
+Three valves|Trois pistons|Tres pistones|Drei Ventile|Tre pistoni|Trzy wentyle|Três pistões|Trei pistoane|Üç piston
+The buttons|Les boutons|Los botones|Die Knöpfe|I pulsanti|Guziki|Os botões|Butoanele|Düğmeler
+The mouthpiece|L'embouchure|La boquilla|Das Mundstück|Il bocchino|Ustnik|O bocal|Muștiucul|Ağızlık
+A curved tube|Un tube courbé|Un tubo curvo|Ein gebogenes Rohr|Un tubo curvo|Wygięta rurka|Um tubo curvo|Un tub curbat|Kavisli bir boru
+Round keys|Des touches rondes|Teclas redondas|Runde Klappen|Tasti rotondi|Okrągłe klapki|Teclas redondas|Clape rotunde|Yuvarlak tuşlar
+Little keys|De petites touches|Teclas pequeñas|Kleine Klappen|Tasti piccoli|Małe klapki|Teclas pequenas|Clape mici|Küçük tuşlar
+Two curly holes|Deux ouïes en f|Dos agujeros rizados|Zwei geschwungene Löcher|Due fori a effe|Dwa zakręcone otwory|Dois buracos curvos|Două găuri ondulate|İki kıvrık delik
+The bow|L'archet|El arco|Der Bogen|L'archetto|Smyczek|O arco|Arcușul|Yay
+Two bands|Deux anneaux|Dos bandas|Zwei Ringe|Due fasce|Dwie opaski|Duas faixas|Două benzi|İki bant
+The mouth hole|Le trou pour souffler|El agujero para soplar|Das Mundloch|Il foro per soffiare|Otwór do dmuchania|O buraco de soprar|Gaura pentru suflat|Üfleme deliği
+The tall post|Le grand montant|El poste alto|Die hohe Säule|Il montante alto|Wysoki słupek|O poste alto|Stâlpul înalt|Uzun direk
+The sloping side|Le côté penché|El lado inclinado|Die schräge Seite|Il lato inclinato|Pochyły bok|O lado inclinado|Partea înclinată|Eğik kenar
+Two round heads|Deux têtes rondes|Dos cabezas redondas|Zwei runde Köpfe|Due teste rotonde|Dwie okrągłe głowy|Duas cabeças redondas|Două capete rotunde|İki yuvarlak baş
+Little cymbals|De petites cymbales|Platillos pequeños|Kleine Schellen|Piattini|Małe talerzyki|Pratinhos|Talgere mici|Küçük ziller
+Eight bars|Huit lames|Ocho láminas|Acht Klangstäbe|Otto barre|Osiem płytek|Oito lâminas|Opt lamele|Sekiz çubuk
+Two beaters|Deux mailloches|Dos mazas|Zwei Schlägel|Due bacchette|Dwie pałeczki|Duas baquetas|Două ciocănele|İki tokmak
+The left box|La boîte de gauche|La caja izquierda|Der linke Kasten|La cassa sinistra|Lewa skrzynka|A caixa esquerda|Cutia din stânga|Sol kutu
+The right box|La boîte de droite|La caja derecha|Der rechte Kasten|La cassa destra|Prawa skrzynka|A caixa direita|Cutia din dreapta|Sağ kutu
+Three pipes|Trois tuyaux|Tres tubos|Drei Pfeifen|Tre canne|Trzy piszczałki|Três tubos|Trei tuburi|Üç boru
+Rings on the pipes|Des anneaux sur les tuyaux|Anillos en los tubos|Ringe an den Pfeifen|Anelli sulle canne|Pierścienie na piszczałkach|Anéis nos tubos|Inele pe tuburi|Borularda halkalar
+The blowpipe|Le tuyau pour souffler|El tubo para soplar|Das Anblasrohr|Il tubo per soffiare|Rurka do dmuchania|O tubo de soprar|Tubul pentru suflat|Üfleme borusu
+The chanter|Le tuyau à trous|El tubo con agujeros|Die Spielpfeife|La canna con i fori|Piszczałka z dziurkami|O tubo com buracos|Tubul cu găuri|Delikli boru
+A band|Un anneau|Una banda|Ein Ring|Una fascia|Opaska|Uma faixa|O bandă|Bir bant
+A button|Un bouton|Un botón|Ein Knopf|Un pulsante|Przycisk|Um botão|Un buton|Bir düğme
+The headband|L'arceau|La diadema|Der Bügel|L'archetto delle cuffie|Pałąk|O arco da cabeça|Banda pentru cap|Baş bandı
+Two ear cups|Deux coques|Dos cascos|Zwei Ohrmuscheln|Due padiglioni|Dwie muszle|Duas conchas|Două căști|İki kulaklık
+Two cushions|Deux coussinets|Dos almohadillas|Zwei Polster|Due cuscinetti|Dwie poduszeczki|Duas almofadas|Două pernițe|İki yastık
+Two round speakers|Deux haut-parleurs ronds|Dos altavoces redondos|Zwei runde Lautsprecher|Due altoparlanti rotondi|Dwa okrągłe głośniki|Dois altifalantes redondos|Două difuzoare rotunde|İki yuvarlak hoparlör
+The record|Le disque|El disco|Die Schallplatte|Il disco|Płyta|O disco|Discul|Plak
+Round lines|Des lignes rondes|Líneas redondas|Runde Linien|Linee rotonde|Okrągłe linie|Linhas redondas|Linii rotunde|Yuvarlak çizgiler
+The arm|Le bras|El brazo|Der Arm|Il braccio|Ramię|O braço|Brațul|Kol
+A curly shape|Une forme en boucles|Una forma rizada|Eine geschwungene Form|Una forma arricciata|Zakręcony kształt|Uma forma enrolada|O formă răsucită|Kıvrık bir şekil
+Three notes|Trois notes|Tres notas|Drei Noten|Tre note|Trzy nutki|Três notas|Trei note|Üç nota
+Two joined notes|Deux notes reliées|Dos notas unidas|Zwei verbundene Noten|Due note unite|Dwie połączone nutki|Duas notas unidas|Două note unite|Birleşik iki nota
+A round ball|Une boule ronde|Una bola redonda|Eine runde Kugel|Una pallina rotonda|Okrągła kulka|Uma bola redonda|O bilă rotundă|Yuvarlak bir top
+The stage|La scène|El escenario|Die Bühne|Il palco|Scena|O palco|Scena|Sahne
+Two curtains|Deux rideaux|Dos cortinas|Zwei Vorhänge|Due sipari|Dwie kurtyny|Duas cortinas|Două cortine|İki perde
+Lights|Des projecteurs|Focos|Scheinwerfer|I faretti|Światła|Luzes|Lumini|Işıklar
+The cross button|Le bouton en croix|El botón en cruz|Das Steuerkreuz|Il pulsante a croce|Krzyżak|O botão em cruz|Butonul în cruce|Artı düğmesi
+Four round buttons|Quatre boutons ronds|Cuatro botones redondos|Vier runde Knöpfe|Quattro pulsanti rotondi|Cztery okrągłe przyciski|Quatro botões redondos|Patru butoane rotunde|Dört yuvarlak düğme
+Two sticks|Deux joysticks|Dos palancas|Zwei Steuerknüppel|Due levette|Dwie gałki|Dois manípulos|Două manete|İki çubuk
+Little buttons|De petits boutons|Botones pequeños|Kleine Knöpfe|Pulsantini|Małe przyciski|Botões pequenos|Butoane mici|Küçük düğmeler
+Top buttons|Les boutons du haut|Botones de arriba|Die oberen Knöpfe|Pulsanti in alto|Górne przyciski|Botões de cima|Butoanele de sus|Üst düğmeler
+Two bottom blocks|Deux cubes en bas|Dos bloques abajo|Zwei Klötze unten|Due cubi sotto|Dwa klocki na dole|Dois cubos em baixo|Două cuburi jos|Altta iki küp
+The top block|Le cube du haut|El bloque de arriba|Der obere Klotz|Il cubo di sopra|Górny klocek|O cubo de cima|Cubul de sus|Üstteki küp
+A on a block|A sur un cube|La A en un bloque|A auf einem Klotz|A su un cubo|A na klocku|O A num cubo|A pe un cub|Küpte A harfi
+B and C|B et C|B y C|B und C|B e C|B i C|B e C|B și C|B ve C
+The string|La ficelle|La cuerda|Die Schnur|Il filo|Sznurek|O fio|Sfoara|İp
+The bottom half|La moitié du bas|La mitad de abajo|Die untere Hälfte|La metà di sotto|Dolna połowa|A metade de baixo|Jumătatea de jos|Alt yarı
+A square with bumps|Un carré avec des bosses|Un cuadrado con salientes|Ein Quadrat mit Nasen|Un quadrato con le sporgenze|Kwadrat z wypustkami|Um quadrado com saliências|Un pătrat cu umflături|Çıkıntılı bir kare
+Five dots|Cinq points|Cinco puntos|Fünf Punkte|Cinque puntini|Pięć kropek|Cinco pontos|Cinci puncte|Beş nokta
+Dots on the sides|Des points sur les côtés|Puntos en los lados|Punkte an den Seiten|Puntini sui lati|Kropki po bokach|Pontos dos lados|Puncte pe laterale|Yanlarda noktalar
+Another dice|Un autre dé|Otro dado|Noch ein Würfel|Un altro dado|Druga kostka|Outro dado|Încă un zar|Bir zar daha
+The front card|La carte de devant|La carta de delante|Die vordere Karte|La carta davanti|Przednia karta|A carta da frente|Cartea din față|Öndeki kart
+The back card|La carte de derrière|La carta de atrás|Die hintere Karte|La carta dietro|Tylna karta|A carta de trás|Cartea din spate|Arkadaki kart
+Little hearts|De petits cœurs|Corazones pequeños|Kleine Herzen|Cuoricini|Małe serduszka|Corações pequenos|Inimioare|Küçük kalpler
+Hair in bunches|Les cheveux en couettes|El pelo en coletas|Haare mit Zöpfen|Capelli con i codini|Włosy w kitki|Cabelo com totós|Păr în codițe|İki yana bağlı saç
+Shoes|Les chaussures|Los zapatos|Schuhe|Le scarpe|Buty|Os sapatos|Pantofii|Ayakkabılar
+The spring|Le ressort|El muelle|Die Feder|La molla|Sprężyna|A mola|Arcul|Yay
+A jester hat|Un bonnet de bouffon|Un gorro de bufón|Eine Narrenkappe|Un cappello da giullare|Czapka błazna|Um chapéu de bobo|O tichie de bufon|Bir soytarı şapkası
+A pull string|Une ficelle pour tirer|Una cuerda para tirar|Eine Schnur zum Ziehen|Un filo da tirare|Sznurek do ciągnięcia|Um fio para puxar|O sfoară de tras|Çekme ipi
+The middle fold|Le pli du milieu|El doblez del centro|Die Falte in der Mitte|La piega centrale|Środkowe zagięcie|A dobra do meio|Îndoitura din mijloc|Ortadaki kat
+The other wing|L'autre aile|La otra ala|Der andere Flügel|L'altra ala|Drugie skrzydło|A outra asa|Cealaltă aripă|Diğer kanat
+Two triangle sails|Deux voiles en triangle|Dos velas triangulares|Zwei dreieckige Segel|Due vele a triangolo|Dwa trójkątne żagle|Duas velas em triângulo|Două pânze triunghiulare|İki üçgen yelken
+The spade|La pelle|La pala|Die Schaufel|La paletta|Łopatka|A pá|Lopățica|Kürek
+A starfish|Une étoile de mer|Una estrella de mar|Ein Seestern|Una stella marina|Rozgwiazda|Uma estrela-do-mar|O stea de mare|Bir denizyıldızı
+Three dolls|Trois poupées|Tres muñecas|Drei Puppen|Tre bambole|Trzy lalki|Três bonecas|Trei păpuși|Üç bebek
+Three faces|Trois visages|Tres caras|Drei Gesichter|Tre visi|Trzy buzie|Três caras|Trei fețe|Üç yüz
+The teapot|La théière|La tetera|Die Teekanne|La teiera|Czajniczek|O bule|Ceainicul|Çaydanlık
+Spout and handle|Le bec et l'anse|El pico y el asa|Tülle und Henkel|Beccuccio e manico|Dzióbek i uchwyt|O bico e a pega|Ciocul și toarta|Ağız ve kulp
+Big round marbles|De grosses billes rondes|Canicas grandes y redondas|Große runde Murmeln|Grandi biglie rotonde|Duże okrągłe kulki|Berlindes grandes e redondos|Bile mari și rotunde|Büyük yuvarlak misketler
+A small marble|Une petite bille|Una canica pequeña|Eine kleine Murmel|Una piccola biglia|Mała kulka|Um berlinde pequeno|O bilă mică|Küçük bir misket
+Swirls inside|Des tourbillons à l'intérieur|Remolinos por dentro|Kringel innen|Riccioli dentro|Zawijasy w środku|Espirais por dentro|Spirale înăuntru|İçinde kıvrımlar
+Tiny marbles|De toutes petites billes|Canicas pequeñitas|Winzige Murmeln|Biglie piccoline|Malutkie kulki|Berlindes pequeninos|Bile micuțe|Minicik misketler
+Three rings|Trois anneaux|Tres aros|Drei Ringe|Tre anelli|Trzy kółka|Três argolas|Trei inele|Üç halka
+A flying ring|Un anneau qui vole|Un aro volando|Ein fliegender Ring|Un anello volante|Lecące kółko|Uma argola a voar|Un inel zburător|Uçan bir halka
+The rope|La corde|La cuerda|Das Seil|La corda|Sznur|A corda|Coarda|İp
+Lines on the rope|Des lignes sur la corde|Líneas en la cuerda|Linien auf dem Seil|Linee sulla corda|Kreski na sznurze|Linhas na corda|Linii pe coardă|İpte çizgiler
+The slide|Le toboggan|El tobogán|Die Rutsche|Lo scivolo|Zjeżdżalnia|O escorrega|Toboganul|Kaydırak
+The ladder|L'échelle|La escalera|Die Leiter|La scala|Drabinka|A escada|Scara|Merdiven
+The top path|La passerelle du haut|El paso de arriba|Der obere Gang|La passerella in alto|Górne przejście|A passagem de cima|Pasarela de sus|Üst geçit
+Little pods|De petites cabines|Cabinas pequeñas|Kleine Gondeln|Cabine piccole|Małe kabiny|Cabines pequenas|Cabine mici|Küçük kabinler
+A long front|Une longue façade|Una fachada larga|Eine lange Front|Una lunga facciata|Długi front|Uma fachada comprida|O fațadă lungă|Uzun bir ön cephe
+The fence|La grille|La verja|Der Zaun|La recinzione|Ogrodzenie|A vedação|Gardul|Çit
+Tall stones|De grandes pierres|Piedras altas|Hohe Steine|Pietre alte|Wysokie kamienie|Pedras altas|Pietre înalte|Yüksek taşlar
+Stones on top|Des pierres dessus|Piedras encima|Steine obendrauf|Pietre sopra|Kamienie na górze|Pedras em cima|Pietre deasupra|Üstte taşlar
+Stones behind|Des pierres derrière|Piedras detrás|Steine dahinter|Pietre dietro|Kamienie z tyłu|Pedras atrás|Pietre în spate|Arkada taşlar
+Fallen stones|Des pierres tombées|Piedras caídas|Umgefallene Steine|Pietre cadute|Przewrócone kamienie|Pedras caídas|Pietre căzute|Devrilmiş taşlar
+Cracks|Des fissures|Grietas|Risse|Le crepe|Pęknięcia|Fendas|Crăpături|Çatlaklar
+A rocky hill|Une colline rocheuse|Una colina rocosa|Ein felsiger Hügel|Una collina rocciosa|Skaliste wzgórze|Uma colina rochosa|Un deal stâncos|Kayalık bir tepe
+Two curved sides|Deux côtés courbés|Dos lados curvos|Zwei geschwungene Seiten|Due lati curvi|Dwa wygięte boki|Dois lados curvos|Două laturi curbate|İki kavisli kenar
+The first floor|Le premier étage|El primer piso|Die erste Etage|Il primo piano|Pierwsze piętro|O primeiro andar|Primul etaj|Birinci kat
+The second floor|Le deuxième étage|El segundo piso|Die zweite Etage|Il secondo piano|Drugie piętro|O segundo andar|Al doilea etaj|İkinci kat
+The big arch|Le grand arc|El arco grande|Der große Bogen|Il grande arco|Duży łuk|O arco grande|Arcul mare|Büyük kemer
+Two big sides|Deux grands côtés|Dos lados grandes|Zwei große Seiten|Due grandi lati|Dwa duże boki|Dois lados grandes|Două laturi mari|İki büyük yan
+The floors|Les étages|Los pisos|Die Stockwerke|I piani|Piętra|Os andares|Etajele|Katlar
+Lots of little arches|Beaucoup de petits arcs|Muchos arcos pequeños|Viele kleine Bögen|Tanti archetti|Dużo małych łuków|Muitos arcos pequenos|Multe arcade mici|Bir sürü küçük kemer
+Small windows|De petites fenêtres|Ventanas pequeñas|Kleine Fenster|Finestre piccole|Małe okna|Janelas pequenas|Ferestre mici|Küçük pencereler
+A smaller triangle|Un triangle plus petit|Un triángulo más pequeño|Ein kleineres Dreieck|Un triangolo più piccolo|Mniejszy trójkąt|Um triângulo mais pequeno|Un triunghi mai mic|Daha küçük bir üçgen
+Six columns|Six colonnes|Seis columnas|Sechs Säulen|Sei colonne|Sześć kolumn|Seis colunas|Șase coloane|Altı sütun
+A chariot on top|Un char au sommet|Un carro arriba|Eine Kutsche obendrauf|Un carro in cima|Rydwan na górze|Uma carruagem em cima|Un car în vârf|Tepede bir at arabası
+Four long sails|Quatre longues ailes|Cuatro aspas largas|Vier lange Flügel|Quattro lunghe pale|Cztery długie skrzydła|Quatro velas compridas|Patru aripi lungi|Dört uzun kanat
+The middle tower|La tour du milieu|La torre del centro|Der mittlere Turm|La torre centrale|Środkowa wieża|A torre do meio|Turnul din mijloc|Ortadaki kule
+The top dome|Le dôme du haut|La cúpula de arriba|Die oberste Kuppel|La cupola in alto|Górna kopuła|A cúpula de cima|Cupola de sus|Üst kubbe
+Two side towers|Deux tours sur les côtés|Dos torres a los lados|Zwei Seitentürme|Due torri ai lati|Dwie boczne wieże|Duas torres dos lados|Două turnuri laterale|Yanlarda iki kule
+Big onion domes|De gros dômes en bulbe|Cúpulas grandes de cebolla|Große Zwiebeltürme|Grandi cupole a cipolla|Duże cebulaste kopuły|Grandes cúpulas em cebola|Cupole mari ca o ceapă|Büyük soğan kubbeler
+Swirly stripes|Des rayures en spirale|Rayas en espiral|Geschwungene Streifen|Strisce a spirale|Zakręcone paski|Riscas em espiral|Dungi în spirală|Kıvrımlı çizgiler
+Little crosses|De petites croix|Cruces pequeñas|Kleine Kreuze|Piccole croci|Małe krzyżyki|Cruzes pequenas|Cruci mici|Küçük haçlar
+The headdress|La coiffe|El tocado|Der Kopfschmuck|Il copricapo|Nakrycie głowy|O toucado|Podoaba capului|Başlık
+Two long paws|Deux longues pattes|Dos patas largas|Zwei lange Pfoten|Due lunghe zampe|Dwie długie łapy|Duas patas compridas|Două labe lungi|İki uzun pati
+Pyramid behind|Une pyramide derrière|Una pirámide detrás|Eine Pyramide dahinter|Una piramide dietro|Piramida z tyłu|Uma pirâmide atrás|O piramidă în spate|Arkada bir piramit
+The big dome|Le grand dôme|La cúpula grande|Die große Kuppel|La grande cupola|Duża kopuła|A cúpula grande|Cupola mare|Büyük kubbe
+Two sides|Deux côtés|Dos lados|Zwei Seiten|Due lati|Dwa boki|Dois lados|Două părți|İki yan
+Two small domes|Deux petits dômes|Dos cúpulas pequeñas|Zwei kleine Kuppeln|Due cupole piccole|Dwie małe kopuły|Duas cúpulas pequenas|Două cupole mici|İki küçük kubbe
+Small arches|De petits arcs|Arcos pequeños|Kleine Bögen|Archi piccoli|Małe łuki|Arcos pequenos|Arcade mici|Küçük kemerler
+Four tall towers|Quatre hautes tours|Cuatro torres altas|Vier hohe Türme|Quattro torri alte|Cztery wysokie wieże|Quatro torres altas|Patru turnuri înalte|Dört yüksek kule
+The top of the wall|Le haut du mur|La parte de arriba de la muralla|Der obere Rand der Mauer|La cima del muro|Góra muru|A parte de cima da muralha|Partea de sus a zidului|Duvarın üstü
+The bottom of the wall|Le bas du mur|La parte de abajo de la muralla|Der untere Rand der Mauer|La base del muro|Dół muru|A parte de baixo da muralha|Partea de jos a zidului|Duvarın altı
+The big tower|La grande tour|La torre grande|Der große Turm|La torre grande|Duża wieża|A torre grande|Turnul mare|Büyük kule
+A small tower|Une petite tour|Una torre pequeña|Ein kleiner Turm|Una torre piccola|Mała wieża|Uma torre pequena|Un turn mic|Küçük bir kule
+Snow|De la neige|Nieve|Schnee|La neve|Śnieg|Neve|Zăpadă|Kar
+Blossom|Des fleurs de cerisier|Flores de cerezo|Kirschblüten|Fiori di ciliegio|Kwiaty wiśni|Flores de cerejeira|Flori de cireș|Kiraz çiçekleri
+Three big sails|Trois grandes voiles|Tres velas grandes|Drei große Segel|Tre grandi vele|Trzy duże żagle|Três velas grandes|Trei pânze mari|Üç büyük yelken
+Small sails|De petites voiles|Velas pequeñas|Kleine Segel|Vele piccole|Małe żagle|Velas pequenas|Pânze mici|Küçük yelkenler
+Lines on the base|Des lignes sur le socle|Líneas en la base|Linien am Sockel|Linee sulla base|Linie na podstawie|Linhas na base|Linii pe bază|Tabanda çizgiler
+The crown|La couronne|La corona|Die Krone|La corona|Korona|A coroa|Coroana|Taç
+The arm and torch|Le bras et la torche|El brazo y la antorcha|Der Arm und die Fackel|Il braccio e la fiaccola|Ręka i pochodnia|O braço e a tocha|Brațul și torța|Kol ve meşale
+The other arm and book|L'autre bras et le livre|El otro brazo y el libro|Der andere Arm und das Buch|L'altro braccio e il libro|Druga ręka i księga|O outro braço e o livro|Celălalt braț și cartea|Diğer kol ve kitap
+A big long face|Un grand visage allongé|Una cara grande y larga|Ein großes langes Gesicht|Un grande viso lungo|Duża długa twarz|Uma cara grande e comprida|O față mare și lungă|Büyük uzun bir yüz
+A heavy brow|De gros sourcils|Una frente marcada|Eine dicke Augenbraue|Sopracciglia spesse|Gruba brew|Uma sobrancelha grossa|O sprânceană groasă|Kalın bir kaş
+Long ears|De longues oreilles|Orejas largas|Lange Ohren|Orecchie lunghe|Długie uszy|Orelhas compridas|Urechi lungi|Uzun kulaklar
+Another head|Une autre tête|Otra cabeza|Noch ein Kopf|Un'altra testa|Druga głowa|Outra cabeça|Încă un cap|Bir baş daha
+The top of the falls|Le haut des chutes|La parte de arriba de las cataratas|Oben am Wasserfall|La cima delle cascate|Góra wodospadu|O topo das cataratas|Partea de sus a cascadei|Şelalenin üstü
+Two rocky sides|Deux côtés rocheux|Dos lados rocosos|Zwei felsige Seiten|Due lati rocciosi|Dwa skaliste boki|Dois lados rochosos|Două laturi stâncoase|İki kayalık yan
+Falling water|L'eau qui tombe|Agua que cae|Fallendes Wasser|Acqua che cade|Spadająca woda|Água a cair|Apă care cade|Düşen su
+Fluffy spray|Des embruns tout doux|Espuma esponjosa|Flauschige Gischt|Spruzzi soffici|Puszysta piana|Espuma fofa|Spumă pufoasă|Köpük köpük su
+A little boat|Un petit bateau|Un barquito|Ein kleines Boot|Una barchetta|Mała łódka|Um barquinho|O bărcuță|Küçük bir tekne
+A rainbow|Un arc-en-ciel|Un arcoíris|Ein Regenbogen|Un arcobaleno|Tęcza|Um arco-íris|Un curcubeu|Bir gökkuşağı
+The top of the canyon|Le haut du canyon|La parte de arriba del cañón|Der obere Rand der Schlucht|La cima del canyon|Góra kanionu|O topo do desfiladeiro|Partea de sus a canionului|Kanyonun üstü
+Steep steps|Des marches raides|Escalones empinados|Steile Stufen|Gradoni ripidi|Strome stopnie|Degraus íngremes|Trepte abrupte|Dik basamaklar
+Rocky lines|Des lignes de roche|Líneas de roca|Felslinien|Linee di roccia|Linie skał|Linhas de rocha|Linii de stâncă|Kaya çizgileri
+The river|La rivière|El río|Der Fluss|Il fiume|Rzeka|O rio|Râul|Nehir
+A circle in the middle|Un cercle au milieu|Un círculo en el centro|Ein Kreis in der Mitte|Un cerchio al centro|Koło w środku|Um círculo no meio|Un cerc la mijloc|Ortada bir daire
+Eight petals|Huit pétales|Ocho pétalos|Acht Blütenblätter|Otto petali|Osiem płatków|Oito pétalas|Opt petale|Sekiz taç yaprak
+A bigger circle|Un cercle plus grand|Un círculo más grande|Ein größerer Kreis|Un cerchio più grande|Większe koło|Um círculo maior|Un cerc mai mare|Daha büyük bir daire
+Eight more petals|Encore huit pétales|Ocho pétalos más|Noch acht Blütenblätter|Altri otto petali|Jeszcze osiem płatków|Mais oito pétalas|Încă opt petale|Sekiz taç yaprak daha
+Little circles|De petits cercles|Círculos pequeños|Kleine Kreise|Cerchietti|Małe kółeczka|Círculos pequenos|Cercuri mici|Küçük daireler
+A star around it|Une étoile autour|Una estrella alrededor|Ein Stern drumherum|Una stella intorno|Gwiazda dookoła|Uma estrela à volta|O stea în jur|Etrafında bir yıldız
+The biggest circle|Le plus grand cercle|El círculo más grande|Der größte Kreis|Il cerchio più grande|Największe koło|O círculo maior de todos|Cel mai mare cerc|En büyük daire
+Six hearts|Six cœurs|Seis corazones|Sechs Herzen|Sei cuori|Sześć serc|Seis corações|Șase inimi|Altı kalp
+Twelve little hearts|Douze petits cœurs|Doce corazones pequeños|Zwölf kleine Herzen|Dodici cuoricini|Dwanaście serduszek|Doze corações pequenos|Douăsprezece inimioare|On iki küçük kalp
+Curved edge|Un bord en courbes|Borde con curvas|Ein geschwungener Rand|Bordo curvo|Zaokrąglony brzeg|Borda com curvas|Margine curbată|Kavisli kenar
+Wavy rays|Des rayons ondulés|Rayos ondulados|Wellige Strahlen|Raggi ondulati|Faliste promienie|Raios ondulados|Raze ondulate|Dalgalı ışınlar
+A circle outside|Un cercle à l'extérieur|Un círculo por fuera|Ein Kreis außen|Un cerchio fuori|Koło na zewnątrz|Um círculo por fora|Un cerc la exterior|Dışarıda bir daire
+Pointy rays|Des rayons pointus|Rayos puntiagudos|Spitze Strahlen|Raggi a punta|Spiczaste promienie|Raios pontiagudos|Raze ascuțite|Sivri ışınlar
+Small petals|De petits pétales|Pétalos pequeños|Kleine Blütenblätter|Petali piccoli|Małe płatki|Pétalas pequenas|Petale mici|Küçük taç yapraklar
+Middle petals|Des pétales moyens|Pétalos medianos|Mittlere Blütenblätter|Petali medi|Średnie płatki|Pétalas médias|Petale medii|Orta taç yapraklar
+Big petals|De grands pétales|Pétalos grandes|Große Blütenblätter|Petali grandi|Duże płatki|Pétalas grandes|Petale mari|Büyük taç yapraklar
+Dots all around|Des points tout autour|Puntos alrededor|Punkte rundherum|Puntini tutto intorno|Kropki dookoła|Pontos à volta|Puncte de jur împrejur|Çepeçevre noktalar
+Six diamonds|Six losanges|Seis rombos|Sechs Rauten|Sei rombi|Sześć rombów|Seis losangos|Șase romburi|Altı baklava dilimi
+Six butterflies|Six papillons|Seis mariposas|Sechs Schmetterlinge|Sei farfalle|Sześć motyli|Seis borboletas|Șase fluturi|Altı kelebek
+Three wavy lines|Trois lignes ondulées|Tres líneas onduladas|Drei Wellenlinien|Tre linee ondulate|Trzy faliste linie|Três linhas onduladas|Trei linii ondulate|Üç dalgalı çizgi
+Two more waves|Encore deux vagues|Dos olas más|Noch zwei Wellen|Altre due onde|Jeszcze dwie fale|Mais duas ondas|Încă două valuri|İki dalga daha
+The next row|La rangée suivante|La fila siguiente|Die nächste Reihe|La fila successiva|Następny rząd|A fila seguinte|Rândul următor|Sonraki sıra
+Another row|Une autre rangée|Otra fila|Noch eine Reihe|Un'altra fila|Jeszcze jeden rząd|Outra fila|Încă un rând|Bir sıra daha
+One more row|Encore une rangée|Una fila más|Noch eine Reihe dazu|Ancora una fila|Kolejny rząd|Mais uma fila|Alt rând|Yine bir sıra
+The last row|La dernière rangée|La última fila|Die letzte Reihe|L'ultima fila|Ostatni rząd|A última fila|Ultimul rând|Son sıra
+Three zigzags|Trois zigzags|Tres zigzags|Drei Zickzacklinien|Tre zigzag|Trzy zygzaki|Três ziguezagues|Trei zigzaguri|Üç zikzak
+Two more zigzags|Encore deux zigzags|Dos zigzags más|Noch zwei Zickzacklinien|Altri due zigzag|Jeszcze dwa zygzaki|Mais dois ziguezagues|Încă două zigzaguri|İki zikzak daha
+Lines down and across|Des lignes verticales et horizontales|Líneas hacia abajo y de lado|Linien längs und quer|Linee verticali e orizzontali|Linie w dół i w poprzek|Linhas para baixo e de lado|Linii în jos și de-a latul|Aşağı ve yana çizgiler
+Circles in the corners|Des cercles dans les coins|Círculos en las esquinas|Kreise in den Ecken|Cerchi negli angoli|Koła w rogach|Círculos nos cantos|Cercuri în colțuri|Köşelerde daireler
+A flower in the middle|Une fleur au milieu|Una flor en el centro|Eine Blume in der Mitte|Un fiore al centro|Kwiatek w środku|Uma flor no meio|O floare la mijloc|Ortada bir çiçek
+Stripes across|Des rayures horizontales|Rayas de lado|Querstreifen|Strisce orizzontali|Paski w poprzek|Riscas de lado|Dungi de-a latul|Yana doğru çizgiler
+Stripes down|Des rayures verticales|Rayas hacia abajo|Längsstreifen|Strisce verticali|Paski w dół|Riscas para baixo|Dungi în jos|Aşağı doğru çizgiler
+The middle one|Celui du milieu|El del centro|Das mittlere|Quello al centro|Ten w środku|O do meio|Cel din mijloc|Ortadaki
+Six around it|Six autour|Seis alrededor|Sechs drumherum|Sei intorno|Sześć dookoła|Seis à volta|Șase în jur|Etrafında altı tane
+A bee|Une abeille|Una abeja|Eine Biene|Un'ape|Pszczoła|Uma abelha|O albină|Bir arı
+Honey drops|Des gouttes de miel|Gotas de miel|Honigtropfen|Gocce di miele|Krople miodu|Gotas de mel|Picături de miere|Bal damlaları
+Four small spirals|Quatre petites spirales|Cuatro espirales pequeñas|Vier kleine Spiralen|Quattro piccole spirali|Cztery małe spirale|Quatro espirais pequenas|Patru spirale mici|Dört küçük sarmal
+Slanted lines|Des lignes penchées|Líneas inclinadas|Schräge Linien|Linee oblique|Ukośne linie|Linhas inclinadas|Linii înclinate|Eğik çizgiler
+Rows of feathers|Des rangées de plumes|Filas de plumas|Federreihen|File di piume|Rzędy piór|Filas de penas|Rânduri de pene|Tüy sıraları
+A pattern on the ear|Un motif sur l'oreille|Un dibujo en la oreja|Ein Muster auf dem Ohr|Un disegno sull'orecchio|Wzór na uchu|Um padrão na orelha|Un model pe ureche|Kulakta bir desen
+A pretty blanket|Une jolie couverture|Una manta bonita|Eine hübsche Decke|Una bella coperta|Ładny koc|Uma manta bonita|O pătură frumoasă|Güzel bir örtü
+Eye and toes|L'œil et les orteils|El ojo y los dedos|Auge und Zehen|Occhio e dita|Oko i palce|O olho e os dedos|Ochiul și degetele|Göz ve parmaklar
+Trunk stripes|Les rayures de la trompe|Rayas de la trompa|Streifen am Rüssel|Strisce della proboscide|Paski na trąbie|Riscas da tromba|Dungile trompei|Hortum çizgileri
+The smallest heart|Le plus petit cœur|El corazón más pequeño|Das kleinste Herz|Il cuore più piccolo|Najmniejsze serce|O coração mais pequeno|Cea mai mică inimă|En küçük kalp
+Three round flowers|Trois fleurs rondes|Tres flores redondas|Drei runde Blumen|Tre fiori rotondi|Trzy okrągłe kwiatki|Três flores redondas|Trei flori rotunde|Üç yuvarlak çiçek
+Three big arches|Trois grands arcs|Tres arcos grandes|Drei große Bögen|Tre grandi archi|Trzy duże łuki|Três arcos grandes|Trei arcuri mari|Üç büyük kemer
+Two small arches|Deux petits arcs|Dos arcos pequeños|Zwei kleine Bögen|Due archi piccoli|Dwa małe łuki|Dois arcos pequenos|Două arcuri mici|İki küçük kemer
+Two clouds|Deux nuages|Dos nubes|Zwei Wolken|Due nuvole|Dwie chmury|Duas nuvens|Doi nori|İki bulut
+Big circles|De grands cercles|Círculos grandes|Große Kreise|Cerchi grandi|Duże koła|Círculos grandes|Cercuri mari|Büyük daireler
+Tiny circles|De tout petits cercles|Círculos pequeñitos|Winzige Kreise|Cerchi piccolini|Malutkie koła|Círculos pequeninos|Cercuri micuțe|Minicik daireler
+Diamonds|Des losanges|Rombos|Rauten|I rombi|Romby|Losangos|Romburi|Baklava dilimleri
+Shading lines|Des lignes d'ombre|Líneas de sombra|Schattenlinien|Linee d'ombra|Linie cienia|Linhas de sombra|Linii de umbră|Gölge çizgileri
+The shadow|L'ombre|La sombra|Der Schatten|L'ombra|Cień|A sombra|Umbra|Gölge
+The label|L'étiquette|La etiqueta|Das Etikett|L'etichetta|Etykieta|O rótulo|Eticheta|Etiket
+A shiny patch|Un reflet brillant|Un reflejo brillante|Ein glänzender Fleck|Un riflesso lucido|Błyszcząca plamka|Um reflexo brilhante|O pată lucioasă|Parlak bir leke
+Curved shading|Des ombres courbées|Sombras curvas|Gebogene Schatten|Ombre curve|Zaokrąglone cienie|Sombras curvas|Umbre curbate|Kavisli gölgeler
+The front triangle|Le triangle de devant|El triángulo de delante|Das vordere Dreieck|Il triangolo davanti|Przedni trójkąt|O triângulo da frente|Triunghiul din față|Öndeki üçgen
+The side|Le côté|El lado|Die Seite|Il lato|Bok|O lado|Partea laterală|Yan taraf
+The far away line|La ligne au loin|La línea del horizonte|Die Linie in der Ferne|La linea lontana|Linia w oddali|A linha ao longe|Linia din depărtare|Uzaktaki çizgi
+Two sides of the road|Les deux bords de la route|Los dos lados del camino|Zwei Straßenränder|I due lati della strada|Dwa brzegi drogi|Os dois lados da estrada|Cele două margini ale drumului|Yolun iki kenarı
+Lines in the middle|Des lignes au milieu|Líneas en el centro|Linien in der Mitte|Linee al centro|Linie na środku|Linhas no meio|Linii la mijloc|Ortadaki çizgiler
+More mountains|Encore des montagnes|Más montañas|Noch mehr Berge|Altre montagne|Więcej gór|Mais montanhas|Mai mulți munți|Daha çok dağ
+Trees that get smaller|Des arbres de plus en plus petits|Árboles cada vez más pequeños|Bäume, die kleiner werden|Alberi sempre più piccoli|Coraz mniejsze drzewa|Árvores cada vez mais pequenas|Copaci din ce în ce mai mici|Gittikçe küçülen ağaçlar
+Buildings on the left|Des immeubles à gauche|Edificios a la izquierda|Gebäude links|Edifici a sinistra|Budynki po lewej|Edifícios à esquerda|Clădiri la stânga|Soldaki binalar
+Buildings on the right|Des immeubles à droite|Edificios a la derecha|Gebäude rechts|Edifici a destra|Budynki po prawej|Edifícios à direita|Clădiri la dreapta|Sağdaki binalar
+The back wall|Le mur du fond|La pared del fondo|Die hintere Wand|La parete in fondo|Tylna ściana|A parede do fundo|Peretele din spate|Arka duvar
+Four corner lines|Quatre lignes dans les coins|Cuatro líneas de las esquinas|Vier Ecklinien|Quattro linee negli angoli|Cztery linie z rogów|Quatro linhas dos cantos|Patru linii din colțuri|Dört köşe çizgisi
+A picture|Un tableau|Un cuadro|Ein Bild|Un quadro|Obrazek|Um quadro|Un tablou|Bir resim
+A rug|Un tapis|Una alfombra|Ein Teppich|Un tappeto|Dywanik|Um tapete|Un covoraș|Bir halı
+Floor lines|Les lignes du sol|Líneas del suelo|Bodenlinien|Linee del pavimento|Linie podłogi|Linhas do chão|Liniile podelei|Zemin çizgileri
+Roof lines|Les lignes du toit|Líneas del tejado|Dachlinien|Linee del tetto|Linie dachu|Linhas do telhado|Liniile acoperișului|Çatı çizgileri
+The front of the steps|L'avant des marches|La parte de delante de los escalones|Die Stufen von vorne|Il davanti dei gradini|Przód schodów|A frente dos degraus|Partea din față a treptelor|Basamakların önü
+The bottom cubes|Les cubes du bas|Los cubos de abajo|Die unteren Würfel|I cubi di sotto|Dolne kostki|Os cubos de baixo|Cuburile de jos|Alttaki küpler
+Their front edges|Leurs bords de devant|Sus bordes de delante|Ihre vorderen Kanten|I loro bordi davanti|Ich przednie krawędzie|As arestas da frente|Marginile lor din față|Ön kenarları
+The top cube|Le cube du haut|El cubo de arriba|Der obere Würfel|Il cubo in cima|Górna kostka|O cubo de cima|Cubul din vârf|Üst küp
+Its front edge|Son bord de devant|Su borde de delante|Seine vordere Kante|Il suo bordo davanti|Jej przednia krawędź|A aresta da frente|Marginea lui din față|Ön kenarı
+The front of the letter|L'avant de la lettre|La parte de delante de la letra|Die Vorderseite vom Buchstaben|Il davanti della lettera|Przód litery|A frente da letra|Partea din față a literei|Harfin önü
+Inside the hole|L'intérieur du trou|Dentro del agujero|Im Loch|Dentro il buco|Wnętrze otworu|Dentro do buraco|Interiorul găurii|Deliğin içi
+Lines to the corners|Des lignes vers les coins|Líneas a las esquinas|Linien zu den Ecken|Linee verso gli angoli|Linie do rogów|Linhas para os cantos|Linii spre colțuri|Köşelere giden çizgiler
+Join the edges|Relie les bords|Une los bordes|Verbinde die Kanten|Unisci i bordi|Połącz krawędzie|Une as bordas|Unește marginile|Kenarları birleştir
+More pages|Encore des pages|Más páginas|Noch mehr Seiten|Altre pagine|Więcej stron|Mais páginas|Mai multe pagini|Daha çok sayfa
+Lines of writing|Des lignes d'écriture|Líneas de texto|Schriftzeilen|Righe di scrittura|Linijki tekstu|Linhas de texto|Rânduri de scris|Yazı satırları
+The table top|Le dessus de la table|El tablero de la mesa|Die Tischplatte|Il piano del tavolo|Blat stołu|O tampo da mesa|Blatul mesei|Masanın üstü
+The edge|Le bord|El borde|Die Kante|Il bordo|Krawędź|A borda|Muchia|Kenar
+Table legs|Les pieds de la table|Las patas de la mesa|Tischbeine|Le gambe del tavolo|Nogi stołu|As pernas da mesa|Picioarele mesei|Masa ayakları
+The tunnel arch|L'arche du tunnel|El arco del túnel|Der Tunnelbogen|L'arco della galleria|Łuk tunelu|O arco do túnel|Arcul tunelului|Tünel kemeri
+A smaller arch|Un arc plus petit|Un arco más pequeño|Ein kleinerer Bogen|Un arco più piccolo|Mniejszy łuk|Um arco mais pequeno|Un arc mai mic|Daha küçük bir kemer
+Lines across the track|Des lignes en travers des rails|Líneas que cruzan la vía|Linien quer über die Schienen|Linee attraverso i binari|Linie w poprzek torów|Linhas a atravessar os carris|Linii de-a latul șinelor|Rayları kesen çizgiler
+The top wall|Le mur du haut|El muro de arriba|Die obere Mauer|Il muro in alto|Górny mur|O muro de cima|Zidul de sus|Üst duvar
+Gaps in the wall|Les créneaux|Huecos en el muro|Lücken in der Mauer|I merli del muro|Przerwy w murze|Aberturas no muro|Goluri în zid|Duvardaki boşluklar
+The top of the car|Le dessus de la voiture|La parte de arriba del coche|Der obere Teil vom Auto|La parte alta della macchina|Góra samochodu|A parte de cima do carro|Partea de sus a mașinii|Arabanın üstü
+Curved lines going down|Des lignes courbes qui descendent|Líneas curvas que bajan|Gebogene Linien nach unten|Linee curve che scendono|Zakrzywione linie w dół|Linhas curvas a descer|Linii curbate care coboară|Aşağı inen kavisli çizgiler
+Lines going in|Des lignes qui rentrent|Líneas que entran|Linien nach innen|Linee che entrano|Linie do środka|Linhas a entrar|Linii care intră|İçeri giren çizgiler
+Grass around it|De l'herbe autour|Hierba alrededor|Gras drumherum|Erba intorno|Trawa dookoła|Relva à volta|Iarbă în jur|Etrafında çimen
+A little rabbit|Un petit lapin|Un conejito|Ein kleiner Hase|Un coniglietto|Mały królik|Um coelhinho|Un iepuraș|Küçük bir tavşan
+The point|La pointe|La punta|Die Spitze|La punta|Czubek|A ponta|Vârful|Uç
+Lines down the pencil|Des lignes le long du crayon|Líneas a lo largo del lápiz|Linien am Stift entlang|Linee lungo la matita|Linie wzdłuż ołówka|Linhas ao longo do lápis|Linii de-a lungul creionului|Kalem boyunca çizgiler
+The rubber|La gomme|La goma|Der Radiergummi|La gomma|Gumka|A borracha|Radiera|Silgi
+Triangles at the top|Des triangles en haut|Triángulos arriba|Dreiecke oben|Triangoli in alto|Trójkąty na górze|Triângulos em cima|Triunghiuri sus|Üstte üçgenler
+Lines to the point|Des lignes vers la pointe|Líneas a la punta|Linien zur Spitze|Linee verso la punta|Linie do czubka|Linhas até à ponta|Linii spre vârf|Uca giden çizgiler

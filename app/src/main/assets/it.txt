@@ -2317,3 +2317,378 @@ Kissing lips	Labbra da bacio
 Nose and mouth	Naso e bocca
 Two round ears	Due orecchie rotonde
 A round nose patch	Un musetto rotondo
+Guitar	Chitarra
+Electric Guitar	Chitarra elettrica
+Drum Kit	Batteria
+Marching Drum	Tamburo
+Grand Piano	Pianoforte a coda
+Keyboard	Tastiera
+Trumpet	Tromba
+Saxophone	Sassofono
+Violin	Violino
+Flute	Flauto
+Harp	Arpa
+Maracas	Maracas
+Tambourine	Tamburello
+Xylophone	Xilofono
+Accordion	Fisarmonica
+Bagpipes	Cornamusa
+Microphone	Microfono
+Headphones	Cuffie
+Radio	Radio
+Record Player	Giradischi
+Treble Clef	Chiave di violino
+Dancing Notes	Note ballerine
+Hand Bell	Campanella
+Pop Star Stage	Palco da popstar
+Games Controller	Controller
+Building Blocks	Cubi di legno
+Yo-yo	Yo-yo
+Spinning Top	Trottola
+Puzzle Piece	Pezzo di puzzle
+Two Dice	Due dadi
+Playing Cards	Carte da gioco
+Rag Doll	Bambola di pezza
+Jack in the Box	Pupazzo a molla
+Toy Train	Trenino
+Paper Aeroplane	Aeroplano di carta
+Flying Kite	Aquilone in volo
+Toy Soldier	Soldatino
+Rubber Duck	Paperella di gomma
+Toy Boat	Barchetta
+Pull-Along Dog	Cane da tirare
+Sandcastle Set	Secchiello e paletta
+Nesting Dolls	Matrioske
+Toy Tea Set	Servizio da tè
+Marbles	Biglie
+Ring Toss	Gioco degli anelli
+Skipping Rope	Corda per saltare
+Slide and Ladder	Scivolo
+Big Ben	Big Ben
+Tower Bridge	Tower Bridge
+London Eye	London Eye
+Buckingham Palace	Palazzo di Buckingham
+Stonehenge	Stonehenge
+Edinburgh Castle	Castello di Edimburgo
+Eiffel Tower	Torre Eiffel
+Arc de Triomphe	Arco di Trionfo
+Leaning Tower of Pisa	Torre di Pisa
+Colosseum	Colosseo
+Parthenon	Partenone
+Brandenburg Gate	Porta di Brandeburgo
+Dutch Windmill	Mulino olandese
+Onion Dome Cathedral	Cattedrale a cipolla
+Great Sphinx	Grande Sfinge
+Taj Mahal	Taj Mahal
+Great Wall of China	Grande Muraglia cinese
+Mount Fuji	Monte Fuji
+Sydney Opera House	Opera di Sydney
+Statue of Liberty	Statua della Libertà
+Golden Gate Bridge	Ponte Golden Gate
+Easter Island Heads	Teste dell'Isola di Pasqua
+Niagara Falls	Cascate del Niagara
+Grand Canyon	Grand Canyon
+Flower Mandala	Mandala fiore
+Star Mandala	Mandala stella
+Heart Mandala	Mandala cuore
+Sun Mandala	Mandala sole
+Lotus Mandala	Mandala loto
+Snow Mandala	Mandala di neve
+Butterfly Mandala	Mandala farfalla
+Ocean Waves	Onde del mare
+Mermaid Scales	Squame di sirena
+Zigzag Pattern	Motivo a zigzag
+Tile Pattern	Motivo a piastrelle
+Basket Weave	Intreccio di vimini
+Honeycomb	Nido d'ape
+Swirly Pattern	Motivo a spirali
+Paisley Pattern	Motivo cashmere
+Patterned Feather	Piuma decorata
+Patterned Owl	Gufo decorato
+Patterned Elephant	Elefante decorato
+Patterned Turtle	Tartaruga decorata
+Patterned Heart	Cuore decorato
+Patterned Toadstool	Fungo decorato
+Rainbow Pattern	Arcobaleno decorato
+Circle Pattern	Motivo a cerchi
+Solid Box	Scatola solida
+3D Present	Regalo in 3D
+Tin Can	Barattolo di latta
+Shiny Ball	Palla lucida
+Ice Cream Cone	Cono gelato
+Pyramid	Piramide
+Road to the Mountains	Strada verso i monti
+City Street	Strada di città
+A Room	Una stanza
+3D House	Casa in 3D
+Steps	Scalini
+Stack of Cubes	Pila di cubi
+3D Letter A	Lettera A in 3D
+3D Star	Stella in 3D
+3D Heart	Cuore in 3D
+Open Book	Libro aperto
+Table and Mug	Tavolo e tazza
+Railway Tunnel	Galleria del treno
+3D Tower	Torre in 3D
+3D Car	Macchina in 3D
+Magic Hole	Buco magico
+Pencil and Shadow	Matita e ombra
+Sparkling Gem	Gemma scintillante
+Cheese Wedge	Fetta di formaggio
+The sound hole	Il foro
+Strings	Le corde
+The big drum	Il tamburo grande
+Two small drums	Due tamburi piccoli
+The side drum	Il tamburo di lato
+Two cymbals	Due piatti
+The sides	I lati
+Two drumsticks	Due bacchette
+The keys	I tasti
+Black keys	Tasti neri
+The stool	Lo sgabello
+A long box	Una lunga scatola
+White keys	Tasti bianchi
+The long tube	Il tubo lungo
+The loop	L'ansa
+Three valves	Tre pistoni
+The buttons	I pulsanti
+The mouthpiece	Il bocchino
+A curved tube	Un tubo curvo
+Round keys	Tasti rotondi
+Little keys	Tasti piccoli
+Two curly holes	Due fori a effe
+The bow	L'archetto
+Two bands	Due fasce
+The mouth hole	Il foro per soffiare
+The tall post	Il montante alto
+The sloping side	Il lato inclinato
+Two round heads	Due teste rotonde
+Little cymbals	Piattini
+Eight bars	Otto barre
+Two beaters	Due bacchette
+The left box	La cassa sinistra
+The right box	La cassa destra
+Three pipes	Tre canne
+Rings on the pipes	Anelli sulle canne
+The blowpipe	Il tubo per soffiare
+The chanter	La canna con i fori
+A band	Una fascia
+A button	Un pulsante
+The headband	L'archetto delle cuffie
+Two ear cups	Due padiglioni
+Two cushions	Due cuscinetti
+Two round speakers	Due altoparlanti rotondi
+The record	Il disco
+Round lines	Linee rotonde
+The arm	Il braccio
+A curly shape	Una forma arricciata
+Three notes	Tre note
+Two joined notes	Due note unite
+A round ball	Una pallina rotonda
+The stage	Il palco
+Two curtains	Due sipari
+Lights	I faretti
+The cross button	Il pulsante a croce
+Four round buttons	Quattro pulsanti rotondi
+Two sticks	Due levette
+Little buttons	Pulsantini
+Top buttons	Pulsanti in alto
+Two bottom blocks	Due cubi sotto
+The top block	Il cubo di sopra
+A on a block	A su un cubo
+B and C	B e C
+The string	Il filo
+The bottom half	La metà di sotto
+A square with bumps	Un quadrato con le sporgenze
+Five dots	Cinque puntini
+Dots on the sides	Puntini sui lati
+Another dice	Un altro dado
+The front card	La carta davanti
+The back card	La carta dietro
+Little hearts	Cuoricini
+Hair in bunches	Capelli con i codini
+Shoes	Le scarpe
+The spring	La molla
+A jester hat	Un cappello da giullare
+A pull string	Un filo da tirare
+The middle fold	La piega centrale
+The other wing	L'altra ala
+Two triangle sails	Due vele a triangolo
+The spade	La paletta
+A starfish	Una stella marina
+Three dolls	Tre bambole
+Three faces	Tre visi
+The teapot	La teiera
+Spout and handle	Beccuccio e manico
+Big round marbles	Grandi biglie rotonde
+A small marble	Una piccola biglia
+Swirls inside	Riccioli dentro
+Tiny marbles	Biglie piccoline
+Three rings	Tre anelli
+A flying ring	Un anello volante
+The rope	La corda
+Lines on the rope	Linee sulla corda
+The slide	Lo scivolo
+The ladder	La scala
+The top path	La passerella in alto
+Little pods	Cabine piccole
+A long front	Una lunga facciata
+The fence	La recinzione
+Tall stones	Pietre alte
+Stones on top	Pietre sopra
+Stones behind	Pietre dietro
+Fallen stones	Pietre cadute
+Cracks	Le crepe
+A rocky hill	Una collina rocciosa
+Two curved sides	Due lati curvi
+The first floor	Il primo piano
+The second floor	Il secondo piano
+The big arch	Il grande arco
+Two big sides	Due grandi lati
+The floors	I piani
+Lots of little arches	Tanti archetti
+Small windows	Finestre piccole
+A smaller triangle	Un triangolo più piccolo
+Six columns	Sei colonne
+A chariot on top	Un carro in cima
+Four long sails	Quattro lunghe pale
+The middle tower	La torre centrale
+The top dome	La cupola in alto
+Two side towers	Due torri ai lati
+Big onion domes	Grandi cupole a cipolla
+Swirly stripes	Strisce a spirale
+Little crosses	Piccole croci
+The headdress	Il copricapo
+Two long paws	Due lunghe zampe
+Pyramid behind	Una piramide dietro
+The big dome	La grande cupola
+Two sides	Due lati
+Two small domes	Due cupole piccole
+Small arches	Archi piccoli
+Four tall towers	Quattro torri alte
+The top of the wall	La cima del muro
+The bottom of the wall	La base del muro
+The big tower	La torre grande
+A small tower	Una torre piccola
+Snow	La neve
+Blossom	Fiori di ciliegio
+Three big sails	Tre grandi vele
+Small sails	Vele piccole
+Lines on the base	Linee sulla base
+The crown	La corona
+The arm and torch	Il braccio e la fiaccola
+The other arm and book	L'altro braccio e il libro
+A big long face	Un grande viso lungo
+A heavy brow	Sopracciglia spesse
+Long ears	Orecchie lunghe
+Another head	Un'altra testa
+The top of the falls	La cima delle cascate
+Two rocky sides	Due lati rocciosi
+Falling water	Acqua che cade
+Fluffy spray	Spruzzi soffici
+A little boat	Una barchetta
+A rainbow	Un arcobaleno
+The top of the canyon	La cima del canyon
+Steep steps	Gradoni ripidi
+Rocky lines	Linee di roccia
+The river	Il fiume
+A circle in the middle	Un cerchio al centro
+Eight petals	Otto petali
+A bigger circle	Un cerchio più grande
+Eight more petals	Altri otto petali
+Little circles	Cerchietti
+A star around it	Una stella intorno
+The biggest circle	Il cerchio più grande
+Six hearts	Sei cuori
+Twelve little hearts	Dodici cuoricini
+Curved edge	Bordo curvo
+Wavy rays	Raggi ondulati
+A circle outside	Un cerchio fuori
+Pointy rays	Raggi a punta
+Small petals	Petali piccoli
+Middle petals	Petali medi
+Big petals	Petali grandi
+Dots all around	Puntini tutto intorno
+Six diamonds	Sei rombi
+Six butterflies	Sei farfalle
+Three wavy lines	Tre linee ondulate
+Two more waves	Altre due onde
+The next row	La fila successiva
+Another row	Un'altra fila
+One more row	Ancora una fila
+The last row	L'ultima fila
+Three zigzags	Tre zigzag
+Two more zigzags	Altri due zigzag
+Lines down and across	Linee verticali e orizzontali
+Circles in the corners	Cerchi negli angoli
+A flower in the middle	Un fiore al centro
+Stripes across	Strisce orizzontali
+Stripes down	Strisce verticali
+The middle one	Quello al centro
+Six around it	Sei intorno
+A bee	Un'ape
+Honey drops	Gocce di miele
+Four small spirals	Quattro piccole spirali
+Slanted lines	Linee oblique
+Rows of feathers	File di piume
+A pattern on the ear	Un disegno sull'orecchio
+A pretty blanket	Una bella coperta
+Eye and toes	Occhio e dita
+Trunk stripes	Strisce della proboscide
+The smallest heart	Il cuore più piccolo
+Three round flowers	Tre fiori rotondi
+Three big arches	Tre grandi archi
+Two small arches	Due archi piccoli
+Two clouds	Due nuvole
+Big circles	Cerchi grandi
+Tiny circles	Cerchi piccolini
+Diamonds	I rombi
+Shading lines	Linee d'ombra
+The shadow	L'ombra
+The label	L'etichetta
+A shiny patch	Un riflesso lucido
+Curved shading	Ombre curve
+The front triangle	Il triangolo davanti
+The side	Il lato
+The far away line	La linea lontana
+Two sides of the road	I due lati della strada
+Lines in the middle	Linee al centro
+More mountains	Altre montagne
+Trees that get smaller	Alberi sempre più piccoli
+Buildings on the left	Edifici a sinistra
+Buildings on the right	Edifici a destra
+The back wall	La parete in fondo
+Four corner lines	Quattro linee negli angoli
+A picture	Un quadro
+A rug	Un tappeto
+Floor lines	Linee del pavimento
+Roof lines	Linee del tetto
+The front of the steps	Il davanti dei gradini
+The bottom cubes	I cubi di sotto
+Their front edges	I loro bordi davanti
+The top cube	Il cubo in cima
+Its front edge	Il suo bordo davanti
+The front of the letter	Il davanti della lettera
+Inside the hole	Dentro il buco
+Lines to the corners	Linee verso gli angoli
+Join the edges	Unisci i bordi
+More pages	Altre pagine
+Lines of writing	Righe di scrittura
+The table top	Il piano del tavolo
+The edge	Il bordo
+Table legs	Le gambe del tavolo
+The tunnel arch	L'arco della galleria
+A smaller arch	Un arco più piccolo
+Lines across the track	Linee attraverso i binari
+The top wall	Il muro in alto
+Gaps in the wall	I merli del muro
+The top of the car	La parte alta della macchina
+Curved lines going down	Linee curve che scendono
+Lines going in	Linee che entrano
+Grass around it	Erba intorno
+A little rabbit	Un coniglietto
+The point	La punta
+Lines down the pencil	Linee lungo la matita
+The rubber	La gomma
+Triangles at the top	Triangoli in alto
+Lines to the point	Linee verso la punta

@@ -114,8 +114,11 @@ fun parsePics(text: String): List<Pic> {
 
 /** "a cat", "an owl", "sunglasses", "Earth", "some popcorn", "a Christmas tree" */
 private val some = setOf("Sunshine", "Popcorn", "Toast", "Broccoli", "Sushi", "Spaghetti", "Coral", "Cheese", "Sweetcorn", "Hot Chocolate", "Treasure Under the Sea", "Bowling", "Golf")
-private val proper = setOf("Earth", "T-Rex", "Christmas", "Easter", "Diwali", "Valentine", "Lunar", "New", "Year", "Father")
+private val proper = setOf("Earth", "T-Rex", "Christmas", "Easter", "Diwali", "Valentine", "Lunar", "New", "Year", "Father", "Dutch", "3D", "A")
+private val places = setOf("Big Ben", "Tower Bridge", "Buckingham Palace", "Stonehenge", "Edinburgh Castle", "Mount Fuji", "Niagara Falls")
+private val thePlaces = setOf("London Eye", "Eiffel Tower", "Arc de Triomphe", "Leaning Tower of Pisa", "Colosseum", "Parthenon", "Brandenburg Gate", "Great Sphinx", "Taj Mahal", "Great Wall of China", "Sydney Opera House", "Statue of Liberty", "Golden Gate Bridge", "Grand Canyon", "Easter Island Heads")
 fun named(n: String): String {
+    if (n in places) return n; if (n in thePlaces) return "the $n"; if (n == "A Room" || n == "Road to the Mountains" || n == "Stack of Cubes") return "a " + n.lowercase().removePrefix("a ")
     val w = n.split(" ").joinToString(" ") { if (it in proper) it else it.lowercase() }; if (n == "Earth" || n == "Father Christmas") return n
     if (n == "Golf" || n == "Bowling") return "a game of $w"; if (n in some) return "some $w"
     if (n.startsWith("The ")) return w

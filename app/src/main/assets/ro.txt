@@ -2317,3 +2317,378 @@ Kissing lips	Buze de pupic
 Nose and mouth	Nasul și gura
 Two round ears	Două urechi rotunde
 A round nose patch	Un botic rotund
+Guitar	Chitară
+Electric Guitar	Chitară electrică
+Drum Kit	Set de tobe
+Marching Drum	Tobă
+Grand Piano	Pian cu coadă
+Keyboard	Orgă electronică
+Trumpet	Trompetă
+Saxophone	Saxofon
+Violin	Vioară
+Flute	Flaut
+Harp	Harpă
+Maracas	Maracas
+Tambourine	Tamburină
+Xylophone	Xilofon
+Accordion	Acordeon
+Bagpipes	Cimpoi
+Microphone	Microfon
+Headphones	Căști
+Radio	Radio
+Record Player	Pick-up
+Treble Clef	Cheia sol
+Dancing Notes	Note dansatoare
+Hand Bell	Clopoțel
+Pop Star Stage	Scenă de concert
+Games Controller	Controler de jocuri
+Building Blocks	Cuburi
+Yo-yo	Yo-yo
+Spinning Top	Titirez
+Puzzle Piece	Piesă de puzzle
+Two Dice	Două zaruri
+Playing Cards	Cărți de joc
+Rag Doll	Păpușă de cârpă
+Jack in the Box	Clovn din cutie
+Toy Train	Trenuleț
+Paper Aeroplane	Avion de hârtie
+Flying Kite	Zmeu zburător
+Toy Soldier	Soldățel
+Rubber Duck	Rățușcă de cauciuc
+Toy Boat	Bărcuță
+Pull-Along Dog	Cățel pe roți
+Sandcastle Set	Găletușă și lopățică
+Nesting Dolls	Păpuși Matrioșka
+Toy Tea Set	Set de ceai
+Marbles	Bile de sticlă
+Ring Toss	Aruncat inele
+Skipping Rope	Coardă de sărit
+Slide and Ladder	Tobogan
+Big Ben	Big Ben
+Tower Bridge	Tower Bridge
+London Eye	London Eye
+Buckingham Palace	Palatul Buckingham
+Stonehenge	Stonehenge
+Edinburgh Castle	Castelul Edinburgh
+Eiffel Tower	Turnul Eiffel
+Arc de Triomphe	Arcul de Triumf
+Leaning Tower of Pisa	Turnul din Pisa
+Colosseum	Colosseum
+Parthenon	Partenon
+Brandenburg Gate	Poarta Brandenburg
+Dutch Windmill	Moară olandeză
+Onion Dome Cathedral	Catedrală cu cupole
+Great Sphinx	Marele Sfinx
+Taj Mahal	Taj Mahal
+Great Wall of China	Marele Zid Chinezesc
+Mount Fuji	Muntele Fuji
+Sydney Opera House	Opera din Sydney
+Statue of Liberty	Statuia Libertății
+Golden Gate Bridge	Podul Golden Gate
+Easter Island Heads	Statuile din Insula Paștelui
+Niagara Falls	Cascada Niagara
+Grand Canyon	Marele Canion
+Flower Mandala	Mandala floare
+Star Mandala	Mandala stea
+Heart Mandala	Mandala inimă
+Sun Mandala	Mandala soare
+Lotus Mandala	Mandala lotus
+Snow Mandala	Mandala de zăpadă
+Butterfly Mandala	Mandala fluture
+Ocean Waves	Valuri de ocean
+Mermaid Scales	Solzi de sirenă
+Zigzag Pattern	Model în zigzag
+Tile Pattern	Model de faianță
+Basket Weave	Împletitură
+Honeycomb	Fagure
+Swirly Pattern	Model cu spirale
+Paisley Pattern	Model paisley
+Patterned Feather	Pană cu modele
+Patterned Owl	Bufniță cu modele
+Patterned Elephant	Elefant cu modele
+Patterned Turtle	Țestoasă cu modele
+Patterned Heart	Inimă cu modele
+Patterned Toadstool	Ciupercă cu modele
+Rainbow Pattern	Curcubeu cu modele
+Circle Pattern	Model cu cercuri
+Solid Box	Cutie în relief
+3D Present	Cadou 3D
+Tin Can	Conservă
+Shiny Ball	Bilă lucioasă
+Ice Cream Cone	Cornet de înghețată
+Pyramid	Piramidă
+Road to the Mountains	Drumul spre munți
+City Street	Stradă din oraș
+A Room	O cameră
+3D House	Casă 3D
+Steps	Scări
+Stack of Cubes	Turn de cuburi
+3D Letter A	Litera A 3D
+3D Star	Stea 3D
+3D Heart	Inimă 3D
+Open Book	Carte deschisă
+Table and Mug	Masă și cană
+Railway Tunnel	Tunel de tren
+3D Tower	Turn 3D
+3D Car	Mașină 3D
+Magic Hole	Gaură magică
+Pencil and Shadow	Creion și umbră
+Sparkling Gem	Piatră prețioasă
+Cheese Wedge	Bucată de brânză
+The sound hole	Gaura de rezonanță
+Strings	Corzile
+The big drum	Toba mare
+Two small drums	Două tobe mici
+The side drum	Toba din lateral
+Two cymbals	Două talgere
+The sides	Părțile laterale
+Two drumsticks	Două bețe de tobă
+The keys	Clapele
+Black keys	Clape negre
+The stool	Scaunul
+A long box	O cutie lungă
+White keys	Clape albe
+The long tube	Tubul lung
+The loop	Bucla
+Three valves	Trei pistoane
+The buttons	Butoanele
+The mouthpiece	Muștiucul
+A curved tube	Un tub curbat
+Round keys	Clape rotunde
+Little keys	Clape mici
+Two curly holes	Două găuri ondulate
+The bow	Arcușul
+Two bands	Două benzi
+The mouth hole	Gaura pentru suflat
+The tall post	Stâlpul înalt
+The sloping side	Partea înclinată
+Two round heads	Două capete rotunde
+Little cymbals	Talgere mici
+Eight bars	Opt lamele
+Two beaters	Două ciocănele
+The left box	Cutia din stânga
+The right box	Cutia din dreapta
+Three pipes	Trei tuburi
+Rings on the pipes	Inele pe tuburi
+The blowpipe	Tubul pentru suflat
+The chanter	Tubul cu găuri
+A band	O bandă
+A button	Un buton
+The headband	Banda pentru cap
+Two ear cups	Două căști
+Two cushions	Două pernițe
+Two round speakers	Două difuzoare rotunde
+The record	Discul
+Round lines	Linii rotunde
+The arm	Brațul
+A curly shape	O formă răsucită
+Three notes	Trei note
+Two joined notes	Două note unite
+A round ball	O bilă rotundă
+The stage	Scena
+Two curtains	Două cortine
+Lights	Lumini
+The cross button	Butonul în cruce
+Four round buttons	Patru butoane rotunde
+Two sticks	Două manete
+Little buttons	Butoane mici
+Top buttons	Butoanele de sus
+Two bottom blocks	Două cuburi jos
+The top block	Cubul de sus
+A on a block	A pe un cub
+B and C	B și C
+The string	Sfoara
+The bottom half	Jumătatea de jos
+A square with bumps	Un pătrat cu umflături
+Five dots	Cinci puncte
+Dots on the sides	Puncte pe laterale
+Another dice	Încă un zar
+The front card	Cartea din față
+The back card	Cartea din spate
+Little hearts	Inimioare
+Hair in bunches	Păr în codițe
+Shoes	Pantofii
+The spring	Arcul
+A jester hat	O tichie de bufon
+A pull string	O sfoară de tras
+The middle fold	Îndoitura din mijloc
+The other wing	Cealaltă aripă
+Two triangle sails	Două pânze triunghiulare
+The spade	Lopățica
+A starfish	O stea de mare
+Three dolls	Trei păpuși
+Three faces	Trei fețe
+The teapot	Ceainicul
+Spout and handle	Ciocul și toarta
+Big round marbles	Bile mari și rotunde
+A small marble	O bilă mică
+Swirls inside	Spirale înăuntru
+Tiny marbles	Bile micuțe
+Three rings	Trei inele
+A flying ring	Un inel zburător
+The rope	Coarda
+Lines on the rope	Linii pe coardă
+The slide	Toboganul
+The ladder	Scara
+The top path	Pasarela de sus
+Little pods	Cabine mici
+A long front	O fațadă lungă
+The fence	Gardul
+Tall stones	Pietre înalte
+Stones on top	Pietre deasupra
+Stones behind	Pietre în spate
+Fallen stones	Pietre căzute
+Cracks	Crăpături
+A rocky hill	Un deal stâncos
+Two curved sides	Două laturi curbate
+The first floor	Primul etaj
+The second floor	Al doilea etaj
+The big arch	Arcul mare
+Two big sides	Două laturi mari
+The floors	Etajele
+Lots of little arches	Multe arcade mici
+Small windows	Ferestre mici
+A smaller triangle	Un triunghi mai mic
+Six columns	Șase coloane
+A chariot on top	Un car în vârf
+Four long sails	Patru aripi lungi
+The middle tower	Turnul din mijloc
+The top dome	Cupola de sus
+Two side towers	Două turnuri laterale
+Big onion domes	Cupole mari ca o ceapă
+Swirly stripes	Dungi în spirală
+Little crosses	Cruci mici
+The headdress	Podoaba capului
+Two long paws	Două labe lungi
+Pyramid behind	O piramidă în spate
+The big dome	Cupola mare
+Two sides	Două părți
+Two small domes	Două cupole mici
+Small arches	Arcade mici
+Four tall towers	Patru turnuri înalte
+The top of the wall	Partea de sus a zidului
+The bottom of the wall	Partea de jos a zidului
+The big tower	Turnul mare
+A small tower	Un turn mic
+Snow	Zăpadă
+Blossom	Flori de cireș
+Three big sails	Trei pânze mari
+Small sails	Pânze mici
+Lines on the base	Linii pe bază
+The crown	Coroana
+The arm and torch	Brațul și torța
+The other arm and book	Celălalt braț și cartea
+A big long face	O față mare și lungă
+A heavy brow	O sprânceană groasă
+Long ears	Urechi lungi
+Another head	Încă un cap
+The top of the falls	Partea de sus a cascadei
+Two rocky sides	Două laturi stâncoase
+Falling water	Apă care cade
+Fluffy spray	Spumă pufoasă
+A little boat	O bărcuță
+A rainbow	Un curcubeu
+The top of the canyon	Partea de sus a canionului
+Steep steps	Trepte abrupte
+Rocky lines	Linii de stâncă
+The river	Râul
+A circle in the middle	Un cerc la mijloc
+Eight petals	Opt petale
+A bigger circle	Un cerc mai mare
+Eight more petals	Încă opt petale
+Little circles	Cercuri mici
+A star around it	O stea în jur
+The biggest circle	Cel mai mare cerc
+Six hearts	Șase inimi
+Twelve little hearts	Douăsprezece inimioare
+Curved edge	Margine curbată
+Wavy rays	Raze ondulate
+A circle outside	Un cerc la exterior
+Pointy rays	Raze ascuțite
+Small petals	Petale mici
+Middle petals	Petale medii
+Big petals	Petale mari
+Dots all around	Puncte de jur împrejur
+Six diamonds	Șase romburi
+Six butterflies	Șase fluturi
+Three wavy lines	Trei linii ondulate
+Two more waves	Încă două valuri
+The next row	Rândul următor
+Another row	Încă un rând
+One more row	Alt rând
+The last row	Ultimul rând
+Three zigzags	Trei zigzaguri
+Two more zigzags	Încă două zigzaguri
+Lines down and across	Linii în jos și de-a latul
+Circles in the corners	Cercuri în colțuri
+A flower in the middle	O floare la mijloc
+Stripes across	Dungi de-a latul
+Stripes down	Dungi în jos
+The middle one	Cel din mijloc
+Six around it	Șase în jur
+A bee	O albină
+Honey drops	Picături de miere
+Four small spirals	Patru spirale mici
+Slanted lines	Linii înclinate
+Rows of feathers	Rânduri de pene
+A pattern on the ear	Un model pe ureche
+A pretty blanket	O pătură frumoasă
+Eye and toes	Ochiul și degetele
+Trunk stripes	Dungile trompei
+The smallest heart	Cea mai mică inimă
+Three round flowers	Trei flori rotunde
+Three big arches	Trei arcuri mari
+Two small arches	Două arcuri mici
+Two clouds	Doi nori
+Big circles	Cercuri mari
+Tiny circles	Cercuri micuțe
+Diamonds	Romburi
+Shading lines	Linii de umbră
+The shadow	Umbra
+The label	Eticheta
+A shiny patch	O pată lucioasă
+Curved shading	Umbre curbate
+The front triangle	Triunghiul din față
+The side	Partea laterală
+The far away line	Linia din depărtare
+Two sides of the road	Cele două margini ale drumului
+Lines in the middle	Linii la mijloc
+More mountains	Mai mulți munți
+Trees that get smaller	Copaci din ce în ce mai mici
+Buildings on the left	Clădiri la stânga
+Buildings on the right	Clădiri la dreapta
+The back wall	Peretele din spate
+Four corner lines	Patru linii din colțuri
+A picture	Un tablou
+A rug	Un covoraș
+Floor lines	Liniile podelei
+Roof lines	Liniile acoperișului
+The front of the steps	Partea din față a treptelor
+The bottom cubes	Cuburile de jos
+Their front edges	Marginile lor din față
+The top cube	Cubul din vârf
+Its front edge	Marginea lui din față
+The front of the letter	Partea din față a literei
+Inside the hole	Interiorul găurii
+Lines to the corners	Linii spre colțuri
+Join the edges	Unește marginile
+More pages	Mai multe pagini
+Lines of writing	Rânduri de scris
+The table top	Blatul mesei
+The edge	Muchia
+Table legs	Picioarele mesei
+The tunnel arch	Arcul tunelului
+A smaller arch	Un arc mai mic
+Lines across the track	Linii de-a latul șinelor
+The top wall	Zidul de sus
+Gaps in the wall	Goluri în zid
+The top of the car	Partea de sus a mașinii
+Curved lines going down	Linii curbate care coboară
+Lines going in	Linii care intră
+Grass around it	Iarbă în jur
+A little rabbit	Un iepuraș
+The point	Vârful
+Lines down the pencil	Linii de-a lungul creionului
+The rubber	Radiera
+Triangles at the top	Triunghiuri sus
+Lines to the point	Linii spre vârf

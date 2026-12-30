@@ -2317,3 +2317,378 @@ Kissing lips	Öpen dudaklar
 Nose and mouth	Burun ve ağız
 Two round ears	İki yuvarlak kulak
 A round nose patch	Yuvarlak bir burun lekesi
+Guitar	Gitar
+Electric Guitar	Elektro gitar
+Drum Kit	Bateri
+Marching Drum	Davul
+Grand Piano	Kuyruklu piyano
+Keyboard	Org
+Trumpet	Trompet
+Saxophone	Saksafon
+Violin	Keman
+Flute	Flüt
+Harp	Arp
+Maracas	Marakas
+Tambourine	Tef
+Xylophone	Ksilofon
+Accordion	Akordeon
+Bagpipes	Gayda
+Microphone	Mikrofon
+Headphones	Kulaklık
+Radio	Radyo
+Record Player	Pikap
+Treble Clef	Sol anahtarı
+Dancing Notes	Dans eden notalar
+Hand Bell	El zili
+Pop Star Stage	Konser sahnesi
+Games Controller	Oyun kolu
+Building Blocks	Harfli küpler
+Yo-yo	Yoyo
+Spinning Top	Topaç
+Puzzle Piece	Yapboz parçası
+Two Dice	İki zar
+Playing Cards	Oyun kartları
+Rag Doll	Bez bebek
+Jack in the Box	Kutudan çıkan palyaço
+Toy Train	Oyuncak tren
+Paper Aeroplane	Kâğıt uçak
+Flying Kite	Uçan uçurtma
+Toy Soldier	Oyuncak asker
+Rubber Duck	Lastik ördek
+Toy Boat	Oyuncak tekne
+Pull-Along Dog	Tekerlekli köpek
+Sandcastle Set	Kova ve kürek
+Nesting Dolls	Matruşkalar
+Toy Tea Set	Oyuncak çay takımı
+Marbles	Misketler
+Ring Toss	Halka oyunu
+Skipping Rope	Atlama ipi
+Slide and Ladder	Kaydırak
+Big Ben	Big Ben
+Tower Bridge	Kule Köprüsü
+London Eye	London Eye
+Buckingham Palace	Buckingham Sarayı
+Stonehenge	Stonehenge
+Edinburgh Castle	Edinburgh Kalesi
+Eiffel Tower	Eyfel Kulesi
+Arc de Triomphe	Zafer Takı
+Leaning Tower of Pisa	Pisa Kulesi
+Colosseum	Kolezyum
+Parthenon	Parthenon
+Brandenburg Gate	Brandenburg Kapısı
+Dutch Windmill	Hollanda yel değirmeni
+Onion Dome Cathedral	Soğan kubbeli katedral
+Great Sphinx	Büyük Sfenks
+Taj Mahal	Tac Mahal
+Great Wall of China	Çin Seddi
+Mount Fuji	Fuji Dağı
+Sydney Opera House	Sidney Opera Binası
+Statue of Liberty	Özgürlük Heykeli
+Golden Gate Bridge	Golden Gate Köprüsü
+Easter Island Heads	Paskalya Adası heykelleri
+Niagara Falls	Niagara Şelalesi
+Grand Canyon	Büyük Kanyon
+Flower Mandala	Çiçek mandala
+Star Mandala	Yıldız mandala
+Heart Mandala	Kalp mandala
+Sun Mandala	Güneş mandala
+Lotus Mandala	Lotus mandala
+Snow Mandala	Kar mandala
+Butterfly Mandala	Kelebek mandala
+Ocean Waves	Okyanus dalgaları
+Mermaid Scales	Deniz kızı pulları
+Zigzag Pattern	Zikzak deseni
+Tile Pattern	Çini deseni
+Basket Weave	Sepet örgüsü
+Honeycomb	Bal peteği
+Swirly Pattern	Sarmal desen
+Paisley Pattern	Şal deseni
+Patterned Feather	Desenli tüy
+Patterned Owl	Desenli baykuş
+Patterned Elephant	Desenli fil
+Patterned Turtle	Desenli kaplumbağa
+Patterned Heart	Desenli kalp
+Patterned Toadstool	Desenli mantar
+Rainbow Pattern	Desenli gökkuşağı
+Circle Pattern	Daire deseni
+Solid Box	Üç boyutlu kutu
+3D Present	3B hediye
+Tin Can	Teneke kutu
+Shiny Ball	Parlak top
+Ice Cream Cone	Külahta dondurma
+Pyramid	Piramit
+Road to the Mountains	Dağlara giden yol
+City Street	Şehir sokağı
+A Room	Bir oda
+3D House	3B ev
+Steps	Merdivenler
+Stack of Cubes	Küp yığını
+3D Letter A	3B A harfi
+3D Star	3B yıldız
+3D Heart	3B kalp
+Open Book	Açık kitap
+Table and Mug	Masa ve kupa
+Railway Tunnel	Tren tüneli
+3D Tower	3B kule
+3D Car	3B araba
+Magic Hole	Sihirli delik
+Pencil and Shadow	Kalem ve gölgesi
+Sparkling Gem	Işıltılı mücevher
+Cheese Wedge	Peynir dilimi
+The sound hole	Ses deliği
+Strings	Teller
+The big drum	Büyük davul
+Two small drums	İki küçük davul
+The side drum	Yandaki davul
+Two cymbals	İki zil
+The sides	Yanlar
+Two drumsticks	İki baget
+The keys	Tuşlar
+Black keys	Siyah tuşlar
+The stool	Tabure
+A long box	Uzun bir kutu
+White keys	Beyaz tuşlar
+The long tube	Uzun boru
+The loop	Halka
+Three valves	Üç piston
+The buttons	Düğmeler
+The mouthpiece	Ağızlık
+A curved tube	Kavisli bir boru
+Round keys	Yuvarlak tuşlar
+Little keys	Küçük tuşlar
+Two curly holes	İki kıvrık delik
+The bow	Yay
+Two bands	İki bant
+The mouth hole	Üfleme deliği
+The tall post	Uzun direk
+The sloping side	Eğik kenar
+Two round heads	İki yuvarlak baş
+Little cymbals	Küçük ziller
+Eight bars	Sekiz çubuk
+Two beaters	İki tokmak
+The left box	Sol kutu
+The right box	Sağ kutu
+Three pipes	Üç boru
+Rings on the pipes	Borularda halkalar
+The blowpipe	Üfleme borusu
+The chanter	Delikli boru
+A band	Bir bant
+A button	Bir düğme
+The headband	Baş bandı
+Two ear cups	İki kulaklık
+Two cushions	İki yastık
+Two round speakers	İki yuvarlak hoparlör
+The record	Plak
+Round lines	Yuvarlak çizgiler
+The arm	Kol
+A curly shape	Kıvrık bir şekil
+Three notes	Üç nota
+Two joined notes	Birleşik iki nota
+A round ball	Yuvarlak bir top
+The stage	Sahne
+Two curtains	İki perde
+Lights	Işıklar
+The cross button	Artı düğmesi
+Four round buttons	Dört yuvarlak düğme
+Two sticks	İki çubuk
+Little buttons	Küçük düğmeler
+Top buttons	Üst düğmeler
+Two bottom blocks	Altta iki küp
+The top block	Üstteki küp
+A on a block	Küpte A harfi
+B and C	B ve C
+The string	İp
+The bottom half	Alt yarı
+A square with bumps	Çıkıntılı bir kare
+Five dots	Beş nokta
+Dots on the sides	Yanlarda noktalar
+Another dice	Bir zar daha
+The front card	Öndeki kart
+The back card	Arkadaki kart
+Little hearts	Küçük kalpler
+Hair in bunches	İki yana bağlı saç
+Shoes	Ayakkabılar
+The spring	Yay
+A jester hat	Bir soytarı şapkası
+A pull string	Çekme ipi
+The middle fold	Ortadaki kat
+The other wing	Diğer kanat
+Two triangle sails	İki üçgen yelken
+The spade	Kürek
+A starfish	Bir denizyıldızı
+Three dolls	Üç bebek
+Three faces	Üç yüz
+The teapot	Çaydanlık
+Spout and handle	Ağız ve kulp
+Big round marbles	Büyük yuvarlak misketler
+A small marble	Küçük bir misket
+Swirls inside	İçinde kıvrımlar
+Tiny marbles	Minicik misketler
+Three rings	Üç halka
+A flying ring	Uçan bir halka
+The rope	İp
+Lines on the rope	İpte çizgiler
+The slide	Kaydırak
+The ladder	Merdiven
+The top path	Üst geçit
+Little pods	Küçük kabinler
+A long front	Uzun bir ön cephe
+The fence	Çit
+Tall stones	Yüksek taşlar
+Stones on top	Üstte taşlar
+Stones behind	Arkada taşlar
+Fallen stones	Devrilmiş taşlar
+Cracks	Çatlaklar
+A rocky hill	Kayalık bir tepe
+Two curved sides	İki kavisli kenar
+The first floor	Birinci kat
+The second floor	İkinci kat
+The big arch	Büyük kemer
+Two big sides	İki büyük yan
+The floors	Katlar
+Lots of little arches	Bir sürü küçük kemer
+Small windows	Küçük pencereler
+A smaller triangle	Daha küçük bir üçgen
+Six columns	Altı sütun
+A chariot on top	Tepede bir at arabası
+Four long sails	Dört uzun kanat
+The middle tower	Ortadaki kule
+The top dome	Üst kubbe
+Two side towers	Yanlarda iki kule
+Big onion domes	Büyük soğan kubbeler
+Swirly stripes	Kıvrımlı çizgiler
+Little crosses	Küçük haçlar
+The headdress	Başlık
+Two long paws	İki uzun pati
+Pyramid behind	Arkada bir piramit
+The big dome	Büyük kubbe
+Two sides	İki yan
+Two small domes	İki küçük kubbe
+Small arches	Küçük kemerler
+Four tall towers	Dört yüksek kule
+The top of the wall	Duvarın üstü
+The bottom of the wall	Duvarın altı
+The big tower	Büyük kule
+A small tower	Küçük bir kule
+Snow	Kar
+Blossom	Kiraz çiçekleri
+Three big sails	Üç büyük yelken
+Small sails	Küçük yelkenler
+Lines on the base	Tabanda çizgiler
+The crown	Taç
+The arm and torch	Kol ve meşale
+The other arm and book	Diğer kol ve kitap
+A big long face	Büyük uzun bir yüz
+A heavy brow	Kalın bir kaş
+Long ears	Uzun kulaklar
+Another head	Bir baş daha
+The top of the falls	Şelalenin üstü
+Two rocky sides	İki kayalık yan
+Falling water	Düşen su
+Fluffy spray	Köpük köpük su
+A little boat	Küçük bir tekne
+A rainbow	Bir gökkuşağı
+The top of the canyon	Kanyonun üstü
+Steep steps	Dik basamaklar
+Rocky lines	Kaya çizgileri
+The river	Nehir
+A circle in the middle	Ortada bir daire
+Eight petals	Sekiz taç yaprak
+A bigger circle	Daha büyük bir daire
+Eight more petals	Sekiz taç yaprak daha
+Little circles	Küçük daireler
+A star around it	Etrafında bir yıldız
+The biggest circle	En büyük daire
+Six hearts	Altı kalp
+Twelve little hearts	On iki küçük kalp
+Curved edge	Kavisli kenar
+Wavy rays	Dalgalı ışınlar
+A circle outside	Dışarıda bir daire
+Pointy rays	Sivri ışınlar
+Small petals	Küçük taç yapraklar
+Middle petals	Orta taç yapraklar
+Big petals	Büyük taç yapraklar
+Dots all around	Çepeçevre noktalar
+Six diamonds	Altı baklava dilimi
+Six butterflies	Altı kelebek
+Three wavy lines	Üç dalgalı çizgi
+Two more waves	İki dalga daha
+The next row	Sonraki sıra
+Another row	Bir sıra daha
+One more row	Yine bir sıra
+The last row	Son sıra
+Three zigzags	Üç zikzak
+Two more zigzags	İki zikzak daha
+Lines down and across	Aşağı ve yana çizgiler
+Circles in the corners	Köşelerde daireler
+A flower in the middle	Ortada bir çiçek
+Stripes across	Yana doğru çizgiler
+Stripes down	Aşağı doğru çizgiler
+The middle one	Ortadaki
+Six around it	Etrafında altı tane
+A bee	Bir arı
+Honey drops	Bal damlaları
+Four small spirals	Dört küçük sarmal
+Slanted lines	Eğik çizgiler
+Rows of feathers	Tüy sıraları
+A pattern on the ear	Kulakta bir desen
+A pretty blanket	Güzel bir örtü
+Eye and toes	Göz ve parmaklar
+Trunk stripes	Hortum çizgileri
+The smallest heart	En küçük kalp
+Three round flowers	Üç yuvarlak çiçek
+Three big arches	Üç büyük kemer
+Two small arches	İki küçük kemer
+Two clouds	İki bulut
+Big circles	Büyük daireler
+Tiny circles	Minicik daireler
+Diamonds	Baklava dilimleri
+Shading lines	Gölge çizgileri
+The shadow	Gölge
+The label	Etiket
+A shiny patch	Parlak bir leke
+Curved shading	Kavisli gölgeler
+The front triangle	Öndeki üçgen
+The side	Yan taraf
+The far away line	Uzaktaki çizgi
+Two sides of the road	Yolun iki kenarı
+Lines in the middle	Ortadaki çizgiler
+More mountains	Daha çok dağ
+Trees that get smaller	Gittikçe küçülen ağaçlar
+Buildings on the left	Soldaki binalar
+Buildings on the right	Sağdaki binalar
+The back wall	Arka duvar
+Four corner lines	Dört köşe çizgisi
+A picture	Bir resim
+A rug	Bir halı
+Floor lines	Zemin çizgileri
+Roof lines	Çatı çizgileri
+The front of the steps	Basamakların önü
+The bottom cubes	Alttaki küpler
+Their front edges	Ön kenarları
+The top cube	Üst küp
+Its front edge	Ön kenarı
+The front of the letter	Harfin önü
+Inside the hole	Deliğin içi
+Lines to the corners	Köşelere giden çizgiler
+Join the edges	Kenarları birleştir
+More pages	Daha çok sayfa
+Lines of writing	Yazı satırları
+The table top	Masanın üstü
+The edge	Kenar
+Table legs	Masa ayakları
+The tunnel arch	Tünel kemeri
+A smaller arch	Daha küçük bir kemer
+Lines across the track	Rayları kesen çizgiler
+The top wall	Üst duvar
+Gaps in the wall	Duvardaki boşluklar
+The top of the car	Arabanın üstü
+Curved lines going down	Aşağı inen kavisli çizgiler
+Lines going in	İçeri giren çizgiler
+Grass around it	Etrafında çimen
+A little rabbit	Küçük bir tavşan
+The point	Uç
+Lines down the pencil	Kalem boyunca çizgiler
+The rubber	Silgi
+Triangles at the top	Üstte üçgenler
+Lines to the point	Uca giden çizgiler
