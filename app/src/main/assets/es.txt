@@ -1636,3 +1636,335 @@ A wide floppy brim	Un ala ancha y blanda
 Straw lines	Las líneas de la paja
 Rocket Ship>The nose	La punta
 Lines	Líneas
+Pets	Mascotas
+Jungle and Safari	Selva y safari
+Under the Sea	Bajo el mar
+People and Jobs	Gente y oficios
+Monsters and Robots	Monstruos y robots
+Food	Comida
+Sports	Deportes
+Music	Música
+Toys and Games	Juguetes y juegos
+Famous Places	Lugares famosos
+Holidays	Fiestas
+Faces	Caras
+Patterns	Patrones
+3D Drawing	Dibujo en 3D
+Pizza	Pizza
+Pizza Slice	Porción de pizza
+Burger	Hamburguesa
+Hot Dog	Perrito caliente
+Banana	Plátano
+Pineapple	Piña
+Orange	Naranja
+Orange Slices	Rodajas de naranja
+Watermelon	Sandía
+Grapes	Uvas
+Lemon	Limón
+Cheese	Queso
+Fried Egg	Huevo frito
+Pancakes	Tortitas
+Waffle	Gofre
+Ice Lolly	Polo
+Cookie	Galleta
+Sushi	Sushi
+Spaghetti	Espaguetis
+Popcorn	Palomitas
+Sandwich	Sándwich
+Toast	Tostada
+Peas in a Pod	Guisantes
+Sweetcorn	Maíz
+Broccoli	Brócoli
+Hot Chocolate	Chocolate caliente
+Football	Balón de fútbol
+Football Goal	Portería
+Football Boot	Bota de fútbol
+Football Shirt	Camiseta de fútbol
+Trophy	Trofeo
+Medal	Medalla
+Tennis Racket	Raqueta de tenis
+Basketball	Balón de baloncesto
+Basketball Hoop	Canasta
+Rugby Ball	Balón de rugby
+Cricket Bat	Bate de críquet
+Golf	Golf
+Skateboard	Monopatín
+Roller Skate	Patín de ruedas
+Swimmer	Nadador
+Surfboard	Tabla de surf
+Kayak	Kayak
+Skier	Esquiador
+Ice Skate	Patín de hielo
+Bowling	Bolos
+Target	Diana
+Boxing Gloves	Guantes de boxeo
+Dumbbell	Pesa
+Gymnast	Gimnasta
+Goalkeeper	Portero
+Clownfish	Pez payaso
+Seahorse	Caballito de mar
+Starfish	Estrella de mar
+Stingray	Raya
+Coral	Coral
+Diver	Buzo
+Sunken Ship	Barco hundido
+Lobster	Langosta
+Narwhal	Narval
+Squid	Calamar
+Eel	Anguila
+Pufferfish	Pez globo
+Clam and Pearl	Almeja y perla
+Sea Otter	Nutria marina
+Seal	Foca
+Shrimp	Gamba
+Treasure Under the Sea	Tesoro bajo el mar
+Sea Turtle	Tortuga marina
+Angler Fish	Pez linterna
+Hermit Crab	Cangrejo ermitaño
+Sea Castle	Castillo marino
+Jumping Dolphins	Delfines saltando
+Message in a Bottle	Mensaje en una botella
+Father Christmas	Papá Noel
+Reindeer	Reno
+Snowman	Muñeco de nieve
+Christmas Tree	Árbol de Navidad
+Christmas Stocking	Calcetín de Navidad
+Bauble	Bola de Navidad
+Elf	Duende
+Gingerbread Man	Muñeco de jengibre
+Candy Cane	Bastón de caramelo
+Christmas Cracker	Sorpresa de Navidad
+Sleigh	Trineo
+Angel	Ángel
+Jingle Bells	Cascabeles
+Robin	Petirrojo
+Easter Bunny	Conejo de Pascua
+Easter Egg	Huevo de Pascua
+Easter Basket	Cesta de Pascua
+Hatching Chick	Pollito naciendo
+Spooky Pumpkin	Calabaza de Halloween
+Trick or Treat Bag	Bolsa de Halloween
+Friendly Bat	Murciélago simpático
+Fireworks	Fuegos artificiales
+Birthday Party	Fiesta de cumpleaños
+Party Hat	Gorro de fiesta
+Valentine Heart	Corazón de San Valentín
+Diwali Lamp	Lámpara de Diwali
+Lunar New Year Lantern	Farolillo del Año Nuevo lunar
+The crust	La corteza
+Round toppings	Rodajas redondas
+Little leaves	Hojas pequeñas
+Two long sides	Dos lados largos
+Melted cheese	Queso fundido
+The top bun	El pan de arriba
+The salad	La lechuga
+The burger	La carne
+The bottom bun	El pan de abajo
+Seeds on top	Semillas encima
+The sausage	La salchicha
+The bun	El pan
+Wavy sauce	Salsa ondulada
+A long curve	Una curva larga
+Leaves in the middle	Hojas en el centro
+Leaves each side	Hojas a los lados
+Criss-cross lines	Líneas cruzadas
+Little dots	Puntitos
+Two circles	Dos círculos
+Half a slice	Media rodaja
+More lines	Más líneas
+Juice drops	Gotas de zumo
+A big half circle	Un semicírculo grande
+The rind	La cáscara
+The top row	La fila de arriba
+The middle rows	Las filas del medio
+A big leaf	Una hoja grande
+A silly sour face	Una cara graciosa y agria
+Round holes	Agujeros redondos
+A little mouse	Un ratoncito
+A wobbly white	Una clara ondulada
+The yolk	La yema
+The pan	La sartén
+The top pancake	La tortita de arriba
+More pancakes	Más tortitas
+Butter	Mantequilla
+Dripping syrup	Sirope que gotea
+Berries	Frutos rojos
+A square with round corners	Un cuadrado con esquinas redondas
+Lines down	Líneas hacia abajo
+Lines across	Líneas de lado a lado
+A strawberry	Una fresa
+The stick	El palo
+Drips	Gotas
+A round cookie	Una galleta redonda
+Chocolate chips	Trocitos de chocolate
+Crumbs	Migas
+The rice	El arroz
+A rice block	Un bloque de arroz
+Fish on top	Pescado encima
+Fish stripes	Rayas del pescado
+Chopsticks	Palillos
+A pile of spaghetti	Un montón de espaguetis
+Curly lines	Líneas rizadas
+Two meatballs	Dos albóndigas
+A fork	Un tenedor
+Fluffy popcorn	Palomitas esponjosas
+Flying popcorn	Palomitas volando
+The top bread	El pan de encima
+Wavy salad	Lechuga ondulada
+Cheese and tomato	Queso y tomate
+The bottom bread	El pan de debajo
+The bread	El pan
+A pat of butter	Un trozo de mantequilla
+The pod	La vaina
+Five peas	Cinco guisantes
+A curly stalk	Un tallo rizado
+Two big leaves	Dos hojas grandes
+Rows of corn	Filas de maíz
+A fluffy top	Una copa esponjosa
+Two little branches	Dos ramitas
+Fluffy curves	Curvas esponjosas
+The mug	La taza
+A pentagon in the middle	Un pentágono en el centro
+Five straight lines	Cinco líneas rectas
+Join the lines	Une las líneas
+Lines to the edge	Líneas hasta el borde
+The goal posts	Los postes
+The net at the back	La red de atrás
+Net lines	Las líneas de la red
+The ball	La pelota
+Golf>The ball	La pelota
+Tennis Racket>The ball	La pelota
+Cricket Bat>The ball	La pelota
+The top of the boot	La parte de arriba de la bota
+Studs	Los tacos
+Laces	Los cordones
+Three stripes	Tres rayas
+The sleeves	Las mangas
+The collar	El cuello
+Two handles	Dos asas
+A round medal	Una medalla redonda
+A smaller circle	Un círculo más pequeño
+A big oval	Un óvalo grande
+A cross in the middle	Una cruz en el centro
+Two side curves	Dos curvas a los lados
+Bounce lines	Líneas de bote
+The small square	El cuadrado pequeño
+The hoop	El aro
+The net	La red
+A pointy oval	Un óvalo puntiagudo
+Two stripes	Dos rayas
+The bat	El bate
+Handle stripes	Rayas del mango
+The wicket	Los palos del wicket
+A hill	Una colina
+The golf club	El palo de golf
+Four wheels	Cuatro ruedas
+Whoosh lines	Líneas de velocidad
+The boot	La bota
+A swimming cap	Un gorro de natación
+Goggles	Las gafas
+Two arms up	Dos brazos arriba
+A long board	Una tabla larga
+The boat	La barca
+The person	La persona
+The paddle	El remo
+Arms and poles	Los brazos y los bastones
+Two skis	Dos esquís
+The blade	La cuchilla
+Fluffy top	Parte de arriba esponjosa
+Three pins	Tres bolos
+Two stripes on each	Dos rayas en cada uno
+Three holes	Tres agujeros
+Smaller circles	Círculos más pequeños
+An arrow	Una flecha
+The left glove	El guante izquierdo
+The left thumb	El pulgar izquierdo
+The right glove	El guante derecho
+The right thumb	El pulgar derecho
+Two cuffs	Dos puños
+The bar	La barra
+Two big weights	Dos pesas grandes
+Two small weights	Dos pesas pequeñas
+Handle lines	Líneas del mango
+Hair in a bun	El pelo en un moño
+The splits	La apertura de piernas
+A long ribbon	Una cinta larga
+Hair and a smile	El pelo y una sonrisa
+Two arms out	Dos brazos abiertos
+Big gloves	Guantes grandes
+Three wavy stripes	Tres rayas onduladas
+Five round arms	Cinco brazos redondos
+A wide flat body	Un cuerpo ancho y plano
+Fish friend	Un pez amigo
+The mask	La máscara
+The air tank	La botella de aire
+Legs and flippers	Las piernas y las aletas
+A broken mast	Un mástil roto
+A torn sail	Una vela rota
+A hole in the side	Un agujero en el costado
+Tail stripes	Rayas de la cola
+Two big claws	Dos pinzas grandes
+Little legs	Patitas
+A long horn	Un cuerno largo
+A pointy head	Una cabeza puntiaguda
+Wavy arms	Brazos ondulados
+A long fin	Una aleta larga
+A tiny mouth	Una boca pequeñita
+The top shell	La concha de arriba
+The bottom shell	La concha de abajo
+The pearl	La perla
+Arms and a shell	Los brazos y una concha
+Two feet	Dos pies
+Mouth and whiskers	La boca y los bigotes
+A curled body	Un cuerpo encorvado
+The shell	El caparazón
+A big round body	Un cuerpo grande y redondo
+A light on a stalk	Una luz en una antena
+Two curved backs	Dos lomos curvos
+Two tummies	Dos barrigas
+Two noses	Dos hocicos
+A rolled up letter	Una carta enrollada
+The hat	El gorro
+Fluffy trim	El borde peludo
+Belt and buttons	El cinturón y los botones
+Antlers	Las astas
+Eyes and smile	Los ojos y la sonrisa
+A carrot nose	Una nariz de zanahoria
+A warm scarf	Una bufanda calentita
+Two stick arms	Dos brazos de palo
+Three buttons	Tres botones
+Three triangles	Tres triángulos
+Round baubles	Bolas redondas
+Tinsel	Espumillón
+Presents	Regalos
+A candy cane	Un bastón de caramelo
+The cap	La tapita
+A row of stars	Una fila de estrellas
+Holly	Acebo
+Pointy ears	Orejas puntiagudas
+Two ends	Dos puntas
+Curved runners	Patines curvos
+A sack of presents	Un saco de regalos
+A halo	Una aureola
+A long dress	Un vestido largo
+Another bell	Otra campana
+The rims	Los bordes
+Two round clappers	Dos badajos redondos
+A red tummy	Una barriga roja
+A snowy branch	Una rama nevada
+A tiny hat	Un gorrito
+Holding an egg	Sujeta un huevo
+The egg	El huevo
+Eggshell hat	Un gorro de cáscara
+Triangle eyes	Ojos triangulares
+A spooky grin	Una sonrisa de miedo
+A triangle nose	Una nariz triangular
+A ghost	Un fantasma
+A big burst	Una gran explosión
+Two smaller bursts	Dos explosiones más pequeñas
+Trails	Estelas
+Three balloons	Tres globos
+A tall cone	Un cono alto
+Streamers	Serpentinas
+A smaller heart	Un corazón más pequeño
+A wide round body	Un cuerpo ancho y redondo

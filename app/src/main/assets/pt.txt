@@ -1636,3 +1636,335 @@ A wide floppy brim	Uma aba larga e mole
 Straw lines	As linhas da palha
 Rocket Ship>The nose	A ponta
 Lines	Linhas
+Pets	Animais de estimação
+Jungle and Safari	Selva e safari
+Under the Sea	No fundo do mar
+People and Jobs	Pessoas e profissões
+Monsters and Robots	Monstros e robôs
+Food	Comida
+Sports	Desportos
+Music	Música
+Toys and Games	Brinquedos e jogos
+Famous Places	Lugares famosos
+Holidays	Festas
+Faces	Caras
+Patterns	Padrões
+3D Drawing	Desenho em 3D
+Pizza	Piza
+Pizza Slice	Fatia de piza
+Burger	Hambúrguer
+Hot Dog	Cachorro-quente
+Banana	Banana
+Pineapple	Ananás
+Orange	Laranja
+Orange Slices	Rodelas de laranja
+Watermelon	Melancia
+Grapes	Uvas
+Lemon	Limão
+Cheese	Queijo
+Fried Egg	Ovo estrelado
+Pancakes	Panquecas
+Waffle	Waffle
+Ice Lolly	Gelado de gelo
+Cookie	Bolacha
+Sushi	Sushi
+Spaghetti	Esparguete
+Popcorn	Pipocas
+Sandwich	Sanduíche
+Toast	Torrada
+Peas in a Pod	Ervilhas na vagem
+Sweetcorn	Milho
+Broccoli	Brócolos
+Hot Chocolate	Chocolate quente
+Football	Bola de futebol
+Football Goal	Baliza
+Football Boot	Chuteira
+Football Shirt	Camisola de futebol
+Trophy	Troféu
+Medal	Medalha
+Tennis Racket	Raquete de ténis
+Basketball	Bola de basquetebol
+Basketball Hoop	Cesto de basquetebol
+Rugby Ball	Bola de râguebi
+Cricket Bat	Taco de críquete
+Golf	Golfe
+Skateboard	Skate
+Roller Skate	Patim de rodas
+Swimmer	Nadador
+Surfboard	Prancha de surf
+Kayak	Caiaque
+Skier	Esquiador
+Ice Skate	Patim de gelo
+Bowling	Bowling
+Target	Alvo
+Boxing Gloves	Luvas de boxe
+Dumbbell	Haltere
+Gymnast	Ginasta
+Goalkeeper	Guarda-redes
+Clownfish	Peixe-palhaço
+Seahorse	Cavalo-marinho
+Starfish	Estrela-do-mar
+Stingray	Raia
+Coral	Coral
+Diver	Mergulhador
+Sunken Ship	Navio afundado
+Lobster	Lagosta
+Narwhal	Narval
+Squid	Lula
+Eel	Enguia
+Pufferfish	Peixe-balão
+Clam and Pearl	Concha e pérola
+Sea Otter	Lontra-marinha
+Seal	Foca
+Shrimp	Camarão
+Treasure Under the Sea	Tesouro no fundo do mar
+Sea Turtle	Tartaruga-marinha
+Angler Fish	Peixe-pescador
+Hermit Crab	Caranguejo-eremita
+Sea Castle	Castelo do mar
+Jumping Dolphins	Golfinhos a saltar
+Message in a Bottle	Mensagem numa garrafa
+Father Christmas	Pai Natal
+Reindeer	Rena
+Snowman	Boneco de neve
+Christmas Tree	Árvore de Natal
+Christmas Stocking	Meia de Natal
+Bauble	Bola de Natal
+Elf	Duende
+Gingerbread Man	Boneco de gengibre
+Candy Cane	Bengala doce
+Christmas Cracker	Surpresa de Natal
+Sleigh	Trenó
+Angel	Anjo
+Jingle Bells	Sininhos
+Robin	Pisco
+Easter Bunny	Coelho da Páscoa
+Easter Egg	Ovo da Páscoa
+Easter Basket	Cesto da Páscoa
+Hatching Chick	Pintainho a nascer
+Spooky Pumpkin	Abóbora assustadora
+Trick or Treat Bag	Saco de Halloween
+Friendly Bat	Morcego simpático
+Fireworks	Fogo de artifício
+Birthday Party	Festa de anos
+Party Hat	Chapéu de festa
+Valentine Heart	Coração de São Valentim
+Diwali Lamp	Lâmpada de Diwali
+Lunar New Year Lantern	Lanterna do Ano Novo Lunar
+The crust	A crosta
+Round toppings	Rodelas por cima
+Little leaves	Folhas pequenas
+Two long sides	Dois lados compridos
+Melted cheese	Queijo derretido
+The top bun	O pão de cima
+The salad	A alface
+The burger	A carne
+The bottom bun	O pão de baixo
+Seeds on top	Sementes em cima
+The sausage	A salsicha
+The bun	O pão
+Wavy sauce	Molho às ondas
+A long curve	Uma curva comprida
+Leaves in the middle	Folhas no meio
+Leaves each side	Folhas dos lados
+Criss-cross lines	Linhas cruzadas
+Little dots	Pontinhos
+Two circles	Dois círculos
+Half a slice	Meia rodela
+More lines	Mais linhas
+Juice drops	Gotas de sumo
+A big half circle	Um semicírculo grande
+The rind	A casca
+The top row	A fila de cima
+The middle rows	As filas do meio
+A big leaf	Uma folha grande
+A silly sour face	Uma cara azeda e engraçada
+Round holes	Buracos redondos
+A little mouse	Um ratinho
+A wobbly white	Uma clara ondulada
+The yolk	A gema
+The pan	A frigideira
+The top pancake	A panqueca de cima
+More pancakes	Mais panquecas
+Butter	Manteiga
+Dripping syrup	Xarope a escorrer
+Berries	Frutos vermelhos
+A square with round corners	Um quadrado com cantos redondos
+Lines down	Linhas para baixo
+Lines across	Linhas de lado a lado
+A strawberry	Um morango
+The stick	O pau
+Drips	Gotas
+A round cookie	Uma bolacha redonda
+Chocolate chips	Pepitas de chocolate
+Crumbs	Migalhas
+The rice	O arroz
+A rice block	Um bloco de arroz
+Fish on top	Peixe em cima
+Fish stripes	Riscas do peixe
+Chopsticks	Pauzinhos
+A pile of spaghetti	Um monte de esparguete
+Curly lines	Linhas enroladas
+Two meatballs	Duas almôndegas
+A fork	Um garfo
+Fluffy popcorn	Pipocas fofas
+Flying popcorn	Pipocas a voar
+The top bread	O pão de cima
+Wavy salad	Alface ondulada
+Cheese and tomato	Queijo e tomate
+The bottom bread	O pão de baixo
+The bread	O pão
+A pat of butter	Um pedaço de manteiga
+The pod	A vagem
+Five peas	Cinco ervilhas
+A curly stalk	Um pé enrolado
+Two big leaves	Duas folhas grandes
+Rows of corn	Filas de milho
+A fluffy top	Um topo fofo
+Two little branches	Dois raminhos
+Fluffy curves	Curvas fofas
+The mug	A caneca
+A pentagon in the middle	Um pentágono no meio
+Five straight lines	Cinco linhas direitas
+Join the lines	Une as linhas
+Lines to the edge	Linhas até à borda
+The goal posts	Os postes da baliza
+The net at the back	A rede de trás
+Net lines	As linhas da rede
+The ball	A bola
+Golf>The ball	A bola
+Tennis Racket>The ball	A bola
+Cricket Bat>The ball	A bola
+The top of the boot	A parte de cima da bota
+Studs	Os pitons
+Laces	Os atacadores
+Three stripes	Três riscas
+The sleeves	As mangas
+The collar	A gola
+Two handles	Duas pegas
+A round medal	Uma medalha redonda
+A smaller circle	Um círculo mais pequeno
+A big oval	Uma oval grande
+A cross in the middle	Uma cruz no meio
+Two side curves	Duas curvas dos lados
+Bounce lines	Linhas de ressalto
+The small square	O quadrado pequeno
+The hoop	O aro
+The net	A rede
+A pointy oval	Uma oval pontiaguda
+Two stripes	Duas riscas
+The bat	O taco
+Handle stripes	Riscas do cabo
+The wicket	O wicket
+A hill	Uma colina
+The golf club	O taco de golfe
+Four wheels	Quatro rodas
+Whoosh lines	Linhas de velocidade
+The boot	A bota
+A swimming cap	Uma touca de natação
+Goggles	Os óculos
+Two arms up	Dois braços para cima
+A long board	Uma prancha comprida
+The boat	O barco
+The person	A pessoa
+The paddle	A pagaia
+Arms and poles	Os braços e os bastões
+Two skis	Dois esquis
+The blade	A lâmina
+Fluffy top	Topo fofo
+Three pins	Três pinos
+Two stripes on each	Duas riscas em cada
+Three holes	Três buracos
+Smaller circles	Círculos mais pequenos
+An arrow	Uma seta
+The left glove	A luva esquerda
+The left thumb	O polegar esquerdo
+The right glove	A luva direita
+The right thumb	O polegar direito
+Two cuffs	Dois punhos
+The bar	A barra
+Two big weights	Dois pesos grandes
+Two small weights	Dois pesos pequenos
+Handle lines	Linhas da pega
+Hair in a bun	Cabelo num carrapito
+The splits	A espargata
+A long ribbon	Uma fita comprida
+Hair and a smile	Cabelo e um sorriso
+Two arms out	Dois braços abertos
+Big gloves	Luvas grandes
+Three wavy stripes	Três riscas onduladas
+Five round arms	Cinco braços redondos
+A wide flat body	Um corpo largo e plano
+Fish friend	Um peixe amigo
+The mask	A máscara
+The air tank	A garrafa de ar
+Legs and flippers	As pernas e as barbatanas
+A broken mast	Um mastro partido
+A torn sail	Uma vela rasgada
+A hole in the side	Um buraco no lado
+Tail stripes	Riscas da cauda
+Two big claws	Duas pinças grandes
+Little legs	Patinhas
+A long horn	Um corno comprido
+A pointy head	Uma cabeça pontiaguda
+Wavy arms	Braços ondulados
+A long fin	Uma barbatana comprida
+A tiny mouth	Uma boca pequenina
+The top shell	A concha de cima
+The bottom shell	A concha de baixo
+The pearl	A pérola
+Arms and a shell	Os braços e uma concha
+Two feet	Dois pés
+Mouth and whiskers	A boca e os bigodes
+A curled body	Um corpo enrolado
+The shell	A carapaça
+A big round body	Um corpo grande e redondo
+A light on a stalk	Uma luz numa antena
+Two curved backs	Duas costas curvas
+Two tummies	Duas barrigas
+Two noses	Dois narizes
+A rolled up letter	Uma carta enrolada
+The hat	O gorro
+Fluffy trim	A borda fofa
+Belt and buttons	O cinto e os botões
+Antlers	As hastes
+Eyes and smile	Os olhos e o sorriso
+A carrot nose	Um nariz de cenoura
+A warm scarf	Um cachecol quentinho
+Two stick arms	Dois braços de paus
+Three buttons	Três botões
+Three triangles	Três triângulos
+Round baubles	Bolas redondas
+Tinsel	Fitas brilhantes
+Presents	Presentes
+A candy cane	Uma bengala doce
+The cap	A tampinha
+A row of stars	Uma fila de estrelas
+Holly	Azevinho
+Pointy ears	Orelhas pontiagudas
+Two ends	Duas pontas
+Curved runners	Patins curvos
+A sack of presents	Um saco de presentes
+A halo	Uma auréola
+A long dress	Um vestido comprido
+Another bell	Outro sino
+The rims	As bordas
+Two round clappers	Dois badalos redondos
+A red tummy	Uma barriga vermelha
+A snowy branch	Um ramo com neve
+A tiny hat	Um chapeuzinho
+Holding an egg	Segura um ovo
+The egg	O ovo
+Eggshell hat	Um chapéu de casca
+Triangle eyes	Olhos em triângulo
+A spooky grin	Um sorriso assustador
+A triangle nose	Um nariz em triângulo
+A ghost	Um fantasma
+A big burst	Uma grande explosão
+Two smaller bursts	Duas explosões mais pequenas
+Trails	Rastos
+Three balloons	Três balões
+A tall cone	Um cone alto
+Streamers	Serpentinas
+A smaller heart	Um coração mais pequeno
+A wide round body	Um corpo largo e redondo

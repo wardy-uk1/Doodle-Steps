@@ -248,8 +248,21 @@ abstract class Scroller(app: App) : Screen(app) {
 }
 
 class Picker(app: App) : Scroller(app) {
-    companion object { var group = "Animals"; val thumbs = HashMap<String, Bitmap>() }
-    private val groups = listOf("Favourites", "Animals", "Horses", "Dinosaurs", "Space", "Fairies and Magic", "Sparkly Things", "Nature", "Vehicles", "Buildings", "Shapes", "Letters", "Words", "Numbers", "My photos")
+    companion object { var group = "Animals"; val thumbs = HashMap<String, Bitmap>(); private var side = 0f }
+    private val groups = listOf("Favourites", "Animals", "Pets", "Jungle and Safari", "Horses", "Under the Sea", "Dinosaurs", "People and Jobs", "Monsters and Robots", "Space", "Fairies and Magic", "Sparkly Things", "Food", "Sports", "Music", "Toys and Games", "Vehicles", "Buildings", "Famous Places", "Nature", "Holidays", "Faces", "Shapes", "Patterns", "3D Drawing", "Letters", "Words", "Numbers", "My photos").let { l -> val have = app.pics.mapTo(HashSet()) { it.group }; l.filter { it in have || it == "Favourites" || it == "My photos" } }
+    // the list of groups slides up and down on its own
+    private val rowH get() = max(47f, (H - 110) / groups.size); private val sideMax get() = max(0f, groups.size * rowH - (H - 108)); private var sideId = -1; private var sy = 0f; private var s0 = 0f; private var slid = false; private var held = -1
+    private fun showGroup() { val i = max(0, groups.indexOf(group)); val y = i * rowH; if (y < side) side = y - rowH / 2; if (y + rowH > side + H - 108) side = y + rowH - (H - 108) + rowH / 2; side = side.coerceIn(0f, sideMax) }
+    override fun canvasPtr(e: Ptr) {
+        if (e.act == Act.DOWN && sideId < 0 && e.x < 272 && e.y > 94) { sideId = e.id; sy = e.y; s0 = side; slid = false; held = ((e.y - 98 + side) / rowH).toInt(); redraw(); return }
+        if (e.id != sideId) { super.canvasPtr(e); return }
+        when (e.act) {
+            Act.MOVE -> { if (abs(e.y - sy) > 14) { slid = true; held = -1 }; if (slid) { side = (s0 + sy - e.y).coerceIn(0f, sideMax); redraw() } }
+            Act.UP -> { val i = held; sideId = -1; held = -1; if (!slid && i in groups.indices) { if (group != groups[i]) { group = groups[i]; thumbs.clear() }; load() }; redraw() }
+            Act.CANCEL -> { sideId = -1; held = -1; redraw() }
+            else -> {}
+        }
+    }
     private var items: List<Pic> = emptyList()
     override val view get() = RectF(290f, 20f, W - 30, H - 10)
     private val cols = 4; private val gap = 20f
@@ -261,10 +274,16 @@ class Picker(app: App) : Scroller(app) {
     private fun measure() { tall = ((items.size + extra + cols - 1) / cols) * (ch + gap) + 20; top = 0f }
     override fun layout() {
         btns.add(plate(20f, 20f, 236f, 62f, "back", "Back") { back() })
-        val h = (H - 110) / groups.size
-        groups.forEachIndexed { i, g -> btns.add(Btn(RectF(0f, 98 + i * h, 256f, 98 + i * h + h - 8), draw = { c, r, d ->
-            val on = g == group; val a = RectF(-10f, r.top, if (on) 268f else if (d) 250f else 236f, r.bottom)
-            k.box(c, a, 12f, if (on) Color.WHITE else Pal.matDark); k.text(c, g, 22f, r.centerY(), 25f, if (on) Pal.ink else Color.WHITE, on, Paint.Align.LEFT, 212f) }) { if (group != g) { group = g; thumbs.clear() }; load() }) }
+        showGroup()
+    }
+    private fun drawSide(c: Canvas) {
+        c.save(); c.clipRect(0f, 92f, 274f, H)
+        groups.forEachIndexed { i, g -> val y = 98 + i * rowH - side; if (y < H && y + rowH > 90) { val on = g == group; val a = RectF(-10f, y, if (on) 268f else if (i == held) 250f else 236f, y + rowH - 8)
+            k.box(c, a, 12f, if (on) Color.WHITE else Pal.matDark); k.text(c, g, 22f, a.centerY(), 25f, if (on) Pal.ink else Color.WHITE, on, Paint.Align.LEFT, 206f) } }
+        // a small arrow while there is more to see
+        fun more(y: Float, d: Float) { c.drawCircle(253f, y, 17f, k.fill(Pal.sun)); k.line(Pal.ink, 4f); c.drawLine(245f, y - 3 * d, 253f, y + 5 * d, k.p); c.drawLine(253f, y + 5 * d, 261f, y - 3 * d, k.p) }
+        if (side < sideMax - 8) more(H - 26, 1f); if (side > 8) more(118f, -1f)
+        c.restore()
     }
     override fun draw(c: Canvas) {
         k.mat(c, W, H); val v = view; c.save(); c.clipRect(v.left - 8, 0f, v.right + 8, H)
@@ -281,7 +300,7 @@ class Picker(app: App) : Scroller(app) {
             else { k.text(c, pic.name, r.centerX(), y1 + 20, 23f, Pal.ink, true, maxW = cw - 20); k.text(c, arrayOf("Easy", "Medium", "Tricky")[pic.level - 1], r.centerX(), y1 + 47, 17f, Pal.grey) }
         }
         c.restore(); bar(c)
-        if (group == "Favourites" && items.isEmpty()) { k.text(c, "No favourites yet", v.centerX(), H / 2 - 30, 40f, Color.WHITE, true); k.text(c, "Press the heart on a picture to keep it here.", v.centerX(), H / 2 + 24, 27f, Color.WHITE, maxW = v.width() - 30) }
+        if (group == "Favourites" && items.isEmpty()) { k.text(c, "No favourites yet", v.centerX(), H / 2 - 30, 40f, Color.WHITE, true); k.text(c, "Press the heart on a picture to keep it here.", v.centerX(), H / 2 + 24, 27f, Color.WHITE, maxW = v.width() - 30) }; drawSide(c)
         drawBtns(c)
     }
     private fun thumb(p: Pic) = thumbs.getOrPut(p.id) {

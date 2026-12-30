@@ -1636,3 +1636,335 @@ A wide floppy brim	Geniş yumuşak bir kenar
 Straw lines	Hasır çizgileri
 Rocket Ship>The nose	Burun
 Lines	Çizgiler
+Pets	Evcil hayvanlar
+Jungle and Safari	Orman ve safari
+Under the Sea	Denizin altı
+People and Jobs	İnsanlar ve meslekler
+Monsters and Robots	Canavarlar ve robotlar
+Food	Yiyecekler
+Sports	Spor
+Music	Müzik
+Toys and Games	Oyuncaklar ve oyunlar
+Famous Places	Ünlü yerler
+Holidays	Bayramlar
+Faces	Yüzler
+Patterns	Desenler
+3D Drawing	3B çizim
+Pizza	Pizza
+Pizza Slice	Pizza dilimi
+Burger	Hamburger
+Hot Dog	Sosisli sandviç
+Banana	Muz
+Pineapple	Ananas
+Orange	Portakal
+Orange Slices	Portakal dilimleri
+Watermelon	Karpuz
+Grapes	Üzüm
+Lemon	Limon
+Cheese	Peynir
+Fried Egg	Sahanda yumurta
+Pancakes	Pankek
+Waffle	Waffle
+Ice Lolly	Çubuk dondurma
+Cookie	Kurabiye
+Sushi	Suşi
+Spaghetti	Spagetti
+Popcorn	Patlamış mısır
+Sandwich	Sandviç
+Toast	Kızarmış ekmek
+Peas in a Pod	Bezelye
+Sweetcorn	Mısır
+Broccoli	Brokoli
+Hot Chocolate	Sıcak çikolata
+Football	Futbol topu
+Football Goal	Futbol kalesi
+Football Boot	Krampon
+Football Shirt	Futbol forması
+Trophy	Kupa
+Medal	Madalya
+Tennis Racket	Tenis raketi
+Basketball	Basketbol topu
+Basketball Hoop	Basketbol potası
+Rugby Ball	Ragbi topu
+Cricket Bat	Kriket sopası
+Golf	Golf
+Skateboard	Kaykay
+Roller Skate	Paten
+Swimmer	Yüzücü
+Surfboard	Sörf tahtası
+Kayak	Kano
+Skier	Kayakçı
+Ice Skate	Buz pateni
+Bowling	Bovling
+Target	Hedef tahtası
+Boxing Gloves	Boks eldivenleri
+Dumbbell	Dambıl
+Gymnast	Jimnastikçi
+Goalkeeper	Kaleci
+Clownfish	Palyaço balığı
+Seahorse	Denizatı
+Starfish	Denizyıldızı
+Stingray	Vatoz
+Coral	Mercan
+Diver	Dalgıç
+Sunken Ship	Batık gemi
+Lobster	Istakoz
+Narwhal	Denizgergedanı
+Squid	Kalamar
+Eel	Yılan balığı
+Pufferfish	Balon balığı
+Clam and Pearl	İstiridye ve inci
+Sea Otter	Deniz samuru
+Seal	Fok
+Shrimp	Karides
+Treasure Under the Sea	Deniz altındaki hazine
+Sea Turtle	Deniz kaplumbağası
+Angler Fish	Fener balığı
+Hermit Crab	Keşiş yengeci
+Sea Castle	Deniz kalesi
+Jumping Dolphins	Zıplayan yunuslar
+Message in a Bottle	Şişedeki mektup
+Father Christmas	Noel Baba
+Reindeer	Ren geyiği
+Snowman	Kardan adam
+Christmas Tree	Noel ağacı
+Christmas Stocking	Noel çorabı
+Bauble	Noel topu
+Elf	Elf
+Gingerbread Man	Zencefilli kurabiye adam
+Candy Cane	Baston şeker
+Christmas Cracker	Noel patlangacı
+Sleigh	Kızak
+Angel	Melek
+Jingle Bells	Çıngıraklar
+Robin	Kızılgerdan
+Easter Bunny	Paskalya tavşanı
+Easter Egg	Paskalya yumurtası
+Easter Basket	Paskalya sepeti
+Hatching Chick	Yumurtadan çıkan civciv
+Spooky Pumpkin	Korkunç bal kabağı
+Trick or Treat Bag	Şeker torbası
+Friendly Bat	Sevimli yarasa
+Fireworks	Havai fişekler
+Birthday Party	Doğum günü partisi
+Party Hat	Parti şapkası
+Valentine Heart	Sevgililer Günü kalbi
+Diwali Lamp	Diwali lambası
+Lunar New Year Lantern	Ay Yeni Yılı feneri
+The crust	Kenarı
+Round toppings	Yuvarlak malzemeler
+Little leaves	Küçük yapraklar
+Two long sides	İki uzun kenar
+Melted cheese	Erimiş peynir
+The top bun	Üst ekmek
+The salad	Marul
+The burger	Köfte
+The bottom bun	Alt ekmek
+Seeds on top	Üstünde susamlar
+The sausage	Sosis
+The bun	Ekmek
+Wavy sauce	Dalgalı sos
+A long curve	Uzun bir kavis
+Leaves in the middle	Ortadaki yapraklar
+Leaves each side	Yanlarda yapraklar
+Criss-cross lines	Çapraz çizgiler
+Little dots	Küçük noktalar
+Two circles	İki daire
+Half a slice	Yarım dilim
+More lines	Daha çok çizgi
+Juice drops	Meyve suyu damlaları
+A big half circle	Büyük bir yarım daire
+The rind	Kabuğu
+The top row	Üst sıra
+The middle rows	Orta sıralar
+A big leaf	Büyük bir yaprak
+A silly sour face	Komik ekşi bir yüz
+Round holes	Yuvarlak delikler
+A little mouse	Küçük bir fare
+A wobbly white	Dalgalı yumurta akı
+The yolk	Yumurta sarısı
+The pan	Tava
+The top pancake	Üstteki pankek
+More pancakes	Daha çok pankek
+Butter	Tereyağı
+Dripping syrup	Akan şurup
+Berries	Böğürtlenler
+A square with round corners	Köşeleri yuvarlak bir kare
+Lines down	Aşağı doğru çizgiler
+Lines across	Yana doğru çizgiler
+A strawberry	Bir çilek
+The stick	Çubuk
+Drips	Damlalar
+A round cookie	Yuvarlak bir kurabiye
+Chocolate chips	Çikolata parçaları
+Crumbs	Kırıntılar
+The rice	Pirinç
+A rice block	Bir pirinç kalıbı
+Fish on top	Üstünde balık
+Fish stripes	Balık çizgileri
+Chopsticks	Yemek çubukları
+A pile of spaghetti	Bir yığın spagetti
+Curly lines	Kıvrık çizgiler
+Two meatballs	İki köfte
+A fork	Bir çatal
+Fluffy popcorn	Pofuduk patlamış mısır
+Flying popcorn	Uçan patlamış mısır
+The top bread	Üst ekmek dilimi
+Wavy salad	Dalgalı marul
+Cheese and tomato	Peynir ve domates
+The bottom bread	Alt ekmek dilimi
+The bread	Ekmek
+A pat of butter	Bir parça tereyağı
+The pod	Bezelye kabuğu
+Five peas	Beş bezelye
+A curly stalk	Kıvrık bir sap
+Two big leaves	İki büyük yaprak
+Rows of corn	Mısır sıraları
+A fluffy top	Pofuduk bir tepe
+Two little branches	İki küçük dal
+Fluffy curves	Yumuşak kavisler
+The mug	Kupa
+A pentagon in the middle	Ortada bir beşgen
+Five straight lines	Beş düz çizgi
+Join the lines	Çizgileri birleştir
+Lines to the edge	Kenara giden çizgiler
+The goal posts	Kale direkleri
+The net at the back	Arkadaki ağ
+Net lines	Ağ çizgileri
+The ball	Top
+Golf>The ball	Top
+Tennis Racket>The ball	Top
+Cricket Bat>The ball	Top
+The top of the boot	Ayakkabının üstü
+Studs	Kramponlar
+Laces	Bağcıklar
+Three stripes	Üç çizgi
+The sleeves	Kollar
+The collar	Yaka
+Two handles	İki kulp
+A round medal	Yuvarlak bir madalya
+A smaller circle	Daha küçük bir daire
+A big oval	Büyük bir oval
+A cross in the middle	Ortada bir çarpı
+Two side curves	Yanlarda iki kavis
+Bounce lines	Zıplama çizgileri
+The small square	Küçük kare
+The hoop	Çember
+The net	Ağ
+A pointy oval	Sivri bir oval
+Two stripes	İki çizgi
+The bat	Sopa
+Handle stripes	Sap çizgileri
+The wicket	Kriket kalesi
+A hill	Bir tepe
+The golf club	Golf sopası
+Four wheels	Dört tekerlek
+Whoosh lines	Hız çizgileri
+The boot	Bot
+A swimming cap	Bir yüzücü bonesi
+Goggles	Gözlükler
+Two arms up	Yukarıda iki kol
+A long board	Uzun bir tahta
+The boat	Tekne
+The person	Kişi
+The paddle	Kürek
+Arms and poles	Kollar ve batonlar
+Two skis	İki kayak
+The blade	Bıçak kısmı
+Fluffy top	Pofuduk tepe
+Three pins	Üç lobut
+Two stripes on each	Her birinde iki çizgi
+Three holes	Üç delik
+Smaller circles	Daha küçük daireler
+An arrow	Bir ok
+The left glove	Sol eldiven
+The left thumb	Sol başparmak
+The right glove	Sağ eldiven
+The right thumb	Sağ başparmak
+Two cuffs	İki manşet
+The bar	Çubuk
+Two big weights	İki büyük ağırlık
+Two small weights	İki küçük ağırlık
+Handle lines	Tutma yeri çizgileri
+Hair in a bun	Topuz yapılmış saç
+The splits	Spagat
+A long ribbon	Uzun bir kurdele
+Hair and a smile	Saç ve bir gülümseme
+Two arms out	Yana açık iki kol
+Big gloves	Büyük eldivenler
+Three wavy stripes	Üç dalgalı şerit
+Five round arms	Beş yuvarlak kol
+A wide flat body	Geniş yassı bir gövde
+Fish friend	Balık arkadaş
+The mask	Maske
+The air tank	Hava tüpü
+Legs and flippers	Bacaklar ve paletler
+A broken mast	Kırık bir direk
+A torn sail	Yırtık bir yelken
+A hole in the side	Yanında bir delik
+Tail stripes	Kuyruk çizgileri
+Two big claws	İki büyük kıskaç
+Little legs	Küçük bacaklar
+A long horn	Uzun bir boynuz
+A pointy head	Sivri bir baş
+Wavy arms	Dalgalı kollar
+A long fin	Uzun bir yüzgeç
+A tiny mouth	Minicik bir ağız
+The top shell	Üst kabuk
+The bottom shell	Alt kabuk
+The pearl	İnci
+Arms and a shell	Kollar ve bir deniz kabuğu
+Two feet	İki ayak
+Mouth and whiskers	Ağız ve bıyıklar
+A curled body	Kıvrılmış bir gövde
+The shell	Kabuk
+A big round body	Büyük yuvarlak bir gövde
+A light on a stalk	Sap ucunda bir ışık
+Two curved backs	İki kavisli sırt
+Two tummies	İki karın
+Two noses	İki burun
+A rolled up letter	Rulo bir mektup
+The hat	Şapka
+Fluffy trim	Pofuduk kenar
+Belt and buttons	Kemer ve düğmeler
+Antlers	Boynuzlar
+Eyes and smile	Gözler ve gülümseme
+A carrot nose	Havuç bir burun
+A warm scarf	Sıcacık bir atkı
+Two stick arms	Çubuktan iki kol
+Three buttons	Üç düğme
+Three triangles	Üç üçgen
+Round baubles	Yuvarlak süsler
+Tinsel	Simli süsler
+Presents	Hediyeler
+A candy cane	Bir baston şeker
+The cap	Başlık
+A row of stars	Bir sıra yıldız
+Holly	Çoban püskülü
+Pointy ears	Sivri kulaklar
+Two ends	İki uç
+Curved runners	Kavisli kızak ayakları
+A sack of presents	Bir çuval hediye
+A halo	Bir hale
+A long dress	Uzun bir elbise
+Another bell	Bir çan daha
+The rims	Kenarlar
+Two round clappers	İki yuvarlak tokmak
+A red tummy	Kırmızı bir karın
+A snowy branch	Karlı bir dal
+A tiny hat	Minicik bir şapka
+Holding an egg	Yumurta tutuyor
+The egg	Yumurta
+Eggshell hat	Yumurta kabuğundan şapka
+Triangle eyes	Üçgen gözler
+A spooky grin	Korkunç bir sırıtış
+A triangle nose	Üçgen bir burun
+A ghost	Bir hayalet
+A big burst	Büyük bir patlama
+Two smaller bursts	Daha küçük iki patlama
+Trails	İzler
+Three balloons	Üç balon
+A tall cone	Uzun bir koni
+Streamers	Kıvrım kıvrım şeritler
+A smaller heart	Daha küçük bir kalp
+A wide round body	Geniş yuvarlak bir gövde

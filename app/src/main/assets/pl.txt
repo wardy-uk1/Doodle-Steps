@@ -1636,3 +1636,335 @@ A wide floppy brim	Szerokie miękkie rondo
 Straw lines	Linie słomy
 Rocket Ship>The nose	Dziób rakiety
 Lines	Linie
+Pets	Zwierzaki domowe
+Jungle and Safari	Dżungla i safari
+Under the Sea	Pod wodą
+People and Jobs	Ludzie i zawody
+Monsters and Robots	Potwory i roboty
+Food	Jedzenie
+Sports	Sport
+Music	Muzyka
+Toys and Games	Zabawki i gry
+Famous Places	Słynne miejsca
+Holidays	Święta
+Faces	Buzie
+Patterns	Wzory
+3D Drawing	Rysowanie 3D
+Pizza	Pizza
+Pizza Slice	Kawałek pizzy
+Burger	Burger
+Hot Dog	Hot dog
+Banana	Banan
+Pineapple	Ananas
+Orange	Pomarańcza
+Orange Slices	Plasterki pomarańczy
+Watermelon	Arbuz
+Grapes	Winogrona
+Lemon	Cytryna
+Cheese	Ser
+Fried Egg	Jajko sadzone
+Pancakes	Naleśniki
+Waffle	Gofr
+Ice Lolly	Lód na patyku
+Cookie	Ciasteczko
+Sushi	Sushi
+Spaghetti	Spaghetti
+Popcorn	Popcorn
+Sandwich	Kanapka
+Toast	Tost
+Peas in a Pod	Groszek w strączku
+Sweetcorn	Kukurydza
+Broccoli	Brokuł
+Hot Chocolate	Gorąca czekolada
+Football	Piłka nożna
+Football Goal	Bramka
+Football Boot	But piłkarski
+Football Shirt	Koszulka piłkarska
+Trophy	Puchar
+Medal	Medal
+Tennis Racket	Rakieta tenisowa
+Basketball	Piłka do koszykówki
+Basketball Hoop	Kosz do koszykówki
+Rugby Ball	Piłka do rugby
+Cricket Bat	Kij do krykieta
+Golf	Golf
+Skateboard	Deskorolka
+Roller Skate	Wrotka
+Swimmer	Pływak
+Surfboard	Deska surfingowa
+Kayak	Kajak
+Skier	Narciarz
+Ice Skate	Łyżwa
+Bowling	Kręgle
+Target	Tarcza
+Boxing Gloves	Rękawice bokserskie
+Dumbbell	Hantla
+Gymnast	Gimnastyczka
+Goalkeeper	Bramkarz
+Clownfish	Błazenek
+Seahorse	Konik morski
+Starfish	Rozgwiazda
+Stingray	Płaszczka
+Coral	Koralowiec
+Diver	Nurek
+Sunken Ship	Zatopiony statek
+Lobster	Homar
+Narwhal	Narwal
+Squid	Kałamarnica
+Eel	Węgorz
+Pufferfish	Rozdymka
+Clam and Pearl	Muszla z perłą
+Sea Otter	Wydra morska
+Seal	Foka
+Shrimp	Krewetka
+Treasure Under the Sea	Skarb na dnie morza
+Sea Turtle	Żółw morski
+Angler Fish	Żabnica
+Hermit Crab	Krab pustelnik
+Sea Castle	Morski zamek
+Jumping Dolphins	Skaczące delfiny
+Message in a Bottle	List w butelce
+Father Christmas	Święty Mikołaj
+Reindeer	Renifer
+Snowman	Bałwan
+Christmas Tree	Choinka
+Christmas Stocking	Świąteczna skarpeta
+Bauble	Bombka
+Elf	Elf
+Gingerbread Man	Piernikowy ludzik
+Candy Cane	Cukrowa laska
+Christmas Cracker	Świąteczny cukierek z niespodzianką
+Sleigh	Sanie
+Angel	Anioł
+Jingle Bells	Dzwoneczki
+Robin	Rudzik
+Easter Bunny	Zajączek wielkanocny
+Easter Egg	Pisanka
+Easter Basket	Koszyk wielkanocny
+Hatching Chick	Wykluwający się kurczak
+Spooky Pumpkin	Straszna dynia
+Trick or Treat Bag	Torba na cukierki
+Friendly Bat	Miły nietoperz
+Fireworks	Fajerwerki
+Birthday Party	Przyjęcie urodzinowe
+Party Hat	Czapeczka urodzinowa
+Valentine Heart	Walentynkowe serce
+Diwali Lamp	Lampka na Diwali
+Lunar New Year Lantern	Lampion na Nowy Rok księżycowy
+The crust	Skórka
+Round toppings	Okrągłe dodatki
+Little leaves	Małe listki
+Two long sides	Dwa długie boki
+Melted cheese	Stopiony ser
+The top bun	Górna bułka
+The salad	Sałata
+The burger	Kotlet
+The bottom bun	Dolna bułka
+Seeds on top	Ziarenka na górze
+The sausage	Parówka
+The bun	Bułka
+Wavy sauce	Falisty sos
+A long curve	Długi łuk
+Leaves in the middle	Liście w środku
+Leaves each side	Liście po bokach
+Criss-cross lines	Skrzyżowane linie
+Little dots	Małe kropki
+Two circles	Dwa koła
+Half a slice	Pół plasterka
+More lines	Więcej linii
+Juice drops	Krople soku
+A big half circle	Duże półkole
+The rind	Skórka
+The top row	Górny rząd
+The middle rows	Środkowe rzędy
+A big leaf	Duży liść
+A silly sour face	Śmieszna kwaśna mina
+Round holes	Okrągłe dziurki
+A little mouse	Mała myszka
+A wobbly white	Falujące białko
+The yolk	Żółtko
+The pan	Patelnia
+The top pancake	Górny naleśnik
+More pancakes	Więcej naleśników
+Butter	Masło
+Dripping syrup	Spływający syrop
+Berries	Jagody
+A square with round corners	Kwadrat z okrągłymi rogami
+Lines down	Linie w dół
+Lines across	Linie w poprzek
+A strawberry	Truskawka
+The stick	Patyk
+Drips	Krople
+A round cookie	Okrągłe ciastko
+Chocolate chips	Kawałki czekolady
+Crumbs	Okruszki
+The rice	Ryż
+A rice block	Bloczek ryżu
+Fish on top	Ryba na górze
+Fish stripes	Paski na rybie
+Chopsticks	Pałeczki
+A pile of spaghetti	Góra spaghetti
+Curly lines	Zakręcone linie
+Two meatballs	Dwa klopsiki
+A fork	Widelec
+Fluffy popcorn	Puszysty popcorn
+Flying popcorn	Latający popcorn
+The top bread	Górny chleb
+Wavy salad	Falista sałata
+Cheese and tomato	Ser i pomidor
+The bottom bread	Dolny chleb
+The bread	Chleb
+A pat of butter	Kawałek masła
+The pod	Strączek
+Five peas	Pięć groszków
+A curly stalk	Zakręcona łodyżka
+Two big leaves	Dwa duże liście
+Rows of corn	Rzędy ziaren
+A fluffy top	Puszysta góra
+Two little branches	Dwie małe gałązki
+Fluffy curves	Puszyste łuki
+The mug	Kubek
+A pentagon in the middle	Pięciokąt w środku
+Five straight lines	Pięć prostych linii
+Join the lines	Połącz linie
+Lines to the edge	Linie do brzegu
+The goal posts	Słupki bramki
+The net at the back	Siatka z tyłu
+Net lines	Linie siatki
+The ball	Piłka
+Golf>The ball	Piłeczka
+Tennis Racket>The ball	Piłeczka
+Cricket Bat>The ball	Piłeczka
+The top of the boot	Góra buta
+Studs	Korki
+Laces	Sznurówki
+Three stripes	Trzy paski
+The sleeves	Rękawy
+The collar	Kołnierz
+Two handles	Dwa uchwyty
+A round medal	Okrągły medal
+A smaller circle	Mniejsze koło
+A big oval	Duży owal
+A cross in the middle	Krzyżyk w środku
+Two side curves	Dwa łuki po bokach
+Bounce lines	Linie odbicia
+The small square	Mały kwadrat
+The hoop	Obręcz
+The net	Siatka
+A pointy oval	Spiczasty owal
+Two stripes	Dwa paski
+The bat	Kij
+Handle stripes	Paski na rączce
+The wicket	Bramka z palików
+A hill	Wzgórze
+The golf club	Kij golfowy
+Four wheels	Cztery kółka
+Whoosh lines	Linie pędu
+The boot	But
+A swimming cap	Czepek pływacki
+Goggles	Okularki
+Two arms up	Dwie ręce w górę
+A long board	Długa deska
+The boat	Łódka
+The person	Człowiek
+The paddle	Wiosło
+Arms and poles	Ręce i kijki
+Two skis	Dwie narty
+The blade	Ostrze
+Fluffy top	Puszysta góra
+Three pins	Trzy kręgle
+Two stripes on each	Po dwa paski
+Three holes	Trzy dziurki
+Smaller circles	Mniejsze koła
+An arrow	Strzała
+The left glove	Lewa rękawica
+The left thumb	Lewy kciuk
+The right glove	Prawa rękawica
+The right thumb	Prawy kciuk
+Two cuffs	Dwa mankiety
+The bar	Drążek
+Two big weights	Dwa duże ciężarki
+Two small weights	Dwa małe ciężarki
+Handle lines	Linie na uchwycie
+Hair in a bun	Włosy w koku
+The splits	Szpagat
+A long ribbon	Długa wstążka
+Hair and a smile	Włosy i uśmiech
+Two arms out	Dwie ręce na boki
+Big gloves	Duże rękawice
+Three wavy stripes	Trzy faliste paski
+Five round arms	Pięć okrągłych ramion
+A wide flat body	Szerokie płaskie ciało
+Fish friend	Przyjaciółka rybka
+The mask	Maska
+The air tank	Butla z powietrzem
+Legs and flippers	Nogi i płetwy
+A broken mast	Złamany maszt
+A torn sail	Podarty żagiel
+A hole in the side	Dziura w boku
+Tail stripes	Paski na ogonie
+Two big claws	Dwa duże szczypce
+Little legs	Małe nóżki
+A long horn	Długi róg
+A pointy head	Spiczasta głowa
+Wavy arms	Faliste ramiona
+A long fin	Długa płetwa
+A tiny mouth	Malutka buzia
+The top shell	Górna muszla
+The bottom shell	Dolna muszla
+The pearl	Perła
+Arms and a shell	Łapki i muszla
+Two feet	Dwie stopy
+Mouth and whiskers	Pyszczek i wąsy
+A curled body	Zwinięte ciało
+The shell	Skorupa
+A big round body	Duże okrągłe ciało
+A light on a stalk	Światełko na wędce
+Two curved backs	Dwa zaokrąglone grzbiety
+Two tummies	Dwa brzuchy
+Two noses	Dwa nosy
+A rolled up letter	Zwinięty list
+The hat	Czapka
+Fluffy trim	Puszysta obwódka
+Belt and buttons	Pasek i guziki
+Antlers	Poroże
+Eyes and smile	Oczy i uśmiech
+A carrot nose	Nos z marchewki
+A warm scarf	Ciepły szalik
+Two stick arms	Dwie ręce z patyków
+Three buttons	Trzy guziki
+Three triangles	Trzy trójkąty
+Round baubles	Okrągłe bombki
+Tinsel	Łańcuchy
+Presents	Prezenty
+A candy cane	Cukrowa laska
+The cap	Nasadka
+A row of stars	Rząd gwiazdek
+Holly	Ostrokrzew
+Pointy ears	Spiczaste uszy
+Two ends	Dwa końce
+Curved runners	Wygięte płozy
+A sack of presents	Worek prezentów
+A halo	Aureola
+A long dress	Długa sukienka
+Another bell	Drugi dzwonek
+The rims	Brzegi
+Two round clappers	Dwa okrągłe serca dzwonków
+A red tummy	Czerwony brzuszek
+A snowy branch	Zaśnieżona gałąź
+A tiny hat	Malutka czapeczka
+Holding an egg	Trzyma jajko
+The egg	Jajko
+Eggshell hat	Czapka ze skorupki
+Triangle eyes	Trójkątne oczy
+A spooky grin	Straszny uśmiech
+A triangle nose	Trójkątny nos
+A ghost	Duszek
+A big burst	Duży wybuch
+Two smaller bursts	Dwa mniejsze wybuchy
+Trails	Smugi
+Three balloons	Trzy balony
+A tall cone	Wysoki stożek
+Streamers	Serpentyny
+A smaller heart	Mniejsze serce
+A wide round body	Szeroki okrągły kształt

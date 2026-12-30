@@ -1636,3 +1636,335 @@ A wide floppy brim	Eine breite weiche Krempe
 Straw lines	Strohlinien
 Rocket Ship>The nose	Die Spitze
 Lines	Linien
+Pets	Haustiere
+Jungle and Safari	Dschungel und Safari
+Under the Sea	Unter Wasser
+People and Jobs	Leute und Berufe
+Monsters and Robots	Monster und Roboter
+Food	Essen
+Sports	Sport
+Music	Musik
+Toys and Games	Spielzeug und Spiele
+Famous Places	Berühmte Orte
+Holidays	Feste
+Faces	Gesichter
+Patterns	Muster
+3D Drawing	3D-Zeichnen
+Pizza	Pizza
+Pizza Slice	Pizzastück
+Burger	Burger
+Hot Dog	Hotdog
+Banana	Banane
+Pineapple	Ananas
+Orange	Orange
+Orange Slices	Orangenscheiben
+Watermelon	Wassermelone
+Grapes	Trauben
+Lemon	Zitrone
+Cheese	Käse
+Fried Egg	Spiegelei
+Pancakes	Pfannkuchen
+Waffle	Waffel
+Ice Lolly	Eis am Stiel
+Cookie	Keks
+Sushi	Sushi
+Spaghetti	Spaghetti
+Popcorn	Popcorn
+Sandwich	Sandwich
+Toast	Toast
+Peas in a Pod	Erbsenschote
+Sweetcorn	Mais
+Broccoli	Brokkoli
+Hot Chocolate	Heiße Schokolade
+Football	Fußball
+Football Goal	Fußballtor
+Football Boot	Fußballschuh
+Football Shirt	Fußballtrikot
+Trophy	Pokal
+Medal	Medaille
+Tennis Racket	Tennisschläger
+Basketball	Basketball
+Basketball Hoop	Basketballkorb
+Rugby Ball	Rugbyball
+Cricket Bat	Kricketschläger
+Golf	Golf
+Skateboard	Skateboard
+Roller Skate	Rollschuh
+Swimmer	Schwimmer
+Surfboard	Surfbrett
+Kayak	Kajak
+Skier	Skifahrer
+Ice Skate	Schlittschuh
+Bowling	Bowling
+Target	Zielscheibe
+Boxing Gloves	Boxhandschuhe
+Dumbbell	Hantel
+Gymnast	Turnerin
+Goalkeeper	Torwart
+Clownfish	Clownfisch
+Seahorse	Seepferdchen
+Starfish	Seestern
+Stingray	Rochen
+Coral	Koralle
+Diver	Taucher
+Sunken Ship	Gesunkenes Schiff
+Lobster	Hummer
+Narwhal	Narwal
+Squid	Tintenfisch
+Eel	Aal
+Pufferfish	Kugelfisch
+Clam and Pearl	Muschel mit Perle
+Sea Otter	Seeotter
+Seal	Robbe
+Shrimp	Garnele
+Treasure Under the Sea	Schatz im Meer
+Sea Turtle	Meeresschildkröte
+Angler Fish	Anglerfisch
+Hermit Crab	Einsiedlerkrebs
+Sea Castle	Meeresschloss
+Jumping Dolphins	Springende Delfine
+Message in a Bottle	Flaschenpost
+Father Christmas	Weihnachtsmann
+Reindeer	Rentier
+Snowman	Schneemann
+Christmas Tree	Weihnachtsbaum
+Christmas Stocking	Weihnachtsstrumpf
+Bauble	Christbaumkugel
+Elf	Elf
+Gingerbread Man	Lebkuchenmann
+Candy Cane	Zuckerstange
+Christmas Cracker	Knallbonbon
+Sleigh	Schlitten
+Angel	Engel
+Jingle Bells	Glöckchen
+Robin	Rotkehlchen
+Easter Bunny	Osterhase
+Easter Egg	Osterei
+Easter Basket	Osterkorb
+Hatching Chick	Schlüpfendes Küken
+Spooky Pumpkin	Gruselkürbis
+Trick or Treat Bag	Halloween-Tüte
+Friendly Bat	Nette Fledermaus
+Fireworks	Feuerwerk
+Birthday Party	Geburtstagsfeier
+Party Hat	Partyhut
+Valentine Heart	Valentinsherz
+Diwali Lamp	Diwali-Lampe
+Lunar New Year Lantern	Laterne zum Mondneujahr
+The crust	Der Rand
+Round toppings	Runder Belag
+Little leaves	Kleine Blätter
+Two long sides	Zwei lange Seiten
+Melted cheese	Geschmolzener Käse
+The top bun	Das obere Brötchen
+The salad	Der Salat
+The burger	Das Fleisch
+The bottom bun	Das untere Brötchen
+Seeds on top	Körner obendrauf
+The sausage	Das Würstchen
+The bun	Das Brötchen
+Wavy sauce	Wellige Soße
+A long curve	Ein langer Bogen
+Leaves in the middle	Blätter in der Mitte
+Leaves each side	Blätter an den Seiten
+Criss-cross lines	Gekreuzte Linien
+Little dots	Kleine Punkte
+Two circles	Zwei Kreise
+Half a slice	Eine halbe Scheibe
+More lines	Noch mehr Linien
+Juice drops	Safttropfen
+A big half circle	Ein großer Halbkreis
+The rind	Die Schale
+The top row	Die obere Reihe
+The middle rows	Die mittleren Reihen
+A big leaf	Ein großes Blatt
+A silly sour face	Ein lustiges saures Gesicht
+Round holes	Runde Löcher
+A little mouse	Eine kleine Maus
+A wobbly white	Wackeliges Eiweiß
+The yolk	Das Eigelb
+The pan	Die Pfanne
+The top pancake	Der oberste Pfannkuchen
+More pancakes	Noch mehr Pfannkuchen
+Butter	Butter
+Dripping syrup	Tropfender Sirup
+Berries	Beeren
+A square with round corners	Ein Quadrat mit runden Ecken
+Lines down	Linien nach unten
+Lines across	Querlinien
+A strawberry	Eine Erdbeere
+The stick	Der Stiel
+Drips	Tropfen
+A round cookie	Ein runder Keks
+Chocolate chips	Schokostücke
+Crumbs	Krümel
+The rice	Der Reis
+A rice block	Ein Reisblock
+Fish on top	Fisch obendrauf
+Fish stripes	Fischstreifen
+Chopsticks	Essstäbchen
+A pile of spaghetti	Ein Berg Spaghetti
+Curly lines	Geringelte Linien
+Two meatballs	Zwei Fleischbällchen
+A fork	Eine Gabel
+Fluffy popcorn	Fluffiges Popcorn
+Flying popcorn	Fliegendes Popcorn
+The top bread	Das obere Brot
+Wavy salad	Welliger Salat
+Cheese and tomato	Käse und Tomate
+The bottom bread	Das untere Brot
+The bread	Das Brot
+A pat of butter	Ein Stück Butter
+The pod	Die Schote
+Five peas	Fünf Erbsen
+A curly stalk	Ein geringelter Stiel
+Two big leaves	Zwei große Blätter
+Rows of corn	Maisreihen
+A fluffy top	Eine flauschige Krone
+Two little branches	Zwei kleine Zweige
+Fluffy curves	Flauschige Bögen
+The mug	Der Becher
+A pentagon in the middle	Ein Fünfeck in der Mitte
+Five straight lines	Fünf gerade Linien
+Join the lines	Verbinde die Linien
+Lines to the edge	Linien bis zum Rand
+The goal posts	Die Torpfosten
+The net at the back	Das Netz hinten
+Net lines	Netzlinien
+The ball	Der Ball
+Golf>The ball	Der Ball
+Tennis Racket>The ball	Der Ball
+Cricket Bat>The ball	Der Ball
+The top of the boot	Der obere Teil vom Schuh
+Studs	Stollen
+Laces	Schnürsenkel
+Three stripes	Drei Streifen
+The sleeves	Die Ärmel
+The collar	Der Kragen
+Two handles	Zwei Henkel
+A round medal	Eine runde Medaille
+A smaller circle	Ein kleinerer Kreis
+A big oval	Ein großes Oval
+A cross in the middle	Ein Kreuz in der Mitte
+Two side curves	Zwei Bögen an den Seiten
+Bounce lines	Hüpflinien
+The small square	Das kleine Quadrat
+The hoop	Der Ring
+The net	Das Netz
+A pointy oval	Ein spitzes Oval
+Two stripes	Zwei Streifen
+The bat	Der Schläger
+Handle stripes	Streifen am Griff
+The wicket	Das Wicket
+A hill	Ein Hügel
+The golf club	Der Golfschläger
+Four wheels	Vier Räder
+Whoosh lines	Schnelle Linien
+The boot	Der Schuh
+A swimming cap	Eine Badekappe
+Goggles	Die Schwimmbrille
+Two arms up	Zwei Arme nach oben
+A long board	Ein langes Brett
+The boat	Das Boot
+The person	Die Person
+The paddle	Das Paddel
+Arms and poles	Arme und Stöcke
+Two skis	Zwei Skier
+The blade	Die Kufe
+Fluffy top	Oben flauschig
+Three pins	Drei Kegel
+Two stripes on each	Je zwei Streifen
+Three holes	Drei Löcher
+Smaller circles	Kleinere Kreise
+An arrow	Ein Pfeil
+The left glove	Der linke Handschuh
+The left thumb	Der linke Daumen
+The right glove	Der rechte Handschuh
+The right thumb	Der rechte Daumen
+Two cuffs	Zwei Bündchen
+The bar	Die Stange
+Two big weights	Zwei große Gewichte
+Two small weights	Zwei kleine Gewichte
+Handle lines	Linien am Griff
+Hair in a bun	Haare mit Dutt
+The splits	Der Spagat
+A long ribbon	Ein langes Band
+Hair and a smile	Haare und ein Lächeln
+Two arms out	Zwei Arme zur Seite
+Big gloves	Große Handschuhe
+Three wavy stripes	Drei wellige Streifen
+Five round arms	Fünf runde Arme
+A wide flat body	Ein breiter flacher Körper
+Fish friend	Ein Fischfreund
+The mask	Die Maske
+The air tank	Die Sauerstoffflasche
+Legs and flippers	Beine und Flossen
+A broken mast	Ein kaputter Mast
+A torn sail	Ein zerrissenes Segel
+A hole in the side	Ein Loch in der Seite
+Tail stripes	Streifen am Schwanz
+Two big claws	Zwei große Scheren
+Little legs	Kleine Beine
+A long horn	Ein langes Horn
+A pointy head	Ein spitzer Kopf
+Wavy arms	Wellige Arme
+A long fin	Eine lange Flosse
+A tiny mouth	Ein winziger Mund
+The top shell	Die obere Schale
+The bottom shell	Die untere Schale
+The pearl	Die Perle
+Arms and a shell	Arme und eine Muschel
+Two feet	Zwei Füße
+Mouth and whiskers	Mund und Schnurrhaare
+A curled body	Ein gebogener Körper
+The shell	Der Panzer
+A big round body	Ein großer runder Körper
+A light on a stalk	Ein Licht an einem Stiel
+Two curved backs	Zwei runde Rücken
+Two tummies	Zwei Bäuche
+Two noses	Zwei Schnauzen
+A rolled up letter	Ein gerollter Brief
+The hat	Die Mütze
+Fluffy trim	Der flauschige Rand
+Belt and buttons	Gürtel und Knöpfe
+Antlers	Das Geweih
+Eyes and smile	Augen und Lächeln
+A carrot nose	Eine Karottennase
+A warm scarf	Ein warmer Schal
+Two stick arms	Zwei Arme aus Stöcken
+Three buttons	Drei Knöpfe
+Three triangles	Drei Dreiecke
+Round baubles	Runde Kugeln
+Tinsel	Lametta
+Presents	Geschenke
+A candy cane	Eine Zuckerstange
+The cap	Die Kappe
+A row of stars	Eine Reihe Sterne
+Holly	Stechpalme
+Pointy ears	Spitze Ohren
+Two ends	Zwei Enden
+Curved runners	Gebogene Kufen
+A sack of presents	Ein Sack voller Geschenke
+A halo	Ein Heiligenschein
+A long dress	Ein langes Kleid
+Another bell	Noch eine Glocke
+The rims	Die Ränder
+Two round clappers	Zwei runde Klöppel
+A red tummy	Ein roter Bauch
+A snowy branch	Ein verschneiter Ast
+A tiny hat	Ein winziger Hut
+Holding an egg	Er hält ein Ei
+The egg	Das Ei
+Eggshell hat	Ein Hut aus Eierschale
+Triangle eyes	Dreiecksaugen
+A spooky grin	Ein gruseliges Grinsen
+A triangle nose	Eine Dreiecksnase
+A ghost	Ein Gespenst
+A big burst	Eine große Explosion
+Two smaller bursts	Zwei kleinere Explosionen
+Trails	Spuren
+Three balloons	Drei Ballons
+A tall cone	Ein hoher Kegel
+Streamers	Luftschlangen
+A smaller heart	Ein kleineres Herz
+A wide round body	Ein breiter runder Körper

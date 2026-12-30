@@ -112,12 +112,15 @@ fun parsePics(text: String): List<Pic> {
     endPic(); return out
 }
 
-/** "a cat", "an owl", "sunglasses", "Earth" */
+/** "a cat", "an owl", "sunglasses", "Earth", "some popcorn", "a Christmas tree" */
+private val some = setOf("Sunshine", "Popcorn", "Toast", "Broccoli", "Sushi", "Spaghetti", "Coral", "Cheese", "Sweetcorn", "Hot Chocolate", "Treasure Under the Sea", "Bowling", "Golf")
+private val proper = setOf("Earth", "T-Rex", "Christmas", "Easter", "Diwali", "Valentine", "Lunar", "New", "Year", "Father")
 fun named(n: String): String {
-    val w = n.lowercase(); if (n == "Earth" || n == "T-Rex") return if (n == "Earth") n else "a $n"
-    if (n.startsWith("The ") || n == "Sunshine") return if (n == "Sunshine") "some sunshine" else w
-    val many = w.endsWith("s") && !w.endsWith("us") && !w.endsWith("ss") && !w.endsWith("ops")
-    return if (many) w else (if (w[0] in "aeiou" && !w.startsWith("uni")) "an " else "a ") + w
+    val w = n.split(" ").joinToString(" ") { if (it in proper) it else it.lowercase() }; if (n == "Earth" || n == "Father Christmas") return n
+    if (n == "Golf" || n == "Bowling") return "a game of $w"; if (n in some) return "some $w"
+    if (n.startsWith("The ")) return w
+    val many = w.endsWith("s") && !w.endsWith("us") && !w.endsWith("ss") && !w.endsWith("ops") || n in setOf("Peas in a Pod", "Clam and Pearl")
+    return if (many) w else (if (w[0].lowercaseChar() in "aeiou" && !w.startsWith("uni")) "an " else "a ") + w
 }
 
 fun picText(p: Pic) = buildString {

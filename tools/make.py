@@ -2,7 +2,7 @@
 import sys, os, re, importlib
 sys.path.insert(0,os.path.dirname(__file__)); sys.dont_write_bytecode=True
 from pics import P, ST
-for m in ("more_animals","more_worlds","more_things","more_places","more_learning","other_letters"):
+for m in ("more_animals","more_worlds","more_things","more_places","more_learning","other_letters","more_food","more_sport","more_sea","more_holidays"):
     if os.path.exists(os.path.join(os.path.dirname(__file__),m+".py")): importlib.import_module(m)
 ids=[p[0] for p in P]; assert len(ids)==len(set(ids)),[i for i in ids if ids.count(i)>1]
 for i,n,g_,lv,st,*w in P:
@@ -21,7 +21,8 @@ for n,ps in ST: o.append("#"+n); o+=["%s %s"%x for x in ps]
 open("app/src/main/assets/stickers.txt","w").write("\n".join(o)+"\n")
 # ---- the other languages: one file each, English and translation on a line
 here=os.path.dirname(os.path.abspath(__file__)); T={}; codes=None
-for f in ("app","names","steps1","steps2","steps3"):
+for f in ("app","names","steps1","steps2","steps3","new1","new2","new3"):
+    if not os.path.exists(os.path.join(here,"lang",f+".txt")): continue
     for ln in open(os.path.join(here,"lang",f+".txt"),encoding="utf-8"):
         c=ln.rstrip("\n").split("|")
         if ln[0]=="#" or not ln.strip(): continue

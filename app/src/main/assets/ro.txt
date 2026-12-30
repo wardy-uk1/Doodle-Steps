@@ -1636,3 +1636,335 @@ A wide floppy brim	Un bor lat și moale
 Straw lines	Liniile paiului
 Rocket Ship>The nose	Vârful
 Lines	Linii
+Pets	Animale de companie
+Jungle and Safari	Junglă și safari
+Under the Sea	Sub mare
+People and Jobs	Oameni și meserii
+Monsters and Robots	Monștri și roboți
+Food	Mâncare
+Sports	Sporturi
+Music	Muzică
+Toys and Games	Jucării și jocuri
+Famous Places	Locuri celebre
+Holidays	Sărbători
+Faces	Fețe
+Patterns	Modele
+3D Drawing	Desen 3D
+Pizza	Pizza
+Pizza Slice	Felie de pizza
+Burger	Burger
+Hot Dog	Hot dog
+Banana	Banană
+Pineapple	Ananas
+Orange	Portocală
+Orange Slices	Felii de portocală
+Watermelon	Pepene verde
+Grapes	Struguri
+Lemon	Lămâie
+Cheese	Brânză
+Fried Egg	Ou ochi
+Pancakes	Clătite
+Waffle	Gofră
+Ice Lolly	Înghețată pe băț
+Cookie	Fursec
+Sushi	Sushi
+Spaghetti	Spaghete
+Popcorn	Popcorn
+Sandwich	Sandviș
+Toast	Pâine prăjită
+Peas in a Pod	Mazăre în păstaie
+Sweetcorn	Porumb
+Broccoli	Broccoli
+Hot Chocolate	Ciocolată caldă
+Football	Minge de fotbal
+Football Goal	Poartă de fotbal
+Football Boot	Gheată de fotbal
+Football Shirt	Tricou de fotbal
+Trophy	Trofeu
+Medal	Medalie
+Tennis Racket	Rachetă de tenis
+Basketball	Minge de baschet
+Basketball Hoop	Coș de baschet
+Rugby Ball	Minge de rugby
+Cricket Bat	Bâtă de crichet
+Golf	Golf
+Skateboard	Skateboard
+Roller Skate	Patină cu rotile
+Swimmer	Înotător
+Surfboard	Placă de surf
+Kayak	Caiac
+Skier	Schior
+Ice Skate	Patină de gheață
+Bowling	Bowling
+Target	Țintă
+Boxing Gloves	Mănuși de box
+Dumbbell	Ganteră
+Gymnast	Gimnastă
+Goalkeeper	Portar
+Clownfish	Pește-clovn
+Seahorse	Căluț de mare
+Starfish	Stea de mare
+Stingray	Pisică de mare
+Coral	Coral
+Diver	Scafandru
+Sunken Ship	Corabie scufundată
+Lobster	Homar
+Narwhal	Narval
+Squid	Calmar
+Eel	Țipar
+Pufferfish	Pește-balon
+Clam and Pearl	Scoică și perlă
+Sea Otter	Vidră de mare
+Seal	Focă
+Shrimp	Crevetă
+Treasure Under the Sea	Comoară sub mare
+Sea Turtle	Broască țestoasă de mare
+Angler Fish	Pește-undițar
+Hermit Crab	Crab pustnic
+Sea Castle	Castel marin
+Jumping Dolphins	Delfini care sar
+Message in a Bottle	Mesaj în sticlă
+Father Christmas	Moș Crăciun
+Reindeer	Ren
+Snowman	Om de zăpadă
+Christmas Tree	Brad de Crăciun
+Christmas Stocking	Șosetă de Crăciun
+Bauble	Glob de Crăciun
+Elf	Elf
+Gingerbread Man	Omuleț de turtă dulce
+Candy Cane	Acadea baston
+Christmas Cracker	Pocnitoare de Crăciun
+Sleigh	Sanie
+Angel	Înger
+Jingle Bells	Clopoței
+Robin	Măcăleandru
+Easter Bunny	Iepuraș de Paște
+Easter Egg	Ou de Paște
+Easter Basket	Coș de Paște
+Hatching Chick	Pui care iese din ou
+Spooky Pumpkin	Dovleac de Halloween
+Trick or Treat Bag	Pungă de Halloween
+Friendly Bat	Liliac prietenos
+Fireworks	Artificii
+Birthday Party	Petrecere de ziua mea
+Party Hat	Coif de petrecere
+Valentine Heart	Inimă de Valentine's Day
+Diwali Lamp	Lampă de Diwali
+Lunar New Year Lantern	Felinar de Anul Nou Lunar
+The crust	Coaja
+Round toppings	Felii rotunde
+Little leaves	Frunzulițe
+Two long sides	Două laturi lungi
+Melted cheese	Brânză topită
+The top bun	Chifla de sus
+The salad	Salata
+The burger	Carnea
+The bottom bun	Chifla de jos
+Seeds on top	Semințe deasupra
+The sausage	Cârnatul
+The bun	Chifla
+Wavy sauce	Sos ondulat
+A long curve	O curbă lungă
+Leaves in the middle	Frunze la mijloc
+Leaves each side	Frunze pe laterale
+Criss-cross lines	Linii încrucișate
+Little dots	Puncte mici
+Two circles	Două cercuri
+Half a slice	O jumătate de felie
+More lines	Mai multe linii
+Juice drops	Picături de suc
+A big half circle	Un semicerc mare
+The rind	Coaja
+The top row	Rândul de sus
+The middle rows	Rândurile din mijloc
+A big leaf	O frunză mare
+A silly sour face	O față acră și haioasă
+Round holes	Găuri rotunde
+A little mouse	Un șoricel
+A wobbly white	Un albuș ondulat
+The yolk	Gălbenușul
+The pan	Tigaia
+The top pancake	Clătita de sus
+More pancakes	Mai multe clătite
+Butter	Unt
+Dripping syrup	Sirop care curge
+Berries	Fructe de pădure
+A square with round corners	Un pătrat cu colțuri rotunde
+Lines down	Linii în jos
+Lines across	Linii de-a latul
+A strawberry	O căpșună
+The stick	Bățul
+Drips	Picături
+A round cookie	Un fursec rotund
+Chocolate chips	Bucățele de ciocolată
+Crumbs	Firimituri
+The rice	Orezul
+A rice block	Un bloc de orez
+Fish on top	Pește deasupra
+Fish stripes	Dungile peștelui
+Chopsticks	Bețișoare
+A pile of spaghetti	O grămadă de spaghete
+Curly lines	Linii răsucite
+Two meatballs	Două chifteluțe
+A fork	O furculiță
+Fluffy popcorn	Popcorn pufos
+Flying popcorn	Popcorn zburător
+The top bread	Pâinea de sus
+Wavy salad	Salată ondulată
+Cheese and tomato	Brânză și roșii
+The bottom bread	Pâinea de jos
+The bread	Pâinea
+A pat of butter	O bucată de unt
+The pod	Păstaia
+Five peas	Cinci boabe de mazăre
+A curly stalk	O codiță răsucită
+Two big leaves	Două frunze mari
+Rows of corn	Rânduri de boabe
+A fluffy top	Un vârf pufos
+Two little branches	Două crenguțe
+Fluffy curves	Curbe pufoase
+The mug	Cana
+A pentagon in the middle	Un pentagon la mijloc
+Five straight lines	Cinci linii drepte
+Join the lines	Unește liniile
+Lines to the edge	Linii până la margine
+The goal posts	Stâlpii porții
+The net at the back	Plasa din spate
+Net lines	Liniile plasei
+The ball	Mingea
+Golf>The ball	Mingea
+Tennis Racket>The ball	Mingea
+Cricket Bat>The ball	Mingea
+The top of the boot	Partea de sus a ghetei
+Studs	Crampoanele
+Laces	Șireturile
+Three stripes	Trei dungi
+The sleeves	Mânecile
+The collar	Gulerul
+Two handles	Două mânere
+A round medal	O medalie rotundă
+A smaller circle	Un cerc mai mic
+A big oval	Un oval mare
+A cross in the middle	O cruce la mijloc
+Two side curves	Două curbe pe laterale
+Bounce lines	Linii de săritură
+The small square	Pătratul mic
+The hoop	Inelul
+The net	Plasa
+A pointy oval	Un oval ascuțit
+Two stripes	Două dungi
+The bat	Bâta
+Handle stripes	Dungi pe mâner
+The wicket	Poarta de crichet
+A hill	Un deal
+The golf club	Crosa de golf
+Four wheels	Patru roți
+Whoosh lines	Linii de viteză
+The boot	Gheata
+A swimming cap	O cască de înot
+Goggles	Ochelarii
+Two arms up	Două brațe în sus
+A long board	O placă lungă
+The boat	Barca
+The person	Persoana
+The paddle	Vâsla
+Arms and poles	Brațele și bețele
+Two skis	Două schiuri
+The blade	Lama
+Fluffy top	Partea de sus pufoasă
+Three pins	Trei popice
+Two stripes on each	Câte două dungi
+Three holes	Trei găuri
+Smaller circles	Cercuri mai mici
+An arrow	O săgeată
+The left glove	Mănușa stângă
+The left thumb	Degetul mare stâng
+The right glove	Mănușa dreaptă
+The right thumb	Degetul mare drept
+Two cuffs	Două manșete
+The bar	Bara
+Two big weights	Două greutăți mari
+Two small weights	Două greutăți mici
+Handle lines	Liniile mânerului
+Hair in a bun	Păr prins în coc
+The splits	Șpagatul
+A long ribbon	O panglică lungă
+Hair and a smile	Păr și un zâmbet
+Two arms out	Două brațe întinse
+Big gloves	Mănuși mari
+Three wavy stripes	Trei dungi ondulate
+Five round arms	Cinci brațe rotunde
+A wide flat body	Un corp lat și plat
+Fish friend	Un prieten peștișor
+The mask	Masca
+The air tank	Butelia de aer
+Legs and flippers	Picioarele și labele de înot
+A broken mast	Un catarg rupt
+A torn sail	O pânză ruptă
+A hole in the side	O gaură în lateral
+Tail stripes	Dungile cozii
+Two big claws	Doi clești mari
+Little legs	Piciorușe
+A long horn	Un corn lung
+A pointy head	Un cap ascuțit
+Wavy arms	Brațe ondulate
+A long fin	O înotătoare lungă
+A tiny mouth	O gură micuță
+The top shell	Scoica de sus
+The bottom shell	Scoica de jos
+The pearl	Perla
+Arms and a shell	Brațele și o scoică
+Two feet	Două picioare
+Mouth and whiskers	Gura și mustățile
+A curled body	Un corp îndoit
+The shell	Carapacea
+A big round body	Un corp mare și rotund
+A light on a stalk	O lumină pe o antenă
+Two curved backs	Două spinări curbate
+Two tummies	Două burți
+Two noses	Două boturi
+A rolled up letter	O scrisoare rulată
+The hat	Căciula
+Fluffy trim	Marginea pufoasă
+Belt and buttons	Cureaua și nasturii
+Antlers	Coarnele
+Eyes and smile	Ochii și zâmbetul
+A carrot nose	Un nas din morcov
+A warm scarf	Un fular călduros
+Two stick arms	Două brațe din bețe
+Three buttons	Trei nasturi
+Three triangles	Trei triunghiuri
+Round baubles	Globuri rotunde
+Tinsel	Beteală
+Presents	Cadouri
+A candy cane	O acadea baston
+The cap	Căpăcelul
+A row of stars	Un șir de stele
+Holly	Frunze de ilice
+Pointy ears	Urechi ascuțite
+Two ends	Două capete
+Curved runners	Tălpi curbate
+A sack of presents	Un sac cu daruri
+A halo	O aureolă
+A long dress	O rochie lungă
+Another bell	Încă un clopoțel
+The rims	Marginile
+Two round clappers	Două limbi rotunde
+A red tummy	O burtă roșie
+A snowy branch	O creangă înzăpezită
+A tiny hat	O căciuliță
+Holding an egg	Ține un ou
+The egg	Oul
+Eggshell hat	O căciulă din coajă
+Triangle eyes	Ochi triunghiulari
+A spooky grin	Un rânjet înfricoșător
+A triangle nose	Un nas triunghiular
+A ghost	O fantomă
+A big burst	O explozie mare
+Two smaller bursts	Două explozii mai mici
+Trails	Dâre
+Three balloons	Trei baloane
+A tall cone	Un con înalt
+Streamers	Serpentine
+A smaller heart	O inimă mai mică
+A wide round body	Un corp lat și rotund

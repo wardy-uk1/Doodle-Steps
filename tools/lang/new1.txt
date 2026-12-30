@@ -1,0 +1,332 @@
+# Food, Sports, Under the Sea and Holidays, and the names of the newer groups.
+en|fr|es|de|it|pl|pt|ro|tr
+Pets|Animaux familiers|Mascotas|Haustiere|Animali domestici|Zwierzaki domowe|Animais de estimação|Animale de companie|Evcil hayvanlar
+Jungle and Safari|Jungle et safari|Selva y safari|Dschungel und Safari|Giungla e safari|Dżungla i safari|Selva e safari|Junglă și safari|Orman ve safari
+Under the Sea|Sous la mer|Bajo el mar|Unter Wasser|In fondo al mare|Pod wodą|No fundo do mar|Sub mare|Denizin altı
+People and Jobs|Gens et métiers|Gente y oficios|Leute und Berufe|Persone e mestieri|Ludzie i zawody|Pessoas e profissões|Oameni și meserii|İnsanlar ve meslekler
+Monsters and Robots|Monstres et robots|Monstruos y robots|Monster und Roboter|Mostri e robot|Potwory i roboty|Monstros e robôs|Monștri și roboți|Canavarlar ve robotlar
+Food|Nourriture|Comida|Essen|Cibo|Jedzenie|Comida|Mâncare|Yiyecekler
+Sports|Sports|Deportes|Sport|Sport|Sport|Desportos|Sporturi|Spor
+Music|Musique|Música|Musik|Musica|Muzyka|Música|Muzică|Müzik
+Toys and Games|Jouets et jeux|Juguetes y juegos|Spielzeug und Spiele|Giochi e giocattoli|Zabawki i gry|Brinquedos e jogos|Jucării și jocuri|Oyuncaklar ve oyunlar
+Famous Places|Lieux célèbres|Lugares famosos|Berühmte Orte|Luoghi famosi|Słynne miejsca|Lugares famosos|Locuri celebre|Ünlü yerler
+Holidays|Fêtes|Fiestas|Feste|Feste|Święta|Festas|Sărbători|Bayramlar
+Faces|Visages|Caras|Gesichter|Facce|Buzie|Caras|Fețe|Yüzler
+Patterns|Motifs|Patrones|Muster|Motivi|Wzory|Padrões|Modele|Desenler
+3D Drawing|Dessin en 3D|Dibujo en 3D|3D-Zeichnen|Disegno 3D|Rysowanie 3D|Desenho em 3D|Desen 3D|3B çizim
+Pizza|Pizza|Pizza|Pizza|Pizza|Pizza|Piza|Pizza|Pizza
+Pizza Slice|Part de pizza|Porción de pizza|Pizzastück|Fetta di pizza|Kawałek pizzy|Fatia de piza|Felie de pizza|Pizza dilimi
+Burger|Hamburger|Hamburguesa|Burger|Hamburger|Burger|Hambúrguer|Burger|Hamburger
+Hot Dog|Hot-dog|Perrito caliente|Hotdog|Hot dog|Hot dog|Cachorro-quente|Hot dog|Sosisli sandviç
+Banana|Banane|Plátano|Banane|Banana|Banan|Banana|Banană|Muz
+Pineapple|Ananas|Piña|Ananas|Ananas|Ananas|Ananás|Ananas|Ananas
+Orange|Orange|Naranja|Orange|Arancia|Pomarańcza|Laranja|Portocală|Portakal
+Orange Slices|Tranches d'orange|Rodajas de naranja|Orangenscheiben|Fette d'arancia|Plasterki pomarańczy|Rodelas de laranja|Felii de portocală|Portakal dilimleri
+Watermelon|Pastèque|Sandía|Wassermelone|Anguria|Arbuz|Melancia|Pepene verde|Karpuz
+Grapes|Raisin|Uvas|Trauben|Uva|Winogrona|Uvas|Struguri|Üzüm
+Lemon|Citron|Limón|Zitrone|Limone|Cytryna|Limão|Lămâie|Limon
+Cheese|Fromage|Queso|Käse|Formaggio|Ser|Queijo|Brânză|Peynir
+Fried Egg|Œuf au plat|Huevo frito|Spiegelei|Uovo fritto|Jajko sadzone|Ovo estrelado|Ou ochi|Sahanda yumurta
+Pancakes|Pancakes|Tortitas|Pfannkuchen|Pancake|Naleśniki|Panquecas|Clătite|Pankek
+Waffle|Gaufre|Gofre|Waffel|Waffle|Gofr|Waffle|Gofră|Waffle
+Ice Lolly|Glace à l'eau|Polo|Eis am Stiel|Ghiacciolo|Lód na patyku|Gelado de gelo|Înghețată pe băț|Çubuk dondurma
+Cookie|Cookie|Galleta|Keks|Biscotto|Ciasteczko|Bolacha|Fursec|Kurabiye
+Sushi|Sushi|Sushi|Sushi|Sushi|Sushi|Sushi|Sushi|Suşi
+Spaghetti|Spaghetti|Espaguetis|Spaghetti|Spaghetti|Spaghetti|Esparguete|Spaghete|Spagetti
+Popcorn|Pop-corn|Palomitas|Popcorn|Popcorn|Popcorn|Pipocas|Popcorn|Patlamış mısır
+Sandwich|Sandwich|Sándwich|Sandwich|Tramezzino|Kanapka|Sanduíche|Sandviș|Sandviç
+Toast|Tartine grillée|Tostada|Toast|Pane tostato|Tost|Torrada|Pâine prăjită|Kızarmış ekmek
+Peas in a Pod|Petits pois|Guisantes|Erbsenschote|Piselli nel baccello|Groszek w strączku|Ervilhas na vagem|Mazăre în păstaie|Bezelye
+Sweetcorn|Maïs|Maíz|Mais|Mais|Kukurydza|Milho|Porumb|Mısır
+Broccoli|Brocoli|Brócoli|Brokkoli|Broccolo|Brokuł|Brócolos|Broccoli|Brokoli
+Hot Chocolate|Chocolat chaud|Chocolate caliente|Heiße Schokolade|Cioccolata calda|Gorąca czekolada|Chocolate quente|Ciocolată caldă|Sıcak çikolata
+Football|Ballon de foot|Balón de fútbol|Fußball|Pallone da calcio|Piłka nożna|Bola de futebol|Minge de fotbal|Futbol topu
+Football Goal|But de foot|Portería|Fußballtor|Porta da calcio|Bramka|Baliza|Poartă de fotbal|Futbol kalesi
+Football Boot|Chaussure de foot|Bota de fútbol|Fußballschuh|Scarpa da calcio|But piłkarski|Chuteira|Gheată de fotbal|Krampon
+Football Shirt|Maillot de foot|Camiseta de fútbol|Fußballtrikot|Maglia da calcio|Koszulka piłkarska|Camisola de futebol|Tricou de fotbal|Futbol forması
+Trophy|Trophée|Trofeo|Pokal|Coppa|Puchar|Troféu|Trofeu|Kupa
+Medal|Médaille|Medalla|Medaille|Medaglia|Medal|Medalha|Medalie|Madalya
+Tennis Racket|Raquette de tennis|Raqueta de tenis|Tennisschläger|Racchetta da tennis|Rakieta tenisowa|Raquete de ténis|Rachetă de tenis|Tenis raketi
+Basketball|Ballon de basket|Balón de baloncesto|Basketball|Palla da basket|Piłka do koszykówki|Bola de basquetebol|Minge de baschet|Basketbol topu
+Basketball Hoop|Panier de basket|Canasta|Basketballkorb|Canestro|Kosz do koszykówki|Cesto de basquetebol|Coș de baschet|Basketbol potası
+Rugby Ball|Ballon de rugby|Balón de rugby|Rugbyball|Palla da rugby|Piłka do rugby|Bola de râguebi|Minge de rugby|Ragbi topu
+Cricket Bat|Batte de cricket|Bate de críquet|Kricketschläger|Mazza da cricket|Kij do krykieta|Taco de críquete|Bâtă de crichet|Kriket sopası
+Golf|Golf|Golf|Golf|Golf|Golf|Golfe|Golf|Golf
+Skateboard|Skateboard|Monopatín|Skateboard|Skateboard|Deskorolka|Skate|Skateboard|Kaykay
+Roller Skate|Patin à roulettes|Patín de ruedas|Rollschuh|Pattino a rotelle|Wrotka|Patim de rodas|Patină cu rotile|Paten
+Swimmer|Nageur|Nadador|Schwimmer|Nuotatore|Pływak|Nadador|Înotător|Yüzücü
+Surfboard|Planche de surf|Tabla de surf|Surfbrett|Tavola da surf|Deska surfingowa|Prancha de surf|Placă de surf|Sörf tahtası
+Kayak|Kayak|Kayak|Kajak|Kayak|Kajak|Caiaque|Caiac|Kano
+Skier|Skieur|Esquiador|Skifahrer|Sciatore|Narciarz|Esquiador|Schior|Kayakçı
+Ice Skate|Patin à glace|Patín de hielo|Schlittschuh|Pattino da ghiaccio|Łyżwa|Patim de gelo|Patină de gheață|Buz pateni
+Bowling|Bowling|Bolos|Bowling|Bowling|Kręgle|Bowling|Bowling|Bovling
+Target|Cible|Diana|Zielscheibe|Bersaglio|Tarcza|Alvo|Țintă|Hedef tahtası
+Boxing Gloves|Gants de boxe|Guantes de boxeo|Boxhandschuhe|Guantoni da boxe|Rękawice bokserskie|Luvas de boxe|Mănuși de box|Boks eldivenleri
+Dumbbell|Haltère|Pesa|Hantel|Manubrio|Hantla|Haltere|Ganteră|Dambıl
+Gymnast|Gymnaste|Gimnasta|Turnerin|Ginnasta|Gimnastyczka|Ginasta|Gimnastă|Jimnastikçi
+Goalkeeper|Gardien de but|Portero|Torwart|Portiere|Bramkarz|Guarda-redes|Portar|Kaleci
+Clownfish|Poisson-clown|Pez payaso|Clownfisch|Pesce pagliaccio|Błazenek|Peixe-palhaço|Pește-clovn|Palyaço balığı
+Seahorse|Hippocampe|Caballito de mar|Seepferdchen|Cavalluccio marino|Konik morski|Cavalo-marinho|Căluț de mare|Denizatı
+Starfish|Étoile de mer|Estrella de mar|Seestern|Stella marina|Rozgwiazda|Estrela-do-mar|Stea de mare|Denizyıldızı
+Stingray|Raie|Raya|Rochen|Razza|Płaszczka|Raia|Pisică de mare|Vatoz
+Coral|Corail|Coral|Koralle|Corallo|Koralowiec|Coral|Coral|Mercan
+Diver|Plongeur|Buzo|Taucher|Subacqueo|Nurek|Mergulhador|Scafandru|Dalgıç
+Sunken Ship|Épave|Barco hundido|Gesunkenes Schiff|Nave affondata|Zatopiony statek|Navio afundado|Corabie scufundată|Batık gemi
+Lobster|Homard|Langosta|Hummer|Aragosta|Homar|Lagosta|Homar|Istakoz
+Narwhal|Narval|Narval|Narwal|Narvalo|Narwal|Narval|Narval|Denizgergedanı
+Squid|Calamar|Calamar|Tintenfisch|Calamaro|Kałamarnica|Lula|Calmar|Kalamar
+Eel|Anguille|Anguila|Aal|Anguilla|Węgorz|Enguia|Țipar|Yılan balığı
+Pufferfish|Poisson-globe|Pez globo|Kugelfisch|Pesce palla|Rozdymka|Peixe-balão|Pește-balon|Balon balığı
+Clam and Pearl|Coquillage et perle|Almeja y perla|Muschel mit Perle|Conchiglia e perla|Muszla z perłą|Concha e pérola|Scoică și perlă|İstiridye ve inci
+Sea Otter|Loutre de mer|Nutria marina|Seeotter|Lontra marina|Wydra morska|Lontra-marinha|Vidră de mare|Deniz samuru
+Seal|Phoque|Foca|Robbe|Foca|Foka|Foca|Focă|Fok
+Shrimp|Crevette|Gamba|Garnele|Gambero|Krewetka|Camarão|Crevetă|Karides
+Treasure Under the Sea|Trésor sous la mer|Tesoro bajo el mar|Schatz im Meer|Tesoro in fondo al mare|Skarb na dnie morza|Tesouro no fundo do mar|Comoară sub mare|Deniz altındaki hazine
+Sea Turtle|Tortue de mer|Tortuga marina|Meeresschildkröte|Tartaruga marina|Żółw morski|Tartaruga-marinha|Broască țestoasă de mare|Deniz kaplumbağası
+Angler Fish|Baudroie|Pez linterna|Anglerfisch|Rana pescatrice|Żabnica|Peixe-pescador|Pește-undițar|Fener balığı
+Hermit Crab|Bernard-l'ermite|Cangrejo ermitaño|Einsiedlerkrebs|Paguro|Krab pustelnik|Caranguejo-eremita|Crab pustnic|Keşiş yengeci
+Sea Castle|Château sous-marin|Castillo marino|Meeresschloss|Castello marino|Morski zamek|Castelo do mar|Castel marin|Deniz kalesi
+Jumping Dolphins|Dauphins qui sautent|Delfines saltando|Springende Delfine|Delfini che saltano|Skaczące delfiny|Golfinhos a saltar|Delfini care sar|Zıplayan yunuslar
+Message in a Bottle|Message dans une bouteille|Mensaje en una botella|Flaschenpost|Messaggio in bottiglia|List w butelce|Mensagem numa garrafa|Mesaj în sticlă|Şişedeki mektup
+Father Christmas|Père Noël|Papá Noel|Weihnachtsmann|Babbo Natale|Święty Mikołaj|Pai Natal|Moș Crăciun|Noel Baba
+Reindeer|Renne|Reno|Rentier|Renna|Renifer|Rena|Ren|Ren geyiği
+Snowman|Bonhomme de neige|Muñeco de nieve|Schneemann|Pupazzo di neve|Bałwan|Boneco de neve|Om de zăpadă|Kardan adam
+Christmas Tree|Sapin de Noël|Árbol de Navidad|Weihnachtsbaum|Albero di Natale|Choinka|Árvore de Natal|Brad de Crăciun|Noel ağacı
+Christmas Stocking|Chaussette de Noël|Calcetín de Navidad|Weihnachtsstrumpf|Calza di Natale|Świąteczna skarpeta|Meia de Natal|Șosetă de Crăciun|Noel çorabı
+Bauble|Boule de Noël|Bola de Navidad|Christbaumkugel|Pallina di Natale|Bombka|Bola de Natal|Glob de Crăciun|Noel topu
+Elf|Lutin|Duende|Elf|Elfo|Elf|Duende|Elf|Elf
+Gingerbread Man|Bonhomme en pain d'épices|Muñeco de jengibre|Lebkuchenmann|Omino di pan di zenzero|Piernikowy ludzik|Boneco de gengibre|Omuleț de turtă dulce|Zencefilli kurabiye adam
+Candy Cane|Sucre d'orge|Bastón de caramelo|Zuckerstange|Bastoncino di zucchero|Cukrowa laska|Bengala doce|Acadea baston|Baston şeker
+Christmas Cracker|Cracker de Noël|Sorpresa de Navidad|Knallbonbon|Petardo di Natale|Świąteczny cukierek z niespodzianką|Surpresa de Natal|Pocnitoare de Crăciun|Noel patlangacı
+Sleigh|Traîneau|Trineo|Schlitten|Slitta|Sanie|Trenó|Sanie|Kızak
+Angel|Ange|Ángel|Engel|Angelo|Anioł|Anjo|Înger|Melek
+Jingle Bells|Clochettes|Cascabeles|Glöckchen|Campanelle|Dzwoneczki|Sininhos|Clopoței|Çıngıraklar
+Robin|Rouge-gorge|Petirrojo|Rotkehlchen|Pettirosso|Rudzik|Pisco|Măcăleandru|Kızılgerdan
+Easter Bunny|Lapin de Pâques|Conejo de Pascua|Osterhase|Coniglietto pasquale|Zajączek wielkanocny|Coelho da Páscoa|Iepuraș de Paște|Paskalya tavşanı
+Easter Egg|Œuf de Pâques|Huevo de Pascua|Osterei|Uovo di Pasqua|Pisanka|Ovo da Páscoa|Ou de Paște|Paskalya yumurtası
+Easter Basket|Panier de Pâques|Cesta de Pascua|Osterkorb|Cestino di Pasqua|Koszyk wielkanocny|Cesto da Páscoa|Coș de Paște|Paskalya sepeti
+Hatching Chick|Poussin qui éclot|Pollito naciendo|Schlüpfendes Küken|Pulcino che nasce|Wykluwający się kurczak|Pintainho a nascer|Pui care iese din ou|Yumurtadan çıkan civciv
+Spooky Pumpkin|Citrouille d'Halloween|Calabaza de Halloween|Gruselkürbis|Zucca di Halloween|Straszna dynia|Abóbora assustadora|Dovleac de Halloween|Korkunç bal kabağı
+Trick or Treat Bag|Sac de bonbons|Bolsa de Halloween|Halloween-Tüte|Sacchetto di Halloween|Torba na cukierki|Saco de Halloween|Pungă de Halloween|Şeker torbası
+Friendly Bat|Gentille chauve-souris|Murciélago simpático|Nette Fledermaus|Pipistrello simpatico|Miły nietoperz|Morcego simpático|Liliac prietenos|Sevimli yarasa
+Fireworks|Feu d'artifice|Fuegos artificiales|Feuerwerk|Fuochi d'artificio|Fajerwerki|Fogo de artifício|Artificii|Havai fişekler
+Birthday Party|Fête d'anniversaire|Fiesta de cumpleaños|Geburtstagsfeier|Festa di compleanno|Przyjęcie urodzinowe|Festa de anos|Petrecere de ziua mea|Doğum günü partisi
+Party Hat|Chapeau de fête|Gorro de fiesta|Partyhut|Cappellino da festa|Czapeczka urodzinowa|Chapéu de festa|Coif de petrecere|Parti şapkası
+Valentine Heart|Cœur de Saint-Valentin|Corazón de San Valentín|Valentinsherz|Cuore di San Valentino|Walentynkowe serce|Coração de São Valentim|Inimă de Valentine's Day|Sevgililer Günü kalbi
+Diwali Lamp|Lampe de Diwali|Lámpara de Diwali|Diwali-Lampe|Lampada di Diwali|Lampka na Diwali|Lâmpada de Diwali|Lampă de Diwali|Diwali lambası
+Lunar New Year Lantern|Lanterne du Nouvel An lunaire|Farolillo del Año Nuevo lunar|Laterne zum Mondneujahr|Lanterna del Capodanno lunare|Lampion na Nowy Rok księżycowy|Lanterna do Ano Novo Lunar|Felinar de Anul Nou Lunar|Ay Yeni Yılı feneri
+The crust|La croûte|La corteza|Der Rand|La crosta|Skórka|A crosta|Coaja|Kenarı
+Round toppings|Des garnitures rondes|Rodajas redondas|Runder Belag|Fettine rotonde|Okrągłe dodatki|Rodelas por cima|Felii rotunde|Yuvarlak malzemeler
+Little leaves|De petites feuilles|Hojas pequeñas|Kleine Blätter|Foglioline|Małe listki|Folhas pequenas|Frunzulițe|Küçük yapraklar
+Two long sides|Deux longs côtés|Dos lados largos|Zwei lange Seiten|Due lati lunghi|Dwa długie boki|Dois lados compridos|Două laturi lungi|İki uzun kenar
+Melted cheese|Du fromage fondu|Queso fundido|Geschmolzener Käse|Formaggio fuso|Stopiony ser|Queijo derretido|Brânză topită|Erimiş peynir
+The top bun|Le pain du haut|El pan de arriba|Das obere Brötchen|Il panino di sopra|Górna bułka|O pão de cima|Chifla de sus|Üst ekmek
+The salad|La salade|La lechuga|Der Salat|L'insalata|Sałata|A alface|Salata|Marul
+The burger|Le steak haché|La carne|Das Fleisch|La carne|Kotlet|A carne|Carnea|Köfte
+The bottom bun|Le pain du bas|El pan de abajo|Das untere Brötchen|Il panino di sotto|Dolna bułka|O pão de baixo|Chifla de jos|Alt ekmek
+Seeds on top|Des graines dessus|Semillas encima|Körner obendrauf|Semini sopra|Ziarenka na górze|Sementes em cima|Semințe deasupra|Üstünde susamlar
+The sausage|La saucisse|La salchicha|Das Würstchen|La salsiccia|Parówka|A salsicha|Cârnatul|Sosis
+The bun|Le pain|El pan|Das Brötchen|Il panino|Bułka|O pão|Chifla|Ekmek
+Wavy sauce|De la sauce en vagues|Salsa ondulada|Wellige Soße|Salsa a onde|Falisty sos|Molho às ondas|Sos ondulat|Dalgalı sos
+A long curve|Une longue courbe|Una curva larga|Ein langer Bogen|Una lunga curva|Długi łuk|Uma curva comprida|O curbă lungă|Uzun bir kavis
+Leaves in the middle|Les feuilles du milieu|Hojas en el centro|Blätter in der Mitte|Foglie al centro|Liście w środku|Folhas no meio|Frunze la mijloc|Ortadaki yapraklar
+Leaves each side|Des feuilles de chaque côté|Hojas a los lados|Blätter an den Seiten|Foglie ai lati|Liście po bokach|Folhas dos lados|Frunze pe laterale|Yanlarda yapraklar
+Criss-cross lines|Des lignes croisées|Líneas cruzadas|Gekreuzte Linien|Linee incrociate|Skrzyżowane linie|Linhas cruzadas|Linii încrucișate|Çapraz çizgiler
+Little dots|De petits points|Puntitos|Kleine Punkte|Puntini|Małe kropki|Pontinhos|Puncte mici|Küçük noktalar
+Two circles|Deux cercles|Dos círculos|Zwei Kreise|Due cerchi|Dwa koła|Dois círculos|Două cercuri|İki daire
+Half a slice|Une demi-tranche|Media rodaja|Eine halbe Scheibe|Mezza fetta|Pół plasterka|Meia rodela|O jumătate de felie|Yarım dilim
+More lines|Encore des lignes|Más líneas|Noch mehr Linien|Altre linee|Więcej linii|Mais linhas|Mai multe linii|Daha çok çizgi
+Juice drops|Des gouttes de jus|Gotas de zumo|Safttropfen|Gocce di succo|Krople soku|Gotas de sumo|Picături de suc|Meyve suyu damlaları
+A big half circle|Un grand demi-cercle|Un semicírculo grande|Ein großer Halbkreis|Un grande semicerchio|Duże półkole|Um semicírculo grande|Un semicerc mare|Büyük bir yarım daire
+The rind|L'écorce|La cáscara|Die Schale|La buccia|Skórka|A casca|Coaja|Kabuğu
+The top row|La rangée du haut|La fila de arriba|Die obere Reihe|La fila di sopra|Górny rząd|A fila de cima|Rândul de sus|Üst sıra
+The middle rows|Les rangées du milieu|Las filas del medio|Die mittleren Reihen|Le file di mezzo|Środkowe rzędy|As filas do meio|Rândurile din mijloc|Orta sıralar
+A big leaf|Une grande feuille|Una hoja grande|Ein großes Blatt|Una grande foglia|Duży liść|Uma folha grande|O frunză mare|Büyük bir yaprak
+A silly sour face|Une drôle de grimace|Una cara graciosa y agria|Ein lustiges saures Gesicht|Una buffa faccia aspra|Śmieszna kwaśna mina|Uma cara azeda e engraçada|O față acră și haioasă|Komik ekşi bir yüz
+Round holes|Des trous ronds|Agujeros redondos|Runde Löcher|Buchi rotondi|Okrągłe dziurki|Buracos redondos|Găuri rotunde|Yuvarlak delikler
+A little mouse|Une petite souris|Un ratoncito|Eine kleine Maus|Un topolino|Mała myszka|Um ratinho|Un șoricel|Küçük bir fare
+A wobbly white|Un blanc tout mou|Una clara ondulada|Wackeliges Eiweiß|Un bianco ondulato|Falujące białko|Uma clara ondulada|Un albuș ondulat|Dalgalı yumurta akı
+The yolk|Le jaune|La yema|Das Eigelb|Il tuorlo|Żółtko|A gema|Gălbenușul|Yumurta sarısı
+The pan|La poêle|La sartén|Die Pfanne|La padella|Patelnia|A frigideira|Tigaia|Tava
+The top pancake|Le pancake du dessus|La tortita de arriba|Der oberste Pfannkuchen|Il pancake in cima|Górny naleśnik|A panqueca de cima|Clătita de sus|Üstteki pankek
+More pancakes|Encore des pancakes|Más tortitas|Noch mehr Pfannkuchen|Altri pancake|Więcej naleśników|Mais panquecas|Mai multe clătite|Daha çok pankek
+Butter|Du beurre|Mantequilla|Butter|Il burro|Masło|Manteiga|Unt|Tereyağı
+Dripping syrup|Du sirop qui coule|Sirope que gotea|Tropfender Sirup|Sciroppo che cola|Spływający syrop|Xarope a escorrer|Sirop care curge|Akan şurup
+Berries|Des baies|Frutos rojos|Beeren|Frutti di bosco|Jagody|Frutos vermelhos|Fructe de pădure|Böğürtlenler
+A square with round corners|Un carré aux coins ronds|Un cuadrado con esquinas redondas|Ein Quadrat mit runden Ecken|Un quadrato con gli angoli tondi|Kwadrat z okrągłymi rogami|Um quadrado com cantos redondos|Un pătrat cu colțuri rotunde|Köşeleri yuvarlak bir kare
+Lines down|Des lignes de haut en bas|Líneas hacia abajo|Linien nach unten|Linee in giù|Linie w dół|Linhas para baixo|Linii în jos|Aşağı doğru çizgiler
+Lines across|Des lignes en travers|Líneas de lado a lado|Querlinien|Linee orizzontali|Linie w poprzek|Linhas de lado a lado|Linii de-a latul|Yana doğru çizgiler
+A strawberry|Une fraise|Una fresa|Eine Erdbeere|Una fragola|Truskawka|Um morango|O căpșună|Bir çilek
+The stick|Le bâton|El palo|Der Stiel|Il bastoncino|Patyk|O pau|Bățul|Çubuk
+Drips|Des gouttes|Gotas|Tropfen|Le gocce|Krople|Gotas|Picături|Damlalar
+A round cookie|Un cookie rond|Una galleta redonda|Ein runder Keks|Un biscotto rotondo|Okrągłe ciastko|Uma bolacha redonda|Un fursec rotund|Yuvarlak bir kurabiye
+Chocolate chips|Des pépites de chocolat|Trocitos de chocolate|Schokostücke|Gocce di cioccolato|Kawałki czekolady|Pepitas de chocolate|Bucățele de ciocolată|Çikolata parçaları
+Crumbs|Des miettes|Migas|Krümel|Le briciole|Okruszki|Migalhas|Firimituri|Kırıntılar
+The rice|Le riz|El arroz|Der Reis|Il riso|Ryż|O arroz|Orezul|Pirinç
+A rice block|Un bloc de riz|Un bloque de arroz|Ein Reisblock|Un blocco di riso|Bloczek ryżu|Um bloco de arroz|Un bloc de orez|Bir pirinç kalıbı
+Fish on top|Du poisson dessus|Pescado encima|Fisch obendrauf|Pesce sopra|Ryba na górze|Peixe em cima|Pește deasupra|Üstünde balık
+Fish stripes|Les rayures du poisson|Rayas del pescado|Fischstreifen|Le strisce del pesce|Paski na rybie|Riscas do peixe|Dungile peștelui|Balık çizgileri
+Chopsticks|Des baguettes|Palillos|Essstäbchen|Le bacchette|Pałeczki|Pauzinhos|Bețișoare|Yemek çubukları
+A pile of spaghetti|Un tas de spaghettis|Un montón de espaguetis|Ein Berg Spaghetti|Un mucchio di spaghetti|Góra spaghetti|Um monte de esparguete|O grămadă de spaghete|Bir yığın spagetti
+Curly lines|Des lignes qui ondulent|Líneas rizadas|Geringelte Linien|Linee arricciate|Zakręcone linie|Linhas enroladas|Linii răsucite|Kıvrık çizgiler
+Two meatballs|Deux boulettes de viande|Dos albóndigas|Zwei Fleischbällchen|Due polpette|Dwa klopsiki|Duas almôndegas|Două chifteluțe|İki köfte
+A fork|Une fourchette|Un tenedor|Eine Gabel|Una forchetta|Widelec|Um garfo|O furculiță|Bir çatal
+Fluffy popcorn|Du pop-corn tout léger|Palomitas esponjosas|Fluffiges Popcorn|Popcorn soffici|Puszysty popcorn|Pipocas fofas|Popcorn pufos|Pofuduk patlamış mısır
+Flying popcorn|Du pop-corn qui vole|Palomitas volando|Fliegendes Popcorn|Popcorn che volano|Latający popcorn|Pipocas a voar|Popcorn zburător|Uçan patlamış mısır
+The top bread|Le pain du dessus|El pan de encima|Das obere Brot|Il pane di sopra|Górny chleb|O pão de cima|Pâinea de sus|Üst ekmek dilimi
+Wavy salad|De la salade ondulée|Lechuga ondulada|Welliger Salat|Insalata ondulata|Falista sałata|Alface ondulada|Salată ondulată|Dalgalı marul
+Cheese and tomato|Du fromage et de la tomate|Queso y tomate|Käse und Tomate|Formaggio e pomodoro|Ser i pomidor|Queijo e tomate|Brânză și roșii|Peynir ve domates
+The bottom bread|Le pain du dessous|El pan de debajo|Das untere Brot|Il pane di sotto|Dolny chleb|O pão de baixo|Pâinea de jos|Alt ekmek dilimi
+The bread|Le pain|El pan|Das Brot|Il pane|Chleb|O pão|Pâinea|Ekmek
+A pat of butter|Un morceau de beurre|Un trozo de mantequilla|Ein Stück Butter|Un pezzetto di burro|Kawałek masła|Um pedaço de manteiga|O bucată de unt|Bir parça tereyağı
+The pod|La cosse|La vaina|Die Schote|Il baccello|Strączek|A vagem|Păstaia|Bezelye kabuğu
+Five peas|Cinq petits pois|Cinco guisantes|Fünf Erbsen|Cinque piselli|Pięć groszków|Cinco ervilhas|Cinci boabe de mazăre|Beş bezelye
+A curly stalk|Une tige en spirale|Un tallo rizado|Ein geringelter Stiel|Un gambo arricciato|Zakręcona łodyżka|Um pé enrolado|O codiță răsucită|Kıvrık bir sap
+Two big leaves|Deux grandes feuilles|Dos hojas grandes|Zwei große Blätter|Due grandi foglie|Dwa duże liście|Duas folhas grandes|Două frunze mari|İki büyük yaprak
+Rows of corn|Des rangées de maïs|Filas de maíz|Maisreihen|File di chicchi|Rzędy ziaren|Filas de milho|Rânduri de boabe|Mısır sıraları
+A fluffy top|Un dessus tout doux|Una copa esponjosa|Eine flauschige Krone|Una cima soffice|Puszysta góra|Um topo fofo|Un vârf pufos|Pofuduk bir tepe
+Two little branches|Deux petites branches|Dos ramitas|Zwei kleine Zweige|Due rametti|Dwie małe gałązki|Dois raminhos|Două crenguțe|İki küçük dal
+Fluffy curves|Des courbes toutes douces|Curvas esponjosas|Flauschige Bögen|Curve soffici|Puszyste łuki|Curvas fofas|Curbe pufoase|Yumuşak kavisler
+The mug|La tasse|La taza|Der Becher|La tazza|Kubek|A caneca|Cana|Kupa
+A pentagon in the middle|Un pentagone au milieu|Un pentágono en el centro|Ein Fünfeck in der Mitte|Un pentagono al centro|Pięciokąt w środku|Um pentágono no meio|Un pentagon la mijloc|Ortada bir beşgen
+Five straight lines|Cinq lignes droites|Cinco líneas rectas|Fünf gerade Linien|Cinque linee dritte|Pięć prostych linii|Cinco linhas direitas|Cinci linii drepte|Beş düz çizgi
+Join the lines|Relie les lignes|Une las líneas|Verbinde die Linien|Unisci le linee|Połącz linie|Une as linhas|Unește liniile|Çizgileri birleştir
+Lines to the edge|Des lignes jusqu'au bord|Líneas hasta el borde|Linien bis zum Rand|Linee fino al bordo|Linie do brzegu|Linhas até à borda|Linii până la margine|Kenara giden çizgiler
+The goal posts|Les poteaux du but|Los postes|Die Torpfosten|I pali della porta|Słupki bramki|Os postes da baliza|Stâlpii porții|Kale direkleri
+The net at the back|Le filet au fond|La red de atrás|Das Netz hinten|La rete dietro|Siatka z tyłu|A rede de trás|Plasa din spate|Arkadaki ağ
+Net lines|Les lignes du filet|Las líneas de la red|Netzlinien|Le linee della rete|Linie siatki|As linhas da rede|Liniile plasei|Ağ çizgileri
+The ball|Le ballon|La pelota|Der Ball|La palla|Piłka|A bola|Mingea|Top
+Golf,Tennis Racket,Cricket Bat>The ball|La balle|La pelota|Der Ball|La pallina|Piłeczka|A bola|Mingea|Top
+The top of the boot|Le dessus de la chaussure|La parte de arriba de la bota|Der obere Teil vom Schuh|La parte alta della scarpa|Góra buta|A parte de cima da bota|Partea de sus a ghetei|Ayakkabının üstü
+Studs|Les crampons|Los tacos|Stollen|I tacchetti|Korki|Os pitons|Crampoanele|Kramponlar
+Laces|Les lacets|Los cordones|Schnürsenkel|I lacci|Sznurówki|Os atacadores|Șireturile|Bağcıklar
+Three stripes|Trois bandes|Tres rayas|Drei Streifen|Tre strisce|Trzy paski|Três riscas|Trei dungi|Üç çizgi
+The sleeves|Les manches|Las mangas|Die Ärmel|Le maniche|Rękawy|As mangas|Mânecile|Kollar
+The collar|Le col|El cuello|Der Kragen|Il colletto|Kołnierz|A gola|Gulerul|Yaka
+Two handles|Deux anses|Dos asas|Zwei Henkel|Due manici|Dwa uchwyty|Duas pegas|Două mânere|İki kulp
+A round medal|Une médaille ronde|Una medalla redonda|Eine runde Medaille|Una medaglia rotonda|Okrągły medal|Uma medalha redonda|O medalie rotundă|Yuvarlak bir madalya
+A smaller circle|Un cercle plus petit|Un círculo más pequeño|Ein kleinerer Kreis|Un cerchio più piccolo|Mniejsze koło|Um círculo mais pequeno|Un cerc mai mic|Daha küçük bir daire
+A big oval|Un grand ovale|Un óvalo grande|Ein großes Oval|Un grande ovale|Duży owal|Uma oval grande|Un oval mare|Büyük bir oval
+A cross in the middle|Une croix au milieu|Una cruz en el centro|Ein Kreuz in der Mitte|Una croce al centro|Krzyżyk w środku|Uma cruz no meio|O cruce la mijloc|Ortada bir çarpı
+Two side curves|Deux courbes sur les côtés|Dos curvas a los lados|Zwei Bögen an den Seiten|Due curve ai lati|Dwa łuki po bokach|Duas curvas dos lados|Două curbe pe laterale|Yanlarda iki kavis
+Bounce lines|Des lignes de rebond|Líneas de bote|Hüpflinien|Linee del rimbalzo|Linie odbicia|Linhas de ressalto|Linii de săritură|Zıplama çizgileri
+The small square|Le petit carré|El cuadrado pequeño|Das kleine Quadrat|Il quadrato piccolo|Mały kwadrat|O quadrado pequeno|Pătratul mic|Küçük kare
+The hoop|L'anneau|El aro|Der Ring|L'anello|Obręcz|O aro|Inelul|Çember
+The net|Le filet|La red|Das Netz|La rete|Siatka|A rede|Plasa|Ağ
+A pointy oval|Un ovale pointu|Un óvalo puntiagudo|Ein spitzes Oval|Un ovale a punta|Spiczasty owal|Uma oval pontiaguda|Un oval ascuțit|Sivri bir oval
+Two stripes|Deux bandes|Dos rayas|Zwei Streifen|Due strisce|Dwa paski|Duas riscas|Două dungi|İki çizgi
+The bat|La batte|El bate|Der Schläger|La mazza|Kij|O taco|Bâta|Sopa
+Handle stripes|Les rayures du manche|Rayas del mango|Streifen am Griff|Strisce del manico|Paski na rączce|Riscas do cabo|Dungi pe mâner|Sap çizgileri
+The wicket|Le guichet|Los palos del wicket|Das Wicket|Il wicket|Bramka z palików|O wicket|Poarta de crichet|Kriket kalesi
+A hill|Une colline|Una colina|Ein Hügel|Una collina|Wzgórze|Uma colina|Un deal|Bir tepe
+The golf club|Le club de golf|El palo de golf|Der Golfschläger|La mazza da golf|Kij golfowy|O taco de golfe|Crosa de golf|Golf sopası
+Four wheels|Quatre roues|Cuatro ruedas|Vier Räder|Quattro ruote|Cztery kółka|Quatro rodas|Patru roți|Dört tekerlek
+Whoosh lines|Des traits de vitesse|Líneas de velocidad|Schnelle Linien|Linee di velocità|Linie pędu|Linhas de velocidade|Linii de viteză|Hız çizgileri
+The boot|La chaussure|La bota|Der Schuh|Lo scarpone|But|A bota|Gheata|Bot
+A swimming cap|Un bonnet de bain|Un gorro de natación|Eine Badekappe|Una cuffia da nuoto|Czepek pływacki|Uma touca de natação|O cască de înot|Bir yüzücü bonesi
+Goggles|Les lunettes|Las gafas|Die Schwimmbrille|Gli occhialini|Okularki|Os óculos|Ochelarii|Gözlükler
+Two arms up|Deux bras levés|Dos brazos arriba|Zwei Arme nach oben|Due braccia in su|Dwie ręce w górę|Dois braços para cima|Două brațe în sus|Yukarıda iki kol
+A long board|Une longue planche|Una tabla larga|Ein langes Brett|Una lunga tavola|Długa deska|Uma prancha comprida|O placă lungă|Uzun bir tahta
+The boat|Le bateau|La barca|Das Boot|La barca|Łódka|O barco|Barca|Tekne
+The person|La personne|La persona|Die Person|La persona|Człowiek|A pessoa|Persoana|Kişi
+The paddle|La pagaie|El remo|Das Paddel|La pagaia|Wiosło|A pagaia|Vâsla|Kürek
+Arms and poles|Les bras et les bâtons|Los brazos y los bastones|Arme und Stöcke|Braccia e bastoncini|Ręce i kijki|Os braços e os bastões|Brațele și bețele|Kollar ve batonlar
+Two skis|Deux skis|Dos esquís|Zwei Skier|Due sci|Dwie narty|Dois esquis|Două schiuri|İki kayak
+The blade|La lame|La cuchilla|Die Kufe|La lama|Ostrze|A lâmina|Lama|Bıçak kısmı
+Fluffy top|Le haut tout doux|Parte de arriba esponjosa|Oben flauschig|La parte alta soffice|Puszysta góra|Topo fofo|Partea de sus pufoasă|Pofuduk tepe
+Three pins|Trois quilles|Tres bolos|Drei Kegel|Tre birilli|Trzy kręgle|Três pinos|Trei popice|Üç lobut
+Two stripes on each|Deux rayures sur chacune|Dos rayas en cada uno|Je zwei Streifen|Due strisce su ognuno|Po dwa paski|Duas riscas em cada|Câte două dungi|Her birinde iki çizgi
+Three holes|Trois trous|Tres agujeros|Drei Löcher|Tre buchi|Trzy dziurki|Três buracos|Trei găuri|Üç delik
+Smaller circles|Des cercles plus petits|Círculos más pequeños|Kleinere Kreise|Cerchi più piccoli|Mniejsze koła|Círculos mais pequenos|Cercuri mai mici|Daha küçük daireler
+An arrow|Une flèche|Una flecha|Ein Pfeil|Una freccia|Strzała|Uma seta|O săgeată|Bir ok
+The left glove|Le gant gauche|El guante izquierdo|Der linke Handschuh|Il guantone sinistro|Lewa rękawica|A luva esquerda|Mănușa stângă|Sol eldiven
+The left thumb|Le pouce gauche|El pulgar izquierdo|Der linke Daumen|Il pollice sinistro|Lewy kciuk|O polegar esquerdo|Degetul mare stâng|Sol başparmak
+The right glove|Le gant droit|El guante derecho|Der rechte Handschuh|Il guantone destro|Prawa rękawica|A luva direita|Mănușa dreaptă|Sağ eldiven
+The right thumb|Le pouce droit|El pulgar derecho|Der rechte Daumen|Il pollice destro|Prawy kciuk|O polegar direito|Degetul mare drept|Sağ başparmak
+Two cuffs|Deux poignets|Dos puños|Zwei Bündchen|Due polsini|Dwa mankiety|Dois punhos|Două manșete|İki manşet
+The bar|La barre|La barra|Die Stange|La barra|Drążek|A barra|Bara|Çubuk
+Two big weights|Deux gros poids|Dos pesas grandes|Zwei große Gewichte|Due pesi grandi|Dwa duże ciężarki|Dois pesos grandes|Două greutăți mari|İki büyük ağırlık
+Two small weights|Deux petits poids|Dos pesas pequeñas|Zwei kleine Gewichte|Due pesi piccoli|Dwa małe ciężarki|Dois pesos pequenos|Două greutăți mici|İki küçük ağırlık
+Handle lines|Les lignes de la poignée|Líneas del mango|Linien am Griff|Linee del manico|Linie na uchwycie|Linhas da pega|Liniile mânerului|Tutma yeri çizgileri
+Hair in a bun|Les cheveux en chignon|El pelo en un moño|Haare mit Dutt|Capelli raccolti|Włosy w koku|Cabelo num carrapito|Păr prins în coc|Topuz yapılmış saç
+The splits|Le grand écart|La apertura de piernas|Der Spagat|La spaccata|Szpagat|A espargata|Șpagatul|Spagat
+A long ribbon|Un long ruban|Una cinta larga|Ein langes Band|Un lungo nastro|Długa wstążka|Uma fita comprida|O panglică lungă|Uzun bir kurdele
+Hair and a smile|Les cheveux et un sourire|El pelo y una sonrisa|Haare und ein Lächeln|Capelli e un sorriso|Włosy i uśmiech|Cabelo e um sorriso|Păr și un zâmbet|Saç ve bir gülümseme
+Two arms out|Deux bras écartés|Dos brazos abiertos|Zwei Arme zur Seite|Due braccia aperte|Dwie ręce na boki|Dois braços abertos|Două brațe întinse|Yana açık iki kol
+Big gloves|De gros gants|Guantes grandes|Große Handschuhe|Grandi guanti|Duże rękawice|Luvas grandes|Mănuși mari|Büyük eldivenler
+Three wavy stripes|Trois bandes ondulées|Tres rayas onduladas|Drei wellige Streifen|Tre strisce ondulate|Trzy faliste paski|Três riscas onduladas|Trei dungi ondulate|Üç dalgalı şerit
+Five round arms|Cinq bras arrondis|Cinco brazos redondos|Fünf runde Arme|Cinque braccia rotonde|Pięć okrągłych ramion|Cinco braços redondos|Cinci brațe rotunde|Beş yuvarlak kol
+A wide flat body|Un large corps plat|Un cuerpo ancho y plano|Ein breiter flacher Körper|Un corpo largo e piatto|Szerokie płaskie ciało|Um corpo largo e plano|Un corp lat și plat|Geniş yassı bir gövde
+Fish friend|Un ami poisson|Un pez amigo|Ein Fischfreund|Un pesce amico|Przyjaciółka rybka|Um peixe amigo|Un prieten peștișor|Balık arkadaş
+The mask|Le masque|La máscara|Die Maske|La maschera|Maska|A máscara|Masca|Maske
+The air tank|La bouteille d'air|La botella de aire|Die Sauerstoffflasche|La bombola|Butla z powietrzem|A garrafa de ar|Butelia de aer|Hava tüpü
+Legs and flippers|Les jambes et les palmes|Las piernas y las aletas|Beine und Flossen|Gambe e pinne|Nogi i płetwy|As pernas e as barbatanas|Picioarele și labele de înot|Bacaklar ve paletler
+A broken mast|Un mât cassé|Un mástil roto|Ein kaputter Mast|Un albero rotto|Złamany maszt|Um mastro partido|Un catarg rupt|Kırık bir direk
+A torn sail|Une voile déchirée|Una vela rota|Ein zerrissenes Segel|Una vela strappata|Podarty żagiel|Uma vela rasgada|O pânză ruptă|Yırtık bir yelken
+A hole in the side|Un trou sur le côté|Un agujero en el costado|Ein Loch in der Seite|Un buco nel fianco|Dziura w boku|Um buraco no lado|O gaură în lateral|Yanında bir delik
+Tail stripes|Les rayures de la queue|Rayas de la cola|Streifen am Schwanz|Strisce della coda|Paski na ogonie|Riscas da cauda|Dungile cozii|Kuyruk çizgileri
+Two big claws|Deux grosses pinces|Dos pinzas grandes|Zwei große Scheren|Due grandi chele|Dwa duże szczypce|Duas pinças grandes|Doi clești mari|İki büyük kıskaç
+Little legs|De petites pattes|Patitas|Kleine Beine|Zampette|Małe nóżki|Patinhas|Piciorușe|Küçük bacaklar
+A long horn|Une longue corne|Un cuerno largo|Ein langes Horn|Un lungo corno|Długi róg|Um corno comprido|Un corn lung|Uzun bir boynuz
+A pointy head|Une tête pointue|Una cabeza puntiaguda|Ein spitzer Kopf|Una testa a punta|Spiczasta głowa|Uma cabeça pontiaguda|Un cap ascuțit|Sivri bir baş
+Wavy arms|Des bras ondulés|Brazos ondulados|Wellige Arme|Braccia ondulate|Faliste ramiona|Braços ondulados|Brațe ondulate|Dalgalı kollar
+A long fin|Une longue nageoire|Una aleta larga|Eine lange Flosse|Una lunga pinna|Długa płetwa|Uma barbatana comprida|O înotătoare lungă|Uzun bir yüzgeç
+A tiny mouth|Une toute petite bouche|Una boca pequeñita|Ein winziger Mund|Una bocca piccolina|Malutka buzia|Uma boca pequenina|O gură micuță|Minicik bir ağız
+The top shell|La coquille du haut|La concha de arriba|Die obere Schale|Il guscio di sopra|Górna muszla|A concha de cima|Scoica de sus|Üst kabuk
+The bottom shell|La coquille du bas|La concha de abajo|Die untere Schale|Il guscio di sotto|Dolna muszla|A concha de baixo|Scoica de jos|Alt kabuk
+The pearl|La perle|La perla|Die Perle|La perla|Perła|A pérola|Perla|İnci
+Arms and a shell|Les bras et un coquillage|Los brazos y una concha|Arme und eine Muschel|Braccia e una conchiglia|Łapki i muszla|Os braços e uma concha|Brațele și o scoică|Kollar ve bir deniz kabuğu
+Two feet|Deux pieds|Dos pies|Zwei Füße|Due piedi|Dwie stopy|Dois pés|Două picioare|İki ayak
+Mouth and whiskers|La bouche et les moustaches|La boca y los bigotes|Mund und Schnurrhaare|Bocca e baffi|Pyszczek i wąsy|A boca e os bigodes|Gura și mustățile|Ağız ve bıyıklar
+A curled body|Un corps recourbé|Un cuerpo encorvado|Ein gebogener Körper|Un corpo arricciato|Zwinięte ciało|Um corpo enrolado|Un corp îndoit|Kıvrılmış bir gövde
+The shell|La carapace|El caparazón|Der Panzer|Il guscio|Skorupa|A carapaça|Carapacea|Kabuk
+A big round body|Un gros corps rond|Un cuerpo grande y redondo|Ein großer runder Körper|Un grande corpo rotondo|Duże okrągłe ciało|Um corpo grande e redondo|Un corp mare și rotund|Büyük yuvarlak bir gövde
+A light on a stalk|Une lumière au bout d'une tige|Una luz en una antena|Ein Licht an einem Stiel|Una luce su un'antenna|Światełko na wędce|Uma luz numa antena|O lumină pe o antenă|Sap ucunda bir ışık
+Two curved backs|Deux dos arrondis|Dos lomos curvos|Zwei runde Rücken|Due schiene curve|Dwa zaokrąglone grzbiety|Duas costas curvas|Două spinări curbate|İki kavisli sırt
+Two tummies|Deux ventres|Dos barrigas|Zwei Bäuche|Due pance|Dwa brzuchy|Duas barrigas|Două burți|İki karın
+Two noses|Deux nez|Dos hocicos|Zwei Schnauzen|Due musi|Dwa nosy|Dois narizes|Două boturi|İki burun
+A rolled up letter|Une lettre roulée|Una carta enrollada|Ein gerollter Brief|Una lettera arrotolata|Zwinięty list|Uma carta enrolada|O scrisoare rulată|Rulo bir mektup
+The hat|Le bonnet|El gorro|Die Mütze|Il cappello|Czapka|O gorro|Căciula|Şapka
+Fluffy trim|La bordure toute douce|El borde peludo|Der flauschige Rand|Il bordo di pelo|Puszysta obwódka|A borda fofa|Marginea pufoasă|Pofuduk kenar
+Belt and buttons|La ceinture et les boutons|El cinturón y los botones|Gürtel und Knöpfe|Cintura e bottoni|Pasek i guziki|O cinto e os botões|Cureaua și nasturii|Kemer ve düğmeler
+Antlers|Les bois|Las astas|Das Geweih|Le corna|Poroże|As hastes|Coarnele|Boynuzlar
+Eyes and smile|Les yeux et le sourire|Los ojos y la sonrisa|Augen und Lächeln|Occhi e sorriso|Oczy i uśmiech|Os olhos e o sorriso|Ochii și zâmbetul|Gözler ve gülümseme
+A carrot nose|Un nez en carotte|Una nariz de zanahoria|Eine Karottennase|Un naso di carota|Nos z marchewki|Um nariz de cenoura|Un nas din morcov|Havuç bir burun
+A warm scarf|Une écharpe bien chaude|Una bufanda calentita|Ein warmer Schal|Una sciarpa calda|Ciepły szalik|Um cachecol quentinho|Un fular călduros|Sıcacık bir atkı
+Two stick arms|Deux bras en bâtons|Dos brazos de palo|Zwei Arme aus Stöcken|Due braccia di rametti|Dwie ręce z patyków|Dois braços de paus|Două brațe din bețe|Çubuktan iki kol
+Three buttons|Trois boutons|Tres botones|Drei Knöpfe|Tre bottoni|Trzy guziki|Três botões|Trei nasturi|Üç düğme
+Three triangles|Trois triangles|Tres triángulos|Drei Dreiecke|Tre triangoli|Trzy trójkąty|Três triângulos|Trei triunghiuri|Üç üçgen
+Round baubles|Des boules rondes|Bolas redondas|Runde Kugeln|Palline rotonde|Okrągłe bombki|Bolas redondas|Globuri rotunde|Yuvarlak süsler
+Tinsel|Des guirlandes|Espumillón|Lametta|I festoni|Łańcuchy|Fitas brilhantes|Beteală|Simli süsler
+Presents|Des cadeaux|Regalos|Geschenke|I regali|Prezenty|Presentes|Cadouri|Hediyeler
+A candy cane|Un sucre d'orge|Un bastón de caramelo|Eine Zuckerstange|Un bastoncino di zucchero|Cukrowa laska|Uma bengala doce|O acadea baston|Bir baston şeker
+The cap|Le capuchon|La tapita|Die Kappe|Il cappuccio|Nasadka|A tampinha|Căpăcelul|Başlık
+A row of stars|Une rangée d'étoiles|Una fila de estrellas|Eine Reihe Sterne|Una fila di stelle|Rząd gwiazdek|Uma fila de estrelas|Un șir de stele|Bir sıra yıldız
+Holly|Du houx|Acebo|Stechpalme|L'agrifoglio|Ostrokrzew|Azevinho|Frunze de ilice|Çoban püskülü
+Pointy ears|Des oreilles pointues|Orejas puntiagudas|Spitze Ohren|Orecchie a punta|Spiczaste uszy|Orelhas pontiagudas|Urechi ascuțite|Sivri kulaklar
+Two ends|Deux bouts|Dos puntas|Zwei Enden|Due estremità|Dwa końce|Duas pontas|Două capete|İki uç
+Curved runners|Des patins courbés|Patines curvos|Gebogene Kufen|Pattini curvi|Wygięte płozy|Patins curvos|Tălpi curbate|Kavisli kızak ayakları
+A sack of presents|Un sac de cadeaux|Un saco de regalos|Ein Sack voller Geschenke|Un sacco di regali|Worek prezentów|Um saco de presentes|Un sac cu daruri|Bir çuval hediye
+A halo|Une auréole|Una aureola|Ein Heiligenschein|Un'aureola|Aureola|Uma auréola|O aureolă|Bir hale
+A long dress|Une longue robe|Un vestido largo|Ein langes Kleid|Un vestito lungo|Długa sukienka|Um vestido comprido|O rochie lungă|Uzun bir elbise
+Another bell|Encore une cloche|Otra campana|Noch eine Glocke|Un'altra campana|Drugi dzwonek|Outro sino|Încă un clopoțel|Bir çan daha
+The rims|Les bords|Los bordes|Die Ränder|I bordi|Brzegi|As bordas|Marginile|Kenarlar
+Two round clappers|Deux battants ronds|Dos badajos redondos|Zwei runde Klöppel|Due battagli rotondi|Dwa okrągłe serca dzwonków|Dois badalos redondos|Două limbi rotunde|İki yuvarlak tokmak
+A red tummy|Un ventre rouge|Una barriga roja|Ein roter Bauch|Una pancia rossa|Czerwony brzuszek|Uma barriga vermelha|O burtă roșie|Kırmızı bir karın
+A snowy branch|Une branche enneigée|Una rama nevada|Ein verschneiter Ast|Un ramo innevato|Zaśnieżona gałąź|Um ramo com neve|O creangă înzăpezită|Karlı bir dal
+A tiny hat|Un tout petit chapeau|Un gorrito|Ein winziger Hut|Un cappellino|Malutka czapeczka|Um chapeuzinho|O căciuliță|Minicik bir şapka
+Holding an egg|Il tient un œuf|Sujeta un huevo|Er hält ein Ei|Tiene un uovo|Trzyma jajko|Segura um ovo|Ține un ou|Yumurta tutuyor
+The egg|L'œuf|El huevo|Das Ei|L'uovo|Jajko|O ovo|Oul|Yumurta
+Eggshell hat|Un chapeau en coquille|Un gorro de cáscara|Ein Hut aus Eierschale|Un cappello di guscio|Czapka ze skorupki|Um chapéu de casca|O căciulă din coajă|Yumurta kabuğundan şapka
+Triangle eyes|Des yeux en triangle|Ojos triangulares|Dreiecksaugen|Occhi a triangolo|Trójkątne oczy|Olhos em triângulo|Ochi triunghiulari|Üçgen gözler
+A spooky grin|Un sourire effrayant|Una sonrisa de miedo|Ein gruseliges Grinsen|Un ghigno spaventoso|Straszny uśmiech|Um sorriso assustador|Un rânjet înfricoșător|Korkunç bir sırıtış
+A triangle nose|Un nez en triangle|Una nariz triangular|Eine Dreiecksnase|Un naso a triangolo|Trójkątny nos|Um nariz em triângulo|Un nas triunghiular|Üçgen bir burun
+A ghost|Un fantôme|Un fantasma|Ein Gespenst|Un fantasma|Duszek|Um fantasma|O fantomă|Bir hayalet
+A big burst|Une grande explosion|Una gran explosión|Eine große Explosion|Una grande esplosione|Duży wybuch|Uma grande explosão|O explozie mare|Büyük bir patlama
+Two smaller bursts|Deux explosions plus petites|Dos explosiones más pequeñas|Zwei kleinere Explosionen|Due esplosioni più piccole|Dwa mniejsze wybuchy|Duas explosões mais pequenas|Două explozii mai mici|Daha küçük iki patlama
+Trails|Des traînées|Estelas|Spuren|Le scie|Smugi|Rastos|Dâre|İzler
+Three balloons|Trois ballons|Tres globos|Drei Ballons|Tre palloncini|Trzy balony|Três balões|Trei baloane|Üç balon
+A tall cone|Un grand cône|Un cono alto|Ein hoher Kegel|Un cono alto|Wysoki stożek|Um cone alto|Un con înalt|Uzun bir koni
+Streamers|Des serpentins|Serpentinas|Luftschlangen|Le stelle filanti|Serpentyny|Serpentinas|Serpentine|Kıvrım kıvrım şeritler
+A smaller heart|Un cœur plus petit|Un corazón más pequeño|Ein kleineres Herz|Un cuore più piccolo|Mniejsze serce|Um coração mais pequeno|O inimă mai mică|Daha küçük bir kalp
+A wide round body|Un large corps rond|Un cuerpo ancho y redondo|Ein breiter runder Körper|Un corpo largo e rotondo|Szeroki okrągły kształt|Um corpo largo e redondo|Un corp lat și rotund|Geniş yuvarlak bir gövde
