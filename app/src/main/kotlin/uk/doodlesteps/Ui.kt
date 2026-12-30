@@ -176,11 +176,21 @@ class App(val host: Host) {
     fun say(t: String) { if (voice) host.say(Lang.t(t)) }
     /** Says words that are already in the right language. */
     fun sayRaw(t: String) { if (voice) host.say(t) }
+    /** For the Hear it buttons and the listening game: always speaks, even with the voice switched off, and says why if it can't be heard. */
+    fun hear(t: String) { toldAt = -999999L; host.say(t); if (host.turnedDown) note("Turn the tablet's volume up.") }
+    private var toldAt = -999999L
+    /** Says so now and then, not at every step. */
+    fun noVoice() { if (host.now() - toldAt < 120_000L) return; toldAt = host.now(); note("No voice is working on this tablet. Ask a grown-up to press Voices in Grown-ups.") }
+    private var noted = ""; private var noteEnd = -9999L
+    private fun note(t: String) { noted = t; noteEnd = host.now() + 5000; host.invalidate(); host.later(5100) { host.invalidate() } }
+    fun swapVoice(again: () -> Unit) { voice = !voice; host.setFlag("voice", voice); if (voice) again() else host.hush() }
     private var ready = false
 
     fun size(w: Int, h: Int) { if (w <= 0 || h <= 0) return; scale = min(h / 800f, w / 1060f); W = w / scale; H = h / scale; ready = true; screen.refresh() }
     fun go(s: Screen) { host.hush(); screen.save(true); screen = s; if (ready) s.refresh(); s.shown(); if (s is Board && !host.getFlag("tip_zoom", false)) { host.setFlag("tip_zoom", true); s.tell("Two fingers zoom in and move the picture.") }; host.invalidate() }
-    fun draw(c: Canvas) { if (!ready) return; c.save(); c.scale(scale, scale); screen.draw(c); c.restore() }
+    fun draw(c: Canvas) { if (!ready) return; c.save(); c.scale(scale, scale); screen.draw(c)
+        if (host.now() < noteEnd) { val r = RectF(W / 2 - 480, H - 170, W / 2 + 480, H - 96); kit.box(c, r, 20f, Pal.ink); kit.text(c, noted, r.centerX(), r.centerY(), 27f, Color.WHITE, true, maxW = r.width() - 50) }
+        c.restore() }
     private var penAt = -9999L; private val palms = HashSet<Int>()
     fun penNear() { penAt = host.now() }
     fun penRecent() = host.now() - penAt < 3000

@@ -2922,3 +2922,5 @@ Yes!	Da!
 Easier reading	Citire mai ușoară
 Off-white pages, with bigger, more spaced-out words.	Pagini crem, cu cuvinte mai mari și mai rare.
 Well done!	Bravo!
+Turn the tablet's volume up.	Dă volumul tabletei mai tare.
+No voice is working on this tablet. Ask a grown-up to press Voices in Grown-ups.	Nicio voce nu merge. Roagă un adult să apese Voci la Adulți.

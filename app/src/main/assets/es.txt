@@ -2922,3 +2922,5 @@ Yes!	¡Sí!
 Easier reading	Lectura más fácil
 Off-white pages, with bigger, more spaced-out words.	Páginas crema, con palabras más grandes y separadas.
 Well done!	¡Muy bien!
+Turn the tablet's volume up.	Sube el volumen de la tableta.
+No voice is working on this tablet. Ask a grown-up to press Voices in Grown-ups.	No funciona ninguna voz. Pide a un adulto que pulse Voces en Adultos.

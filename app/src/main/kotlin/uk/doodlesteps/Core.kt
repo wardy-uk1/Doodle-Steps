@@ -28,6 +28,10 @@ interface Host {
     fun hush()
     /** False when the tablet has no voice to use. */
     val hasVoice: Boolean
+    /** True until it has finished saying the last thing. */
+    val speaking: Boolean
+    /** True when the tablet's sound is right down. */
+    val turnedDown: Boolean
     /** Changes the language of the voice. hasVoice then says whether the tablet has one for it. */
     fun speakIn(code: String)
     /** Opens the tablet's own voice settings. False if they can't be opened. */

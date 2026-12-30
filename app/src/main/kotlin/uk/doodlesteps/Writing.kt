@@ -82,6 +82,10 @@ object Judge {
             if (sure) out.putAll(found) }
         return out
     }
+    /** The same, for saying: letter names come out right when they are capitals. */
+    fun aloud(ch: Char) = spoken(Lang.t(cue(ch)))
+    private fun spoken(s: String) = s.replace(Regex("^([bdpq]) ?: ")) { it.groupValues[1].uppercase() + ". " }.replace(Regex("(?<![\\p{L}'])c(?![\\p{L}'])"), "C")
+    fun aloud(r: Result): String { val t = r.tip?.let { Lang.t(it) } ?: ""; return Lang.t(r.good) + " " + if (r.back.isNotEmpty()) spoken(t) else if (r.tip?.startsWith("Next, close") == true) t.replace("a, d", "A, D").replace(Regex(" o(?=[ .])"), " O") else t }
     fun cue(ch: Char) = when (ch) { 'b' -> "b: tall line down first, then round to the right."; 'd' -> "d: start with a c, then go up tall."; 'p' -> "p: long line down first, then round to the right."; else -> "q: start with a c, then a long line down." }
 }
 
@@ -90,7 +94,7 @@ class WritingMenu(app: App) : Screen(app) {
     override fun shown() {}
     private fun pick(x0: Float, y: Float, w: Float, names: List<String>, on: Int, tap: (Int) -> Unit) = names.forEachIndexed { i, n -> btns.add(Btn(RectF(x0 + i * w, y, x0 + (i + 1) * w, y + 58), draw = { c, r, d -> if (i == 0) k.box(c, RectF(x0 - 5, y - 5, x0 + names.size * w + 5, y + 63), 18f, Pal.matDark); if (i == on || d) k.box(c, r, 14f, if (i == on) Color.WHITE else Pal.mat); k.text(c, n, r.centerX(), r.centerY(), 23f, if (i == on) Pal.ink else Color.WHITE, true, maxW = w - 16) }) { tap(i); refresh() }) }
     override fun layout() {
-        btns.add(plate(20f, 20f, 180f, 62f, "back", "Back") { back() }); val m = W / 2
+        btns.add(plate(20f, 20f, 180f, 62f, "back", "Back") { back() }); btns.add(plate(W - 200, 20f, 180f, 62f, if (app.voice) "voice" else "mute", if (app.voice) "Voice on" else "Voice off") { app.swapVoice { app.say("Writing") }; refresh() }); val m = W / 2
         pick(m - 530, 112f, 170f, listOf("Normal", "Joined"), if (app.joined) 1 else 0) { app.joined = it == 1 }
         pick(m - 140, 112f, 222f, listOf("Left hand", "Both hands", "Right hand"), app.hand) { app.hand = it }
         pick(m - 530, 200f, 170f, listOf("Age 5 to 7", "Age 7 to 9", "Age 9 to 11"), app.age) { app.age = it }
@@ -127,8 +131,9 @@ class LetterPage(app: App) : Scroller(app) {
 
 /** Letters that get mixed up: writing each one its own way, and two games. */
 class MixUps(app: App) : Screen(app) {
+    override fun shown() = app.say("Blue is the straight line. Orange is the round part.")
     override fun layout() {
-        btns.add(plate(20f, 20f, 180f, 62f, "back", "Back") { back() }); val g = 26f; val w = min(260f, (W - 80 - 3 * g) / 4); val x0 = (W - 4 * w - 3 * g) / 2
+        btns.add(plate(20f, 20f, 180f, 62f, "back", "Back") { back() }); btns.add(plate(W - 200, 20f, 180f, 62f, if (app.voice) "voice" else "mute", if (app.voice) "Voice on" else "Voice off") { app.swapVoice { shown() }; refresh() }); val g = 26f; val w = min(260f, (W - 80 - 3 * g) / 4); val x0 = (W - 4 * w - 3 * g) / 2
         "bdpq".forEachIndexed { i, ch -> val x = x0 + i * (w + g); btns.add(Btn(RectF(x, 116f, x + w, 416f), draw = { c, a, d -> c.save(); if (d) c.scale(.97f, .97f, a.centerX(), a.centerY()); k.sheet(c, a); two(c, k, ch, RectF(a.left + 20, a.top + 16, a.right - 20, a.bottom - 16)); c.restore() }) { app.go(Write(app, Write.Set("b and d", listOf("$ch") + "bdpq".filter { it != ch }.map { "$it" }, true)).also { it.from = { MixUps(app) } }) }) }
         val ears = app.words.starting('b').size > 3 && app.words.starting('d').size > 3; val l = ArrayList<Pair<String, () -> Unit>>(); if (ears) l.add("Listen and choose" to { app.go(Sort(app, true)) }); l.add("Find the letters" to { app.go(Sort(app, false)) }); if (app.words.mixed().size > 5) l.add("b and d words" to { app.go(Write(app, Write.Set("b and d words", app.words.mixed().shuffled())).also { it.from = { MixUps(app) } }) })
         val bw = min(356f, (W - 80 - 2 * g) / 3); val bx = (W - l.size * bw - (l.size - 1) * g) / 2
@@ -177,7 +182,7 @@ class Write(app: App, val set: Set) : Board(app, Doc().apply { layers.add(Layer(
     override val canDraw get() = result == null
     private val mix get() = set.letters && item.length == 1 && item[0] in "bdpq"
     override fun shown() { say() }
-    private fun say() { if (row == 0) { if (mix) app.sayRaw(Lang.t(Judge.cue(item[0]))) else app.sayRaw(item) } else if (row == 1) app.say("Now copy it underneath.") else app.say(if (set.letters) "Once more, as neatly as you can." else "Now write it from memory.") }
+    private fun say() { if (row == 0) { if (mix) app.sayRaw(Judge.aloud(item[0])) else app.sayRaw(item) } else if (row == 1) app.say("Now copy it underneath.") else app.say(if (set.letters) "Once more, as neatly as you can." else "Now write it from memory.") }
     override fun strokeBegan() { fresh = true; show = 0; past.add(intArrayOf(mv, pt)) }
     override fun strokeMoved(x: Float, y: Float) {
         if (row > 0) return; val a = x / P2D; val b = y / P2D; if (fresh) { px0 = a; py0 = b; fresh = false }; val n = max(1, (hypot(a - px0, b - py0) / 3).toInt()); val tol = max(9f, xh * .3f)
@@ -190,7 +195,7 @@ class Write(app: App, val set: Set) : Board(app, Doc().apply { layers.add(Layer(
     fun check() {
         val h = 188; val y0 = (base(row) - 1.75f * xh - 26).coerceAtLeast(0f); val b = Bitmap.createBitmap(Judge.BW, h, Bitmap.Config.ARGB_8888); val c = Canvas(b); c.translate(0f, -y0); c.scale(1 / P2D, 1 / P2D); c.drawBitmap(doc.layers[0].bmp, 0f, 0f, k.fill(Color.BLACK))
         val r = Judge.look(Judge.Band(h, base(row) - y0, xh, Judge.bits(b)), word, x0, text, set.letters); if (r == null) { tell("Write it on the yellow line first."); return }
-        result = r; if (row == 2 && r.stars > 1) app.host.setFlag("done_w_${set.title}_$item", true); app.sayRaw(Lang.t(r.good) + (r.tip?.let { " " + Lang.t(it) } ?: "")); refresh()
+        result = r; if (row == 2 && r.stars > 1) app.host.setFlag("done_w_${set.title}_$item", true); app.sayRaw(Judge.aloud(r).trim()); refresh()
     }
     private fun again() { result = null; val l = doc.layers[0]; doc.begin(l); val y0 = (194f * row + 4) * P2D; doc.touch(0f, y0, DW.toFloat(), y0 + 194 * P2D); val p = Paint(); p.xfermode = PorterDuffXfermode(PorterDuff.Mode.CLEAR); l.canvas.drawRect(0f, y0, DW.toFloat(), y0 + 194 * P2D, p); doc.commit(); past.add(intArrayOf(mv, pt)); refresh() }
     fun goOn() { result = null; if (row < 2) { row++; say() } else { at++; load(); fit(); say() }; refresh() }
@@ -199,7 +204,7 @@ class Write(app: App, val set: Set) : Board(app, Doc().apply { layers.add(Layer(
     private class Do(val icon: String, val label: String, val on: Boolean, val hot: Boolean, val f: () -> Unit)
     override fun layout() {
         val left = app.hand == 2; val sx = if (left) 14f else W - 148; btns.add(plate(sx, 20f, 60f, 60f, "back", null) { back() }); btns.add(plate(sx + 68, 20f, 60f, 60f, "home", null) { app.go(Home(app)) }); val l = ArrayList<Do>(); val r = result
-        if (r == null) { l.add(Do("undo", "Undo", doc.canUndo, false) { undo() }); l.add(Do("voice", "Hear it", true, false) { app.sayRaw(item) }); if (row == 0) l.add(Do("play", "Show me", true, true) { show = app.host.now(); tick() }) else if (row == 2 && !set.letters) l.add(Do("eye", "Peek", true, false) { peekAt = app.host.now(); redraw(); app.host.later(2600) { redraw() } })
+        if (r == null) { l.add(Do("undo", "Undo", doc.canUndo, false) { undo() }); l.add(Do("voice", "Hear it", true, false) { app.hear(if (mix) Judge.aloud(item[0]) else item) }); if (row == 0) l.add(Do("play", "Show me", true, true) { show = app.host.now(); tick() }) else if (row == 2 && !set.letters) l.add(Do("eye", "Peek", true, false) { peekAt = app.host.now(); redraw(); app.host.later(2600) { redraw() } })
             if (row > 0) l.add(Do("tick", "Check it", true, true) { check() }); l.add(Do("next", "Skip", true, false) { if (row == 0) { row = 2; goOn() } else goOn() }) }
         else { l.add(Do("undo", "Try again", true, r.stars < 2) { again() }); if (row == 2) l.add(Do("photo", "Keep it", true, false) { keep() }); l.add(Do("next", if (row == 2) "Next one" else "Go on", true, r.stars > 1) { goOn() }) }
         if (app.hand == 1) { val w = 160f; val x = W / 2 - (l.size * w + (l.size - 1) * 14) / 2; l.forEachIndexed { i, d -> btns.add(plate(x + i * (w + 14), H - 88, w, 68f, d.icon, d.label, d.on, d.hot, tap = d.f)) } }
@@ -248,16 +253,18 @@ class Sort(app: App, private val ears: Boolean) : Screen(app) {
     init { deal() }
     private fun deal() { hit.fill(false); bad = -1; if (!ears && !done) { do { for (i in 0..23) grid[i] = "bdpq"[rnd.nextInt(4)] } while (grid.count { it == want } !in 5..8) } }
     override fun shown() { ask() }
-    private fun ask() { if (done) app.say("Well done!") else if (ears) app.sayRaw(Lang.t(list[round].pic.name)) else app.sayRaw(Lang.t("Find every {0}.", "$want")) }
+    private fun ask() { if (done) app.say("Well done!") else if (ears) app.hear(Lang.t(list[round].pic.name)) else app.sayRaw(Lang.t("Find every {0}.", want.uppercase())) }
     private fun next() { round++; chosen = ' '; if (!done) deal(); refresh(); ask() }
-    private fun answer(ch: Char) { if (chosen != ' ') return; chosen = ch; if (ch == want) right++; app.sayRaw(if (ch == want) Lang.t("Yes!") else Lang.t(Judge.cue(want))); refresh(); val r = round; app.host.later(if (ch == want) 1100 else 3600) { if (app.screen === this && round == r) next() } }
+    private fun answer(ch: Char) { if (chosen != ' ') return; chosen = ch; if (ch == want) right++; app.hear(if (ch == want) Lang.t("Yes!") else Judge.aloud(want)); refresh(); val r = round; app.host.later(if (ch == want) 1100 else 3600) { moveOn(r, 12) } }
+    /** Lets it finish speaking before the next one. */
+    private fun moveOn(r: Int, goes: Int) { if (app.screen !== this || round != r) return; if (goes > 0 && app.host.speaking) app.host.later(400) { moveOn(r, goes - 1) } else next() }
     override fun layout() {
         btns.add(plate(20f, 20f, 180f, 62f, "back", "Back") { back() })
         if (done) { btns.add(plate(W / 2 - 308, H / 2 + 90, 300f, 68f, "redo", "Play again", true, true) { app.go(Sort(app, ears)) }); btns.add(plate(W / 2 + 8, H / 2 + 90, 300f, 68f, "next", "Pick another") { back() }); return }
         if (ears) { btns.add(plate(W - 200, 20f, 180f, 62f, "voice", "Hear it") { ask() }); for ((i, ch) in "bd".withIndex()) { val x = W / 2 + 60 + i * 250; val y = H / 2 - 150; btns.add(Btn(RectF(x, y, x + 226, y + 300), draw = { c, a, d -> if (chosen != ' ' && ch == want) { val o = RectF(a); o.inset(-10f, -10f); k.box(c, o, 16f, if (chosen == want) Pal.leaf else Color.rgb(0xE0, 0x20, 0x20)) }; c.save(); if (d) c.scale(.97f, .97f, a.centerX(), a.centerY()); k.sheet(c, a); MixUps.two(c, k, ch, RectF(a.left + 16, a.top + 16, a.right - 16, a.bottom - 16)); c.restore() }) { answer(ch) }) } }
         else for (i in 0..23) { val cw = min(150f, (W - 80) / 8); val x = W / 2 + (i % 8 - 4) * cw; val y = H / 2 - 230 + (i / 8) * 176; btns.add(Btn(RectF(x + 7, y, x + cw - 7, y + 162), draw = { c, a, d -> val miss = i == bad && app.host.now() - badAt < 1400; if (hit[i]) { val o = RectF(a); o.inset(-6f, -6f); k.box(c, o, 12f, Pal.leaf) } else if (miss) { val o = RectF(a); o.inset(-6f, -6f); k.box(c, o, 12f, Color.rgb(0xE0, 0x20, 0x20)) }; c.save(); if (d) c.scale(.96f, .96f, a.centerX(), a.centerY()); k.sheet(c, a); if (hit[i] || miss) MixUps.two(c, k, grid[i], RectF(a.left + 8, a.top + 6, a.right - 8, a.bottom - 6)) else WritingMenu.sample(app, k, c, "${grid[i]}", RectF(a.left + 8, a.top + 6, a.right - 8, a.bottom - 6)); c.restore() }) { press(i) }) }
     }
-    private fun press(i: Int) { if (hit[i]) return; if (grid[i] == want) { hit[i] = true; if (grid.indices.all { hit[it] || grid[it] != want }) { if (slips == 0) right++; slips = 0; app.say("Yes!"); val r = round; app.host.later(900) { if (app.screen === this && round == r) next() } } } else { slips++; bad = i; badAt = app.host.now(); app.sayRaw(Lang.t("That one is {0}.", "${grid[i]}")); app.host.later(1500) { redraw() } }; redraw() }
+    private fun press(i: Int) { if (hit[i]) return; if (grid[i] == want) { hit[i] = true; if (grid.indices.all { hit[it] || grid[it] != want }) { if (slips == 0) right++; slips = 0; app.say("Yes!"); val r = round; app.host.later(900) { if (app.screen === this && round == r) next() } } } else { slips++; bad = i; badAt = app.host.now(); app.sayRaw(Lang.t("That one is {0}.", grid[i].uppercase())); app.host.later(1500) { redraw() } }; redraw() }
     override fun draw(c: Canvas) {
         k.mat(c, W, H); if (done) { k.text(c, "Well done!", W / 2, H / 2 - 90, 64f, Color.WHITE, true); k.text(c, Lang.t("{0} right first time", "$right / $total"), W / 2, H / 2, 34f, Color.WHITE, raw = true); drawBtns(c); return }
         if (ears) { k.text(c, "Does it start with b or d?", W / 2, 50f, 38f, Color.WHITE, true, maxW = W - 440); val o = list[round]; val r = RectF(W / 2 - 540, H / 2 - 210, W / 2 + 10, H / 2 + 210); k.sheet(c, r); c.save(); c.translate(r.left + 15, r.top + 8); val s = (r.width() - 30) / PW * .86f; c.translate((r.width() - 30 - PW * s) / 2, 0f); c.scale(s, s); k.line(Pal.ink, 8f); for (st in o.pic.steps) for (p in st.paths) c.drawPath(p, k.p); c.restore()

@@ -2922,3 +2922,5 @@ Yes!	Evet!
 Easier reading	Kolay okuma
 Off-white pages, with bigger, more spaced-out words.	Krem rengi sayfalar, daha büyük ve aralıklı kelimeler.
 Well done!	Aferin!
+Turn the tablet's volume up.	Tabletin sesini aç.
+No voice is working on this tablet. Ask a grown-up to press Voices in Grown-ups.	Hiçbir ses çalışmıyor. Bir büyüğünden Yetişkinler'de Sesler'e basmasını iste.

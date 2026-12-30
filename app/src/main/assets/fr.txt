@@ -2922,3 +2922,5 @@ Yes!	Oui !
 Easier reading	Lecture facilitée
 Off-white pages, with bigger, more spaced-out words.	Pages crème, mots plus grands et plus espacés.
 Well done!	Bravo !
+Turn the tablet's volume up.	Monte le volume de la tablette.
+No voice is working on this tablet. Ask a grown-up to press Voices in Grown-ups.	Aucune voix ne marche ici. Demande à un adulte d'ouvrir Voix dans Adultes.

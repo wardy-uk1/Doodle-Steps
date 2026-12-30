@@ -2922,3 +2922,5 @@ Yes!	Sì!
 Easier reading	Lettura facilitata
 Off-white pages, with bigger, more spaced-out words.	Pagine color crema, parole più grandi e distanziate.
 Well done!	Bravissimo!
+Turn the tablet's volume up.	Alza il volume del tablet.
+No voice is working on this tablet. Ask a grown-up to press Voices in Grown-ups.	Nessuna voce funziona. Chiedi a un adulto di premere Voci in Adulti.

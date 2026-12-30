@@ -2922,3 +2922,5 @@ Yes!	Tak!
 Easier reading	Łatwiejsze czytanie
 Off-white pages, with bigger, more spaced-out words.	Kremowe strony, większe i luźniej ułożone słowa.
 Well done!	Brawo!
+Turn the tablet's volume up.	Zwiększ głośność tabletu.
+No voice is working on this tablet. Ask a grown-up to press Voices in Grown-ups.	Żaden głos nie działa. Poproś dorosłego, by nacisnął Głosy w ustawieniach.
