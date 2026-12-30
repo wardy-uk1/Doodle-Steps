@@ -2853,3 +2853,72 @@ Learning	Apprentissage
 On. Puzzles use sums and counting in 2s, 5s and 10s.	Activé. Calculs et comptage de 2 en 2, 5 en 5, 10 en 10.
 Off. Turn on for sums and times tables in the puzzles.	Désactivé. Active pour des calculs et des tables dans les jeux.
 Two fingers zoom in and move the picture.	Deux doigts pour zoomer et déplacer l'image.
+Writing	Écriture
+Normal	Script
+Joined	Attaché
+Left hand	Main gauche
+Right hand	Main droite
+Both hands	Les deux mains
+Age 5 to 7	5 à 7 ans
+Age 7 to 9	7 à 9 ans
+Age 9 to 11	9 à 11 ans
+Plain tails	Sans boucles
+Looped tails	Avec boucles
+b and d	b et d
+b and d words	Mots avec b et d
+Joins	Liaisons
+Sentences	Phrases
+My spellings	Ma dictée
+Pick a letter	Choisis une lettre
+Listen and choose	Écoute et choisis
+Find the letters	Trouve les lettres
+Blue is the straight line. Orange is the round part.	Bleu : le trait droit. Orange : le rond.
+Ask a grown-up to type in this week's spellings.	Demande à un adulte de taper les mots de la semaine.
+This week's spellings	Les mots de la semaine
+Put a comma or a new line between the words.	Sépare les mots par une virgule ou un retour à la ligne.
+Type in the words	Taper les mots
+Change the words	Changer les mots
+Start writing	Commencer à écrire
+Trace it, starting at the green dot	Repasse en partant du point vert
+Copy it underneath	Recopie dessous
+Now copy it underneath.	Maintenant, recopie dessous.
+Once more, as neatly as you can	Encore une fois, avec soin
+Once more, as neatly as you can.	Encore une fois, avec soin.
+Write it from memory	Écris-le de mémoire
+Now write it from memory.	Maintenant, écris-le de mémoire.
+Covered up. Write it from memory.	C'est caché. Écris-le de mémoire.
+Hear it	Écouter
+Check it	Vérifier
+Skip	Passer
+Try again	Réessayer
+Next one	Suivant
+Go on	Continuer
+Kept in My Pictures.	Gardé dans Mes dessins.
+Write it on the yellow line first.	Écris d'abord sur la ligne jaune.
+Look at the red one.	Regarde celle en rouge.
+Good try!	Bel essai !
+Go slowly, and look at each letter.	Va doucement et regarde chaque lettre.
+Your round letters are nicely closed.	Tes lettres rondes sont bien fermées.
+Your letters sit well on the line.	Tes lettres sont bien posées sur la ligne.
+Your letters are a good, even size.	Tes lettres sont de taille bien régulière.
+Your spacing is just right.	Tes espaces sont parfaits.
+Clear and easy to read!	Clair et facile à lire !
+Next, sit every letter on the line.	Ensuite, pose chaque lettre sur la ligne.
+Next, make small letters reach the middle line.	Ensuite, monte les petites lettres jusqu'à la ligne du milieu.
+Next, keep small letters under the middle line.	Ensuite, garde les petites lettres sous la ligne du milieu.
+Next, close up the round letters, like a, d and o.	Ensuite, ferme bien les lettres rondes : a, d, o.
+Next, leave a little more room.	Ensuite, laisse un peu plus d'espace.
+Next, keep the letters closer together.	Ensuite, rapproche les lettres.
+b: tall line down first, then round to the right.	b : d'abord le grand trait, puis le rond à droite.
+d: start with a c, then go up tall.	d : commence par un c, puis monte bien haut.
+p: long line down first, then round to the right.	p : d'abord le long trait, puis le rond à droite.
+q: start with a c, then a long line down.	q : commence par un c, puis un long trait vers le bas.
+Does it start with b or d?	Ça commence par b ou d ?
+Find every {0}	Trouve tous les {0}
+Find every {0}.	Trouve tous les {0}.
+That one is {0}.	Celle-ci, c'est {0}.
+Yes!	Oui !
+{0} right first time	{0} justes du premier coup
+Easier reading	Lecture facilitée
+Off-white pages, with bigger, more spaced-out words.	Pages crème, mots plus grands et plus espacés.
+Well done!	Bravo !

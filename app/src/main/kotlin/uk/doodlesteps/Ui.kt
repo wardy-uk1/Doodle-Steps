@@ -10,18 +10,22 @@ class Kit(val host: Host) {
     /** Only used by the tests, to find words that had to be squeezed. */
     var tight: ((String, Float) -> Unit)? = null
     val p = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG); private val r = RectF(); private val path = Path()
-    fun fill(col: Int): Paint { p.reset(); p.isAntiAlias = true; p.isFilterBitmap = true; p.color = col; return p }
+    /** Easier reading: off-white instead of white, and letters a little bigger and further apart. */
+    var easy = false; private val cream = LightingColorFilter(Color.rgb(0xFF, 0xF4, 0xDC), 0)
+    fun fill(col: Int): Paint { p.reset(); p.isAntiAlias = true; p.isFilterBitmap = true; p.color = col; if (easy && col == Color.WHITE) p.colorFilter = cream; return p }
     fun line(col: Int, w: Float): Paint { fill(col); p.style = Paint.Style.STROKE; p.strokeWidth = w; p.strokeCap = Paint.Cap.ROUND; p.strokeJoin = Paint.Join.ROUND; return p }
     fun text(c: Canvas, s: String, x: Float, y: Float, size: Float, col: Int = Pal.ink, bold: Boolean = false, align: Paint.Align = Paint.Align.CENTER, maxW: Float = 1000f, raw: Boolean = false) {
         val s = if (raw) s else Lang.t(s)
-        fill(col); p.typeface = if (bold) host.bold else host.font; p.textSize = size; p.textAlign = align
+        fill(col); p.typeface = if (bold) host.bold else host.font; p.textAlign = align; val size = if (easy && !raw1(s)) size * 1.08f else size; p.textSize = size; val wide = easy && !raw1(s); p.letterSpacing = if (wide) .06f else 0f; p.wordSpacing = if (wide) size * .16f else 0f
         val w = p.measureText(s); if (w > maxW) { p.textSize = size * maxW / w; tight?.invoke(s, maxW / w) }
         c.drawText(s, x, y + p.textSize * .34f, p)
     }
     /** White round the edge of a number, so it can be read over a line. */
     fun halo(c: Canvas, s: String, x: Float, y: Float, size: Float, bold: Boolean) { line(Color.WHITE, size * .32f); p.typeface = if (bold) host.bold else host.font; p.textSize = size; p.textAlign = Paint.Align.CENTER; c.drawText(s, x, y + size * .34f, p) }
+    /** Numbers in the puzzles have to fit where they are. */
+    private fun raw1(s: String) = s.none { it.isLetter() }
     fun wrap(c: Canvas, s: String, x: Float, y: Float, size: Float, w: Float, col: Int = Pal.ink, align: Paint.Align = Paint.Align.CENTER): Float {
-        fill(col); p.typeface = host.font; p.textSize = size; var line = ""; val lines = ArrayList<String>()
+        fill(col); p.typeface = host.font; p.textSize = if (easy) size * 1.2f else size; p.letterSpacing = if (easy) .06f else 0f; var line = ""; val lines = ArrayList<String>()
         for (t in Lang.t(s).split(" ")) { val n = if (line.isEmpty()) t else "$line $t"; if (p.measureText(n) > w) { lines.add(line); line = t } else line = n }
         lines.add(line); var yy = y; for (l in lines) { text(c, l, x, yy, size, col, false, align, raw = true); yy += size * 1.45f }; return yy
     }
@@ -148,7 +152,15 @@ class App(val host: Host) {
     init { val c = Lang.all.map { it.first }.firstOrNull { host.getFlag("lang_$it", false) } ?: "en"; Lang.load(host, c); host.speakIn(c) }
     fun setLang(c: String) { for ((k, _) in Lang.all) host.setFlag("lang_$k", k == c); Lang.load(host, c); shownPics = null; host.hush(); host.speakIn(c) }
     val stickers by lazy { parseStickers(host.asset("stickers.txt")) }
-    val shelf = Shelf(this); val puzzles by lazy { Puzzles(this) }
+    val shelf = Shelf(this); val puzzles by lazy { Puzzles(this) }; val words by lazy { Words(this) }
+    private fun flag(k: String, d: Boolean) = host.getFlag(k, d)
+    var joined = flag("write_joined", true); set(v) { field = v; host.setFlag("write_joined", v) }
+    var loops = flag("write_loops", false); set(v) { field = v; host.setFlag("write_loops", v) }
+    /** 0 left, 1 both, 2 right. Decides where the buttons go, so the writing hand is clear of them. */
+    var hand = if (flag("hand_left", false)) 0 else if (flag("hand_both", false)) 1 else 2; set(v) { field = v; host.setFlag("hand_left", v == 0); host.setFlag("hand_both", v == 1) }
+    var age = if (flag("age_young", false)) 0 else if (flag("age_old", false)) 2 else 1; set(v) { field = v; host.setFlag("age_young", v == 0); host.setFlag("age_old", v == 2) }
+    var easy = flag("easy", false); set(v) { field = v; host.setFlag("easy", v); kit.easy = v }
+    init { kit.easy = easy }
     /** Sums and times tables in the puzzles. */
     var learning = host.getFlag("learning", false)
     var screen: Screen = Home(this); private set
@@ -196,17 +208,18 @@ class Home(app: App) : Screen(app) {
         app.host.background { val a = Chooser.sample(app, Chooser.Kind.NUMBERS); val b = Chooser.sample(app, Chooser.Kind.DOTS); app.host.ui { art["colour"] = a; art["dots"] = b; redraw() } } }
     private val low get() = 118f + (H - 800) / 2; private val strip get() = RectF(40f, low + 446, W - 40, low + 446 + 200)
     override fun layout() {
-        val g = 26f; val w = min(330f, (W - 80 - 3 * g) / 4); val h = 410f; val x0 = (W - 4 * w - 3 * g) / 2; val y = low
+        val g = 20f; val w = min(300f, (W - 72 - 4 * g) / 5); val h = 410f; val x0 = (W - 5 * w - 4 * g) / 2; val y = low
         fun card(i: Int, tilt: Float, name: String, art: (Canvas, RectF) -> Unit, tap: () -> Unit) {
             val r = RectF(x0 + i * (w + g), y, x0 + i * (w + g) + w, y + h)
             btns.add(Btn(r, draw = { c, a, d -> c.save(); c.rotate(if (d) 0f else tilt, a.centerX(), a.centerY()); if (d) c.scale(.97f, .97f, a.centerX(), a.centerY())
-                k.sheet(c, a); art(c, RectF(a.left + 18, a.top + 24, a.right - 18, a.bottom - 100)); k.text(c, name, a.centerX(), a.bottom - 52, 38f, Pal.ink, true, maxW = a.width() - 34); c.restore() }, tap = tap))
+                k.sheet(c, a); art(c, RectF(a.left + 18, a.top + 24, a.right - 18, a.bottom - 100)); k.text(c, name, a.centerX(), a.bottom - 52, 34f, Pal.ink, true, maxW = a.width() - 26); c.restore() }, tap = tap))
         }
         fun shot(n: String): (Canvas, RectF) -> Unit = { c, a -> art[n]?.let { b -> val hh = a.width() * .75f; c.drawBitmap(b, null, RectF(a.left, a.centerY() - hh / 2, a.right, a.centerY() + hh / 2), k.fill(Color.WHITE)) } }
         card(0, -1.6f, "Trace", { c, a -> traceArt(c, a) }) { app.go(Picker(app)) }
         card(1, 1f, "Colour", shot("colour")) { app.go(Menu.colour(app)) }
         card(2, -.7f, "Puzzles", shot("dots")) { app.go(Menu.puzzles(app)) }
-        card(3, 1.3f, "Free Draw", { c, a -> drawArt(c, a) }) { app.go(Editor.blank(app)) }
+        card(3, .8f, "Writing", { c, a -> for (i in 0..2) WritingMenu.sample(app, k, c, listOf("abc", "bd", "the")[i], RectF(a.left, a.top + i * a.height() / 3, a.right, a.top + (i + 1) * a.height() / 3), if (i == 1) Pal.leaf else Pal.ink) }) { app.go(WritingMenu(app)) }
+        card(4, -1.2f, "Free Draw", { c, a -> drawArt(c, a) }) { app.go(Editor.blank(app)) }
         // the newest drawings, ready to carry on with
         val s = strip; btns.add(Btn(s, draw = { c, r, d -> k.box(c, r, 18f, if (d) Color.rgb(0x12, 0x47, 0x43) else Pal.matDark); val w1 = 200f; k.icon(c, "photo", r.left + w1 / 2, r.centerY() - 34, 46f, Color.WHITE); k.text(c, "My Pictures", r.left + w1 / 2, r.centerY() + 24, 30f, Color.WHITE, true, maxW = w1 - 24)
             if (looked && latest.isEmpty()) k.text(c, "Pictures you trace or draw are kept here for you.", r.left + w1 + (r.width() - w1) / 2, r.centerY(), 27f, Color.WHITE, maxW = r.width() - w1 - 40) }) { app.go(Gallery(app)) })
@@ -218,7 +231,7 @@ class Home(app: App) : Screen(app) {
         // shows what a press will change to: a finger while the pen is in use, a pen while fingers are
         btns.add(Btn(RectF(26f, 26f, 236f, 84f), draw = { c, r, d ->
             val s = RectF(r); s.offset(0f, 5f); k.box(c, s, 18f, Pal.matDark); val a = RectF(r); if (d) a.offset(0f, 3f); k.box(c, a, 18f, if (d) Pal.sun else Color.WHITE)
-            k.icon(c, if (app.fingers) "pen" else "finger", a.left + 40, a.centerY(), 42f, Pal.ink); k.text(c, if (app.fingers) "Use pen" else "Use finger", a.left + 74, a.centerY(), 24f, Pal.ink, true, Paint.Align.LEFT, 126f) }) {
+            k.icon(c, if (app.fingers) "pen" else "finger", a.left + 40, a.centerY(), 42f, Pal.ink); k.text(c, if (app.fingers) "Use pen" else "Use finger", a.left + 74, a.centerY(), 24f, Pal.ink, true, Paint.Align.LEFT, 112f) }) {
             app.fingers = !app.fingers; app.host.setFlag("fingers", app.fingers); announce(if (app.fingers) "You can draw with your finger now" else "Only the pen draws now") })
         btns.add(Btn(RectF(W - 380, 26f, W - 204, 80f), draw = { c, r, d -> k.box(c, r, 27f, if (d) Pal.sun else Pal.matDark); val col = if (d) Pal.ink else Color.WHITE; k.icon(c, "globe", r.left + 30, r.centerY(), 27f, col); k.text(c, Lang.name, r.left + 52, r.centerY(), 21f, col, true, Paint.Align.LEFT, r.width() - 72, raw = true) }) { choosing = true; refresh() })
         if (choosing) {
@@ -404,18 +417,19 @@ class GrownUps(app: App) : Screen(app) {
     override fun shown() { app.host.background { val n = app.shelf.photos().size; app.host.ui { photos = n; refresh() } } }
     override fun layout() {
         btns.add(plate(20f, 20f, 180f, 62f, "back", "Back") { back() }); val x = W / 2 - 380
-        fun switch(y: Float, title: String, about: () -> String, on: () -> Boolean, flip: () -> Unit) = btns.add(Btn(RectF(x, y, x + 760, y + 100), draw = { c, r, _ -> k.sheet(c, r); k.text(c, title, r.left + 28, r.top + 34, 27f, Pal.ink, true, Paint.Align.LEFT, 590f)
-            k.text(c, about(), r.left + 28, r.top + 70, 20f, Pal.grey, false, Paint.Align.LEFT, 590f)
+        fun switch(y: Float, title: String, about: () -> String, on: () -> Boolean, flip: () -> Unit) = btns.add(Btn(RectF(x, y, x + 760, y + 86), draw = { c, r, _ -> k.sheet(c, r); k.text(c, title, r.left + 28, r.top + 28, 26f, Pal.ink, true, Paint.Align.LEFT, 590f)
+            k.text(c, about(), r.left + 28, r.top + 61, 19f, Pal.grey, false, Paint.Align.LEFT, 590f)
             val s = RectF(r.right - 116, r.centerY() - 26, r.right - 24, r.centerY() + 26); k.box(c, s, 26f, if (on()) Pal.leaf else Color.rgb(0x9A, 0xA8, 0xB8)); c.drawCircle(if (on()) s.right - 26 else s.left + 26, s.centerY(), 21f, k.fill(Color.WHITE)) }, tap = flip))
-        switch(92f, "Draw with a finger", { "Turn on if the pen is lost or not working. Resting hands will leave marks." }, { app.fingers }) { app.fingers = !app.fingers; app.host.setFlag("fingers", app.fingers); redraw() }
-        switch(200f, "Copy drawings to Photos", { if (!app.keepCopies) "Off. Drawings are only kept inside this app." else if (app.shelf.copyFailed) "The last copy didn't work. The tablet may be full." else "Finished drawings are copied by themselves, ready to print or share." }, { app.keepCopies }) {
+        switch(88f, "Draw with a finger", { "Turn on if the pen is lost or not working. Resting hands will leave marks." }, { app.fingers }) { app.fingers = !app.fingers; app.host.setFlag("fingers", app.fingers); redraw() }
+        switch(180f, "Copy drawings to Photos", { if (!app.keepCopies) "Off. Drawings are only kept inside this app." else if (app.shelf.copyFailed) "The last copy didn't work. The tablet may be full." else "Finished drawings are copied by themselves, ready to print or share." }, { app.keepCopies }) {
             app.keepCopies = !app.keepCopies; app.host.setFlag("copies", app.keepCopies); note = if (app.keepCopies) "Copying drawings to Photos" else ""; redraw()
             if (app.keepCopies) app.shelf.catchUp { note = if (app.shelf.copyFailed) "" else "Finished drawings are in Photos, in the Doodle Steps folder."; redraw() } }
-        switch(632f, "Learning", { if (app.learning) "On. Puzzles use sums and counting in 2s, 5s and 10s." else "Off. Turn on for sums and times tables in the puzzles." }, { app.learning }) { app.learning = !app.learning; app.host.setFlag("learning", app.learning); redraw() }
-        btns.add(plate(x + 480, 328f, 256f, 62f, "bin", if (sure) "Yes, remove" else "Remove", photos > 0, hot = sure, paper = true) { if (!sure) { sure = true; note = "Press again to remove them for good."; refresh(); return@plate }; sure = false; app.shelf.deletePhotos(); photos = 0; note = "Photo tracings removed. Finished drawings are still in My Pictures."; refresh() })
-        btns.add(plate(x + 480, 436f, 256f, 62f, "voice", "Voices", paper = true) { if (!app.host.voiceSettings()) { note = "Open the tablet's settings and look for Text-to-speech."; redraw() } })
+        switch(548f, "Learning", { if (app.learning) "On. Puzzles use sums and counting in 2s, 5s and 10s." else "Off. Turn on for sums and times tables in the puzzles." }, { app.learning }) { app.learning = !app.learning; app.host.setFlag("learning", app.learning); redraw() }
+        switch(640f, "Easier reading", { "Off-white pages, with bigger, more spaced-out words." }, { app.easy }) { app.easy = !app.easy; refresh() }
+        btns.add(plate(x + 480, 285f, 256f, 58f, "bin", if (sure) "Yes, remove" else "Remove", photos > 0, hot = sure, paper = true) { if (!sure) { sure = true; note = "Press again to remove them for good."; refresh(); return@plate }; sure = false; app.shelf.deletePhotos(); photos = 0; note = "Photo tracings removed. Finished drawings are still in My Pictures."; refresh() })
+        btns.add(plate(x + 480, 377f, 256f, 58f, "voice", "Voices", paper = true) { if (!app.host.voiceSettings()) { note = "Open the tablet's settings and look for Text-to-speech."; redraw() } })
         val u = app.update
-        btns.add(plate(x + 480, 544f, 256f, 62f, "down", if (got >= 0) "$got%" else if (busy) "Checking" else if (u != null) Lang.t("Update to {0}", u.version) else "Check now", !busy, hot = u != null, paper = true) {
+        btns.add(plate(x + 480, 469f, 256f, 58f, "down", if (got >= 0) "$got%" else if (busy) "Checking" else if (u != null) Lang.t("Update to {0}", u.version) else "Check now", !busy, hot = u != null, paper = true) {
             busy = true; state = ""
             if (u == null) app.host.findUpdate { n, e -> busy = false; app.update = n; state = e ?: if (n == null) "You have the newest version." else ""; about = n; if (app.screen === this) refresh() }
             else { got = 0; app.host.install(u, { got = it; if (app.screen === this) refresh() }) { m -> busy = false; got = -1; state = m; about = u; if (app.screen === this) refresh() } }
@@ -423,9 +437,9 @@ class GrownUps(app: App) : Screen(app) {
     }
     override fun draw(c: Canvas) {
         k.mat(c, W, H); k.text(c, "Grown-ups", W / 2, 50f, 40f, Color.WHITE, true); val x = W / 2 - 380
-        k.sheet(c, RectF(x, 308f, x + 760, 408f)); k.text(c, "Remove photo tracings", x + 28, 342f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, if (photos == 0) "There are none in the Trace list." else if (photos == 1) "There is 1 in the Trace list." else Lang.t("There are {0} in the Trace list.", "$photos"), x + 28, 378f, 20f, Pal.grey, false, Paint.Align.LEFT, 440f)
-        k.sheet(c, RectF(x, 416f, x + 760, 516f)); k.text(c, Lang.t("Voice: {0}", Lang.name), x + 28, 450f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f, raw = true); k.text(c, if (app.host.hasVoice) "Ready. Steps are read out loud." else "Not on this tablet yet. Press to add it.", x + 28, 486f, 20f, Pal.grey, false, Paint.Align.LEFT, 440f)
-        k.sheet(c, RectF(x, 524f, x + 760, 624f)); k.text(c, Lang.t("App version {0}", app.host.version), x + 28, 558f, 27f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, if (got >= 0) "Downloading the update." else if (state.isNotEmpty() && about === app.update) state else if (app.update != null) "A new version is ready." else "New versions appear here.", x + 28, 594f, 20f, Pal.grey, false, Paint.Align.LEFT, 440f)
-        k.text(c, note, W / 2, 751f, 20f, Color.WHITE, true, maxW = 760f); k.text(c, "This app never sends drawings or photos anywhere. It only goes online to look for updates.", W / 2, H - 21, 19f, Color.WHITE, maxW = W - 60); drawBtns(c)
+        k.sheet(c, RectF(x, 272f, x + 760, 358f)); k.text(c, "Remove photo tracings", x + 28, 300f, 26f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, if (photos == 0) "There are none in the Trace list." else if (photos == 1) "There is 1 in the Trace list." else Lang.t("There are {0} in the Trace list.", "$photos"), x + 28, 333f, 19f, Pal.grey, false, Paint.Align.LEFT, 440f)
+        k.sheet(c, RectF(x, 364f, x + 760, 450f)); k.text(c, Lang.t("Voice: {0}", Lang.name), x + 28, 392f, 26f, Pal.ink, true, Paint.Align.LEFT, 430f, raw = true); k.text(c, if (app.host.hasVoice) "Ready. Steps are read out loud." else "Not on this tablet yet. Press to add it.", x + 28, 425f, 19f, Pal.grey, false, Paint.Align.LEFT, 440f)
+        k.sheet(c, RectF(x, 456f, x + 760, 542f)); k.text(c, Lang.t("App version {0}", app.host.version), x + 28, 484f, 26f, Pal.ink, true, Paint.Align.LEFT, 430f); k.text(c, if (got >= 0) "Downloading the update." else if (state.isNotEmpty() && about === app.update) state else if (app.update != null) "A new version is ready." else "New versions appear here.", x + 28, 517f, 19f, Pal.grey, false, Paint.Align.LEFT, 440f)
+        k.text(c, note, W / 2, 746f, 20f, Color.WHITE, true, maxW = 760f); k.text(c, "This app never sends drawings or photos anywhere. It only goes online to look for updates.", W / 2, H - 21, 19f, Color.WHITE, maxW = W - 60); drawBtns(c)
     }
 }

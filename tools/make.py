@@ -29,7 +29,7 @@ for q in os.listdir("app/src/main/assets"):
 Q=[(p[0],p[1],p[2],p[3],[(a,[str(x) for x in b]) for a,b in p[4]]) for p in P]; print(len(by_numbers.build(Q,"app/src/main/assets")),"by numbers,",len(dots.build(Q,"app/src/main/assets")),"dot to dots")
 # ---- the other languages: one file each, English and translation on a line
 here=os.path.dirname(os.path.abspath(__file__)); T={}; codes=None
-for f in ("app","names","steps1","steps2","steps3","new1","new2","new3","new4","new5"):
+for f in ("app","names","steps1","steps2","steps3","new1","new2","new3","new4","new5","new6"):
     if not os.path.exists(os.path.join(here,"lang",f+".txt")): continue
     for ln in open(os.path.join(here,"lang",f+".txt"),encoding="utf-8"):
         c=ln.rstrip("\n").split("|")

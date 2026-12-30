@@ -21,6 +21,8 @@ interface Host {
     /** Puts a drawing in the tablet's Photos, replacing the last copy of the same one. Call in the background. */
     fun keep(id: String, png: File): Boolean
     fun leave()
+    /** Lets a grown-up type something in. */
+    fun askText(title: String, about: String, now: String, done: (String) -> Unit)
     /** Reads out loud with the tablet's own voice. */
     fun say(text: String)
     fun hush()
@@ -67,7 +69,7 @@ object Lang {
 
 object Pal {
     val mat = Color.rgb(0x1F, 0x6F, 0x68); val matDark = Color.rgb(0x17, 0x57, 0x52); val matLine = Color.argb(46, 255, 255, 255)
-    val ink = Color.rgb(0x1E, 0x2A, 0x4A); val paper = Color.WHITE; val shade = Color.argb(70, 0, 20, 20)
+    val ink = Color.rgb(0x1E, 0x2A, 0x4A); val paper = Color.WHITE; val rule = Color.rgb(0x7F, 0xB4, 0xC9); val shade = Color.argb(70, 0, 20, 20)
     val sun = Color.rgb(0xFF, 0xC9, 0x3C); val tomato = Color.rgb(0xD9, 0x3F, 0x2B); val leaf = Color.rgb(0x1F, 0x8A, 0x5B)
     val soft = Color.rgb(0xE3, 0xEE, 0xEC); val grey = Color.rgb(0x5B, 0x68, 0x78)
     val simple = intArrayOf(c(0x1E2A4A), c(0xE0392B), c(0xFF8A1F), c(0xFFC93C), c(0x7CC242), c(0x1F8A5B), c(0x39B7E8), c(0x2B62C9), c(0x8A56C9), c(0xF277AE), c(0x8A5A33), c(0xF2BE98), c(0x8E99A8), c(0xFFFFFF))

@@ -119,6 +119,12 @@ class MainActivity : Activity(), Host {
         for (i in listOf(Intent("com.android.settings.TTS_SETTINGS"), Intent(android.speech.tts.TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA))) try { startActivity(i); return true } catch (e: Exception) { android.util.Log.w("DoodleSteps", "voice settings", e) }
         return false
     }
+    override fun askText(title: String, about: String, now: String, done: (String) -> Unit) {
+        val e = android.widget.EditText(this); e.setText(now); e.setSelection(now.length); e.minLines = 5; e.maxLines = 9; e.gravity = android.view.Gravity.TOP
+        e.inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE or android.text.InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS
+        val pad = (20 * resources.displayMetrics.density).toInt(); val box = android.widget.FrameLayout(this); box.setPadding(pad, 0, pad, 0); box.addView(e)
+        android.app.AlertDialog.Builder(this).setTitle(title).setMessage(about).setView(box).setPositiveButton(Lang.t("Done")) { _, _ -> done(e.text.toString()) }.setNegativeButton(Lang.t("Back"), null).show()
+    }
     override fun say(text: String) { if (!ttsUp) { toSay = text; return }; if (!ttsReady) return; tts?.speak(text, android.speech.tts.TextToSpeech.QUEUE_FLUSH, null, "step") }
     override fun hush() { toSay = null; if (ttsReady) tts?.stop() }
     override fun leave() { moveTaskToBack(true) }

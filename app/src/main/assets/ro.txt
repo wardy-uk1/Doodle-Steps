@@ -2853,3 +2853,72 @@ Learning	Învățare
 On. Puzzles use sums and counting in 2s, 5s and 10s.	Pornit. Calcule și numărat din 2 în 2, 5 în 5 și 10 în 10.
 Off. Turn on for sums and times tables in the puzzles.	Oprit. Pornește pentru calcule și tabla înmulțirii în jocuri.
 Two fingers zoom in and move the picture.	Două degete măresc și mută desenul.
+Writing	Scriere
+Normal	De tipar
+Joined	Legată
+Left hand	Mâna stângă
+Right hand	Mâna dreaptă
+Both hands	Ambele mâini
+Age 5 to 7	5-7 ani
+Age 7 to 9	7-9 ani
+Age 9 to 11	9-11 ani
+Plain tails	Fără bucle
+Looped tails	Cu bucle
+b and d	b și d
+b and d words	Cuvinte cu b și d
+Joins	Legături
+Sentences	Propoziții
+My spellings	Dictarea mea
+Pick a letter	Alege o literă
+Listen and choose	Ascultă și alege
+Find the letters	Găsește literele
+Blue is the straight line. Orange is the round part.	Albastru este linia dreaptă. Portocaliu este partea rotundă.
+Ask a grown-up to type in this week's spellings.	Roagă un adult să scrie cuvintele săptămânii.
+This week's spellings	Cuvintele săptămânii
+Put a comma or a new line between the words.	Separă cuvintele prin virgulă sau rând nou.
+Type in the words	Scrie cuvintele
+Change the words	Schimbă cuvintele
+Start writing	Începe să scrii
+Trace it, starting at the green dot	Trasează, începând de la punctul verde
+Copy it underneath	Copiază dedesubt
+Now copy it underneath.	Acum copiază dedesubt.
+Once more, as neatly as you can	Încă o dată, cât poți de frumos
+Once more, as neatly as you can.	Încă o dată, cât poți de frumos.
+Write it from memory	Scrie din memorie
+Now write it from memory.	Acum scrie din memorie.
+Covered up. Write it from memory.	E acoperit. Scrie din memorie.
+Hear it	Ascultă
+Check it	Verifică
+Skip	Sari
+Try again	Mai încearcă
+Next one	Următorul
+Go on	Continuă
+Kept in My Pictures.	Păstrat în Desenele mele.
+Write it on the yellow line first.	Scrie mai întâi pe rândul galben.
+Look at the red one.	Uită-te la cea roșie.
+Good try!	Bună încercare!
+Go slowly, and look at each letter.	Scrie încet și uită-te la fiecare literă.
+Your round letters are nicely closed.	Literele rotunde sunt bine închise.
+Your letters sit well on the line.	Literele stau bine pe linie.
+Your letters are a good, even size.	Literele au mărime egală.
+Your spacing is just right.	Spațiile sunt exact cum trebuie.
+Clear and easy to read!	Clar și ușor de citit!
+Next, sit every letter on the line.	Acum așază fiecare literă pe linie.
+Next, make small letters reach the middle line.	Acum fă literele mici să ajungă la linia din mijloc.
+Next, keep small letters under the middle line.	Acum ține literele mici sub linia din mijloc.
+Next, close up the round letters, like a, d and o.	Acum închide literele rotunde, ca a, d și o.
+Next, leave a little more room.	Acum lasă puțin mai mult spațiu.
+Next, keep the letters closer together.	Acum apropie literele.
+b: tall line down first, then round to the right.	b: întâi linia înaltă în jos, apoi rotund la dreapta.
+d: start with a c, then go up tall.	d: începe cu un c, apoi urcă sus.
+p: long line down first, then round to the right.	p: întâi linia lungă în jos, apoi rotund la dreapta.
+q: start with a c, then a long line down.	q: începe cu un c, apoi o linie lungă în jos.
+Does it start with b or d?	Începe cu b sau cu d?
+Find every {0}	Găsește fiecare {0}
+Find every {0}.	Găsește fiecare {0}.
+That one is {0}.	Acela este {0}.
+Yes!	Da!
+{0} right first time	{0} corecte din prima
+Easier reading	Citire mai ușoară
+Off-white pages, with bigger, more spaced-out words.	Pagini crem, cu cuvinte mai mari și mai rare.
+Well done!	Bravo!

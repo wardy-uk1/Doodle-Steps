@@ -2853,3 +2853,72 @@ Learning	Lernen
 On. Puzzles use sums and counting in 2s, 5s and 10s.	An. Mit Rechnen und Zählen in 2er-, 5er- und 10er-Schritten.
 Off. Turn on for sums and times tables in the puzzles.	Aus. Einschalten für Rechnen und Einmaleins in den Rätseln.
 Two fingers zoom in and move the picture.	Zwei Finger vergrößern und bewegen das Bild.
+Writing	Schreiben
+Normal	Druckschrift
+Joined	Verbunden
+Left hand	Linke Hand
+Right hand	Rechte Hand
+Both hands	Beide Hände
+Age 5 to 7	5 bis 7 Jahre
+Age 7 to 9	7 bis 9 Jahre
+Age 9 to 11	9 bis 11 Jahre
+Plain tails	Ohne Schlaufen
+Looped tails	Mit Schlaufen
+b and d	b und d
+b and d words	Wörter mit b und d
+Joins	Verbindungen
+Sentences	Sätze
+My spellings	Meine Lernwörter
+Pick a letter	Wähle einen Buchstaben
+Listen and choose	Hören und wählen
+Find the letters	Buchstaben suchen
+Blue is the straight line. Orange is the round part.	Blau ist der gerade Strich. Orange ist der runde Teil.
+Ask a grown-up to type in this week's spellings.	Bitte einen Erwachsenen, die Lernwörter der Woche einzutippen.
+This week's spellings	Lernwörter der Woche
+Put a comma or a new line between the words.	Trenne die Wörter mit einem Komma oder einer neuen Zeile.
+Type in the words	Wörter eintippen
+Change the words	Wörter ändern
+Start writing	Losschreiben
+Trace it, starting at the green dot	Fahre nach, beginne beim grünen Punkt
+Copy it underneath	Schreib es darunter ab
+Now copy it underneath.	Jetzt schreib es darunter ab.
+Once more, as neatly as you can	Noch einmal, so schön du kannst
+Once more, as neatly as you can.	Noch einmal, so schön du kannst.
+Write it from memory	Schreib es aus dem Kopf
+Now write it from memory.	Jetzt schreib es aus dem Kopf.
+Covered up. Write it from memory.	Zugedeckt. Schreib es aus dem Kopf.
+Hear it	Anhören
+Check it	Prüfen
+Skip	Weiter
+Try again	Noch mal
+Next one	Nächstes
+Go on	Weiter
+Kept in My Pictures.	In Meine Bilder gespeichert.
+Write it on the yellow line first.	Schreib es zuerst auf die gelbe Zeile.
+Look at the red one.	Schau dir den roten an.
+Good try!	Guter Versuch!
+Go slowly, and look at each letter.	Schreib langsam und schau jeden Buchstaben an.
+Your round letters are nicely closed.	Deine runden Buchstaben sind schön geschlossen.
+Your letters sit well on the line.	Deine Buchstaben stehen gut auf der Linie.
+Your letters are a good, even size.	Deine Buchstaben sind schön gleich groß.
+Your spacing is just right.	Deine Abstände sind genau richtig.
+Clear and easy to read!	Klar und gut lesbar!
+Next, sit every letter on the line.	Als Nächstes: Stell jeden Buchstaben auf die Linie.
+Next, make small letters reach the middle line.	Als Nächstes: Kleine Buchstaben bis zur Mittellinie schreiben.
+Next, keep small letters under the middle line.	Als Nächstes: Kleine Buchstaben unter der Mittellinie lassen.
+Next, close up the round letters, like a, d and o.	Als Nächstes: Schließ runde Buchstaben wie a, d und o.
+Next, leave a little more room.	Als Nächstes: Lass etwas mehr Platz.
+Next, keep the letters closer together.	Als Nächstes: Schreib die Buchstaben enger zusammen.
+b: tall line down first, then round to the right.	b: erst der lange Strich nach unten, dann rund nach rechts.
+d: start with a c, then go up tall.	d: beginne mit einem c, dann hoch hinauf.
+p: long line down first, then round to the right.	p: erst der lange Strich nach unten, dann rund nach rechts.
+q: start with a c, then a long line down.	q: beginne mit einem c, dann ein langer Strich nach unten.
+Does it start with b or d?	Beginnt es mit b oder d?
+Find every {0}	Finde jedes {0}
+Find every {0}.	Finde jedes {0}.
+That one is {0}.	Das ist ein {0}.
+Yes!	Ja!
+{0} right first time	{0} auf Anhieb richtig
+Easier reading	Leichter lesen
+Off-white pages, with bigger, more spaced-out words.	Cremefarbene Seiten, größere Wörter mit mehr Abstand.
+Well done!	Gut gemacht!
