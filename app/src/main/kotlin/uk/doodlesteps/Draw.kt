@@ -15,7 +15,9 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
     var mirror = false                                                           // draws both sides at once
     private var twin: Stroke? = null; private var stroke: Stroke? = null; private var strokeId = -1; private var strokePen = false
     private val touch = LinkedHashMap<Int, PointF>(); private var pinch = false; private var zooming = false; private var d0 = 1f; private var z0 = 1f; private var c0 = PointF(); private var p0 = PointF(); private var ignore = false
-    private var fx = 0f; private var fy = 0f
+    private var fx = 0f; private var fy = 0f; private var wait: Ptr? = null; private val soft = HashSet<Int>()   // soft: fingers that came down while the pen was close
+    fun fit() { zoom = 1f; panX = 0f; panY = 0f; refresh() }
+    override fun refresh() { super.refresh(); if (zoom > 1.05f && canDraw) whole(paper) { fit() } }
     val drawing get() = stroke != null
 
     fun toDoc(x: Float, y: Float): PointF { val r = paper; val s = r.width() / DW * zoom; return PointF((x - r.left - panX) / s, (y - r.top - panY) / s) }
@@ -33,13 +35,14 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
     override fun canvasPtr(e: Ptr) {
         val pen = e.kind != Kind.FINGER
         if (e.act == Act.DOWN) {
-            if (pen) { if (strokeId >= 0) drop(); touch.clear(); pinch = false; ignore = true; if (paper.contains(e.x, e.y)) start(e, true); return }
+            if (pen) { wait = null; if (strokeId >= 0) drop(); touch.clear(); soft.clear(); pinch = false; ignore = true; if (paper.contains(e.x, e.y)) start(e, true); return }
             if (strokePen && strokeId >= 0 || (ignore && penDown)) return
-            ignore = false; touch[e.id] = PointF(e.x, e.y)
-            if (touch.size == 1) { fx = e.x; fy = e.y; if (app.fingers && paper.contains(e.x, e.y)) start(e, false) }
-            else if (touch.size == 2) { if (strokeId >= 0) drop(); beginPinch() }
+            ignore = false; touch[e.id] = PointF(e.x, e.y); if (e.palm) soft.add(e.id) else soft.remove(e.id)
+            if (touch.size == 1) { fx = e.x; fy = e.y; if (app.fingers && !e.palm && paper.contains(e.x, e.y)) wait = e }   // a second finger may be on its way
+            else { wait = null; if (strokeId >= 0) drop(); beginPinch() }
             return
         }
+        wait?.let { w -> if (w.id == e.id) { if (e.act == Act.CANCEL) wait = null else if (e.act == Act.UP || hypot(e.x - w.x, e.y - w.y) > 7) { wait = null; start(w, false) } } }
         if (e.id == strokeId) {
             val s = stroke
             when (e.act) {
@@ -54,8 +57,8 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
         if (pen) { if (e.act != Act.MOVE) penDown = false; return }
         val t = touch[e.id] ?: return
         when (e.act) {
-            Act.MOVE -> { t.set(e.x, e.y); if (pinch) movePinch() else if (!app.fingers && touch.size == 1 && canDraw && paper.contains(e.x, e.y) && hypot(e.x - fx, e.y - fy) > 60 && hint < app.host.now()) tell("Use the pen, or pick finger on the home screen") }
-            else -> { touch.remove(e.id); if (touch.size < 2) pinch = false; if (zoom < 1.06f) { zoom = 1f; panX = 0f; panY = 0f; redraw() } }
+            Act.MOVE -> { t.set(e.x, e.y); if (pinch) movePinch() else if (!e.palm && !app.fingers && touch.size == 1 && canDraw && paper.contains(e.x, e.y) && hypot(e.x - fx, e.y - fy) > 60 && hint < app.host.now()) tell("Use the pen, or pick finger on the home screen") }
+            else -> { touch.remove(e.id); soft.remove(e.id); val was = pinch && zooming; if (touch.size < 2) pinch = false; if (zoom < 1.06f) { zoom = 1f; panX = 0f; panY = 0f }; if (was) refresh() }
         }
     }
     private var penDown = false
@@ -71,10 +74,10 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
     }
     private fun finish() { val s = stroke ?: run { strokeId = -1; penDown = false; strokePen = false; strokeDone(false); refresh(); return }; stroke = null; strokeId = -1; penDown = false; strokePen = false; twin?.end(); twin = null; strokeDone(s.end()); refresh() }
     private fun drop() { if (stroke == null) { strokeId = -1; strokePen = false; strokeDropped(); redraw(); return }; stroke = null; twin = null; strokeId = -1; strokePen = false; doc.rollback(); strokeDropped(); redraw() }
-    private fun mid(): PointF { val v = touch.values.take(2); return PointF((v[0].x + v[1].x) / 2, (v[0].y + v[1].y) / 2) }
-    private fun gap(): Float { val v = touch.values.take(2); return max(20f, hypot(v[0].x - v[1].x, v[0].y - v[1].y)) }
+    private fun mid(): PointF { val v = touch.values.toList().takeLast(2); return PointF((v[0].x + v[1].x) / 2, (v[0].y + v[1].y) / 2) }
+    private fun gap(): Float { val v = touch.values.toList().takeLast(2); return max(20f, hypot(v[0].x - v[1].x, v[0].y - v[1].y)) }
     private fun beginPinch() { pinch = true; zooming = false; d0 = gap(); z0 = zoom; c0 = mid(); p0 = PointF(panX, panY) }
-    private fun movePinch() { if (touch.size < 2) return; val m = mid(); if (!zooming) { if (abs(gap() - d0) < 22 && hypot(m.x - c0.x, m.y - c0.y) < 22) return; zooming = true }; val r = paper; zoom = (z0 * gap() / d0).coerceIn(1f, 6f); val f = zoom / z0
+    private fun movePinch() { if (touch.size < 2) return; val m = mid(); if (!zooming) { val slack = if (soft.isEmpty()) 16f else 34f; if (abs(gap() - d0) < slack && hypot(m.x - c0.x, m.y - c0.y) < slack) return; zooming = true; d0 = gap(); c0 = m }; val r = paper; zoom = (z0 * gap() / d0).coerceIn(1f, 6f); val f = zoom / z0
         panX = m.x - r.left - (c0.x - r.left - p0.x) * f; panY = m.y - r.top - (c0.y - r.top - p0.y) * f; clampPan(); redraw() }
 
     open fun under(c: Canvas) {}

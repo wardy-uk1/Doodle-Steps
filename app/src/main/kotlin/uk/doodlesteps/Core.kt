@@ -156,6 +156,6 @@ fun parseStickers(t: String): List<Sticker> {
 
 enum class Kind { PEN, ERASER, FINGER }
 enum class Act { DOWN, MOVE, UP, CANCEL }
-class Ptr(val act: Act, val id: Int, val x: Float, val y: Float, val pressure: Float, val kind: Kind)
+class Ptr(val act: Act, val id: Int, val x: Float, val y: Float, val pressure: Float, val kind: Kind, val palm: Boolean = false)
 
 fun lerp(a: Float, b: Float, t: Float) = a + (b - a) * t

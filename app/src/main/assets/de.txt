@@ -2852,3 +2852,4 @@ New maze	Neues Labyrinth
 Learning	Lernen
 On. Puzzles use sums and counting in 2s, 5s and 10s.	An. Mit Rechnen und Zählen in 2er-, 5er- und 10er-Schritten.
 Off. Turn on for sums and times tables in the puzzles.	Aus. Einschalten für Rechnen und Einmaleins in den Rätseln.
+Two fingers zoom in and move the picture.	Zwei Finger vergrößern und bewegen das Bild.

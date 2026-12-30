@@ -2852,3 +2852,4 @@ New maze	Novo labirinto
 Learning	Aprender
 On. Puzzles use sums and counting in 2s, 5s and 10s.	Ligado. Contas e contagem de 2 em 2, 5 em 5 e 10 em 10.
 Off. Turn on for sums and times tables in the puzzles.	Desligado. Liga para ter contas e tabuadas nos jogos.
+Two fingers zoom in and move the picture.	Dois dedos ampliam e movem o desenho.

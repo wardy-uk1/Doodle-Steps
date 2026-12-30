@@ -55,6 +55,7 @@ class Kit(val host: Host) {
                 if (name == "voice") { path.moveTo(4f, -4f); path.cubicTo(6.5f, -1.5f, 6.5f, 1.5f, 4f, 4f); path.moveTo(7.5f, -7.5f); path.cubicTo(12f, -3f, 12f, 3f, 7.5f, 7.5f) } else { path.moveTo(4.5f, -3.5f); path.lineTo(11f, 3.5f); path.moveTo(11f, -3.5f); path.lineTo(4.5f, 3.5f) } }
             "dots" -> { for ((x, y) in listOf(-9f to 6f, -4f to -4f, 4f to -7f, 9f to 3f)) path.addCircle(x, y, 1.3f, Path.Direction.CW) }
             "globe" -> { path.addCircle(0f, 0f, 10f, Path.Direction.CW); path.addOval(RectF(-4.5f, -10f, 4.5f, 10f), Path.Direction.CW); path.moveTo(-10f, 0f); path.lineTo(10f, 0f) }
+            "whole" -> { for (sx in floatArrayOf(-1f, 1f)) for (sy in floatArrayOf(-1f, 1f)) { path.moveTo(sx * 3, sy * 9); path.lineTo(sx * 9, sy * 9); path.lineTo(sx * 9, sy * 3) } }
             "tick" -> { path.moveTo(-9f, 0f); path.lineTo(-3f, 7f); path.lineTo(9f, -7f) }
         }
         c.drawPath(path, p); c.restore()
@@ -99,7 +100,9 @@ abstract class Screen(val app: App) {
     open fun save(leaving: Boolean) {}
     open fun shown() {}
     fun redraw() = app.host.invalidate()
-    fun refresh() { btns.clear(); layout(); redraw() }
+    open fun refresh() { btns.clear(); layout(); redraw() }
+    /** A small button in the corner of a zoomed picture that shows all of it again. */
+    fun whole(r: RectF, tap: () -> Unit) { btns.add(Btn(RectF(r.left + 10, r.bottom - 68, r.left + 68, r.bottom - 10), draw = { c, a, d -> k.box(c, a, 14f, if (d) Pal.sun else Pal.ink); k.icon(c, "whole", a.centerX(), a.centerY(), 30f, if (d) Pal.ink else Color.WHITE) }, tap = tap)) }
     fun drawBtns(c: Canvas) { for (b in btns) b.draw(c, b.r, b === pressed) }
 
     fun ptr(e: Ptr) {
@@ -164,7 +167,7 @@ class App(val host: Host) {
     private var ready = false
 
     fun size(w: Int, h: Int) { if (w <= 0 || h <= 0) return; scale = min(h / 800f, w / 1060f); W = w / scale; H = h / scale; ready = true; screen.refresh() }
-    fun go(s: Screen) { host.hush(); screen.save(true); screen = s; if (ready) s.refresh(); s.shown(); host.invalidate() }
+    fun go(s: Screen) { host.hush(); screen.save(true); screen = s; if (ready) s.refresh(); s.shown(); if (s is Board && !host.getFlag("tip_zoom", false)) { host.setFlag("tip_zoom", true); s.tell("Two fingers zoom in and move the picture.") }; host.invalidate() }
     fun draw(c: Canvas) { if (!ready) return; c.save(); c.scale(scale, scale); screen.draw(c); c.restore() }
     private var penAt = -9999L; private val palms = HashSet<Int>()
     fun penNear() { penAt = host.now() }
@@ -174,7 +177,7 @@ class App(val host: Host) {
         else {
             // a hand resting on the glass while the pen is close must not press buttons or zoom
             if (act == Act.DOWN) { palms.remove(id); if (screen is Board && host.now() - penAt < 350) palms.add(id) }
-            if (id in palms) { if (act == Act.UP || act == Act.CANCEL) palms.remove(id); return }
+            if (id in palms) { if (act == Act.UP || act == Act.CANCEL) palms.remove(id); screen.canvasPtr(Ptr(act, id, x / scale, y / scale, pr, kind, true)); return }   // still allowed to pinch
         }
         screen.ptr(Ptr(act, id, x / scale, y / scale, pr, kind))
     }

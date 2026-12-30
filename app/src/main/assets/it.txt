@@ -2852,3 +2852,4 @@ New maze	Nuovo labirinto
 Learning	Imparare
 On. Puzzles use sums and counting in 2s, 5s and 10s.	Attivo. Calcoli e conteggio di 2 in 2, 5 in 5 e 10 in 10.
 Off. Turn on for sums and times tables in the puzzles.	Spento. Accendi per calcoli e tabelline nei giochi.
+Two fingers zoom in and move the picture.	Con due dita ingrandisci e sposti il disegno.

@@ -2852,3 +2852,4 @@ New maze	Nowy labirynt
 Learning	Nauka
 On. Puzzles use sums and counting in 2s, 5s and 10s.	Wł. Zagadki z działaniami i liczeniem co 2, 5 i 10.
 Off. Turn on for sums and times tables in the puzzles.	Wył. Włącz działania i tabliczkę mnożenia w zagadkach.
+Two fingers zoom in and move the picture.	Dwa palce powiększają i przesuwają obrazek.

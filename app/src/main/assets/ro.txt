@@ -2852,3 +2852,4 @@ New maze	Labirint nou
 Learning	Învățare
 On. Puzzles use sums and counting in 2s, 5s and 10s.	Pornit. Calcule și numărat din 2 în 2, 5 în 5 și 10 în 10.
 Off. Turn on for sums and times tables in the puzzles.	Oprit. Pornește pentru calcule și tabla înmulțirii în jocuri.
+Two fingers zoom in and move the picture.	Două degete măresc și mută desenul.

@@ -303,6 +303,27 @@ class Copy(app: App, item: Puzzles.Item, kind: Chooser.Kind) : Task(app, Doc().a
     override fun save(leaving: Boolean) { if (!changed || drawing && !leaving) return; if (doc.layers[2].bmp.let { Bitmap.createScaledBitmap(it, 60, 45, true) }.let { t -> val p = IntArray(2700); t.getPixels(p, 0, 60, 0, 0, 60, 45); p.all { it ushr 24 < 4 } }) return; changed = false; app.shelf.save(id, doc, mapOf("lines" to "1")) }
 }
 
+/** Two-finger zoom for the puzzles that aren't drawings. */
+class Zoomer {
+    var zoom = 1f; var x = 0f; var y = 0f; private val t = LinkedHashMap<Int, PointF>(); private var on = false; private var moving = false; private var d0 = 1f; private var z0 = 1f; private var cx = 0f; private var cy = 0f; private var x0 = 0f; private var y0 = 0f; private var r = RectF()
+    fun reset() { zoom = 1f; x = 0f; y = 0f }
+    private fun two() = t.values.toList().takeLast(2)
+    private fun gap() = two().let { max(20f, hypot(it[0].x - it[1].x, it[0].y - it[1].y)) }
+    private fun begin() { val v = two(); d0 = gap(); z0 = zoom; cx = (v[0].x + v[1].x) / 2; cy = (v[0].y + v[1].y) / 2; x0 = x; y0 = y }
+    /** True while two fingers are in charge, until both are lifted. */
+    fun touch(e: Ptr, area: RectF): Boolean {
+        if (e.kind != Kind.FINGER) return false
+        when (e.act) {
+            Act.DOWN -> { t[e.id] = PointF(e.x, e.y); if (t.size >= 2) { on = true; moving = false; r = RectF(area); begin() } }
+            Act.MOVE -> { t[e.id]?.set(e.x, e.y); if (on && t.size >= 2) { val v = two(); val mx = (v[0].x + v[1].x) / 2; val my = (v[0].y + v[1].y) / 2
+                if (!moving) { if (abs(gap() - d0) < 16 && hypot(mx - cx, my - cy) < 16) return true; moving = true; begin() }
+                zoom = (z0 * gap() / d0).coerceIn(1f, 6f); val f = zoom / z0; x = (mx - r.left - (cx - r.left - x0) * f).coerceIn(r.width() * (1 - zoom), 0f); y = (my - r.top - (cy - r.top - y0) * f).coerceIn(r.height() * (1 - zoom), 0f) } }
+            else -> { t.remove(e.id); if (on && t.size >= 2) begin(); if (t.isEmpty()) { val was = on; on = false; if (zoom < 1.06f) reset(); return was } }
+        }
+        return on
+    }
+}
+
 /** Two pictures with a few things changed. Different every time. */
 class Spot(app: App, val item: Puzzles.Item) : Screen(app) {
     class Change(val x: Float, val y: Float, val r: Float) { var found = false }
@@ -327,23 +348,31 @@ class Spot(app: App, val item: Puzzles.Item) : Screen(app) {
         val flip = rnd.nextBoolean(); app.host.ui { changes.clear(); changes.addAll(list); a = out[if (flip) 1 else 0]; b = out[if (flip) 0 else 1]; refresh() }
     }
     private fun diff(p: Int, q: Int) = abs(Color.red(p) - Color.red(q)) + abs(Color.green(p) - Color.green(q)) + abs(Color.blue(p) - Color.blue(q))
+    val z = Zoomer(); private var held: Ptr? = null
     override fun canvasPtr(e: Ptr) {
-        if (e.act != Act.DOWN || done || changes.isEmpty()) return
-        for (j in 0..1) { val r = side(j); if (!r.contains(e.x, e.y)) continue; val s = pw / PW; val x = (e.x - r.left) / s; val y = (e.y - r.top) / s
+        if (z.touch(e, side(if (e.x < W / 2) 0 else 1))) { held = null; if (e.act == Act.MOVE) redraw() else refresh(); return }
+        // a finger counts when it is lifted, in case a second one is on its way
+        if (e.kind == Kind.FINGER) { if (e.act == Act.DOWN) held = e else if (e.act == Act.UP) { val h = held; held = null; if (h != null && h.id == e.id && hypot(h.x - e.x, h.y - e.y) < 24) press(h) }; return }
+        if (e.act == Act.DOWN) press(e)
+    }
+    private fun press(e: Ptr) {
+        if (done || changes.isEmpty()) return
+        for (j in 0..1) { val r = side(j); if (!r.contains(e.x, e.y)) continue; val s = pw / PW * z.zoom; val x = (e.x - r.left - z.x) / s; val y = (e.y - r.top - z.y) / s
             val f = changes.filter { !it.found && hypot(it.x - x, it.y - y) < it.r + 12 }.minByOrNull { hypot(it.x - x, it.y - y) }
-            if (f != null) { f.found = true; if (done) { app.host.setFlag(Chooser.key(Chooser.Kind.SPOT, item.id), true); app.say("You found them all!") }; refresh() }
+            if (f != null) { f.found = true; if (done) { z.reset(); app.host.setFlag(Chooser.key(Chooser.Kind.SPOT, item.id), true); app.say("You found them all!") }; refresh() }
             else if (changes.none { hypot(it.x - x, it.y - y) < it.r + 12 }) { missX = e.x; missY = e.y; missAt = app.host.now(); redraw(); app.host.later(700) { redraw() } } }
     }
     override fun layout() {
         btns.add(plate(20f, 20f, 180f, 62f, "back", "Back") { back() }); val y = H - 86
         if (done) { btns.add(plate(W / 2 - 308, y, 300f, 66f, "redo", "Play again", true, true) { app.go(Spot(app, item).also { it.from = from }) }); btns.add(plate(W / 2 + 8, y, 300f, 66f, "next", "Pick another") { back() }) }
-        else btns.add(plate(W - 200, 20f, 180f, 62f, "eye", "Show me") { tipAt = app.host.now(); redraw(); app.host.later(1600) { redraw() } })
+        else btns.add(plate(W - 200, 20f, 180f, 62f, "eye", "Show me") { z.reset(); refresh(); tipAt = app.host.now(); redraw(); app.host.later(1600) { redraw() } })
+        if (z.zoom > 1.05f) whole(side(0)) { z.reset(); refresh() }
     }
     override fun draw(c: Canvas) {
         k.mat(c, W, H); k.text(c, if (done) Lang.t("You found them all!") else Lang.t("Find {0} differences", "${count()}"), W / 2, 50f, 38f, Color.WHITE, true, maxW = W - 440, raw = true)
-        listOf(a, b).forEachIndexed { j, m -> val r = side(j); val o = RectF(r); o.inset(-8f, -8f); k.sheet(c, o); if (m != null) c.drawBitmap(m, null, r, k.fill(Color.WHITE)); val s = pw / PW
+        listOf(a, b).forEachIndexed { j, m -> val r = side(j); val o = RectF(r); o.inset(-8f, -8f); k.sheet(c, o); c.save(); c.clipRect(r); c.translate(r.left + z.x, r.top + z.y); c.scale(z.zoom, z.zoom); c.translate(-r.left, -r.top); if (m != null) c.drawBitmap(m, null, r, k.fill(Color.WHITE)); val s = pw / PW
             for (f in changes) if (f.found) { k.line(Color.WHITE, 11f); c.drawCircle(r.left + f.x * s, r.top + f.y * s, f.r * s, k.p); k.line(Pal.leaf, 6f); c.drawCircle(r.left + f.x * s, r.top + f.y * s, f.r * s, k.p) }
-            if (app.host.now() - tipAt < 1500) changes.firstOrNull { !it.found }?.let { f -> k.line(Color.WHITE, 13f); c.drawCircle(r.left + f.x * s, r.top + f.y * s, (f.r + 30) * s, k.p); k.line(Pal.sun, 8f); c.drawCircle(r.left + f.x * s, r.top + f.y * s, (f.r + 30) * s, k.p) } }
+            if (app.host.now() - tipAt < 1500) changes.firstOrNull { !it.found }?.let { f -> k.line(Color.WHITE, 13f); c.drawCircle(r.left + f.x * s, r.top + f.y * s, (f.r + 30) * s, k.p); k.line(Pal.sun, 8f); c.drawCircle(r.left + f.x * s, r.top + f.y * s, (f.r + 30) * s, k.p) }; c.restore() }
         if (app.host.now() - missAt < 600) { k.line(Pal.tomato, 9f); c.drawLine(missX - 17, missY - 17, missX + 17, missY + 17, k.p); c.drawLine(missX + 17, missY - 17, missX - 17, missY + 17, k.p) }
         if (!done) { val n = changes.size; for (i in 0 until n) { val x = W / 2 + (i - (n - 1) / 2f) * 56; val on = i < changes.count { it.found }; k.icon(c, "star", x, H - 52, 42f, if (on) Pal.sun else Pal.matDark) } }
         drawBtns(c)
@@ -370,35 +399,38 @@ class Maze(app: App) : Screen(app) {
     val done get() = trail.last() == grid.w * grid.h - 1
     private fun fresh() = intArrayOf(7, 12, 20, 30)[level].let { Grid(it, it * 3 / 4, Random(app.host.now())) }
     val paper: RectF get() { val h = H - 110 - 100; val w = min(W - 230 - 170, h * 4 / 3); val x = 200 + (W - 200 - 160 - w) / 2; val hh = w * grid.h / grid.w; return RectF(x, 104 + (h - hh) / 2, x + w, 104 + (h - hh) / 2 + hh) }
-    val cell get() = paper.width() / grid.w
+    val z = Zoomer(); private var before: List<Int>? = null; val cell get() = paper.width() / grid.w * z.zoom; private val ox get() = paper.left + z.x; private val oy get() = paper.top + z.y
     override fun shown() { app.say("Find the way through the maze.") }
-    private fun at(x: Float, y: Float): Int { val r = paper; val cx = floor((x - r.left) / cell).toInt(); val cy = floor((y - r.top) / cell).toInt(); return if (cx in 0 until grid.w && cy in 0 until grid.h) cy * grid.w + cx else -1 }
+    private fun at(x: Float, y: Float): Int { val cx = floor((x - ox) / cell).toInt(); val cy = floor((y - oy) / cell).toInt(); return if (cx in 0 until grid.w && cy in 0 until grid.h) cy * grid.w + cx else -1 }
     override fun canvasPtr(e: Ptr) {
+        if (z.touch(e, paper)) { before?.let { trail.clear(); trail.addAll(it) }; before = null; id = -1; on = false; if (e.act == Act.MOVE) redraw() else refresh(); return }
         if (done) return
-        if (e.act == Act.DOWN) { if (id >= 0 && e.kind == Kind.FINGER) return; if (e.kind == Kind.FINGER && !app.fingers && app.penRecent()) return; id = e.id; val i = at(e.x, e.y); val n = trail.lastIndexOf(i)
-            on = n >= 0 || trail.last().let { l -> hypot(paper.left + (l % grid.w + .5f) * cell - e.x, paper.top + (l / grid.w + .5f) * cell - e.y) < max(40f, cell * 1.5f) }; if (n >= 0) while (trail.size > n + 1) trail.removeAt(trail.size - 1); lx = e.x; ly = e.y; if (on) step(e.x, e.y); redraw(); return }
+        if (e.act == Act.DOWN && (e.x < paper.left - 20 || e.x > paper.right + 20)) return
+        if (e.act == Act.DOWN) { if (id >= 0 && e.kind == Kind.FINGER) return; if (e.kind == Kind.FINGER && !app.fingers && app.penRecent()) return; id = e.id; before = if (e.kind == Kind.FINGER) trail.toList() else null; val i = at(e.x, e.y); val n = trail.lastIndexOf(i)
+            on = n >= 0 || trail.last().let { l -> hypot(ox + (l % grid.w + .5f) * cell - e.x, oy + (l / grid.w + .5f) * cell - e.y) < max(40f, cell * 1.5f) }; if (n >= 0) while (trail.size > n + 1) trail.removeAt(trail.size - 1); lx = e.x; ly = e.y; if (on) step(e.x, e.y); redraw(); return }
         if (e.id != id) return
         if (e.act == Act.MOVE && on) { val m = max(1, (hypot(e.x - lx, e.y - ly) / (cell * .3f)).toInt()); for (i in 1..m) if (!done) step(lerp(lx, e.x, i / m.toFloat()), lerp(ly, e.y, i / m.toFloat())); lx = e.x; ly = e.y; redraw() }
-        if (e.act == Act.UP || e.act == Act.CANCEL) { id = -1; on = false }
-        if (done) { on = false; id = -1; app.say("You did it!"); app.host.setFlag("done_m_$level", true); refresh() }
+        if (e.act == Act.UP || e.act == Act.CANCEL) { id = -1; on = false; before = null }
+        if (done) { before = null; z.reset(); on = false; id = -1; app.say("You did it!"); app.host.setFlag("done_m_$level", true); refresh() }
     }
     /** The trail only goes where there is no wall. Going back rubs it out again. */
     private fun step(x: Float, y: Float) { val i = at(x, y); val l = trail.last(); if (i < 0 || i == l) return; if (trail.size > 1 && trail[trail.size - 2] == i) trail.removeAt(trail.size - 1) else if (grid.joined(l, i)) trail.add(i) else {
         // cutting a corner: step round it if there's a way
         for (j in intArrayOf(l - 1, l + 1, l - grid.w, l + grid.w)) if (j in 0 until grid.w * grid.h && grid.joined(l, j) && grid.joined(j, i)) { if (trail.size > 1 && trail[trail.size - 2] == j) trail.removeAt(trail.size - 1) else trail.add(j); if (trail.size > 1 && trail[trail.size - 2] == i) trail.removeAt(trail.size - 1) else trail.add(i); break } } }
-    private fun again() { grid = fresh(); trail.clear(); trail.add(0); pic = null; refresh() }
+    private fun again() { grid = fresh(); trail.clear(); trail.add(0); pic = null; z.reset(); refresh() }
     override fun layout() {
         btns.add(plate(20f, 20f, 160f, 62f, "back", "Back") { back() })
         listOf("Small", "Medium", "Big", "Giant").forEachIndexed { i, t -> val y = 116f + i * 74; btns.add(Btn(RectF(0f, y, 186f, y + 64), draw = { c, r, d -> val s = i == level; k.box(c, RectF(-10f, r.top, if (s) 182f else if (d) 170f else 160f, r.bottom), 12f, if (s) Color.WHITE else Pal.matDark); k.text(c, t, 22f, r.centerY(), 27f, if (s) Pal.ink else Color.WHITE, s, Paint.Align.LEFT, 128f) }) { level = i; again() }) }
         if (!done) { btns.add(plate(W - 148, 116f, 128f, 76f, "eye", "Show me", hot = true) { tipAt = app.host.now(); redraw(); app.host.later(1600) { redraw() } }); btns.add(plate(W - 148, 206f, 128f, 76f, "undo", "Start again") { trail.clear(); trail.add(0); refresh() }) }
+        if (z.zoom > 1.05f) whole(paper) { z.reset(); refresh() }
         btns.add(plate(paper.centerX() - 150, H - 82, 300f, 64f, "next", "New maze", hot = done) { again() })
     }
     override fun draw(c: Canvas) {
         k.mat(c, W, H); val r = paper; val o = RectF(r); o.inset(-16f, -16f); k.sheet(c, o); k.text(c, if (done) "You did it!" else "Find the way through", r.centerX(), 50f, 38f, Color.WHITE, true, maxW = r.width()); val s = cell
-        c.save(); c.translate(r.left, r.top); if (trail.size > 1) grid.route(c, s, trail, pen)
+        c.save(); if (z.zoom > 1) c.clipRect(r.left - 4, r.top - 4, r.right + 4, r.bottom + 4); c.translate(ox, oy); if (trail.size > 1) grid.route(c, s, trail, pen)
         if (app.host.now() - tipAt < 1500 && !done) { val w = grid.solve(); val f = trail.indices.last { trail[it] in w }; val n = w.indexOf(trail[f]); pen.reset(); val l = w.subList(n, min(w.size, n + max(5, w.size / 6))); pen.isAntiAlias = true; for (i in l) { pen.color = Pal.sun; c.drawCircle((i % grid.w + .5f) * s, (i / grid.w + .5f) * s, s * .26f, pen) } }
-        grid.draw(c, s, pen, max(3f, s * .09f)); val z = s * .86f; fun st(n: String) = app.stickers.first { it.name == n }
-        st(arrayOf("Rocket", "Butterfly", "Fish", "Paw")[pair]).draw(c, s / 2, s / 2, z, pen); st(arrayOf("Star", "Flower", "Heart", "Crown")[pair]).draw(c, (grid.w - .5f) * s, (grid.h - .5f) * s, z, pen); c.restore(); drawBtns(c)
+        grid.draw(c, s, pen, max(3f, s * .09f)); val sz = s * .86f; fun st(n: String) = app.stickers.first { it.name == n }
+        st(arrayOf("Rocket", "Butterfly", "Fish", "Paw")[pair]).draw(c, s / 2, s / 2, sz, pen); st(arrayOf("Star", "Flower", "Heart", "Crown")[pair]).draw(c, (grid.w - .5f) * s, (grid.h - .5f) * s, sz, pen); c.restore(); drawBtns(c)
     }
     override fun back() = app.go(Menu.puzzles(app))
 }

@@ -2852,3 +2852,4 @@ New maze	Yeni labirent
 Learning	Öğrenme
 On. Puzzles use sums and counting in 2s, 5s and 10s.	Açık. Bulmacalarda işlemler ve 2, 5, 10'ar sayma var.
 Off. Turn on for sums and times tables in the puzzles.	Kapalı. Bulmacalarda işlem ve çarpım tablosu için aç.
+Two fingers zoom in and move the picture.	İki parmak resmi büyütür ve taşır.

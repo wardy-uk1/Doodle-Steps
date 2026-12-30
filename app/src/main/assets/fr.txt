@@ -2852,3 +2852,4 @@ New maze	Nouveau labyrinthe
 Learning	Apprentissage
 On. Puzzles use sums and counting in 2s, 5s and 10s.	Activé. Calculs et comptage de 2 en 2, 5 en 5, 10 en 10.
 Off. Turn on for sums and times tables in the puzzles.	Désactivé. Active pour des calculs et des tables dans les jeux.
+Two fingers zoom in and move the picture.	Deux doigts pour zoomer et déplacer l'image.
