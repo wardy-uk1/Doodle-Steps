@@ -2815,3 +2815,40 @@ Cosy Bookshelf	Raft de cărți primitor
 Coral Reef	Recif de corali
 Patterned Lion	Leu cu modele
 Afternoon Tea	Ceaiul de după-amiază
+Colour	Colorează
+Puzzles	Jocuri
+Colour by numbers	Colorează după numere
+Dot to dot	Unește punctele
+Mazes	Labirinturi
+Finish the half	Termină jumătatea
+Copy the grid	Copiază grila
+Spot the difference	Găsește diferențele
+{0} dots	{0} puncte
+Pick a colour, then press its number.	Alege o culoare, apoi atinge numărul ei.
+Work out the sum, then pick that colour.	Fă calculul, apoi alege acea culoare.
+This one is {0}.	Aici este {0}.
+Change colours	Schimbă culorile
+Pick another	Alege altul
+Join the dots	Unește punctele
+Join the dots. Start at {0}.	Unește punctele. Începe de la {0}.
+Now find {0}.	Acum găsește {0}.
+Count in {0}s	Numără din {0} în {0}
+Draw the other half to match.	Desenează cealaltă jumătate la fel.
+Draw the other half to match	Desenează cealaltă jumătate la fel
+Copy the picture, one square at a time.	Copiază desenul, pătrat cu pătrat.
+Copy the picture, one square at a time	Copiază desenul, pătrat cu pătrat
+Find {0} differences.	Găsește {0} diferențe.
+Find {0} differences	Găsește {0} diferențe
+You found them all!	Le-ai găsit pe toate!
+Play again	Joacă din nou
+Find the way through	Găsește drumul
+Find the way through the maze.	Găsește drumul prin labirint.
+You did it!	Ai reușit!
+Small	Mic
+Big	Mare
+Giant	Uriaș
+Start again	De la capăt
+New maze	Labirint nou
+Learning	Învățare
+On. Puzzles use sums and counting in 2s, 5s and 10s.	Pornit. Calcule și numărat din 2 în 2, 5 în 5 și 10 în 10.
+Off. Turn on for sums and times tables in the puzzles.	Oprit. Pornește pentru calcule și tabla înmulțirii în jocuri.

@@ -11,10 +11,11 @@ class Shelf(private val app: App) {
     private val photoDir get() = File(app.host.dir, "photos").apply { mkdirs() }
     private fun meta(d: File): Map<String, String> = try { File(d, "meta.txt").readLines().filter { '=' in it }.associate { it.substringBefore('=') to it.substringAfter('=') } } catch (e: Exception) { emptyMap() }
 
+    private fun todo(m: Map<String, String>) = "trace" in m || "num" in m || "dots" in m
     fun list(): List<Item> {
         // finish any save that was interrupted
         root.listFiles()?.forEach { f -> if (f.name.endsWith(".old")) { val real = File(root, f.name.dropLast(4)); if (real.exists()) f.deleteRecursively() else f.renameTo(real) } else if (f.name.endsWith(".tmp")) f.deleteRecursively() }
-        return (root.listFiles() ?: emptyArray()).filter { File(it, "meta.txt").exists() }.map { d -> val m = meta(d); Triple(Item(d.name, d, m.containsKey("trace")), m["saved"]?.toLongOrNull() ?: 0L, d.name) }
+        return (root.listFiles() ?: emptyArray()).filter { File(it, "meta.txt").exists() }.map { d -> val m = meta(d); Triple(Item(d.name, d, todo(m)), m["saved"]?.toLongOrNull() ?: 0L, d.name) }
             .sortedWith(compareByDescending<Triple<Item, Long, String>> { it.second }.thenByDescending { it.third }).map { it.first }
     }
     fun delete(i: Item) = app.host.background { i.dir.deleteRecursively() }
@@ -31,7 +32,7 @@ class Shelf(private val app: App) {
                 copies.forEachIndexed { i, b -> png(b, File(tmp, "layer$i.png")) }; png(thumb, File(tmp, "thumb.png"))
                 File(tmp, "meta.txt").writeText(m.entries.joinToString("\n") { "${it.key}=${it.value}" })
                 val real = File(root, id); val old = File(root, "$id.old"); old.deleteRecursively(); if (real.exists()) real.renameTo(old); if (tmp.renameTo(real)) old.deleteRecursively() else old.renameTo(real)
-                if (app.keepCopies && "trace" !in m) copy(id, copies, shown) else app.host.setFlag("kept_$id", false)
+                if (app.keepCopies && !todo(m)) copy(id, copies, shown) else app.host.setFlag("kept_$id", false)
             } catch (e: Exception) { app.host.ui { doc.dirty = true } } finally { copies.forEach { it.recycle() } }
         }
     }
@@ -43,7 +44,10 @@ class Shelf(private val app: App) {
     }
     fun open(i: Item, done: (Screen?) -> Unit) = app.host.background {
         val m = meta(i.dir); val doc = read(i.dir); val pic = m["trace"]?.let { t -> app.allPics.find { it.id == t } ?: photos().find { it.id == t } }
-        app.host.ui { done(when { doc == null -> null; pic != null -> Trace(app, pic, i.id, doc, m["step"]?.toIntOrNull() ?: 0, m["help"]?.toIntOrNull() ?: 0); else -> Editor(app, doc, i.id, m["lines"] == "1", m["page"] == "1").also { if (m["page"] == "1") it.tool = Tool.FILL } }) }
+        app.host.ui { done(when { doc == null -> null
+            m["num"] != null -> app.puzzles.numbers.find { it.id == m["num"] }?.let { n -> Numbers(app, n, i.id, doc, m["got"].orEmpty().split(",").mapNotNull { it.toIntOrNull() }.toSet()) }
+            m["dots"] != null -> app.puzzles.dots.find { it.id == m["dots"] }?.let { p -> Dots(app, p, i.id, (m["at"]?.toIntOrNull() ?: 0).coerceIn(0, p.pts.size - 1), m["by"]?.toIntOrNull() ?: 0) }
+            pic != null -> Trace(app, pic, i.id, doc, m["step"]?.toIntOrNull() ?: 0, m["help"]?.toIntOrNull() ?: 0); else -> Editor(app, doc, i.id, m["lines"] == "1", m["page"] == "1").also { if (m["page"] == "1") it.tool = Tool.FILL } }) }
     }
     /** Set when the last copy to Photos didn't work. */
     var copyFailed = false; private set

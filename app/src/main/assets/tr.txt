@@ -2815,3 +2815,40 @@ Cosy Bookshelf	Sıcacık Kitaplık
 Coral Reef	Mercan Resifi
 Patterned Lion	Desenli Aslan
 Afternoon Tea	Beş Çayı
+Colour	Boya
+Puzzles	Bulmacalar
+Colour by numbers	Sayılarla boyama
+Dot to dot	Noktaları birleştir
+Mazes	Labirentler
+Finish the half	Yarısını tamamla
+Copy the grid	Kareleri kopyala
+Spot the difference	Farkı bul
+{0} dots	{0} nokta
+Pick a colour, then press its number.	Bir renk seç, sonra sayısına dokun.
+Work out the sum, then pick that colour.	İşlemi yap, sonra o rengi seç.
+This one is {0}.	Bu {0}.
+Change colours	Renkleri değiştir
+Pick another	Başkasını seç
+Join the dots	Noktaları birleştir
+Join the dots. Start at {0}.	Noktaları birleştir. {0} ile başla.
+Now find {0}.	Şimdi {0} sayısını bul.
+Count in {0}s	{0}'er {0}'er say
+Draw the other half to match.	Diğer yarısını aynısı gibi çiz.
+Draw the other half to match	Diğer yarısını aynı çiz
+Copy the picture, one square at a time.	Resmi kare kare kopyala.
+Copy the picture, one square at a time	Resmi kare kare kopyala
+Find {0} differences.	{0} fark bul.
+Find {0} differences	{0} fark bul
+You found them all!	Hepsini buldun!
+Play again	Tekrar oyna
+Find the way through	Yolu bul
+Find the way through the maze.	Labirentte yolu bul.
+You did it!	Başardın!
+Small	Küçük
+Big	Büyük
+Giant	Dev
+Start again	Baştan başla
+New maze	Yeni labirent
+Learning	Öğrenme
+On. Puzzles use sums and counting in 2s, 5s and 10s.	Açık. Bulmacalarda işlemler ve 2, 5, 10'ar sayma var.
+Off. Turn on for sums and times tables in the puzzles.	Kapalı. Bulmacalarda işlem ve çarpım tablosu için aç.

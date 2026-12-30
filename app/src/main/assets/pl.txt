@@ -2815,3 +2815,40 @@ Cosy Bookshelf	Przytulna półka z książkami
 Coral Reef	Rafa koralowa
 Patterned Lion	Lew we wzory
 Afternoon Tea	Popołudniowa herbatka
+Colour	Kolorowanie
+Puzzles	Zagadki
+Colour by numbers	Koloruj według numerów
+Dot to dot	Połącz kropki
+Mazes	Labirynty
+Finish the half	Dokończ połowę
+Copy the grid	Przerysuj z kratki
+Spot the difference	Znajdź różnice
+{0} dots	Kropki: {0}
+Pick a colour, then press its number.	Wybierz kolor, potem dotknij jego numeru.
+Work out the sum, then pick that colour.	Oblicz działanie, potem wybierz ten kolor.
+This one is {0}.	Tutaj jest {0}.
+Change colours	Zmień kolory
+Pick another	Wybierz inny
+Join the dots	Połącz kropki
+Join the dots. Start at {0}.	Połącz kropki. Zacznij od {0}.
+Now find {0}.	Teraz znajdź {0}.
+Count in {0}s	Licz co {0}
+Draw the other half to match.	Narysuj drugą połowę tak samo.
+Draw the other half to match	Narysuj drugą połowę tak samo
+Copy the picture, one square at a time.	Przerysuj obrazek, kratka po kratce.
+Copy the picture, one square at a time	Przerysuj obrazek, kratka po kratce
+Find {0} differences.	Znajdź różnice: {0}.
+Find {0} differences	Znajdź różnice: {0}
+You found them all!	Wszystko znalezione!
+Play again	Zagraj znowu
+Find the way through	Znajdź drogę
+Find the way through the maze.	Znajdź drogę przez labirynt.
+You did it!	Udało się!
+Small	Mały
+Big	Duży
+Giant	Wielki
+Start again	Od nowa
+New maze	Nowy labirynt
+Learning	Nauka
+On. Puzzles use sums and counting in 2s, 5s and 10s.	Wł. Zagadki z działaniami i liczeniem co 2, 5 i 10.
+Off. Turn on for sums and times tables in the puzzles.	Wył. Włącz działania i tabliczkę mnożenia w zagadkach.

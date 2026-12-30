@@ -1,0 +1,40 @@
+car|Car|1|16
+house|House|1|20
+boat|Sailing Boat|1|11
+rocket|Rocket|1|13
+butterfly|Butterfly|1|16
+ladybird|Ladybird|1|13
+mushroom|Toadstool|1|8
+cupcake|Cupcake|1|27
+f_icelolly|Ice Lolly|1|31
+h_snowman|Snowman|1|15
+h_gingerbread|Gingerbread Man|1|30
+rainbow|Rainbow|1|8
+castle|Castle|2|18
+lighthouse|Lighthouse|2|12
+owl|Owl|2|13
+train|Train|2|19
+tractor|Tractor|2|16
+parrot|Parrot|2|10
+f2_sundae|Ice Cream Sundae|2|36
+m_robot1|Dancing Robot|2|44
+j_toucan|Toucan|2|13
+u_clown|Clownfish|2|23
+treehouse|Tree House|3|27
+mermaid|Mermaid|3|28
+balloonride|Hot Air Balloon|3|26
+x_basil|Onion Dome Cathedral|3|24
+fireengine|Fire Engine|3|32
+f2_breakfast|Full Breakfast|3|43
+dress|Party Dress|3|37
+dragon|Dragon|3|12
+grand|Grand Mandala|3|329
+lotus|Water Lily Mandala|3|213
+star|Starburst Mandala|3|181
+hearts|Mandala of Hearts|3|150
+leaves|Leaf Mandala|3|279
+many|Twelve Little Mandalas|3|750
+tiles|Star Tiles|3|547
+cubes|Stacked Cubes|3|391
+fans|Golden Fans|3|436
+quilt|Patchwork Quilt|3|531

@@ -2815,3 +2815,40 @@ Cosy Bookshelf	Libreria accogliente
 Coral Reef	Barriera corallina
 Patterned Lion	Leone decorato
 Afternoon Tea	L'ora del tè
+Colour	Colora
+Puzzles	Giochi
+Colour by numbers	Colora con i numeri
+Dot to dot	Unisci i puntini
+Mazes	Labirinti
+Finish the half	Finisci la metà
+Copy the grid	Copia la griglia
+Spot the difference	Trova le differenze
+{0} dots	{0} puntini
+Pick a colour, then press its number.	Scegli un colore, poi tocca il suo numero.
+Work out the sum, then pick that colour.	Fai il calcolo, poi scegli quel colore.
+This one is {0}.	Questo è {0}.
+Change colours	Cambia i colori
+Pick another	Scegline un altro
+Join the dots	Unisci i puntini
+Join the dots. Start at {0}.	Unisci i puntini. Parti da {0}.
+Now find {0}.	Ora trova {0}.
+Count in {0}s	Conta di {0} in {0}
+Draw the other half to match.	Disegna l'altra metà uguale.
+Draw the other half to match	Disegna l'altra metà uguale
+Copy the picture, one square at a time.	Copia il disegno, un quadretto alla volta.
+Copy the picture, one square at a time	Copia il disegno, un quadretto alla volta
+Find {0} differences.	Trova {0} differenze.
+Find {0} differences	Trova {0} differenze
+You found them all!	Le hai trovate tutte!
+Play again	Gioca ancora
+Find the way through	Trova la strada
+Find the way through the maze.	Trova la strada nel labirinto.
+You did it!	Ce l'hai fatta!
+Small	Piccolo
+Big	Grande
+Giant	Gigante
+Start again	Ricomincia
+New maze	Nuovo labirinto
+Learning	Imparare
+On. Puzzles use sums and counting in 2s, 5s and 10s.	Attivo. Calcoli e conteggio di 2 in 2, 5 in 5 e 10 in 10.
+Off. Turn on for sums and times tables in the puzzles.	Spento. Accendi per calcoli e tabelline nei giochi.

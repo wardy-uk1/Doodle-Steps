@@ -22,9 +22,14 @@ open("app/src/main/assets/pictures.txt","w").write("\n".join(o)+"\n")
 o=[]
 for n,ps in ST: o.append("#"+n); o+=["%s %s"%x for x in ps]
 open("app/src/main/assets/stickers.txt","w").write("\n".join(o)+"\n")
+# ---- puzzles, made from the same pictures
+import by_numbers, dots
+for q in os.listdir("app/src/main/assets"):
+    if q.startswith("n_"): os.remove("app/src/main/assets/"+q)
+Q=[(p[0],p[1],p[2],p[3],[(a,[str(x) for x in b]) for a,b in p[4]]) for p in P]; print(len(by_numbers.build(Q,"app/src/main/assets")),"by numbers,",len(dots.build(Q,"app/src/main/assets")),"dot to dots")
 # ---- the other languages: one file each, English and translation on a line
 here=os.path.dirname(os.path.abspath(__file__)); T={}; codes=None
-for f in ("app","names","steps1","steps2","steps3","new1","new2","new3","new4"):
+for f in ("app","names","steps1","steps2","steps3","new1","new2","new3","new4","new5"):
     if not os.path.exists(os.path.join(here,"lang",f+".txt")): continue
     for ln in open(os.path.join(here,"lang",f+".txt"),encoding="utf-8"):
         c=ln.rstrip("\n").split("|")
@@ -41,7 +46,7 @@ for p in P:
     if p[2] not in plain: assert p[1] in T,("no translation",p[1])
     for s in p[4]: assert s[0] in T or re.sub(" \\S$"," {0}",s[0]) in T,("no translation",s[0])
 for k,v in T.items():
-    for x in v: assert x.count("{0}")==k.count("{0}"),(k,x)
+    for x in v: assert ("{0}" in x)==("{0}" in k),(k,x)
 for n,code in enumerate(codes): open("app/src/main/assets/%s.txt"%code,"w",encoding="utf-8").write("".join("%s\t%s\n"%(k,v[n]) for k,v in T.items()))
 print(len(T),"lines in",len(codes),"languages")
 from collections import Counter; print(dict(Counter(p[2] for p in P)),len(P))

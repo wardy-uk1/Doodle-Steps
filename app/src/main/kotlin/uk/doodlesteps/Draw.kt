@@ -25,17 +25,19 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
     open fun strokeDone(changed: Boolean) {}
     open fun strokeDropped() {}
     open val canDraw get() = true
+    /** False when the pen points at things instead of leaving ink. */
+    open val inks get() = true
     open val target get() = doc.layer
     open fun fillAt(q: PointF) = Fill.run(doc, target, q.x, q.y, color)
 
     override fun canvasPtr(e: Ptr) {
         val pen = e.kind != Kind.FINGER
         if (e.act == Act.DOWN) {
-            if (pen) { if (stroke != null) drop(); touch.clear(); pinch = false; ignore = true; if (paper.contains(e.x, e.y)) start(e, true); return }
-            if (strokePen && stroke != null || (ignore && penDown)) return
+            if (pen) { if (strokeId >= 0) drop(); touch.clear(); pinch = false; ignore = true; if (paper.contains(e.x, e.y)) start(e, true); return }
+            if (strokePen && strokeId >= 0 || (ignore && penDown)) return
             ignore = false; touch[e.id] = PointF(e.x, e.y)
             if (touch.size == 1) { fx = e.x; fy = e.y; if (app.fingers && paper.contains(e.x, e.y)) start(e, false) }
-            else if (touch.size == 2) { if (stroke != null) drop(); beginPinch() }
+            else if (touch.size == 2) { if (strokeId >= 0) drop(); beginPinch() }
             return
         }
         if (e.id == strokeId) {
@@ -60,14 +62,15 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
     private fun start(e: Ptr, pen: Boolean) {
         penDown = pen; hint = 0; if (!canDraw) return
         val q = toDoc(e.x, e.y); val t = if (e.kind == Kind.ERASER) Tool.RUBBER else tool
+        if (!inks) { strokeId = e.id; strokePen = pen; strokeBegan(); strokeMoved(q.x, q.y); redraw(); return }
         if (t == Tool.FILL) { if (fillAt(q)) strokeDone(true); refresh(); return }
         if (t == Tool.STICKER) { val s = 130f + px * 5; doc.begin(target); doc.touch(q.x - s / 2, q.y - s / 2, q.x + s / 2, q.y + s / 2); app.stickers[sticker].draw(target.canvas, q.x, q.y, s, Paint())
             if (mirror) { val m = DW - q.x; doc.touch(m - s / 2, q.y - s / 2, m + s / 2, q.y + s / 2); app.stickers[sticker].draw(target.canvas, m, q.y, s, Paint()) }; strokeDone(doc.commit()); refresh(); return }
         strokeId = e.id; strokePen = pen; strokeBegan(); stroke = Stroke(doc, target, t, color, px / sqrt(zoom)).also { it.add(q.x, q.y, e.pressure) }
         twin = if (mirror) Stroke(doc, target, t, color, px / sqrt(zoom), true).also { it.add(DW - q.x, q.y, e.pressure) } else null; strokeMoved(q.x, q.y); redraw()
     }
-    private fun finish() { val s = stroke ?: return; stroke = null; strokeId = -1; penDown = false; strokePen = false; twin?.end(); twin = null; strokeDone(s.end()); refresh() }
-    private fun drop() { if (stroke == null) return; stroke = null; twin = null; strokeId = -1; strokePen = false; doc.rollback(); strokeDropped(); redraw() }
+    private fun finish() { val s = stroke ?: run { strokeId = -1; penDown = false; strokePen = false; strokeDone(false); refresh(); return }; stroke = null; strokeId = -1; penDown = false; strokePen = false; twin?.end(); twin = null; strokeDone(s.end()); refresh() }
+    private fun drop() { if (stroke == null) { strokeId = -1; strokePen = false; strokeDropped(); redraw(); return }; stroke = null; twin = null; strokeId = -1; strokePen = false; doc.rollback(); strokeDropped(); redraw() }
     private fun mid(): PointF { val v = touch.values.take(2); return PointF((v[0].x + v[1].x) / 2, (v[0].y + v[1].y) / 2) }
     private fun gap(): Float { val v = touch.values.take(2); return max(20f, hypot(v[0].x - v[1].x, v[0].y - v[1].y)) }
     private fun beginPinch() { pinch = true; zooming = false; d0 = gap(); z0 = zoom; c0 = mid(); p0 = PointF(panX, panY) }
@@ -245,7 +248,7 @@ class Editor(app: App, d: Doc, private val id: String, private val lines: Boolea
         fun page(app: App, p: Pic): Editor {
             val d = Doc(); d.layers.add(Layer(name = "Colours")); val l = Layer(name = "Lines"); d.layers.add(l); d.active = 0
             l.canvas.save(); l.canvas.scale(P2D, P2D); val q = Kit.pagePen(6f / P2D); for (x in app.pageLines(p)) l.canvas.drawPath(x, q); l.canvas.restore()
-            return Editor(app, d, app.host.now().toString(), true, true).also { it.tool = Tool.FILL; it.color = Pal.simple[3]; it.from = { Picker(app) }; it.tell("Press a shape to fill it. Two fingers zoom in.") }
+            return Editor(app, d, app.host.now().toString(), true, true).also { it.tool = Tool.FILL; it.color = Pal.simple[3]; it.from = { Chooser(app, Chooser.Kind.PAGES) }; it.tell("Press a shape to fill it. Two fingers zoom in.") }
         }
     }
     var touched = false; private var panel = ""; private var hsv = floatArrayOf(0f, 1f, 1f); private var drag = ""

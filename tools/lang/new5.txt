@@ -1,0 +1,38 @@
+en|fr|es|de|it|pl|pt|ro|tr
+Colour|Colorier|Colorear|Ausmalen|Colora|Kolorowanie|Colorir|Colorează|Boya
+Puzzles|Jeux|Juegos|Rätsel|Giochi|Zagadki|Jogos|Jocuri|Bulmacalar
+Colour by numbers|Coloriage par numéros|Colorear por números|Malen nach Zahlen|Colora con i numeri|Koloruj według numerów|Colorir por números|Colorează după numere|Sayılarla boyama
+Dot to dot|Points à relier|Unir los puntos|Punkte verbinden|Unisci i puntini|Połącz kropki|Liga os pontos|Unește punctele|Noktaları birleştir
+Mazes|Labyrinthes|Laberintos|Labyrinthe|Labirinti|Labirynty|Labirintos|Labirinturi|Labirentler
+Finish the half|Finis la moitié|Termina la mitad|Male die Hälfte fertig|Finisci la metà|Dokończ połowę|Acaba a metade|Termină jumătatea|Yarısını tamamla
+Copy the grid|Copie la grille|Copia la cuadrícula|Rasterbild kopieren|Copia la griglia|Przerysuj z kratki|Copia a grelha|Copiază grila|Kareleri kopyala
+Spot the difference|Jeu des différences|Busca las diferencias|Finde die Unterschiede|Trova le differenze|Znajdź różnice|Descobre as diferenças|Găsește diferențele|Farkı bul
+{0} dots|{0} points|{0} puntos|{0} Punkte|{0} puntini|Kropki: {0}|{0} pontos|{0} puncte|{0} nokta
+Pick a colour, then press its number.|Choisis une couleur, puis appuie sur son numéro.|Elige un color y toca su número.|Wähle eine Farbe und tippe auf ihre Zahl.|Scegli un colore, poi tocca il suo numero.|Wybierz kolor, potem dotknij jego numeru.|Escolhe uma cor e toca no número dela.|Alege o culoare, apoi atinge numărul ei.|Bir renk seç, sonra sayısına dokun.
+Work out the sum, then pick that colour.|Fais le calcul, puis choisis cette couleur.|Haz la cuenta y elige ese color.|Rechne aus und wähle dann diese Farbe.|Fai il calcolo, poi scegli quel colore.|Oblicz działanie, potem wybierz ten kolor.|Faz a conta e escolhe essa cor.|Fă calculul, apoi alege acea culoare.|İşlemi yap, sonra o rengi seç.
+This one is {0}.|Ici, c'est {0}.|Este es el {0}.|Hier ist es {0}.|Questo è {0}.|Tutaj jest {0}.|Este é o {0}.|Aici este {0}.|Bu {0}.
+Change colours|Changer les couleurs|Cambiar colores|Farben ändern|Cambia i colori|Zmień kolory|Mudar as cores|Schimbă culorile|Renkleri değiştir
+Pick another|En choisir un autre|Elegir otro|Etwas anderes|Scegline un altro|Wybierz inny|Escolher outro|Alege altul|Başkasını seç
+Join the dots|Relie les points|Une los puntos|Verbinde die Punkte|Unisci i puntini|Połącz kropki|Liga os pontos|Unește punctele|Noktaları birleştir
+Join the dots. Start at {0}.|Relie les points. Commence à {0}.|Une los puntos. Empieza en el {0}.|Verbinde die Punkte. Fang bei {0} an.|Unisci i puntini. Parti da {0}.|Połącz kropki. Zacznij od {0}.|Liga os pontos. Começa no {0}.|Unește punctele. Începe de la {0}.|Noktaları birleştir. {0} ile başla.
+Now find {0}.|Maintenant, trouve {0}.|Ahora busca el {0}.|Jetzt suche {0}.|Ora trova {0}.|Teraz znajdź {0}.|Agora encontra o {0}.|Acum găsește {0}.|Şimdi {0} sayısını bul.
+Count in {0}s|Compte de {0} en {0}|Cuenta de {0} en {0}|Zähle in {0}er-Schritten|Conta di {0} in {0}|Licz co {0}|Conta de {0} em {0}|Numără din {0} în {0}|{0}'er {0}'er say
+Draw the other half to match.|Dessine l'autre moitié pareille.|Dibuja la otra mitad igual.|Zeichne die andere Hälfte passend dazu.|Disegna l'altra metà uguale.|Narysuj drugą połowę tak samo.|Desenha a outra metade igual.|Desenează cealaltă jumătate la fel.|Diğer yarısını aynısı gibi çiz.
+Draw the other half to match|Dessine l'autre moitié pareille|Dibuja la otra mitad igual|Zeichne die andere Hälfte dazu|Disegna l'altra metà uguale|Narysuj drugą połowę tak samo|Desenha a outra metade igual|Desenează cealaltă jumătate la fel|Diğer yarısını aynı çiz
+Copy the picture, one square at a time.|Copie le dessin, une case à la fois.|Copia el dibujo, cuadro a cuadro.|Zeichne das Bild ab, Kästchen für Kästchen.|Copia il disegno, un quadretto alla volta.|Przerysuj obrazek, kratka po kratce.|Copia o desenho, um quadrado de cada vez.|Copiază desenul, pătrat cu pătrat.|Resmi kare kare kopyala.
+Copy the picture, one square at a time|Copie le dessin, une case à la fois|Copia el dibujo, cuadro a cuadro|Zeichne das Bild Kästchen für Kästchen ab|Copia il disegno, un quadretto alla volta|Przerysuj obrazek, kratka po kratce|Copia o desenho, um quadrado de cada vez|Copiază desenul, pătrat cu pătrat|Resmi kare kare kopyala
+Find {0} differences.|Trouve {0} différences.|Encuentra {0} diferencias.|Finde {0} Unterschiede.|Trova {0} differenze.|Znajdź różnice: {0}.|Encontra {0} diferenças.|Găsește {0} diferențe.|{0} fark bul.
+Find {0} differences|Trouve {0} différences|Encuentra {0} diferencias|Finde {0} Unterschiede|Trova {0} differenze|Znajdź różnice: {0}|Encontra {0} diferenças|Găsește {0} diferențe|{0} fark bul
+You found them all!|Tu as tout trouvé !|¡Las has encontrado todas!|Du hast alle gefunden!|Le hai trovate tutte!|Wszystko znalezione!|Encontraste todas!|Le-ai găsit pe toate!|Hepsini buldun!
+Play again|Rejouer|Jugar otra vez|Noch einmal|Gioca ancora|Zagraj znowu|Jogar outra vez|Joacă din nou|Tekrar oyna
+Find the way through|Trouve le chemin|Encuentra el camino|Finde den Weg|Trova la strada|Znajdź drogę|Encontra o caminho|Găsește drumul|Yolu bul
+Find the way through the maze.|Trouve le chemin dans le labyrinthe.|Encuentra el camino por el laberinto.|Finde den Weg durch das Labyrinth.|Trova la strada nel labirinto.|Znajdź drogę przez labirynt.|Encontra o caminho no labirinto.|Găsește drumul prin labirint.|Labirentte yolu bul.
+You did it!|Bravo, réussi !|¡Lo has conseguido!|Geschafft!|Ce l'hai fatta!|Udało się!|Conseguiste!|Ai reușit!|Başardın!
+Small|Petit|Pequeño|Klein|Piccolo|Mały|Pequeno|Mic|Küçük
+Big|Grand|Grande|Groß|Grande|Duży|Grande|Mare|Büyük
+Giant|Géant|Gigante|Riesig|Gigante|Wielki|Gigante|Uriaș|Dev
+Start again|Recommencer|Empezar otra vez|Von vorn|Ricomincia|Od nowa|Recomeçar|De la capăt|Baştan başla
+New maze|Nouveau labyrinthe|Otro laberinto|Neues Labyrinth|Nuovo labirinto|Nowy labirynt|Novo labirinto|Labirint nou|Yeni labirent
+Learning|Apprentissage|Aprendizaje|Lernen|Imparare|Nauka|Aprender|Învățare|Öğrenme
+On. Puzzles use sums and counting in 2s, 5s and 10s.|Activé. Calculs et comptage de 2 en 2, 5 en 5, 10 en 10.|Activado. Cuentas y contar de 2 en 2, 5 en 5 y 10 en 10.|An. Mit Rechnen und Zählen in 2er-, 5er- und 10er-Schritten.|Attivo. Calcoli e conteggio di 2 in 2, 5 in 5 e 10 in 10.|Wł. Zagadki z działaniami i liczeniem co 2, 5 i 10.|Ligado. Contas e contagem de 2 em 2, 5 em 5 e 10 em 10.|Pornit. Calcule și numărat din 2 în 2, 5 în 5 și 10 în 10.|Açık. Bulmacalarda işlemler ve 2, 5, 10'ar sayma var.
+Off. Turn on for sums and times tables in the puzzles.|Désactivé. Active pour des calculs et des tables dans les jeux.|Desactivado. Actívalo para tener cuentas y tablas en los juegos.|Aus. Einschalten für Rechnen und Einmaleins in den Rätseln.|Spento. Accendi per calcoli e tabelline nei giochi.|Wył. Włącz działania i tabliczkę mnożenia w zagadkach.|Desligado. Liga para ter contas e tabuadas nos jogos.|Oprit. Pornește pentru calcule și tabla înmulțirii în jocuri.|Kapalı. Bulmacalarda işlem ve çarpım tablosu için aç.

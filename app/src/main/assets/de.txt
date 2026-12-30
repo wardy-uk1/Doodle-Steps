@@ -2815,3 +2815,40 @@ Cosy Bookshelf	Gemütliches Bücherregal
 Coral Reef	Korallenriff
 Patterned Lion	Löwe mit Mustern
 Afternoon Tea	Teestunde
+Colour	Ausmalen
+Puzzles	Rätsel
+Colour by numbers	Malen nach Zahlen
+Dot to dot	Punkte verbinden
+Mazes	Labyrinthe
+Finish the half	Male die Hälfte fertig
+Copy the grid	Rasterbild kopieren
+Spot the difference	Finde die Unterschiede
+{0} dots	{0} Punkte
+Pick a colour, then press its number.	Wähle eine Farbe und tippe auf ihre Zahl.
+Work out the sum, then pick that colour.	Rechne aus und wähle dann diese Farbe.
+This one is {0}.	Hier ist es {0}.
+Change colours	Farben ändern
+Pick another	Etwas anderes
+Join the dots	Verbinde die Punkte
+Join the dots. Start at {0}.	Verbinde die Punkte. Fang bei {0} an.
+Now find {0}.	Jetzt suche {0}.
+Count in {0}s	Zähle in {0}er-Schritten
+Draw the other half to match.	Zeichne die andere Hälfte passend dazu.
+Draw the other half to match	Zeichne die andere Hälfte dazu
+Copy the picture, one square at a time.	Zeichne das Bild ab, Kästchen für Kästchen.
+Copy the picture, one square at a time	Zeichne das Bild Kästchen für Kästchen ab
+Find {0} differences.	Finde {0} Unterschiede.
+Find {0} differences	Finde {0} Unterschiede
+You found them all!	Du hast alle gefunden!
+Play again	Noch einmal
+Find the way through	Finde den Weg
+Find the way through the maze.	Finde den Weg durch das Labyrinth.
+You did it!	Geschafft!
+Small	Klein
+Big	Groß
+Giant	Riesig
+Start again	Von vorn
+New maze	Neues Labyrinth
+Learning	Lernen
+On. Puzzles use sums and counting in 2s, 5s and 10s.	An. Mit Rechnen und Zählen in 2er-, 5er- und 10er-Schritten.
+Off. Turn on for sums and times tables in the puzzles.	Aus. Einschalten für Rechnen und Einmaleins in den Rätseln.

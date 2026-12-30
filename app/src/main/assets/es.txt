@@ -2815,3 +2815,40 @@ Cosy Bookshelf	Estantería acogedora
 Coral Reef	Arrecife de coral
 Patterned Lion	León con dibujos
 Afternoon Tea	La hora del té
+Colour	Colorear
+Puzzles	Juegos
+Colour by numbers	Colorear por números
+Dot to dot	Unir los puntos
+Mazes	Laberintos
+Finish the half	Termina la mitad
+Copy the grid	Copia la cuadrícula
+Spot the difference	Busca las diferencias
+{0} dots	{0} puntos
+Pick a colour, then press its number.	Elige un color y toca su número.
+Work out the sum, then pick that colour.	Haz la cuenta y elige ese color.
+This one is {0}.	Este es el {0}.
+Change colours	Cambiar colores
+Pick another	Elegir otro
+Join the dots	Une los puntos
+Join the dots. Start at {0}.	Une los puntos. Empieza en el {0}.
+Now find {0}.	Ahora busca el {0}.
+Count in {0}s	Cuenta de {0} en {0}
+Draw the other half to match.	Dibuja la otra mitad igual.
+Draw the other half to match	Dibuja la otra mitad igual
+Copy the picture, one square at a time.	Copia el dibujo, cuadro a cuadro.
+Copy the picture, one square at a time	Copia el dibujo, cuadro a cuadro
+Find {0} differences.	Encuentra {0} diferencias.
+Find {0} differences	Encuentra {0} diferencias
+You found them all!	¡Las has encontrado todas!
+Play again	Jugar otra vez
+Find the way through	Encuentra el camino
+Find the way through the maze.	Encuentra el camino por el laberinto.
+You did it!	¡Lo has conseguido!
+Small	Pequeño
+Big	Grande
+Giant	Gigante
+Start again	Empezar otra vez
+New maze	Otro laberinto
+Learning	Aprendizaje
+On. Puzzles use sums and counting in 2s, 5s and 10s.	Activado. Cuentas y contar de 2 en 2, 5 en 5 y 10 en 10.
+Off. Turn on for sums and times tables in the puzzles.	Desactivado. Actívalo para tener cuentas y tablas en los juegos.

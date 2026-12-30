@@ -3,6 +3,8 @@
 A learn-to-draw app for Android tablets with a pen. Trace a picture one step at a time, or draw freely.
 
 - 761 pictures in 28 groups, plus tracing from your own photos
+- Puzzles: colour by numbers, dot to dot, mazes, finish the half, copy the grid and spot the difference, with sums and times tables that a grown-up can switch on
+- 36 detailed pages for teenagers and adults to colour in
 - Nine languages: English, French, Spanish, German, Italian, Polish, Portuguese, Romanian and Turkish, each with its own letters and short words to trace
 - Three levels for every picture: trace the lines, join a few dots, or draw from memory
 - Reads each step out loud with the tablet's own voice
