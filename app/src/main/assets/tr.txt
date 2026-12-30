@@ -2692,3 +2692,126 @@ Lines down the pencil	Kalem boyunca çizgiler
 The rubber	Silgi
 Triangles at the top	Üstte üçgenler
 Lines to the point	Uca giden çizgiler
+Detailed Colouring	Ayrıntılı Boyama
+Press a shape to fill it. Two fingers zoom in.	Doldurmak için bir şekle dokun. İki parmak yakınlaştırır.
+Taco	Tako
+Chips	Patates kızartması
+Chicken Drumstick	Tavuk budu
+Roast Chicken	Fırında tavuk
+Ramen Bowl	Ramen kâsesi
+Bowl of Soup	Bir kâse çorba
+Rice and Curry	Körili pilav
+Loaf of Bread	Somun ekmek
+Croissant	Kruvasan
+Pretzel	Simit çörek
+Slice of Cake	Pasta dilimi
+Blueberry Muffin	Yaban mersinli kek
+Apple Pie	Elmalı turta
+Stack of Doughnuts	Halka çörek kulesi
+Macarons	Makaronlar
+Ice Cream Sundae	Kup dondurma
+Fruit Smoothie	Meyveli içecek
+Bubble Tea	Baloncuklu çay
+Orange Juice	Portakal suyu
+Milk and Cookies	Süt ve kurabiye
+Jar of Jam	Reçel kavanozu
+Honey Pot	Bal küpü
+Avocado	Avokado
+Tomato	Domates
+Chilli Pepper	Acı biber
+Aubergine	Patlıcan
+Garlic	Sarımsak
+Dragon Fruit	Ejder meyvesi
+Coconut	Hindistan cevizi
+Boiled Egg	Haşlanmış yumurta
+Full Breakfast	Zengin kahvaltı
+Star Cookie	Yıldız kurabiye
+Candyfloss	Pamuk şeker
+Tomatoes	Domatesler
+Chips at the front	Öndeki patatesler
+Chips at the back	Arkadaki patatesler
+The meaty part	Etli kısım
+The bone	Kemik
+Two bones	İki kemik
+Half an egg	Yarım yumurta
+A pile of rice	Bir yığın pilav
+The curry	Köri
+Chunks	Parçalar
+A little leaf	Küçük bir yaprak
+The top and side	Üstü ve yanı
+Two round holes	İki yuvarlak delik
+The layers	Katlar
+The dish	Kalıp
+The top doughnut	En üstteki çörek
+More doughnuts	Daha çok çörek
+Two top shells	İki üst kapak
+Wavy middles	Dalgalı ortalar
+Two bottom shells	İki alt kapak
+Three scoops	Üç top
+A wafer	Bir gofret
+A wide straw	Kalın bir pipet
+Round bubbles	Yuvarlak baloncuklar
+The juice	Meyve suyu
+An orange slice	Bir portakal dilimi
+Ice cubes	Buz küpleri
+A glass of milk	Bir bardak süt
+Three cookies	Üç kurabiye
+The jar	Kavanoz
+Lid lines	Kapak çizgileri
+The pot	Küp
+Dripping honey	Damlayan bal
+A honey spoon	Bal kaşığı
+A big round stone	Büyük yuvarlak bir çekirdek
+A big round shape	Büyük yuvarlak bir şekil
+The middle clove	Ortadaki diş
+Side cloves	Yandaki dişler
+Little roots	Küçük kökler
+Pointy leaves	Sivri yapraklar
+Leaves on top	Üstte yapraklar
+Half a coconut	Yarım hindistan cevizi
+Rough lines	Pürüzlü çizgiler
+The egg cup	Yumurtalık
+A spoon	Bir kaşık
+Toast soldiers	Kızarmış ekmek çubukları
+A big plate	Büyük bir tabak
+A fried egg	Sahanda yumurta
+Two sausages	İki sosis
+Baked beans	Fasulye
+Half a tomato	Yarım domates
+A triangle of toast	Üçgen kızarmış ekmek
+Grand Mandala	Büyük Mandala
+Water Lily Mandala	Nilüfer Mandalası
+Starburst Mandala	Yıldız Mandalası
+Mandala of Hearts	Kalp Mandalası
+Leaf Mandala	Yaprak Mandalası
+Twelve Little Mandalas	On İki Küçük Mandala
+Owl on a Branch	Daldaki Baykuş
+Patterned Cat	Desenli Kedi
+Festival Elephant	Bayram Fili
+Royal Peacock	Görkemli Tavus Kuşu
+Patterned Fish	Desenli Balık
+Patterned Butterfly	Desenli Kelebek
+Jewelled Turtle	Mücevherli Kaplumbağa
+Koi Pond	Koi Havuzu
+Stained Glass Window	Vitray Pencere
+Stained Glass Sunset	Vitray Gün Batımı
+Flower Garden	Çiçek Bahçesi
+Vase of Flowers	Çiçekli Vazo
+Shelf of Succulents	Sukulent Rafı
+Street of Tall Houses	Yüksek Evler Sokağı
+Harbour Village	Liman Köyü
+Mushroom Wood	Mantar Ormanı
+Moonlit Mountains	Ay Işığında Dağlar
+Balloon Festival	Balon Şenliği
+Stacked Cubes	Dizili Küpler
+Star Tiles	Yıldız Çiniler
+Woven Ribbons	Örgü Kurdeleler
+World of Circles	Daireler Dünyası
+Golden Fans	Altın Yelpazeler
+Patchwork Quilt	Kırkyama Yorgan
+Heart of Patterns	Desenli Kalp
+Five Feathers	Beş Tüy
+Cosy Bookshelf	Sıcacık Kitaplık
+Coral Reef	Mercan Resifi
+Patterned Lion	Desenli Aslan
+Afternoon Tea	Beş Çayı

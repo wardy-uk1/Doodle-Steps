@@ -6,6 +6,7 @@ import kotlin.math.*
 
 /** Small drawing kit shared by every screen. Sizes are in "units": the screen is 800 units tall. */
 class Kit(val host: Host) {
+    companion object { fun pagePen(w: Float) = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Pal.ink; style = Paint.Style.STROKE; strokeWidth = w; strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND } }
     /** Only used by the tests, to find words that had to be squeezed. */
     var tight: ((String, Float) -> Unit)? = null
     val p = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG); private val r = RectF(); private val path = Path()
@@ -134,6 +135,7 @@ abstract class Screen(val app: App) {
 
 class App(val host: Host) {
     val kit = Kit(host); var W = 1200f; var H = 800f; private var scale = 1f
+    fun pageLines(p: Pic) = host.asset(p.id + ".txt").lines().filter { it.isNotEmpty() }.map { parsePath(it) }
     val allPics by lazy { parsePics(host.asset("pictures.txt")) }
     private var shownPics: List<Pic>? = null
     /** The pictures for the language in use: letters and short words differ. */
@@ -249,7 +251,7 @@ abstract class Scroller(app: App) : Screen(app) {
 
 class Picker(app: App) : Scroller(app) {
     companion object { var group = "Animals"; val thumbs = HashMap<String, Bitmap>(); private var side = 0f }
-    private val groups = listOf("Favourites", "Animals", "Pets", "Jungle and Safari", "Horses", "Under the Sea", "Dinosaurs", "People and Jobs", "Monsters and Robots", "Space", "Fairies and Magic", "Sparkly Things", "Food", "Sports", "Music", "Toys and Games", "Vehicles", "Buildings", "Famous Places", "Nature", "Holidays", "Faces", "Shapes", "Patterns", "3D Drawing", "Letters", "Words", "Numbers", "My photos").let { l -> val have = app.pics.mapTo(HashSet()) { it.group }; l.filter { it in have || it == "Favourites" || it == "My photos" } }
+    private val groups = listOf("Favourites", "Animals", "Pets", "Jungle and Safari", "Horses", "Under the Sea", "Dinosaurs", "People and Jobs", "Monsters and Robots", "Space", "Fairies and Magic", "Sparkly Things", "Food", "Sports", "Music", "Toys and Games", "Vehicles", "Buildings", "Famous Places", "Nature", "Holidays", "Faces", "Shapes", "Patterns", "3D Drawing", "Detailed Colouring", "Letters", "Words", "Numbers", "My photos").let { l -> val have = app.pics.mapTo(HashSet()) { it.group }; l.filter { it in have || it == "Favourites" || it == "My photos" } }
     // the list of groups slides up and down on its own
     private val rowH get() = max(47f, (H - 110) / groups.size); private val sideMax get() = max(0f, groups.size * rowH - (H - 108)); private var sideId = -1; private var sy = 0f; private var s0 = 0f; private var slid = false; private var held = -1
     private fun showGroup() { val i = max(0, groups.indexOf(group)); val y = i * rowH; if (y < side) side = y - rowH / 2; if (y + rowH > side + H - 108) side = y + rowH - (H - 108) + rowH / 2; side = side.coerceIn(0f, sideMax) }
@@ -291,26 +293,39 @@ class Picker(app: App) : Scroller(app) {
             val x = v.left + (i % cols) * (cw + gap); val y = v.top + (i / cols) * (ch + gap) - top; if (y > H || y + ch < 0) continue
             val r = RectF(x, y, x + cw, y + ch); k.sheet(c, r)
             if (i < extra) { k.icon(c, "photo", r.centerX(), r.top + ch * .36f, 62f, Pal.leaf); k.text(c, "Use a photo", r.centerX(), r.bottom - 34, 25f, Pal.ink, true, maxW = cw - 20); continue }
-            val pic = items[i - extra]; val loved = app.isFav(pic.id); val b = thumb(pic); c.drawBitmap(b, null, RectF(x + 6, y + 6, x + cw - 6, y + 6 + (cw - 12) * .75f), k.fill(Color.WHITE))
+            val pic = items[i - extra]; val loved = app.isFav(pic.id); thumb(pic)?.let { b -> c.drawBitmap(b, null, RectF(x + 6, y + 6, x + cw - 6, y + 6 + (cw - 12) * .75f), k.fill(Color.WHITE)) }
             val y1 = r.top + 6 + (cw - 12) * .75f
             k.icon(c, if (loved) "loved" else "heart", r.right - 25, r.top + 25, 25f, Color.rgb(0xB4, 0xC0, 0xCC))
             val lv = (0..2).filter { app.finished(pic.id, it) }
             if (lv.isNotEmpty()) { c.drawCircle(r.left + 23, r.top + 23, 16f, k.fill(Pal.leaf)); k.icon(c, "tick", r.left + 23, r.top + 23, 18f, Color.WHITE); lv.filter { it > 0 }.forEachIndexed { j, _ -> k.icon(c, "star", r.left + 23, r.top + 56 + j * 27, 20f, Pal.sun) } }
-            if (pic.group in listOf("Letters", "Words", "Numbers", "Shapes", "My photos")) k.text(c, pic.name, r.centerX(), (y1 + r.bottom) / 2 - 2, 25f, Pal.ink, true, maxW = cw - 20, raw = pic.group != "Shapes")
+            if (pic.page) k.text(c, pic.name, r.centerX(), (y1 + r.bottom) / 2 - 2, 23f, Pal.ink, true, maxW = cw - 20)
+            else if (pic.group in listOf("Letters", "Words", "Numbers", "Shapes", "My photos")) k.text(c, pic.name, r.centerX(), (y1 + r.bottom) / 2 - 2, 25f, Pal.ink, true, maxW = cw - 20, raw = pic.group != "Shapes")
             else { k.text(c, pic.name, r.centerX(), y1 + 20, 23f, Pal.ink, true, maxW = cw - 20); k.text(c, arrayOf("Easy", "Medium", "Tricky")[pic.level - 1], r.centerX(), y1 + 47, 17f, Pal.grey) }
         }
         c.restore(); bar(c)
         if (group == "Favourites" && items.isEmpty()) { k.text(c, "No favourites yet", v.centerX(), H / 2 - 30, 40f, Color.WHITE, true); k.text(c, "Press the heart on a picture to keep it here.", v.centerX(), H / 2 + 24, 27f, Color.WHITE, maxW = v.width() - 30) }; drawSide(c)
         drawBtns(c)
     }
-    private fun thumb(p: Pic) = thumbs.getOrPut(p.id) {
+    private val drawing = HashSet<String>()
+    /** Detailed pages take a moment to draw, so that happens in the background. */
+    private fun pageThumb(p: Pic): Bitmap? {
+        thumbs[p.id]?.let { return it }
+        if (drawing.add(p.id)) app.host.background {
+            if (app.screen !== this) { app.host.ui { drawing.remove(p.id) }; return@background }
+            val b = Bitmap.createBitmap(400, 300, Bitmap.Config.RGB_565); val c = Canvas(b); c.drawColor(Color.WHITE); c.scale(.5f, .5f); val q = Kit.pagePen(2.4f)
+            for (l in app.pageLines(p)) c.drawPath(l, q)
+            app.host.ui { drawing.remove(p.id); thumbs[p.id] = b; redraw() }
+        }
+        return null
+    }
+    private fun thumb(p: Pic): Bitmap? = if (p.page) pageThumb(p) else thumbs.getOrPut(p.id) {
         val b = Bitmap.createBitmap(400, 300, Bitmap.Config.ARGB_8888); val c = Canvas(b); c.drawColor(Color.WHITE); c.scale(.5f, .5f); k.line(Pal.ink, if (p.group == "My photos") 5f else 8f)
         for (s in p.steps) for (q in s.paths) c.drawPath(q, k.p); b }
     override fun tapAt(x: Float, y: Float) {
         val v = view; val cx = ((x - v.left) / (cw + gap)).toInt(); val i = ((y - v.top) / (ch + gap)).toInt() * cols + cx - extra; if (cx !in 0 until cols || i >= items.size) return
         if (i >= 0) { val lx = (x - v.left) % (cw + gap); val ly = (y - v.top) % (ch + gap); if (lx > cw || ly > ch) return
             if (lx > cw - 54 && ly < 54) { val p = items[i]; app.setFav(p.id, !app.isFav(p.id)); if (group == "Favourites") load() else redraw(); return } }
-        if (i < 0) app.host.pickPhoto { b -> if (b != null) app.go(PhotoScreen(app, b)) } else app.go(Trace(app, items[i]))
+        if (i < 0) app.host.pickPhoto { b -> if (b != null) app.go(PhotoScreen(app, b)) } else items[i].let { app.go(if (it.page) Editor.page(app, it) else Trace(app, it)) }
     }
 }
 

@@ -2692,3 +2692,126 @@ Lines down the pencil	Linien am Stift entlang
 The rubber	Der Radiergummi
 Triangles at the top	Dreiecke oben
 Lines to the point	Linien zur Spitze
+Detailed Colouring	Ausmalen für Große
+Press a shape to fill it. Two fingers zoom in.	Tippe auf eine Form zum Füllen. Zwei Finger vergrößern.
+Taco	Taco
+Chips	Pommes
+Chicken Drumstick	Hähnchenkeule
+Roast Chicken	Brathähnchen
+Ramen Bowl	Ramen-Schüssel
+Bowl of Soup	Teller Suppe
+Rice and Curry	Reis mit Curry
+Loaf of Bread	Brotlaib
+Croissant	Croissant
+Pretzel	Brezel
+Slice of Cake	Stück Torte
+Blueberry Muffin	Blaubeermuffin
+Apple Pie	Apfelkuchen
+Stack of Doughnuts	Donut-Turm
+Macarons	Macarons
+Ice Cream Sundae	Eisbecher
+Fruit Smoothie	Frucht-Smoothie
+Bubble Tea	Bubble Tea
+Orange Juice	Orangensaft
+Milk and Cookies	Milch und Kekse
+Jar of Jam	Marmeladenglas
+Honey Pot	Honigtopf
+Avocado	Avocado
+Tomato	Tomate
+Chilli Pepper	Chilischote
+Aubergine	Aubergine
+Garlic	Knoblauch
+Dragon Fruit	Drachenfrucht
+Coconut	Kokosnuss
+Boiled Egg	Gekochtes Ei
+Full Breakfast	Großes Frühstück
+Star Cookie	Sternkeks
+Candyfloss	Zuckerwatte
+Tomatoes	Tomaten
+Chips at the front	Die Pommes vorne
+Chips at the back	Die Pommes hinten
+The meaty part	Der Teil mit Fleisch
+The bone	Der Knochen
+Two bones	Zwei Knochen
+Half an egg	Ein halbes Ei
+A pile of rice	Ein Berg Reis
+The curry	Das Curry
+Chunks	Stücke
+A little leaf	Ein kleines Blatt
+The top and side	Oben und die Seite
+Two round holes	Zwei runde Löcher
+The layers	Die Schichten
+The dish	Die Form
+The top doughnut	Der oberste Donut
+More doughnuts	Noch mehr Donuts
+Two top shells	Zwei obere Schalen
+Wavy middles	Wellige Mitten
+Two bottom shells	Zwei untere Schalen
+Three scoops	Drei Kugeln
+A wafer	Eine Waffel
+A wide straw	Ein dicker Strohhalm
+Round bubbles	Runde Blasen
+The juice	Der Saft
+An orange slice	Eine Orangenscheibe
+Ice cubes	Eiswürfel
+A glass of milk	Ein Glas Milch
+Three cookies	Drei Kekse
+The jar	Das Glas
+Lid lines	Linien am Deckel
+The pot	Der Topf
+Dripping honey	Tropfender Honig
+A honey spoon	Ein Honiglöffel
+A big round stone	Ein großer runder Kern
+A big round shape	Eine große runde Form
+The middle clove	Die mittlere Zehe
+Side cloves	Zehen an den Seiten
+Little roots	Kleine Wurzeln
+Pointy leaves	Spitze Blätter
+Leaves on top	Blätter oben
+Half a coconut	Eine halbe Kokosnuss
+Rough lines	Raue Linien
+The egg cup	Der Eierbecher
+A spoon	Ein Löffel
+Toast soldiers	Toaststreifen
+A big plate	Ein großer Teller
+A fried egg	Ein Spiegelei
+Two sausages	Zwei Würstchen
+Baked beans	Bohnen
+Half a tomato	Eine halbe Tomate
+A triangle of toast	Ein Toastdreieck
+Grand Mandala	Großes Mandala
+Water Lily Mandala	Seerosen-Mandala
+Starburst Mandala	Sternen-Mandala
+Mandala of Hearts	Herz-Mandala
+Leaf Mandala	Blätter-Mandala
+Twelve Little Mandalas	Zwölf kleine Mandalas
+Owl on a Branch	Eule auf dem Ast
+Patterned Cat	Katze mit Mustern
+Festival Elephant	Festlicher Elefant
+Royal Peacock	Königlicher Pfau
+Patterned Fish	Fisch mit Mustern
+Patterned Butterfly	Schmetterling mit Mustern
+Jewelled Turtle	Juwelen-Schildkröte
+Koi Pond	Koi-Teich
+Stained Glass Window	Buntglasfenster
+Stained Glass Sunset	Sonnenuntergang aus Buntglas
+Flower Garden	Blumengarten
+Vase of Flowers	Blumenvase
+Shelf of Succulents	Regal mit Sukkulenten
+Street of Tall Houses	Straße mit hohen Häusern
+Harbour Village	Hafendorf
+Mushroom Wood	Pilzwald
+Moonlit Mountains	Berge im Mondschein
+Balloon Festival	Ballonfestival
+Stacked Cubes	Gestapelte Würfel
+Star Tiles	Sternfliesen
+Woven Ribbons	Gewebte Bänder
+World of Circles	Welt der Kreise
+Golden Fans	Goldene Fächer
+Patchwork Quilt	Patchworkdecke
+Heart of Patterns	Herz voller Muster
+Five Feathers	Fünf Federn
+Cosy Bookshelf	Gemütliches Bücherregal
+Coral Reef	Korallenriff
+Patterned Lion	Löwe mit Mustern
+Afternoon Tea	Teestunde

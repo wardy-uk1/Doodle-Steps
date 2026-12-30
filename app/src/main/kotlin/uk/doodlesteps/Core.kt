@@ -80,21 +80,26 @@ const val P2D = DW / PW
 
 class Step(val caption: String, val raw: List<String>) { val paths by lazy { raw.map { parsePath(it) } } }   // lines are only worked out when needed
 class Pic(val id: String, val name: String, val group: String, val level: Int, val steps: List<Step>, val langs: String = "") {
+    /** A detailed page: its many lines are in a file of their own, and it opens ready to colour. */
+    val page get() = steps[0].raw[0].startsWith("@")
     /** "fr,es": only in those languages. "-tr": in all but that one. */
     fun isFor(code: String) = langs.isEmpty() || (code in langs.removePrefix("-").split(",")) != langs.startsWith("-")
 }
 
 fun parsePath(s: String): Path {
-    val p = Path(); val t = s.replace("M", " M ").replace("L", " L ").replace("C", " C ").replace("Z", " Z ").trim().split(Regex("\\s+"))
-    var i = 0; var cmd = ' '; fun n() = t[i++].toFloat()
-    while (i < t.size) {
-        if (t[i].length == 1 && t[i][0] in "MLCZ") { cmd = t[i++][0]; if (cmd == 'Z') { p.close(); continue } }
-        when (cmd) {
-            'M' -> { p.moveTo(n(), n()); cmd = 'L' }
-            'L' -> p.lineTo(n(), n())
-            'C' -> p.cubicTo(n(), n(), n(), n(), n(), n())
-            else -> i++
-        }
+    val p = Path(); val v = FloatArray(6); var k = 0; var cmd = ' '; var i = 0; val n = s.length
+    while (i < n) {
+        val ch = s[i]
+        if (ch == 'Z') { p.close(); i++; continue }
+        if (ch == 'M' || ch == 'L' || ch == 'C') { cmd = ch; k = 0; i++; continue }
+        if (ch != '-' && ch != '.' && ch !in '0'..'9') { i++; continue }
+        val neg = ch == '-'; if (neg) i++
+        var x = 0f; var d = 0f
+        while (i < n) { val q = s[i]; if (q == '.') d = 1f else if (q in '0'..'9') { x = x * 10 + (q - '0'); d *= 10 } else break; i++ }
+        if (d > 1) x /= d
+        v[k++] = if (neg) -x else x
+        if (cmd == 'C') { if (k == 6) { p.cubicTo(v[0], v[1], v[2], v[3], v[4], v[5]); k = 0 } }
+        else if (k == 2) { if (cmd == 'M') { p.moveTo(v[0], v[1]); cmd = 'L' } else p.lineTo(v[0], v[1]); k = 0 }
     }
     return p
 }
@@ -113,12 +118,12 @@ fun parsePics(text: String): List<Pic> {
 }
 
 /** "a cat", "an owl", "sunglasses", "Earth", "some popcorn", "a Christmas tree" */
-private val some = setOf("Sunshine", "Popcorn", "Toast", "Broccoli", "Sushi", "Spaghetti", "Coral", "Cheese", "Sweetcorn", "Hot Chocolate", "Treasure Under the Sea", "Bowling", "Golf")
+private val some = setOf("Sunshine", "Popcorn", "Toast", "Broccoli", "Sushi", "Spaghetti", "Coral", "Cheese", "Sweetcorn", "Hot Chocolate", "Treasure Under the Sea", "Bowling", "Golf", "Rice and Curry", "Bubble Tea", "Orange Juice", "Garlic", "Candyfloss")
 private val proper = setOf("Earth", "T-Rex", "Christmas", "Easter", "Diwali", "Valentine", "Lunar", "New", "Year", "Father", "Dutch", "3D", "A")
 private val places = setOf("Big Ben", "Tower Bridge", "Buckingham Palace", "Stonehenge", "Edinburgh Castle", "Mount Fuji", "Niagara Falls")
 private val thePlaces = setOf("London Eye", "Eiffel Tower", "Arc de Triomphe", "Leaning Tower of Pisa", "Colosseum", "Parthenon", "Brandenburg Gate", "Great Sphinx", "Taj Mahal", "Great Wall of China", "Sydney Opera House", "Statue of Liberty", "Golden Gate Bridge", "Grand Canyon", "Easter Island Heads")
 fun named(n: String): String {
-    if (n in places) return n; if (n in thePlaces) return "the $n"; if (n == "A Room" || n == "Road to the Mountains" || n == "Stack of Cubes") return "a " + n.lowercase().removePrefix("a ")
+    if (n in places) return n; if (n in thePlaces) return "the $n"; if (n == "A Room" || n == "Road to the Mountains" || n.startsWith("Stack of ")) return "a " + n.lowercase().removePrefix("a ")
     val w = n.split(" ").joinToString(" ") { if (it in proper) it else it.lowercase() }; if (n == "Earth" || n == "Father Christmas") return n
     if (n == "Golf" || n == "Bowling") return "a game of $w"; if (n in some) return "some $w"
     if (n.startsWith("The ")) return w

@@ -26,6 +26,7 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
     open fun strokeDropped() {}
     open val canDraw get() = true
     open val target get() = doc.layer
+    open fun fillAt(q: PointF) = Fill.run(doc, target, q.x, q.y, color)
 
     override fun canvasPtr(e: Ptr) {
         val pen = e.kind != Kind.FINGER
@@ -59,7 +60,7 @@ abstract class Board(app: App, val doc: Doc) : Screen(app) {
     private fun start(e: Ptr, pen: Boolean) {
         penDown = pen; hint = 0; if (!canDraw) return
         val q = toDoc(e.x, e.y); val t = if (e.kind == Kind.ERASER) Tool.RUBBER else tool
-        if (t == Tool.FILL) { if (Fill.run(doc, target, q.x, q.y, color)) strokeDone(true); refresh(); return }
+        if (t == Tool.FILL) { if (fillAt(q)) strokeDone(true); refresh(); return }
         if (t == Tool.STICKER) { val s = 130f + px * 5; doc.begin(target); doc.touch(q.x - s / 2, q.y - s / 2, q.x + s / 2, q.y + s / 2); app.stickers[sticker].draw(target.canvas, q.x, q.y, s, Paint())
             if (mirror) { val m = DW - q.x; doc.touch(m - s / 2, q.y - s / 2, m + s / 2, q.y + s / 2); app.stickers[sticker].draw(target.canvas, m, q.y, s, Paint()) }; strokeDone(doc.commit()); refresh(); return }
         strokeId = e.id; strokePen = pen; strokeBegan(); stroke = Stroke(doc, target, t, color, px / sqrt(zoom)).also { it.add(q.x, q.y, e.pressure) }
@@ -237,11 +238,21 @@ class Trace(app: App, val pic: Pic, id: String? = null, d: Doc? = null, start: I
     override fun back() { app.go(from?.invoke() ?: Picker(app)) }
 }
 
-class Editor(app: App, d: Doc, private val id: String, private val lines: Boolean) : Board(app, d) {
-    companion object { fun blank(app: App) = Editor(app, Doc().apply { layers.add(Layer(name = "Layer 1")) }, app.host.now().toString(), false) }
+class Editor(app: App, d: Doc, private val id: String, private val lines: Boolean, private val page: Boolean = false) : Board(app, d) {
+    companion object {
+        fun blank(app: App) = Editor(app, Doc().apply { layers.add(Layer(name = "Layer 1")) }, app.host.now().toString(), false)
+        /** A detailed page with all its lines already drawn, on a layer the colours can't touch. */
+        fun page(app: App, p: Pic): Editor {
+            val d = Doc(); d.layers.add(Layer(name = "Colours")); val l = Layer(name = "Lines"); d.layers.add(l); d.active = 0
+            l.canvas.save(); l.canvas.scale(P2D, P2D); val q = Kit.pagePen(6f / P2D); for (x in app.pageLines(p)) l.canvas.drawPath(x, q); l.canvas.restore()
+            return Editor(app, d, app.host.now().toString(), true, true).also { it.tool = Tool.FILL; it.color = Pal.simple[3]; it.from = { Picker(app) }; it.tell("Press a shape to fill it. Two fingers zoom in.") }
+        }
+    }
     var touched = false; private var panel = ""; private var hsv = floatArrayOf(0f, 1f, 1f); private var drag = ""
     override val paper: RectF get() { val h = H - 24 - 96; val w = min(W - 180 - 170, h * 4 / 3); val hh = w * .75f; val x = 176 + (W - 176 - 166 - w) / 2; return RectF(x, 24 + (h - hh) / 2, x + w, 24 + (h - hh) / 2 + hh) }
     override fun strokeDone(changed: Boolean) { if (changed) touched = true }
+    private val exactly by lazy { doc.layers.find { page && it.name == "Lines" }?.let { PageFill(it) } }
+    override fun fillAt(q: PointF) = exactly.let { if (it != null && doc.layers.any { l -> l.name == "Lines" }) it.run(doc, target, q.x, q.y, color) else super.fillAt(q) }
     override fun over(c: Canvas) { if (mirror) { k.line(Color.rgb(0x2B, 0x8F, 0x86), 4f); k.p.pathEffect = DashPathEffect(floatArrayOf(18f, 20f), 0f); c.drawLine(DW / 2f, 0f, DW / 2f, DH.toFloat(), k.p); k.p.pathEffect = null } }
     override val canDraw get() = panel.isEmpty()
     private val rx get() = W - 158
@@ -280,7 +291,7 @@ class Editor(app: App, d: Doc, private val id: String, private val lines: Boolea
                 app.stickers.forEachIndexed { i, st -> val x = b.left + 20 + (i % 4) * s; val y = b.top + 20 + (i / 4) * s
                     btns.add(Btn(RectF(x, y, x + s, y + s), draw = { c, r, d -> if (i == sticker) k.box(c, r, 14f, Pal.soft); st.draw(c, r.centerX(), r.centerY(), if (d) 78f else 88f, Paint()) }) { sticker = i; panel = ""; refresh() }) } }
             "clear" -> { btns.add(Btn(b, draw = { c, r, _ -> k.sheet(c, r); k.text(c, "Rub out the whole picture?", r.centerX(), r.top + 62, 32f, Pal.ink, true, maxW = 500f) }) {})
-                btns.add(plate(b.left + 20, b.bottom - 90, 240f, 66f, "back", "Keep it", paper = true) { panel = ""; refresh() }); btns.add(plate(b.right - 260, b.bottom - 90, 240f, 66f, "bin", "Rub all out", hot = true) { panel = ""; doc.clearAll(); touched = true; refresh() }) }
+                btns.add(plate(b.left + 20, b.bottom - 90, 240f, 66f, "back", "Keep it", paper = true) { panel = ""; refresh() }); btns.add(plate(b.right - 260, b.bottom - 90, 240f, 66f, "bin", "Rub all out", hot = true) { panel = ""; doc.clearAll(if (page) "Lines" else null); touched = true; refresh() }) }
             "colour" -> { // the picker itself is handled in canvasPtr so it can be dragged
                 btns.removeAt(btns.size - 1); btns.add(plate(b.right - 158, b.bottom - 80, 130f, 60f, "tick", "Done", hot = true) { panel = ""; refresh() }) }
         }
@@ -310,6 +321,6 @@ class Editor(app: App, d: Doc, private val id: String, private val lines: Boolea
         val t = thick(); val q = Path(); q.moveTo(t.left, t.centerY() - 2); q.lineTo(t.right, t.centerY() - 18); q.lineTo(t.right, t.centerY() + 18); q.lineTo(t.left, t.centerY() + 2); q.close(); c.drawPath(q, k.fill(Pal.soft))
         val tx = t.left + sqrt(((px - 3) / 97).coerceIn(0f, 1f)) * t.width(); c.drawCircle(tx, t.centerY(), 20f, k.fill(Pal.ink)); c.drawCircle(tx, t.centerY(), 15f, k.fill(color)); done.draw(c, done.r, done === pressed)
     }
-    override fun save(leaving: Boolean) { if (!touched || drawing && !leaving) return; if (doc.isBlank()) { if (leaving) app.shelf.delete(Shelf.Item(id, java.io.File(java.io.File(app.host.dir, "pictures"), id), false)); return }; touched = false; app.shelf.save(id, doc, if (lines) mapOf("lines" to "1") else emptyMap()) }
+    override fun save(leaving: Boolean) { if (!touched || drawing && !leaving) return; if (doc.isBlank()) { if (leaving) app.shelf.delete(Shelf.Item(id, java.io.File(java.io.File(app.host.dir, "pictures"), id), false)); return }; touched = false; app.shelf.save(id, doc, if (page) mapOf("lines" to "1", "page" to "1") else if (lines) mapOf("lines" to "1") else emptyMap()) }
     override fun back() { if (panel.isNotEmpty()) { panel = ""; refresh() } else super.back() }
 }

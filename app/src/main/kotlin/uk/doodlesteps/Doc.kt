@@ -74,8 +74,8 @@ class Doc {
 
     fun addLayer(name: String) { val l = Layer(name = name); val at = active + 1; layers.add(at, l); active = at; push(Entry(listOf(Edit.Add(l, at)))) }
     fun removeLayer() { if (layers.size < 2) return; val at = active; val l = layers.removeAt(at); active = max(0, at - 1); push(Entry(listOf(Edit.Del(l, at)))) }
-    fun clearAll() {
-        val e = layers.map { l -> val m = HashMap<Int, Bitmap>(); for (k in 0 until COLS * (DH / T)) m[k] = grab(l, k); l.bmp.eraseColor(0); Edit.Tiles(l, m) as Edit }
+    fun clearAll(keep: String? = null) {
+        val e = layers.filter { it.name != keep }.map { l -> val m = HashMap<Int, Bitmap>(); for (k in 0 until COLS * (DH / T)) m[k] = grab(l, k); l.bmp.eraseColor(0); Edit.Tiles(l, m) as Edit }
         push(Entry(e))
     }
     fun isBlank(): Boolean {
@@ -215,6 +215,41 @@ class Stroke(private val doc: Doc, private val layer: Layer, val tool: Tool, pri
 }
 
 /** Flood fill that forgives small gaps in the outline. Works at half size, then paints under existing lines. */
+/** Filling for detailed pages: goes only by the printed lines, right up to them, and a near miss still counts. */
+class PageFill(lines: Layer) {
+    private val wall: BooleanArray = run { val px = IntArray(DW * DH); lines.bmp.getPixels(px, 0, DW, 0, 0, DW, DH); BooleanArray(DW * DH) { px[it] ushr 24 > 110 } }
+    fun run(doc: Doc, layer: Layer, fx: Float, fy: Float, color: Int): Boolean {
+        val at = near(fx.toInt(), fy.toInt()); if (at < 0) return false
+        val got = BooleanArray(DW * DH); var st = IntArray(4096); var n = 0; var x0 = DW; var x1 = 0; var y0 = DH; var y1 = 0
+        st[n++] = at; got[at] = true
+        while (n > 0) {
+            val i = st[--n]; val x = i % DW; val y = i / DW; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y
+            if (n + 4 > st.size) st = st.copyOf(st.size * 2)
+            if (x > 0 && !got[i - 1] && !wall[i - 1]) { got[i - 1] = true; st[n++] = i - 1 }
+            if (x < DW - 1 && !got[i + 1] && !wall[i + 1]) { got[i + 1] = true; st[n++] = i + 1 }
+            if (y > 0 && !got[i - DW] && !wall[i - DW]) { got[i - DW] = true; st[n++] = i - DW }
+            if (y < DH - 1 && !got[i + DW] && !wall[i + DW]) { got[i + DW] = true; st[n++] = i + DW }
+        }
+        x0 = max(0, x0 - 3); y0 = max(0, y0 - 3); x1 = min(DW - 1, x1 + 3); y1 = min(DH - 1, y1 + 3); val w = x1 - x0 + 1; val h = y1 - y0 + 1
+        val px = IntArray(w * h); layer.bmp.getPixels(px, 0, w, x0, y0, w, h); var changed = false
+        for (y in y0..y1) for (x in x0..x1) { val i = y * DW + x
+            // the colour also goes three dots under the line, so that no white shows at the edge
+            if (got[i] || wall[i] && under(got, x, y)) { val k = (y - y0) * w + x - x0; if (px[k] != color) { px[k] = color; if (got[i]) changed = true } } }
+        if (!changed) return false
+        doc.begin(layer); doc.touch(x0.toFloat(), y0.toFloat(), x1 + 1f, y1 + 1f); layer.bmp.setPixels(px, 0, w, x0, y0, w, h); return doc.commit()
+    }
+    private fun under(got: BooleanArray, x: Int, y: Int): Boolean {
+        for (dy in -3..3) for (dx in -3..3) { if (dx * dx + dy * dy > 10) continue; val a = x + dx; val b = y + dy; if (a in 0 until DW && b in 0 until DH && got[b * DW + a]) return true }
+        return false
+    }
+    /** The spot itself, or the closest one beside the line that was touched. */
+    private fun near(x: Int, y: Int): Int {
+        var best = -1; var far = 26 * 26
+        for (dy in -25..25) for (dx in -25..25) { val d = dx * dx + dy * dy; if (d >= far) continue; val a = x + dx; val b = y + dy; if (a in 0 until DW && b in 0 until DH && !wall[b * DW + a]) { best = b * DW + a; far = d } }
+        return best
+    }
+}
+
 object Fill {
     fun run(doc: Doc, layer: Layer, fx: Float, fy: Float, color: Int): Boolean {
         val w = DW / 2; val h = DH / 2; val sx = (fx / 2).toInt(); val sy = (fy / 2).toInt()

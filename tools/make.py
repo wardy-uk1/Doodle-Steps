@@ -2,7 +2,7 @@
 import sys, os, re, importlib
 sys.path.insert(0,os.path.dirname(__file__)); sys.dont_write_bytecode=True
 from pics import P, ST
-for m in ("more_animals","more_worlds","more_things","more_places","more_learning","other_letters","more_food","more_sport","more_sea","more_holidays","more_people","more_pets","more_jungle","more_monsters","more_faces","more_music","more_toys","more_famous","more_patterns","more_3d"):
+for m in ("more_animals","more_worlds","more_things","more_places","more_learning","other_letters","more_food","more_sport","more_sea","more_holidays","more_people","more_pets","more_jungle","more_monsters","more_faces","more_music","more_toys","more_famous","more_patterns","more_3d","more_food2","more_detail"):
     if os.path.exists(os.path.join(os.path.dirname(__file__),m+".py")): importlib.import_module(m)
 ids=[p[0] for p in P]; assert len(ids)==len(set(ids)),[i for i in ids if ids.count(i)>1]
 for i,n,g_,lv,st,*w in P:
@@ -11,8 +11,11 @@ for i,n,g_,lv,st,*w in P:
         assert ps and cap,i
         v=[float(x) for p in ps for x in re.findall(r'-?[\d.]+',p)]
         if not(min(v[::2])>=5 and max(v[::2])<=795 and min(v[1::2])>=3 and max(v[1::2])<=597): print("off the page:",i,cap,min(v[::2]),max(v[::2]),min(v[1::2]),max(v[1::2]))
-o=[]
+o=[]; PAGES=[p for p in P if p[0].startswith("z_")]
+for p in PAGES: # detailed pages: a file each, read only when opened
+    assert len(p[4])==1; open("app/src/main/assets/%s.txt"%p[0],"w").write("\n".join(map(str,p[4][0][1]))+"\n")
 for i,n,g_,lv,st,*w in P:
+    if i.startswith("z_"): o+=["|".join(["#"+i,n,g_,str(lv)]),"="+st[0][0],"@"]; continue
     o.append("|".join(["#"+i,n,g_,str(lv)]+w))
     for c,ps in st: o.append("="+c); o+=[str(p) for p in ps]
 open("app/src/main/assets/pictures.txt","w").write("\n".join(o)+"\n")
@@ -21,7 +24,7 @@ for n,ps in ST: o.append("#"+n); o+=["%s %s"%x for x in ps]
 open("app/src/main/assets/stickers.txt","w").write("\n".join(o)+"\n")
 # ---- the other languages: one file each, English and translation on a line
 here=os.path.dirname(os.path.abspath(__file__)); T={}; codes=None
-for f in ("app","names","steps1","steps2","steps3","new1","new2","new3"):
+for f in ("app","names","steps1","steps2","steps3","new1","new2","new3","new4"):
     if not os.path.exists(os.path.join(here,"lang",f+".txt")): continue
     for ln in open(os.path.join(here,"lang",f+".txt"),encoding="utf-8"):
         c=ln.rstrip("\n").split("|")

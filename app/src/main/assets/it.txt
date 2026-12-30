@@ -2692,3 +2692,126 @@ Lines down the pencil	Linee lungo la matita
 The rubber	La gomma
 Triangles at the top	Triangoli in alto
 Lines to the point	Linee verso la punta
+Detailed Colouring	Da colorare in dettaglio
+Press a shape to fill it. Two fingers zoom in.	Tocca una forma per riempirla. Due dita per ingrandire.
+Taco	Taco
+Chips	Patatine fritte
+Chicken Drumstick	Coscia di pollo
+Roast Chicken	Pollo arrosto
+Ramen Bowl	Ciotola di ramen
+Bowl of Soup	Ciotola di zuppa
+Rice and Curry	Riso al curry
+Loaf of Bread	Pagnotta di pane
+Croissant	Cornetto
+Pretzel	Pretzel
+Slice of Cake	Fetta di torta
+Blueberry Muffin	Muffin ai mirtilli
+Apple Pie	Torta di mele
+Stack of Doughnuts	Pila di ciambelle
+Macarons	Macaron
+Ice Cream Sundae	Coppa di gelato
+Fruit Smoothie	Frullato di frutta
+Bubble Tea	Tè con le perle
+Orange Juice	Succo d'arancia
+Milk and Cookies	Latte e biscotti
+Jar of Jam	Vasetto di marmellata
+Honey Pot	Vasetto di miele
+Avocado	Avocado
+Tomato	Pomodoro
+Chilli Pepper	Peperoncino
+Aubergine	Melanzana
+Garlic	Aglio
+Dragon Fruit	Frutto del drago
+Coconut	Noce di cocco
+Boiled Egg	Uovo alla coque
+Full Breakfast	Colazione completa
+Star Cookie	Biscotto a stella
+Candyfloss	Zucchero filato
+Tomatoes	Pomodori
+Chips at the front	Le patatine davanti
+Chips at the back	Le patatine dietro
+The meaty part	La parte con la carne
+The bone	L'osso
+Two bones	Due ossa
+Half an egg	Mezzo uovo
+A pile of rice	Un mucchio di riso
+The curry	Il curry
+Chunks	Pezzetti
+A little leaf	Una fogliolina
+The top and side	Sopra e il lato
+Two round holes	Due buchi rotondi
+The layers	Gli strati
+The dish	La teglia
+The top doughnut	La ciambella in cima
+More doughnuts	Altre ciambelle
+Two top shells	I due gusci sopra
+Wavy middles	Centri ondulati
+Two bottom shells	I due gusci sotto
+Three scoops	Tre palline
+A wafer	Una cialda
+A wide straw	Una cannuccia larga
+Round bubbles	Bolle rotonde
+The juice	Il succo
+An orange slice	Una fetta d'arancia
+Ice cubes	Cubetti di ghiaccio
+A glass of milk	Un bicchiere di latte
+Three cookies	Tre biscotti
+The jar	Il vasetto
+Lid lines	Le linee del coperchio
+The pot	Il vaso
+Dripping honey	Miele che cola
+A honey spoon	Un cucchiaio per il miele
+A big round stone	Un grosso nocciolo rotondo
+A big round shape	Una grande forma rotonda
+The middle clove	Lo spicchio centrale
+Side cloves	Gli spicchi ai lati
+Little roots	Piccole radici
+Pointy leaves	Foglie a punta
+Leaves on top	Foglie in cima
+Half a coconut	Mezza noce di cocco
+Rough lines	Linee ruvide
+The egg cup	Il portauovo
+A spoon	Un cucchiaio
+Toast soldiers	Bastoncini di pane tostato
+A big plate	Un grande piatto
+A fried egg	Un uovo fritto
+Two sausages	Due salsicce
+Baked beans	Fagioli
+Half a tomato	Mezzo pomodoro
+A triangle of toast	Un triangolo di pane tostato
+Grand Mandala	Grande mandala
+Water Lily Mandala	Mandala ninfea
+Starburst Mandala	Mandala stellato
+Mandala of Hearts	Mandala di cuori
+Leaf Mandala	Mandala di foglie
+Twelve Little Mandalas	Dodici piccoli mandala
+Owl on a Branch	Gufo sul ramo
+Patterned Cat	Gatto decorato
+Festival Elephant	Elefante in festa
+Royal Peacock	Pavone reale
+Patterned Fish	Pesce decorato
+Patterned Butterfly	Farfalla decorata
+Jewelled Turtle	Tartaruga ingioiellata
+Koi Pond	Laghetto delle carpe koi
+Stained Glass Window	Vetrata colorata
+Stained Glass Sunset	Tramonto in vetrata
+Flower Garden	Giardino fiorito
+Vase of Flowers	Vaso di fiori
+Shelf of Succulents	Mensola di piante grasse
+Street of Tall Houses	Via di case alte
+Harbour Village	Villaggio sul porto
+Mushroom Wood	Bosco dei funghi
+Moonlit Mountains	Montagne al chiaro di luna
+Balloon Festival	Festa delle mongolfiere
+Stacked Cubes	Cubi impilati
+Star Tiles	Piastrelle a stella
+Woven Ribbons	Nastri intrecciati
+World of Circles	Mondo di cerchi
+Golden Fans	Ventagli dorati
+Patchwork Quilt	Coperta patchwork
+Heart of Patterns	Cuore di motivi
+Five Feathers	Cinque piume
+Cosy Bookshelf	Libreria accogliente
+Coral Reef	Barriera corallina
+Patterned Lion	Leone decorato
+Afternoon Tea	L'ora del tè

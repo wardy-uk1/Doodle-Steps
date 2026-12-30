@@ -1,0 +1,124 @@
+en|fr|es|de|it|pl|pt|ro|tr
+Detailed Colouring|Coloriages détaillés|Colorear con detalle|Ausmalen für Große|Da colorare in dettaglio|Szczegółowe kolorowanki|Colorir com detalhe|De colorat în detaliu|Ayrıntılı Boyama
+Press a shape to fill it. Two fingers zoom in.|Touche une forme pour la remplir. Deux doigts pour zoomer.|Toca una forma para rellenarla. Dos dedos para ampliar.|Tippe auf eine Form zum Füllen. Zwei Finger vergrößern.|Tocca una forma per riempirla. Due dita per ingrandire.|Dotknij kształtu, by go wypełnić. Dwa palce powiększają.|Toca numa forma para a pintar. Dois dedos para ampliar.|Atinge o formă ca s-o umpli. Două degete măresc.|Doldurmak için bir şekle dokun. İki parmak yakınlaştırır.
+Taco|Taco|Taco|Taco|Taco|Taco|Taco|Taco|Tako
+Chips|Frites|Patatas fritas|Pommes|Patatine fritte|Frytki|Batatas fritas|Cartofi prăjiți|Patates kızartması
+Chicken Drumstick|Pilon de poulet|Muslo de pollo|Hähnchenkeule|Coscia di pollo|Udko z kurczaka|Coxa de frango|Copan de pui|Tavuk budu
+Roast Chicken|Poulet rôti|Pollo asado|Brathähnchen|Pollo arrosto|Pieczony kurczak|Frango assado|Pui la cuptor|Fırında tavuk
+Ramen Bowl|Bol de ramen|Cuenco de ramen|Ramen-Schüssel|Ciotola di ramen|Miska ramenu|Taça de ramen|Bol de ramen|Ramen kâsesi
+Bowl of Soup|Bol de soupe|Tazón de sopa|Teller Suppe|Ciotola di zuppa|Miska zupy|Tigela de sopa|Bol de supă|Bir kâse çorba
+Rice and Curry|Riz au curry|Arroz con curry|Reis mit Curry|Riso al curry|Ryż z curry|Arroz com caril|Orez cu curry|Körili pilav
+Loaf of Bread|Miche de pain|Barra de pan|Brotlaib|Pagnotta di pane|Bochenek chleba|Pão de forma|Franzelă|Somun ekmek
+Croissant|Croissant|Cruasán|Croissant|Cornetto|Rogalik|Croissant|Croasant|Kruvasan
+Pretzel|Bretzel|Pretzel|Brezel|Pretzel|Precel|Pretzel|Covrig|Simit çörek
+Slice of Cake|Part de gâteau|Trozo de tarta|Stück Torte|Fetta di torta|Kawałek tortu|Fatia de bolo|Felie de tort|Pasta dilimi
+Blueberry Muffin|Muffin aux myrtilles|Magdalena de arándanos|Blaubeermuffin|Muffin ai mirtilli|Muffinka z jagodami|Queque de mirtilos|Brioșă cu afine|Yaban mersinli kek
+Apple Pie|Tarte aux pommes|Tarta de manzana|Apfelkuchen|Torta di mele|Szarlotka|Tarte de maçã|Plăcintă cu mere|Elmalı turta
+Stack of Doughnuts|Pile de beignets|Torre de rosquillas|Donut-Turm|Pila di ciambelle|Stos pączków|Pilha de donuts|Turn de gogoși|Halka çörek kulesi
+Macarons|Macarons|Macarons|Macarons|Macaron|Makaroniki|Macarons|Macarons|Makaronlar
+Ice Cream Sundae|Coupe glacée|Copa de helado|Eisbecher|Coppa di gelato|Puchar lodowy|Taça de gelado|Cupă de înghețată|Kup dondurma
+Fruit Smoothie|Smoothie aux fruits|Batido de frutas|Frucht-Smoothie|Frullato di frutta|Koktajl owocowy|Batido de fruta|Smoothie de fructe|Meyveli içecek
+Bubble Tea|Thé aux perles|Té de burbujas|Bubble Tea|Tè con le perle|Herbata z kulkami|Chá de bolhas|Ceai cu bile|Baloncuklu çay
+Orange Juice|Jus d'orange|Zumo de naranja|Orangensaft|Succo d'arancia|Sok pomarańczowy|Sumo de laranja|Suc de portocale|Portakal suyu
+Milk and Cookies|Lait et des cookies|Leche y galletas|Milch und Kekse|Latte e biscotti|Mleko i ciastka|Leite e bolachas|Lapte și biscuiți|Süt ve kurabiye
+Jar of Jam|Pot de confiture|Tarro de mermelada|Marmeladenglas|Vasetto di marmellata|Słoik dżemu|Frasco de compota|Borcan de gem|Reçel kavanozu
+Honey Pot|Pot de miel|Tarro de miel|Honigtopf|Vasetto di miele|Garnek miodu|Pote de mel|Borcan cu miere|Bal küpü
+Avocado|Avocat|Aguacate|Avocado|Avocado|Awokado|Abacate|Avocado|Avokado
+Tomato|Tomate|Tomate|Tomate|Pomodoro|Pomidor|Tomate|Roșie|Domates
+Chilli Pepper|Piment|Chile|Chilischote|Peperoncino|Papryczka chili|Malagueta|Ardei iute|Acı biber
+Aubergine|Aubergine|Berenjena|Aubergine|Melanzana|Bakłażan|Beringela|Vânătă|Patlıcan
+Garlic|Ail|Ajo|Knoblauch|Aglio|Czosnek|Alho|Usturoi|Sarımsak
+Dragon Fruit|Fruit du dragon|Fruta del dragón|Drachenfrucht|Frutto del drago|Smoczy owoc|Fruta do dragão|Fructul dragonului|Ejder meyvesi
+Coconut|Noix de coco|Coco|Kokosnuss|Noce di cocco|Kokos|Coco|Nucă de cocos|Hindistan cevizi
+Boiled Egg|Œuf à la coque|Huevo pasado por agua|Gekochtes Ei|Uovo alla coque|Jajko na miękko|Ovo cozido|Ou fiert|Haşlanmış yumurta
+Full Breakfast|Grand petit-déjeuner|Desayuno completo|Großes Frühstück|Colazione completa|Pełne śniadanie|Pequeno-almoço completo|Mic dejun complet|Zengin kahvaltı
+Star Cookie|Biscuit étoile|Galleta estrella|Sternkeks|Biscotto a stella|Ciastko gwiazdka|Bolacha estrela|Biscuit stea|Yıldız kurabiye
+Candyfloss|Barbe à papa|Algodón de azúcar|Zuckerwatte|Zucchero filato|Wata cukrowa|Algodão-doce|Vată de zahăr|Pamuk şeker
+Tomatoes|Des tomates|Tomates|Tomaten|Pomodori|Pomidory|Tomates|Roșii|Domatesler
+Chips at the front|Les frites de devant|Las patatas de delante|Die Pommes vorne|Le patatine davanti|Frytki z przodu|As batatas da frente|Cartofii din față|Öndeki patatesler
+Chips at the back|Les frites de derrière|Las patatas de detrás|Die Pommes hinten|Le patatine dietro|Frytki z tyłu|As batatas de trás|Cartofii din spate|Arkadaki patatesler
+The meaty part|La partie avec la viande|La parte con carne|Der Teil mit Fleisch|La parte con la carne|Część z mięsem|A parte da carne|Partea cu carne|Etli kısım
+The bone|L'os|El hueso|Der Knochen|L'osso|Kość|O osso|Osul|Kemik
+Two bones|Deux os|Dos huesos|Zwei Knochen|Due ossa|Dwie kości|Dois ossos|Două oase|İki kemik
+Half an egg|Un demi-œuf|Medio huevo|Ein halbes Ei|Mezzo uovo|Połówka jajka|Meio ovo|O jumătate de ou|Yarım yumurta
+A pile of rice|Un tas de riz|Un montón de arroz|Ein Berg Reis|Un mucchio di riso|Górka ryżu|Um monte de arroz|O grămadă de orez|Bir yığın pilav
+The curry|Le curry|El curry|Das Curry|Il curry|Curry|O caril|Curry-ul|Köri
+Chunks|Des morceaux|Trozos|Stücke|Pezzetti|Kawałki|Pedaços|Bucăți|Parçalar
+A little leaf|Une petite feuille|Una hojita|Ein kleines Blatt|Una fogliolina|Mały listek|Uma folhinha|O frunzuliță|Küçük bir yaprak
+The top and side|Le dessus et le côté|La parte de arriba y el lado|Oben und die Seite|Sopra e il lato|Góra i bok|Em cima e o lado|Partea de sus și latura|Üstü ve yanı
+Two round holes|Deux trous ronds|Dos agujeros redondos|Zwei runde Löcher|Due buchi rotondi|Dwie okrągłe dziurki|Dois buracos redondos|Două găuri rotunde|İki yuvarlak delik
+The layers|Les couches|Las capas|Die Schichten|Gli strati|Warstwy|As camadas|Straturile|Katlar
+The dish|Le plat|La fuente|Die Form|La teglia|Forma do pieczenia|A forma|Tava|Kalıp
+The top doughnut|Le beignet du dessus|La rosquilla de arriba|Der oberste Donut|La ciambella in cima|Pączek na górze|O donut de cima|Gogoașa de sus|En üstteki çörek
+More doughnuts|D'autres beignets|Más rosquillas|Noch mehr Donuts|Altre ciambelle|Więcej pączków|Mais donuts|Mai multe gogoși|Daha çok çörek
+Two top shells|Les deux coques du dessus|Las dos tapas de arriba|Zwei obere Schalen|I due gusci sopra|Dwie górne połówki|As duas metades de cima|Două jumătăți de sus|İki üst kapak
+Wavy middles|Des milieux ondulés|Centros ondulados|Wellige Mitten|Centri ondulati|Faliste środki|Meios ondulados|Mijlocuri ondulate|Dalgalı ortalar
+Two bottom shells|Les deux coques du dessous|Las dos tapas de abajo|Zwei untere Schalen|I due gusci sotto|Dwie dolne połówki|As duas metades de baixo|Două jumătăți de jos|İki alt kapak
+Three scoops|Trois boules|Tres bolas|Drei Kugeln|Tre palline|Trzy gałki|Três bolas|Trei cupe|Üç top
+A wafer|Une gaufrette|Un barquillo|Eine Waffel|Una cialda|Wafelek|Uma bolacha de gelado|O napolitană|Bir gofret
+A wide straw|Une grosse paille|Una pajita ancha|Ein dicker Strohhalm|Una cannuccia larga|Szeroka słomka|Uma palhinha larga|Un pai gros|Kalın bir pipet
+Round bubbles|Des bulles rondes|Burbujas redondas|Runde Blasen|Bolle rotonde|Okrągłe bąbelki|Bolhas redondas|Bule rotunde|Yuvarlak baloncuklar
+The juice|Le jus|El zumo|Der Saft|Il succo|Sok|O sumo|Sucul|Meyve suyu
+An orange slice|Une tranche d'orange|Una rodaja de naranja|Eine Orangenscheibe|Una fetta d'arancia|Plasterek pomarańczy|Uma rodela de laranja|O felie de portocală|Bir portakal dilimi
+Ice cubes|Des glaçons|Cubitos de hielo|Eiswürfel|Cubetti di ghiaccio|Kostki lodu|Cubos de gelo|Cuburi de gheață|Buz küpleri
+A glass of milk|Un verre de lait|Un vaso de leche|Ein Glas Milch|Un bicchiere di latte|Szklanka mleka|Um copo de leite|Un pahar cu lapte|Bir bardak süt
+Three cookies|Trois cookies|Tres galletas|Drei Kekse|Tre biscotti|Trzy ciastka|Três bolachas|Trei biscuiți|Üç kurabiye
+The jar|Le bocal|El tarro|Das Glas|Il vasetto|Słoik|O frasco|Borcanul|Kavanoz
+Lid lines|Les lignes du couvercle|Las líneas de la tapa|Linien am Deckel|Le linee del coperchio|Linie na pokrywce|As linhas da tampa|Liniile capacului|Kapak çizgileri
+The pot|Le pot|La olla|Der Topf|Il vaso|Garnek|O pote|Oala|Küp
+Dripping honey|Du miel qui coule|Miel que gotea|Tropfender Honig|Miele che cola|Kapiący miód|Mel a escorrer|Miere care curge|Damlayan bal
+A honey spoon|Une cuillère à miel|Una cuchara de miel|Ein Honiglöffel|Un cucchiaio per il miele|Łyżka do miodu|Uma colher de mel|O lingură de miere|Bal kaşığı
+A big round stone|Un gros noyau rond|Un hueso grande y redondo|Ein großer runder Kern|Un grosso nocciolo rotondo|Duża okrągła pestka|Um caroço grande e redondo|Un sâmbure mare și rotund|Büyük yuvarlak bir çekirdek
+A big round shape|Une grande forme ronde|Una forma grande y redonda|Eine große runde Form|Una grande forma rotonda|Duży okrągły kształt|Uma forma grande e redonda|O formă mare și rotundă|Büyük yuvarlak bir şekil
+The middle clove|La gousse du milieu|El diente del medio|Die mittlere Zehe|Lo spicchio centrale|Środkowy ząbek|O dente do meio|Cățelul din mijloc|Ortadaki diş
+Side cloves|Les gousses des côtés|Los dientes de los lados|Zehen an den Seiten|Gli spicchi ai lati|Ząbki po bokach|Os dentes dos lados|Cățeii din părți|Yandaki dişler
+Little roots|De petites racines|Raíces pequeñas|Kleine Wurzeln|Piccole radici|Małe korzonki|Raízes pequenas|Rădăcini mici|Küçük kökler
+Pointy leaves|Des feuilles pointues|Hojas puntiagudas|Spitze Blätter|Foglie a punta|Spiczaste liście|Folhas pontiagudas|Frunze ascuțite|Sivri yapraklar
+Leaves on top|Des feuilles en haut|Hojas arriba|Blätter oben|Foglie in cima|Liście na górze|Folhas em cima|Frunze sus|Üstte yapraklar
+Half a coconut|Une demi-noix de coco|Medio coco|Eine halbe Kokosnuss|Mezza noce di cocco|Połówka kokosa|Meio coco|O jumătate de nucă de cocos|Yarım hindistan cevizi
+Rough lines|Des lignes rugueuses|Líneas ásperas|Raue Linien|Linee ruvide|Szorstkie linie|Linhas ásperas|Linii aspre|Pürüzlü çizgiler
+The egg cup|Le coquetier|La huevera|Der Eierbecher|Il portauovo|Kieliszek na jajko|O suporte do ovo|Suportul de ou|Yumurtalık
+A spoon|Une cuillère|Una cuchara|Ein Löffel|Un cucchiaio|Łyżka|Uma colher|O lingură|Bir kaşık
+Toast soldiers|Des mouillettes|Tiras de pan tostado|Toaststreifen|Bastoncini di pane tostato|Paluszki z tosta|Tiras de torrada|Bețișoare de pâine prăjită|Kızarmış ekmek çubukları
+A big plate|Une grande assiette|Un plato grande|Ein großer Teller|Un grande piatto|Duży talerz|Um prato grande|O farfurie mare|Büyük bir tabak
+A fried egg|Un œuf au plat|Un huevo frito|Ein Spiegelei|Un uovo fritto|Jajko sadzone|Um ovo estrelado|Un ou ochi|Sahanda yumurta
+Two sausages|Deux saucisses|Dos salchichas|Zwei Würstchen|Due salsicce|Dwie kiełbaski|Duas salsichas|Doi cârnați|İki sosis
+Baked beans|Des haricots|Alubias|Bohnen|Fagioli|Fasolka|Feijões|Fasole|Fasulye
+Half a tomato|Une demi-tomate|Medio tomate|Eine halbe Tomate|Mezzo pomodoro|Połówka pomidora|Meio tomate|O jumătate de roșie|Yarım domates
+A triangle of toast|Un triangle de pain grillé|Un triángulo de pan tostado|Ein Toastdreieck|Un triangolo di pane tostato|Trójkąt z tosta|Um triângulo de torrada|Un triunghi de pâine prăjită|Üçgen kızarmış ekmek
+Grand Mandala|Grand mandala|Gran mandala|Großes Mandala|Grande mandala|Wielka mandala|Grande mandala|Mandala mare|Büyük Mandala
+Water Lily Mandala|Mandala nénuphar|Mandala de nenúfar|Seerosen-Mandala|Mandala ninfea|Mandala lilia wodna|Mandala nenúfar|Mandala cu nufăr|Nilüfer Mandalası
+Starburst Mandala|Mandala étoilé|Mandala de estrella|Sternen-Mandala|Mandala stellato|Gwiezdna mandala|Mandala de estrelas|Mandala cu stele|Yıldız Mandalası
+Mandala of Hearts|Mandala de cœurs|Mandala de corazones|Herz-Mandala|Mandala di cuori|Mandala z serc|Mandala de corações|Mandala cu inimi|Kalp Mandalası
+Leaf Mandala|Mandala de feuilles|Mandala de hojas|Blätter-Mandala|Mandala di foglie|Mandala z liści|Mandala de folhas|Mandala cu frunze|Yaprak Mandalası
+Twelve Little Mandalas|Douze petits mandalas|Doce mandalas pequeños|Zwölf kleine Mandalas|Dodici piccoli mandala|Dwanaście małych mandali|Doze mandalas pequenas|Douăsprezece mandale mici|On İki Küçük Mandala
+Owl on a Branch|Chouette sur une branche|Búho en una rama|Eule auf dem Ast|Gufo sul ramo|Sowa na gałęzi|Coruja num ramo|Bufniță pe o creangă|Daldaki Baykuş
+Patterned Cat|Chat à motifs|Gato con dibujos|Katze mit Mustern|Gatto decorato|Kot we wzory|Gato com padrões|Pisică cu modele|Desenli Kedi
+Festival Elephant|Éléphant de fête|Elefante de fiesta|Festlicher Elefant|Elefante in festa|Odświętny słoń|Elefante de festa|Elefant de sărbătoare|Bayram Fili
+Royal Peacock|Paon royal|Pavo real majestuoso|Königlicher Pfau|Pavone reale|Królewski paw|Pavão real|Păun regal|Görkemli Tavus Kuşu
+Patterned Fish|Poisson à motifs|Pez con dibujos|Fisch mit Mustern|Pesce decorato|Ryba we wzory|Peixe com padrões|Pește cu modele|Desenli Balık
+Patterned Butterfly|Papillon à motifs|Mariposa con dibujos|Schmetterling mit Mustern|Farfalla decorata|Motyl we wzory|Borboleta com padrões|Fluture cu modele|Desenli Kelebek
+Jewelled Turtle|Tortue aux bijoux|Tortuga con joyas|Juwelen-Schildkröte|Tartaruga ingioiellata|Żółw w klejnotach|Tartaruga com joias|Țestoasă cu bijuterii|Mücevherli Kaplumbağa
+Koi Pond|Bassin de carpes koï|Estanque de carpas koi|Koi-Teich|Laghetto delle carpe koi|Staw z karpiami koi|Lago de carpas koi|Iaz cu crapi koi|Koi Havuzu
+Stained Glass Window|Vitrail|Vidriera|Buntglasfenster|Vetrata colorata|Witraż|Vitral|Vitraliu|Vitray Pencere
+Stained Glass Sunset|Coucher de soleil en vitrail|Atardecer en vidriera|Sonnenuntergang aus Buntglas|Tramonto in vetrata|Witrażowy zachód słońca|Pôr do sol em vitral|Apus de vitraliu|Vitray Gün Batımı
+Flower Garden|Jardin fleuri|Jardín de flores|Blumengarten|Giardino fiorito|Ogród kwiatowy|Jardim de flores|Grădină cu flori|Çiçek Bahçesi
+Vase of Flowers|Vase de fleurs|Jarrón con flores|Blumenvase|Vaso di fiori|Wazon z kwiatami|Jarra de flores|Vază cu flori|Çiçekli Vazo
+Shelf of Succulents|Étagère de plantes grasses|Estante de suculentas|Regal mit Sukkulenten|Mensola di piante grasse|Półka z sukulentami|Prateleira de suculentas|Raft cu plante suculente|Sukulent Rafı
+Street of Tall Houses|Rue aux hautes maisons|Calle de casas altas|Straße mit hohen Häusern|Via di case alte|Ulica wysokich domów|Rua de casas altas|Stradă cu case înalte|Yüksek Evler Sokağı
+Harbour Village|Village du port|Pueblo del puerto|Hafendorf|Villaggio sul porto|Wioska portowa|Aldeia do porto|Sat la port|Liman Köyü
+Mushroom Wood|Bois aux champignons|Bosque de setas|Pilzwald|Bosco dei funghi|Grzybowy las|Bosque de cogumelos|Pădurea cu ciuperci|Mantar Ormanı
+Moonlit Mountains|Montagnes au clair de lune|Montañas a la luz de la luna|Berge im Mondschein|Montagne al chiaro di luna|Góry w świetle księżyca|Montanhas ao luar|Munți sub clar de lună|Ay Işığında Dağlar
+Balloon Festival|Fête des montgolfières|Festival de globos|Ballonfestival|Festa delle mongolfiere|Festiwal balonów|Festival de balões|Festivalul baloanelor|Balon Şenliği
+Stacked Cubes|Cubes empilés|Cubos apilados|Gestapelte Würfel|Cubi impilati|Ułożone sześciany|Cubos empilhados|Cuburi stivuite|Dizili Küpler
+Star Tiles|Carreaux étoilés|Azulejos de estrellas|Sternfliesen|Piastrelle a stella|Gwiezdne kafelki|Azulejos de estrelas|Plăci cu stele|Yıldız Çiniler
+Woven Ribbons|Rubans tressés|Cintas trenzadas|Gewebte Bänder|Nastri intrecciati|Splecione wstążki|Fitas entrelaçadas|Panglici împletite|Örgü Kurdeleler
+World of Circles|Monde de cercles|Mundo de círculos|Welt der Kreise|Mondo di cerchi|Świat kół|Mundo de círculos|Lumea cercurilor|Daireler Dünyası
+Golden Fans|Éventails dorés|Abanicos dorados|Goldene Fächer|Ventagli dorati|Złote wachlarze|Leques dourados|Evantaie aurii|Altın Yelpazeler
+Patchwork Quilt|Couverture en patchwork|Colcha de retales|Patchworkdecke|Coperta patchwork|Patchworkowa kołdra|Manta de retalhos|Cuvertură din petice|Kırkyama Yorgan
+Heart of Patterns|Cœur à motifs|Corazón con dibujos|Herz voller Muster|Cuore di motivi|Serce ze wzorów|Coração de padrões|Inimă cu modele|Desenli Kalp
+Five Feathers|Cinq plumes|Cinco plumas|Fünf Federn|Cinque piume|Pięć piór|Cinco penas|Cinci pene|Beş Tüy
+Cosy Bookshelf|Bibliothèque douillette|Estantería acogedora|Gemütliches Bücherregal|Libreria accogliente|Przytulna półka z książkami|Estante acolhedora|Raft de cărți primitor|Sıcacık Kitaplık
+Coral Reef|Récif de corail|Arrecife de coral|Korallenriff|Barriera corallina|Rafa koralowa|Recife de coral|Recif de corali|Mercan Resifi
+Patterned Lion|Lion à motifs|León con dibujos|Löwe mit Mustern|Leone decorato|Lew we wzory|Leão com padrões|Leu cu modele|Desenli Aslan
+Afternoon Tea|L'heure du thé|La hora del té|Teestunde|L'ora del tè|Popołudniowa herbatka|Chá da tarde|Ceaiul de după-amiază|Beş Çayı

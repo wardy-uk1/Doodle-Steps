@@ -2692,3 +2692,126 @@ Lines down the pencil	Linii de-a lungul creionului
 The rubber	Radiera
 Triangles at the top	Triunghiuri sus
 Lines to the point	Linii spre vârf
+Detailed Colouring	De colorat în detaliu
+Press a shape to fill it. Two fingers zoom in.	Atinge o formă ca s-o umpli. Două degete măresc.
+Taco	Taco
+Chips	Cartofi prăjiți
+Chicken Drumstick	Copan de pui
+Roast Chicken	Pui la cuptor
+Ramen Bowl	Bol de ramen
+Bowl of Soup	Bol de supă
+Rice and Curry	Orez cu curry
+Loaf of Bread	Franzelă
+Croissant	Croasant
+Pretzel	Covrig
+Slice of Cake	Felie de tort
+Blueberry Muffin	Brioșă cu afine
+Apple Pie	Plăcintă cu mere
+Stack of Doughnuts	Turn de gogoși
+Macarons	Macarons
+Ice Cream Sundae	Cupă de înghețată
+Fruit Smoothie	Smoothie de fructe
+Bubble Tea	Ceai cu bile
+Orange Juice	Suc de portocale
+Milk and Cookies	Lapte și biscuiți
+Jar of Jam	Borcan de gem
+Honey Pot	Borcan cu miere
+Avocado	Avocado
+Tomato	Roșie
+Chilli Pepper	Ardei iute
+Aubergine	Vânătă
+Garlic	Usturoi
+Dragon Fruit	Fructul dragonului
+Coconut	Nucă de cocos
+Boiled Egg	Ou fiert
+Full Breakfast	Mic dejun complet
+Star Cookie	Biscuit stea
+Candyfloss	Vată de zahăr
+Tomatoes	Roșii
+Chips at the front	Cartofii din față
+Chips at the back	Cartofii din spate
+The meaty part	Partea cu carne
+The bone	Osul
+Two bones	Două oase
+Half an egg	O jumătate de ou
+A pile of rice	O grămadă de orez
+The curry	Curry-ul
+Chunks	Bucăți
+A little leaf	O frunzuliță
+The top and side	Partea de sus și latura
+Two round holes	Două găuri rotunde
+The layers	Straturile
+The dish	Tava
+The top doughnut	Gogoașa de sus
+More doughnuts	Mai multe gogoși
+Two top shells	Două jumătăți de sus
+Wavy middles	Mijlocuri ondulate
+Two bottom shells	Două jumătăți de jos
+Three scoops	Trei cupe
+A wafer	O napolitană
+A wide straw	Un pai gros
+Round bubbles	Bule rotunde
+The juice	Sucul
+An orange slice	O felie de portocală
+Ice cubes	Cuburi de gheață
+A glass of milk	Un pahar cu lapte
+Three cookies	Trei biscuiți
+The jar	Borcanul
+Lid lines	Liniile capacului
+The pot	Oala
+Dripping honey	Miere care curge
+A honey spoon	O lingură de miere
+A big round stone	Un sâmbure mare și rotund
+A big round shape	O formă mare și rotundă
+The middle clove	Cățelul din mijloc
+Side cloves	Cățeii din părți
+Little roots	Rădăcini mici
+Pointy leaves	Frunze ascuțite
+Leaves on top	Frunze sus
+Half a coconut	O jumătate de nucă de cocos
+Rough lines	Linii aspre
+The egg cup	Suportul de ou
+A spoon	O lingură
+Toast soldiers	Bețișoare de pâine prăjită
+A big plate	O farfurie mare
+A fried egg	Un ou ochi
+Two sausages	Doi cârnați
+Baked beans	Fasole
+Half a tomato	O jumătate de roșie
+A triangle of toast	Un triunghi de pâine prăjită
+Grand Mandala	Mandala mare
+Water Lily Mandala	Mandala cu nufăr
+Starburst Mandala	Mandala cu stele
+Mandala of Hearts	Mandala cu inimi
+Leaf Mandala	Mandala cu frunze
+Twelve Little Mandalas	Douăsprezece mandale mici
+Owl on a Branch	Bufniță pe o creangă
+Patterned Cat	Pisică cu modele
+Festival Elephant	Elefant de sărbătoare
+Royal Peacock	Păun regal
+Patterned Fish	Pește cu modele
+Patterned Butterfly	Fluture cu modele
+Jewelled Turtle	Țestoasă cu bijuterii
+Koi Pond	Iaz cu crapi koi
+Stained Glass Window	Vitraliu
+Stained Glass Sunset	Apus de vitraliu
+Flower Garden	Grădină cu flori
+Vase of Flowers	Vază cu flori
+Shelf of Succulents	Raft cu plante suculente
+Street of Tall Houses	Stradă cu case înalte
+Harbour Village	Sat la port
+Mushroom Wood	Pădurea cu ciuperci
+Moonlit Mountains	Munți sub clar de lună
+Balloon Festival	Festivalul baloanelor
+Stacked Cubes	Cuburi stivuite
+Star Tiles	Plăci cu stele
+Woven Ribbons	Panglici împletite
+World of Circles	Lumea cercurilor
+Golden Fans	Evantaie aurii
+Patchwork Quilt	Cuvertură din petice
+Heart of Patterns	Inimă cu modele
+Five Feathers	Cinci pene
+Cosy Bookshelf	Raft de cărți primitor
+Coral Reef	Recif de corali
+Patterned Lion	Leu cu modele
+Afternoon Tea	Ceaiul de după-amiază

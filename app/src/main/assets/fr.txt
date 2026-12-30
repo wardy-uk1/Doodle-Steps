@@ -2692,3 +2692,126 @@ Lines down the pencil	Des lignes le long du crayon
 The rubber	La gomme
 Triangles at the top	Des triangles en haut
 Lines to the point	Des lignes vers la pointe
+Detailed Colouring	Coloriages détaillés
+Press a shape to fill it. Two fingers zoom in.	Touche une forme pour la remplir. Deux doigts pour zoomer.
+Taco	Taco
+Chips	Frites
+Chicken Drumstick	Pilon de poulet
+Roast Chicken	Poulet rôti
+Ramen Bowl	Bol de ramen
+Bowl of Soup	Bol de soupe
+Rice and Curry	Riz au curry
+Loaf of Bread	Miche de pain
+Croissant	Croissant
+Pretzel	Bretzel
+Slice of Cake	Part de gâteau
+Blueberry Muffin	Muffin aux myrtilles
+Apple Pie	Tarte aux pommes
+Stack of Doughnuts	Pile de beignets
+Macarons	Macarons
+Ice Cream Sundae	Coupe glacée
+Fruit Smoothie	Smoothie aux fruits
+Bubble Tea	Thé aux perles
+Orange Juice	Jus d'orange
+Milk and Cookies	Lait et des cookies
+Jar of Jam	Pot de confiture
+Honey Pot	Pot de miel
+Avocado	Avocat
+Tomato	Tomate
+Chilli Pepper	Piment
+Aubergine	Aubergine
+Garlic	Ail
+Dragon Fruit	Fruit du dragon
+Coconut	Noix de coco
+Boiled Egg	Œuf à la coque
+Full Breakfast	Grand petit-déjeuner
+Star Cookie	Biscuit étoile
+Candyfloss	Barbe à papa
+Tomatoes	Des tomates
+Chips at the front	Les frites de devant
+Chips at the back	Les frites de derrière
+The meaty part	La partie avec la viande
+The bone	L'os
+Two bones	Deux os
+Half an egg	Un demi-œuf
+A pile of rice	Un tas de riz
+The curry	Le curry
+Chunks	Des morceaux
+A little leaf	Une petite feuille
+The top and side	Le dessus et le côté
+Two round holes	Deux trous ronds
+The layers	Les couches
+The dish	Le plat
+The top doughnut	Le beignet du dessus
+More doughnuts	D'autres beignets
+Two top shells	Les deux coques du dessus
+Wavy middles	Des milieux ondulés
+Two bottom shells	Les deux coques du dessous
+Three scoops	Trois boules
+A wafer	Une gaufrette
+A wide straw	Une grosse paille
+Round bubbles	Des bulles rondes
+The juice	Le jus
+An orange slice	Une tranche d'orange
+Ice cubes	Des glaçons
+A glass of milk	Un verre de lait
+Three cookies	Trois cookies
+The jar	Le bocal
+Lid lines	Les lignes du couvercle
+The pot	Le pot
+Dripping honey	Du miel qui coule
+A honey spoon	Une cuillère à miel
+A big round stone	Un gros noyau rond
+A big round shape	Une grande forme ronde
+The middle clove	La gousse du milieu
+Side cloves	Les gousses des côtés
+Little roots	De petites racines
+Pointy leaves	Des feuilles pointues
+Leaves on top	Des feuilles en haut
+Half a coconut	Une demi-noix de coco
+Rough lines	Des lignes rugueuses
+The egg cup	Le coquetier
+A spoon	Une cuillère
+Toast soldiers	Des mouillettes
+A big plate	Une grande assiette
+A fried egg	Un œuf au plat
+Two sausages	Deux saucisses
+Baked beans	Des haricots
+Half a tomato	Une demi-tomate
+A triangle of toast	Un triangle de pain grillé
+Grand Mandala	Grand mandala
+Water Lily Mandala	Mandala nénuphar
+Starburst Mandala	Mandala étoilé
+Mandala of Hearts	Mandala de cœurs
+Leaf Mandala	Mandala de feuilles
+Twelve Little Mandalas	Douze petits mandalas
+Owl on a Branch	Chouette sur une branche
+Patterned Cat	Chat à motifs
+Festival Elephant	Éléphant de fête
+Royal Peacock	Paon royal
+Patterned Fish	Poisson à motifs
+Patterned Butterfly	Papillon à motifs
+Jewelled Turtle	Tortue aux bijoux
+Koi Pond	Bassin de carpes koï
+Stained Glass Window	Vitrail
+Stained Glass Sunset	Coucher de soleil en vitrail
+Flower Garden	Jardin fleuri
+Vase of Flowers	Vase de fleurs
+Shelf of Succulents	Étagère de plantes grasses
+Street of Tall Houses	Rue aux hautes maisons
+Harbour Village	Village du port
+Mushroom Wood	Bois aux champignons
+Moonlit Mountains	Montagnes au clair de lune
+Balloon Festival	Fête des montgolfières
+Stacked Cubes	Cubes empilés
+Star Tiles	Carreaux étoilés
+Woven Ribbons	Rubans tressés
+World of Circles	Monde de cercles
+Golden Fans	Éventails dorés
+Patchwork Quilt	Couverture en patchwork
+Heart of Patterns	Cœur à motifs
+Five Feathers	Cinq plumes
+Cosy Bookshelf	Bibliothèque douillette
+Coral Reef	Récif de corail
+Patterned Lion	Lion à motifs
+Afternoon Tea	L'heure du thé

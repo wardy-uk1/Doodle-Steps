@@ -43,7 +43,7 @@ class Shelf(private val app: App) {
     }
     fun open(i: Item, done: (Screen?) -> Unit) = app.host.background {
         val m = meta(i.dir); val doc = read(i.dir); val pic = m["trace"]?.let { t -> app.allPics.find { it.id == t } ?: photos().find { it.id == t } }
-        app.host.ui { done(when { doc == null -> null; pic != null -> Trace(app, pic, i.id, doc, m["step"]?.toIntOrNull() ?: 0, m["help"]?.toIntOrNull() ?: 0); else -> Editor(app, doc, i.id, m["lines"] == "1") }) }
+        app.host.ui { done(when { doc == null -> null; pic != null -> Trace(app, pic, i.id, doc, m["step"]?.toIntOrNull() ?: 0, m["help"]?.toIntOrNull() ?: 0); else -> Editor(app, doc, i.id, m["lines"] == "1", m["page"] == "1").also { if (m["page"] == "1") it.tool = Tool.FILL } }) }
     }
     /** Set when the last copy to Photos didn't work. */
     var copyFailed = false; private set

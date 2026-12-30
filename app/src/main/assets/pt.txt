@@ -2692,3 +2692,126 @@ Lines down the pencil	Linhas ao longo do lápis
 The rubber	A borracha
 Triangles at the top	Triângulos em cima
 Lines to the point	Linhas até à ponta
+Detailed Colouring	Colorir com detalhe
+Press a shape to fill it. Two fingers zoom in.	Toca numa forma para a pintar. Dois dedos para ampliar.
+Taco	Taco
+Chips	Batatas fritas
+Chicken Drumstick	Coxa de frango
+Roast Chicken	Frango assado
+Ramen Bowl	Taça de ramen
+Bowl of Soup	Tigela de sopa
+Rice and Curry	Arroz com caril
+Loaf of Bread	Pão de forma
+Croissant	Croissant
+Pretzel	Pretzel
+Slice of Cake	Fatia de bolo
+Blueberry Muffin	Queque de mirtilos
+Apple Pie	Tarte de maçã
+Stack of Doughnuts	Pilha de donuts
+Macarons	Macarons
+Ice Cream Sundae	Taça de gelado
+Fruit Smoothie	Batido de fruta
+Bubble Tea	Chá de bolhas
+Orange Juice	Sumo de laranja
+Milk and Cookies	Leite e bolachas
+Jar of Jam	Frasco de compota
+Honey Pot	Pote de mel
+Avocado	Abacate
+Tomato	Tomate
+Chilli Pepper	Malagueta
+Aubergine	Beringela
+Garlic	Alho
+Dragon Fruit	Fruta do dragão
+Coconut	Coco
+Boiled Egg	Ovo cozido
+Full Breakfast	Pequeno-almoço completo
+Star Cookie	Bolacha estrela
+Candyfloss	Algodão-doce
+Tomatoes	Tomates
+Chips at the front	As batatas da frente
+Chips at the back	As batatas de trás
+The meaty part	A parte da carne
+The bone	O osso
+Two bones	Dois ossos
+Half an egg	Meio ovo
+A pile of rice	Um monte de arroz
+The curry	O caril
+Chunks	Pedaços
+A little leaf	Uma folhinha
+The top and side	Em cima e o lado
+Two round holes	Dois buracos redondos
+The layers	As camadas
+The dish	A forma
+The top doughnut	O donut de cima
+More doughnuts	Mais donuts
+Two top shells	As duas metades de cima
+Wavy middles	Meios ondulados
+Two bottom shells	As duas metades de baixo
+Three scoops	Três bolas
+A wafer	Uma bolacha de gelado
+A wide straw	Uma palhinha larga
+Round bubbles	Bolhas redondas
+The juice	O sumo
+An orange slice	Uma rodela de laranja
+Ice cubes	Cubos de gelo
+A glass of milk	Um copo de leite
+Three cookies	Três bolachas
+The jar	O frasco
+Lid lines	As linhas da tampa
+The pot	O pote
+Dripping honey	Mel a escorrer
+A honey spoon	Uma colher de mel
+A big round stone	Um caroço grande e redondo
+A big round shape	Uma forma grande e redonda
+The middle clove	O dente do meio
+Side cloves	Os dentes dos lados
+Little roots	Raízes pequenas
+Pointy leaves	Folhas pontiagudas
+Leaves on top	Folhas em cima
+Half a coconut	Meio coco
+Rough lines	Linhas ásperas
+The egg cup	O suporte do ovo
+A spoon	Uma colher
+Toast soldiers	Tiras de torrada
+A big plate	Um prato grande
+A fried egg	Um ovo estrelado
+Two sausages	Duas salsichas
+Baked beans	Feijões
+Half a tomato	Meio tomate
+A triangle of toast	Um triângulo de torrada
+Grand Mandala	Grande mandala
+Water Lily Mandala	Mandala nenúfar
+Starburst Mandala	Mandala de estrelas
+Mandala of Hearts	Mandala de corações
+Leaf Mandala	Mandala de folhas
+Twelve Little Mandalas	Doze mandalas pequenas
+Owl on a Branch	Coruja num ramo
+Patterned Cat	Gato com padrões
+Festival Elephant	Elefante de festa
+Royal Peacock	Pavão real
+Patterned Fish	Peixe com padrões
+Patterned Butterfly	Borboleta com padrões
+Jewelled Turtle	Tartaruga com joias
+Koi Pond	Lago de carpas koi
+Stained Glass Window	Vitral
+Stained Glass Sunset	Pôr do sol em vitral
+Flower Garden	Jardim de flores
+Vase of Flowers	Jarra de flores
+Shelf of Succulents	Prateleira de suculentas
+Street of Tall Houses	Rua de casas altas
+Harbour Village	Aldeia do porto
+Mushroom Wood	Bosque de cogumelos
+Moonlit Mountains	Montanhas ao luar
+Balloon Festival	Festival de balões
+Stacked Cubes	Cubos empilhados
+Star Tiles	Azulejos de estrelas
+Woven Ribbons	Fitas entrelaçadas
+World of Circles	Mundo de círculos
+Golden Fans	Leques dourados
+Patchwork Quilt	Manta de retalhos
+Heart of Patterns	Coração de padrões
+Five Feathers	Cinco penas
+Cosy Bookshelf	Estante acolhedora
+Coral Reef	Recife de coral
+Patterned Lion	Leão com padrões
+Afternoon Tea	Chá da tarde

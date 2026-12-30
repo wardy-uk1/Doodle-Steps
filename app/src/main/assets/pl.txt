@@ -2692,3 +2692,126 @@ Lines down the pencil	Linie wzdłuż ołówka
 The rubber	Gumka
 Triangles at the top	Trójkąty na górze
 Lines to the point	Linie do czubka
+Detailed Colouring	Szczegółowe kolorowanki
+Press a shape to fill it. Two fingers zoom in.	Dotknij kształtu, by go wypełnić. Dwa palce powiększają.
+Taco	Taco
+Chips	Frytki
+Chicken Drumstick	Udko z kurczaka
+Roast Chicken	Pieczony kurczak
+Ramen Bowl	Miska ramenu
+Bowl of Soup	Miska zupy
+Rice and Curry	Ryż z curry
+Loaf of Bread	Bochenek chleba
+Croissant	Rogalik
+Pretzel	Precel
+Slice of Cake	Kawałek tortu
+Blueberry Muffin	Muffinka z jagodami
+Apple Pie	Szarlotka
+Stack of Doughnuts	Stos pączków
+Macarons	Makaroniki
+Ice Cream Sundae	Puchar lodowy
+Fruit Smoothie	Koktajl owocowy
+Bubble Tea	Herbata z kulkami
+Orange Juice	Sok pomarańczowy
+Milk and Cookies	Mleko i ciastka
+Jar of Jam	Słoik dżemu
+Honey Pot	Garnek miodu
+Avocado	Awokado
+Tomato	Pomidor
+Chilli Pepper	Papryczka chili
+Aubergine	Bakłażan
+Garlic	Czosnek
+Dragon Fruit	Smoczy owoc
+Coconut	Kokos
+Boiled Egg	Jajko na miękko
+Full Breakfast	Pełne śniadanie
+Star Cookie	Ciastko gwiazdka
+Candyfloss	Wata cukrowa
+Tomatoes	Pomidory
+Chips at the front	Frytki z przodu
+Chips at the back	Frytki z tyłu
+The meaty part	Część z mięsem
+The bone	Kość
+Two bones	Dwie kości
+Half an egg	Połówka jajka
+A pile of rice	Górka ryżu
+The curry	Curry
+Chunks	Kawałki
+A little leaf	Mały listek
+The top and side	Góra i bok
+Two round holes	Dwie okrągłe dziurki
+The layers	Warstwy
+The dish	Forma do pieczenia
+The top doughnut	Pączek na górze
+More doughnuts	Więcej pączków
+Two top shells	Dwie górne połówki
+Wavy middles	Faliste środki
+Two bottom shells	Dwie dolne połówki
+Three scoops	Trzy gałki
+A wafer	Wafelek
+A wide straw	Szeroka słomka
+Round bubbles	Okrągłe bąbelki
+The juice	Sok
+An orange slice	Plasterek pomarańczy
+Ice cubes	Kostki lodu
+A glass of milk	Szklanka mleka
+Three cookies	Trzy ciastka
+The jar	Słoik
+Lid lines	Linie na pokrywce
+The pot	Garnek
+Dripping honey	Kapiący miód
+A honey spoon	Łyżka do miodu
+A big round stone	Duża okrągła pestka
+A big round shape	Duży okrągły kształt
+The middle clove	Środkowy ząbek
+Side cloves	Ząbki po bokach
+Little roots	Małe korzonki
+Pointy leaves	Spiczaste liście
+Leaves on top	Liście na górze
+Half a coconut	Połówka kokosa
+Rough lines	Szorstkie linie
+The egg cup	Kieliszek na jajko
+A spoon	Łyżka
+Toast soldiers	Paluszki z tosta
+A big plate	Duży talerz
+A fried egg	Jajko sadzone
+Two sausages	Dwie kiełbaski
+Baked beans	Fasolka
+Half a tomato	Połówka pomidora
+A triangle of toast	Trójkąt z tosta
+Grand Mandala	Wielka mandala
+Water Lily Mandala	Mandala lilia wodna
+Starburst Mandala	Gwiezdna mandala
+Mandala of Hearts	Mandala z serc
+Leaf Mandala	Mandala z liści
+Twelve Little Mandalas	Dwanaście małych mandali
+Owl on a Branch	Sowa na gałęzi
+Patterned Cat	Kot we wzory
+Festival Elephant	Odświętny słoń
+Royal Peacock	Królewski paw
+Patterned Fish	Ryba we wzory
+Patterned Butterfly	Motyl we wzory
+Jewelled Turtle	Żółw w klejnotach
+Koi Pond	Staw z karpiami koi
+Stained Glass Window	Witraż
+Stained Glass Sunset	Witrażowy zachód słońca
+Flower Garden	Ogród kwiatowy
+Vase of Flowers	Wazon z kwiatami
+Shelf of Succulents	Półka z sukulentami
+Street of Tall Houses	Ulica wysokich domów
+Harbour Village	Wioska portowa
+Mushroom Wood	Grzybowy las
+Moonlit Mountains	Góry w świetle księżyca
+Balloon Festival	Festiwal balonów
+Stacked Cubes	Ułożone sześciany
+Star Tiles	Gwiezdne kafelki
+Woven Ribbons	Splecione wstążki
+World of Circles	Świat kół
+Golden Fans	Złote wachlarze
+Patchwork Quilt	Patchworkowa kołdra
+Heart of Patterns	Serce ze wzorów
+Five Feathers	Pięć piór
+Cosy Bookshelf	Przytulna półka z książkami
+Coral Reef	Rafa koralowa
+Patterned Lion	Lew we wzory
+Afternoon Tea	Popołudniowa herbatka
