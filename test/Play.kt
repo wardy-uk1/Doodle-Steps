@@ -105,7 +105,7 @@ object Play {
         // --- the list of groups slides
         a.go(Home(a)); Picker.group = "Animals"; a.go(Picker(a)); shot("a0"); tap(100f, 98f + 47 * 3 + 20); println("group " + Picker.group); check("tap picks a group", Picker.group != "Animals" && a.screen is Picker); val g0 = Picker.group
         line((0..20).map { PointF(100f, 700f - it * 28) }, Kind.FINGER); check("sliding does not pick", Picker.group == g0); shot("a1"); tap(100f, 700f, Kind.FINGER); println("group " + Picker.group); check("last groups can be reached", Picker.group in listOf("Numbers", "My photos", "Words")); shot("a2")
-        for (g in listOf("Food", "Sports", "Under the Sea", "Holidays")) { Picker.group = g; a.go(Picker(a)); shot("a_${g[0]}") }; Picker.group = "Animals"
+        for (g in listOf("Food", "Sports", "Under the Sea", "Holidays", "People and Jobs", "Jungle and Safari", "Monsters and Robots")) { Picker.group = g; a.go(Picker(a)); shot("a_${g[0]}") }; Picker.group = "Animals"
         // --- picker
         tap(250f, 400f); check("home opens picker", a.screen is Picker); shot("02picker"); Picker.group = "Fairies and Magic"; a.go(Picker(a)); shot("03fairies"); Picker.group = "Sparkly Things"; a.go(Picker(a)); shot("04b"); Picker.group = "Horses"; a.go(Picker(a)); shot("04c"); Picker.group = "Letters"; a.go(Picker(a)); shot("04letters")
         line((0..20).map { PointF(700f, 700f - it * 25) }, Kind.FINGER); shot("05scrolled"); check("scrolls", (a.screen as Scroller).top > 100)

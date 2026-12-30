@@ -119,8 +119,8 @@ fun named(n: String): String {
     val w = n.split(" ").joinToString(" ") { if (it in proper) it else it.lowercase() }; if (n == "Earth" || n == "Father Christmas") return n
     if (n == "Golf" || n == "Bowling") return "a game of $w"; if (n in some) return "some $w"
     if (n.startsWith("The ")) return w
-    val many = w.endsWith("s") && !w.endsWith("us") && !w.endsWith("ss") && !w.endsWith("ops") || n in setOf("Peas in a Pod", "Clam and Pearl")
-    return if (many) w else (if (w[0].lowercaseChar() in "aeiou" && !w.startsWith("uni")) "an " else "a ") + w
+    val many = w.endsWith("s") && !w.endsWith("us") && !w.endsWith("ss") && !w.endsWith("ops") || n in setOf("Peas in a Pod", "Clam and Pearl", "Pets Together", "Dinner Time", "Two Dice")
+    return if (many) w else (if (w[0].lowercaseChar() in "aeiou" && !w.startsWith("uni") && !w.startsWith("one")) "an " else "a ") + w
 }
 
 fun picText(p: Pic) = buildString {

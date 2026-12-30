@@ -1968,3 +1968,352 @@ A tall cone	Un grand cône
 Streamers	Des serpentins
 A smaller heart	Un cœur plus petit
 A wide round body	Un large corps rond
+Firefighter	Pompier
+Doctor	Docteur
+Nurse	Infirmière
+Chef	Cuisinier
+Pirate	Pirate
+Knight	Chevalier
+King	Roi
+Queen	Reine
+Superhero	Super-héros
+Police Officer	Policier
+Builder	Maçon
+Farmer	Fermier
+Teacher	Maîtresse
+Painter	Peintre
+Pilot	Pilote
+Ballet Dancer	Danseuse
+Singer	Chanteuse
+Clown	Clown
+Postman	Facteur
+Vet	Vétérinaire
+Scientist	Scientifique
+Baby	Bébé
+Grandma	Mamie
+Grandad	Papi
+Puppy	Chiot
+Kitten	Chaton
+Hamster	Hamster
+Guinea Pig	Cochon d'Inde
+Pet Rabbit	Lapin nain
+Budgie	Perruche
+Goldfish Bowl	Bocal à poisson rouge
+Tortoise	Tortue terrestre
+Gecko	Gecko
+Pet Snake	Serpent domestique
+Pet Mouse	Petite souris
+Ferret	Furet
+Stick Insect	Phasme
+Playful Dog	Chien joueur
+Sleepy Cat	Chat endormi
+Hamster Wheel	Roue de hamster
+Tree Frog	Rainette
+Chinchilla	Chinchilla
+Dinner Time	L'heure du repas
+Pet Goat	Petite chèvre
+Butterfly House	Maison des papillons
+Pet Hen	Poule
+Fish Tank	Aquarium
+Pets Together	Chien et chat amis
+Tiger	Tigre
+Crocodile	Crocodile
+Hippo	Hippopotame
+Rhino	Rhinocéros
+Gorilla	Gorille
+Toucan	Toucan
+Sloth	Paresseux
+Chameleon	Caméléon
+Leopard	Léopard
+Meerkat	Suricate
+Warthog	Phacochère
+Ostrich	Autruche
+Lemur	Lémurien
+Gazelle	Gazelle
+Buffalo	Buffle
+Eagle	Aigle
+Jungle Snake	Serpent de la jungle
+Safari Jeep	Jeep de safari
+Savanna Tree	Arbre de la savane
+Jungle Hut	Cabane de la jungle
+Jungle Flower	Fleur de la jungle
+Anteater	Fourmilier
+Baby Elephant	Bébé éléphant
+One-Eyed Monster	Monstre à un œil
+Fluffy Monster	Monstre tout doux
+Slimy Monster	Monstre gluant
+Tall Monster	Grand monstre
+Yeti	Yéti
+Many-Legged Monster	Monstre à plein de pattes
+Three-Headed Monster	Monstre à trois têtes
+Monster Under the Bed	Monstre sous le lit
+Lake Monster	Monstre du lac
+Baby Monster	Bébé monstre
+Dancing Robot	Robot danseur
+Robot Dog	Chien robot
+Round Robot	Robot rond
+Robot Cat	Chat robot
+Giant Robot	Robot géant
+Flying Robot	Robot volant
+Robot Helper	Robot assistant
+Robot Hand	Main de robot
+Robot Bug	Insecte robot
+Friendly Mummy	Gentille momie
+Friendly Monster	Gentil monstre
+Friendly Vampire	Gentil vampire
+Cloud Monster	Monstre nuage
+Hungry Monster	Monstre affamé
+Happy Face	Visage joyeux
+Sad Face	Visage triste
+Laughing Face	Visage qui rit
+Surprised Face	Visage surpris
+Angry Face	Visage fâché
+Silly Face	Grimace
+Sleepy Face	Visage endormi
+Winking Face	Clin d'œil
+Loving Face	Visage amoureux
+Cool Face	Visage cool
+Crying Face	Visage qui pleure
+Shy Face	Visage timide
+Scared Face	Visage effrayé
+Yummy Face	Visage gourmand
+Thinking Face	Visage qui réfléchit
+Poorly Face	Visage malade
+Starry Eyes	Des étoiles dans les yeux
+Clown Face	Visage de clown
+Pirate Face	Visage de pirate
+Zipped Face	Bouche fermée
+Kissing Face	Un bisou
+Cat Face	Tête de chat
+Bear Face	Tête d'ours
+Alien Face	Tête d'extraterrestre
+Sleepy Moon Face	Lune qui dort
+A big helmet	Un grand casque
+A badge	Un badge
+The hose	Le tuyau
+Short hair	Des cheveux courts
+A white coat	Une blouse blanche
+A stethoscope	Un stéthoscope
+Pocket and pen	Une poche et un stylo
+Pocket and heart	Une poche et un cœur
+A thermometer	Un thermomètre
+A tall puffy hat	Une grande toque
+Moustache	La moustache
+Two rows of buttons	Deux rangées de boutons
+A pirate hat	Un chapeau de pirate
+Eye patch and smile	Le bandeau et le sourire
+Skull and bones	Une tête de mort et des os
+A parrot friend	Un ami perroquet
+The helmet	Le heaume
+A slot for the eyes	Une fente pour les yeux
+Holes to breathe	Des trous pour respirer
+A feather	Une plume
+A shield	Un bouclier
+A sword	Une épée
+A necklace	Un collier
+A mask	Un masque
+Swooshy hair	Des cheveux au vent
+A flowing cape	Une cape au vent
+A flat hat	Une casquette plate
+A tie	Une cravate
+A hard hat	Un casque de chantier
+A hammer	Un marteau
+Bricks	Des briques
+A straw hat	Un chapeau de paille
+A pitchfork	Une fourche
+Glasses	Des lunettes
+A big book	Un grand livre
+An apple	Une pomme
+A beret	Un béret
+A paint palette	Une palette
+Blobs of paint	Des taches de peinture
+A paintbrush	Un pinceau
+A pilot hat	Une casquette de pilote
+Big curly hair	De gros cheveux bouclés
+A microphone	Un micro
+Music notes	Des notes de musique
+Eyes and a huge smile	Les yeux et un immense sourire
+A cap	Une casquette
+A post box	Une boîte aux lettres
+Hair in a ponytail	Les cheveux en queue de cheval
+Wild hair	Des cheveux en bataille
+A flask	Une fiole
+A curl of hair	Une boucle de cheveux
+Eyes and cheeks	Les yeux et les joues
+A dummy	Une tétine
+A bib	Un bavoir
+A rattle	Un hochet
+Knitting	Du tricot
+Fluffy hair	Des cheveux tout doux
+A walking stick	Une canne
+Nose and whiskers	Le nez et les moustaches
+A small body	Un petit corps
+A ball of wool	Une pelote de laine
+Chubby cheeks	De grosses joues
+A seed to eat	Une graine à manger
+Little feet	De petits pieds
+Tufts of fur	Des touffes de poils
+A crunchy carrot	Une carotte croquante
+Eye, nose and whiskers	L'œil, le nez et les moustaches
+A fluffy tail	Une queue toute douce
+Feet and a perch	Les pattes et un perchoir
+The water	L'eau
+A goldfish	Un poisson rouge
+Round toes	Des doigts ronds
+Three curly rings	Trois anneaux enroulés
+Paws and cheese	Les pattes et du fromage
+Mask and eyes	Le masque et les yeux
+A long thin body	Un long corps fin
+A floppy ear	Une oreille tombante
+A happy tail	Une queue contente
+Eye, nose and tongue	L'œil, le nez et la langue
+Sleepy eyes and smile	Des yeux endormis et un sourire
+A little hamster	Un petit hamster
+A pile of food	Un tas de nourriture
+Two happy pets	Deux animaux contents
+A little beard	Une petite barbe
+Two butterflies	Deux papillons
+Holes in the lid	Des trous dans le couvercle
+The beak	Le bec
+A frilly comb	Une crête
+Eye and wattle	L'œil et le barbillon
+Eggs	Des œufs
+Three fish	Trois poissons
+A little castle	Un petit château
+The dog	Le chien
+The cat	Le chat
+Dog face	Le visage du chien
+Cat face	Le visage du chat
+Two bodies	Deux corps
+A long head	Une longue tête
+Eye and nose	L'œil et le nez
+A big wide nose	Un gros nez large
+Big nostrils	De grandes narines
+Two teeth	Deux dents
+A huge beak	Un énorme bec
+Eye	L'œil
+Beak stripes	Les rayures du bec
+Two long arms	Deux longs bras
+Long claws	De longues griffes
+A big round eye	Un gros œil rond
+Hair on top	Des poils sur la tête
+Long legs	De longues jambes
+Two fluffy ears	Deux oreilles toutes douces
+Big round eyes	De grands yeux ronds
+A long stripy tail	Une longue queue rayée
+Two long horns	Deux longues cornes
+Four thin legs	Quatre pattes fines
+A stripe and tail	Une bande et la queue
+Two curved horns	Deux cornes courbées
+Two giant wings	Deux ailes géantes
+A long twisty body	Un long corps tordu
+Eye and tongue	L'œil et la langue
+The spare wheel	La roue de secours
+Light and door	Le phare et la portière
+Sun	Un soleil
+A tiny elephant	Un tout petit éléphant
+A grass roof	Un toit de paille
+Lines on the roof	Des lignes sur le toit
+Two palm trees	Deux palmiers
+Five big petals	Cinq grands pétales
+Lines on the petals	Des lignes sur les pétales
+A big bushy tail	Une grosse queue touffue
+Eye and ear	L'œil et l'oreille
+A long tongue	Une longue langue
+Little ants	De petites fourmis
+Tail lines	Les lignes de la queue
+Two big ears	Deux grandes oreilles
+Happy eyes	Des yeux joyeux
+Legs and toes	Les pattes et les orteils
+One huge eye	Un œil immense
+A drippy body	Un corps qui dégouline
+Lots of eyes	Plein d'yeux
+Three heads	Trois têtes
+Three necks	Trois cous
+Six eyes	Six yeux
+Three smiles	Trois sourires
+The bed	Le lit
+Slippers	Des chaussons
+Two little horns	Deux petites cornes
+One tooth	Une dent
+A nappy	Une couche
+A square body	Un corps carré
+Bendy legs	Des jambes souples
+A spring tail	Une queue en ressort
+Bolts	Des boulons
+The top half	La moitié du haut
+One big eye	Un grand œil
+Panels	Des panneaux
+Two aerials	Deux antennes
+One big wheel	Une grande roue
+A heart light	Une lumière en cœur
+Feet and tail	Les pieds et la queue
+A wide chest	Un large torse
+Round shoulders	Des épaules rondes
+Strong legs	Des jambes costaudes
+A star light	Une lumière en étoile
+Lines on the legs	Des lignes sur les jambes
+A propeller	Une hélice
+Arms with grabbers	Des bras avec des pinces
+A screen	Un écran
+The palm	La paume
+Four fingers	Quatre doigts
+The thumb	Le pouce
+Round joints	Des articulations rondes
+The wrist	Le poignet
+A light in the middle	Une lumière au milieu
+A dome body	Un corps en dôme
+Bandage lines	Les lignes des bandages
+More bandage lines	Encore des bandages
+Two legs	Deux jambes
+A loose end	Un bout qui pend
+Zigzag hair	Des cheveux en zigzag
+Pointy hair	Des cheveux en pointe
+A smile with two teeth	Un sourire avec deux dents
+A big collar	Un grand col
+Raindrops	Des gouttes de pluie
+The tongue	La langue
+Biscuits	Des biscuits
+Two round eyes	Deux yeux ronds
+A sad mouth	Une bouche triste
+Sad eyebrows	Des sourcils tristes
+A tear	Une larme
+Two happy curves	Deux courbes joyeuses
+A big open mouth	Une grande bouche ouverte
+Happy tears	Des larmes de joie
+A round mouth	Une bouche ronde
+High eyebrows	Des sourcils levés
+Angry eyebrows	Des sourcils fâchés
+A wobbly mouth	Une bouche qui tremble
+One big eye, one small	Un grand œil, un petit
+Raised eyebrow	Un sourcil levé
+Closed eyes	Les yeux fermés
+A small round mouth	Une petite bouche ronde
+One eye open	Un œil ouvert
+One eye winking	Un œil qui cligne
+A side smile	Un sourire en coin
+Heart eyes	Des yeux en cœur
+Sunglasses	Des lunettes de soleil
+Spiky hair	Des cheveux en pics
+A wide open mouth	Une bouche grande ouverte
+Streams of tears	Des flots de larmes
+Eyes looking up	Des yeux qui regardent en haut
+A tiny smile	Un tout petit sourire
+Two hands	Deux mains
+A lolly	Une sucette
+A crooked mouth	Une bouche de travers
+A hand on the chin	Une main sur le menton
+A question mark	Un point d'interrogation
+Tired eyes	Des yeux fatigués
+A wavy mouth	Une bouche ondulée
+A plaster	Un pansement
+Star eyes	Des yeux en étoile
+Eye stars	Les étoiles des yeux
+An eye patch	Un bandeau sur l'œil
+A spotty headscarf	Un foulard à pois
+An earring	Une boucle d'oreille
+A zip mouth	Une bouche à fermeture éclair
+Kissing lips	Des lèvres qui embrassent
+Nose and mouth	Le nez et la bouche
+Two round ears	Deux oreilles rondes
+A round nose patch	Un museau rond

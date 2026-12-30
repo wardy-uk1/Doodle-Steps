@@ -1968,3 +1968,352 @@ A tall cone	Uzun bir koni
 Streamers	Kıvrım kıvrım şeritler
 A smaller heart	Daha küçük bir kalp
 A wide round body	Geniş yuvarlak bir gövde
+Firefighter	İtfaiyeci
+Doctor	Doktor
+Nurse	Hemşire
+Chef	Aşçı
+Pirate	Korsan
+Knight	Şövalye
+King	Kral
+Queen	Kraliçe
+Superhero	Süper kahraman
+Police Officer	Polis
+Builder	İnşaatçı
+Farmer	Çiftçi
+Teacher	Öğretmen
+Painter	Ressam
+Pilot	Pilot
+Ballet Dancer	Balerin
+Singer	Şarkıcı
+Clown	Palyaço
+Postman	Postacı
+Vet	Veteriner
+Scientist	Bilim insanı
+Baby	Bebek
+Grandma	Büyükanne
+Grandad	Dede
+Puppy	Yavru köpek
+Kitten	Yavru kedi
+Hamster	Hamster
+Guinea Pig	Kobay
+Pet Rabbit	Evcil tavşan
+Budgie	Muhabbet kuşu
+Goldfish Bowl	Japon balığı fanusu
+Tortoise	Kara kaplumbağası
+Gecko	Geko
+Pet Snake	Evcil yılan
+Pet Mouse	Evcil fare
+Ferret	Gelincik
+Stick Insect	Çubuk böceği
+Playful Dog	Oyuncu köpek
+Sleepy Cat	Uykulu kedi
+Hamster Wheel	Hamster çarkı
+Tree Frog	Ağaç kurbağası
+Chinchilla	Çinçilla
+Dinner Time	Yemek zamanı
+Pet Goat	Keçi
+Butterfly House	Kelebek evi
+Pet Hen	Tavuk
+Fish Tank	Akvaryum
+Pets Together	Evcil dostlar
+Tiger	Kaplan
+Crocodile	Timsah
+Hippo	Su aygırı
+Rhino	Gergedan
+Gorilla	Goril
+Toucan	Tukan
+Sloth	Tembel hayvan
+Chameleon	Bukalemun
+Leopard	Leopar
+Meerkat	Mirket
+Warthog	Yaban domuzu
+Ostrich	Deve kuşu
+Lemur	Lemur
+Gazelle	Ceylan
+Buffalo	Manda
+Eagle	Kartal
+Jungle Snake	Orman yılanı
+Safari Jeep	Safari cipi
+Savanna Tree	Savan ağacı
+Jungle Hut	Orman kulübesi
+Jungle Flower	Orman çiçeği
+Anteater	Karıncayiyen
+Baby Elephant	Yavru fil
+One-Eyed Monster	Tek gözlü canavar
+Fluffy Monster	Pofuduk canavar
+Slimy Monster	Sümüksü canavar
+Tall Monster	Uzun canavar
+Yeti	Yeti
+Many-Legged Monster	Çok bacaklı canavar
+Three-Headed Monster	Üç başlı canavar
+Monster Under the Bed	Yatağın altındaki canavar
+Lake Monster	Göl canavarı
+Baby Monster	Bebek canavar
+Dancing Robot	Dans eden robot
+Robot Dog	Robot köpek
+Round Robot	Yuvarlak robot
+Robot Cat	Robot kedi
+Giant Robot	Dev robot
+Flying Robot	Uçan robot
+Robot Helper	Yardımcı robot
+Robot Hand	Robot eli
+Robot Bug	Robot böcek
+Friendly Mummy	Sevimli mumya
+Friendly Monster	Sevimli canavar
+Friendly Vampire	Sevimli vampir
+Cloud Monster	Bulut canavarı
+Hungry Monster	Aç canavar
+Happy Face	Mutlu yüz
+Sad Face	Üzgün yüz
+Laughing Face	Gülen yüz
+Surprised Face	Şaşkın yüz
+Angry Face	Kızgın yüz
+Silly Face	Komik yüz
+Sleepy Face	Uykulu yüz
+Winking Face	Göz kırpan yüz
+Loving Face	Sevgi dolu yüz
+Cool Face	Havalı yüz
+Crying Face	Ağlayan yüz
+Shy Face	Utangaç yüz
+Scared Face	Korkmuş yüz
+Yummy Face	Nefis yüzü
+Thinking Face	Düşünen yüz
+Poorly Face	Hasta yüz
+Starry Eyes	Yıldız gözler
+Clown Face	Palyaço yüzü
+Pirate Face	Korsan yüzü
+Zipped Face	Fermuarlı yüz
+Kissing Face	Öpücük yollayan yüz
+Cat Face	Kedi yüzü
+Bear Face	Ayı yüzü
+Alien Face	Uzaylı yüzü
+Sleepy Moon Face	Uykulu ay yüzü
+A big helmet	Büyük bir kask
+A badge	Bir rozet
+The hose	Hortum
+Short hair	Kısa saç
+A white coat	Beyaz bir önlük
+A stethoscope	Bir stetoskop
+Pocket and pen	Cep ve kalem
+Pocket and heart	Cep ve kalp
+A thermometer	Bir termometre
+A tall puffy hat	Uzun kabarık bir şapka
+Moustache	Bıyık
+Two rows of buttons	İki sıra düğme
+A pirate hat	Bir korsan şapkası
+Eye patch and smile	Göz bandı ve gülümseme
+Skull and bones	Kuru kafa ve kemikler
+A parrot friend	Papağan arkadaş
+The helmet	Miğfer
+A slot for the eyes	Gözler için bir aralık
+Holes to breathe	Nefes delikleri
+A feather	Bir tüy
+A shield	Bir kalkan
+A sword	Bir kılıç
+A necklace	Bir kolye
+A mask	Bir maske
+Swooshy hair	Savrulan saçlar
+A flowing cape	Dalgalanan bir pelerin
+A flat hat	Yassı bir şapka
+A tie	Bir kravat
+A hard hat	Bir baret
+A hammer	Bir çekiç
+Bricks	Tuğlalar
+A straw hat	Hasır bir şapka
+A pitchfork	Bir yaba
+Glasses	Gözlük
+A big book	Büyük bir kitap
+An apple	Bir elma
+A beret	Bir bere
+A paint palette	Bir palet
+Blobs of paint	Boya lekeleri
+A paintbrush	Bir fırça
+A pilot hat	Bir pilot şapkası
+Big curly hair	Kocaman kıvırcık saçlar
+A microphone	Bir mikrofon
+Music notes	Müzik notaları
+Eyes and a huge smile	Gözler ve kocaman bir gülümseme
+A cap	Bir kasket
+A post box	Bir posta kutusu
+Hair in a ponytail	At kuyruğu saç
+Wild hair	Dağınık saçlar
+A flask	Bir deney şişesi
+A curl of hair	Bir tutam saç
+Eyes and cheeks	Gözler ve yanaklar
+A dummy	Bir emzik
+A bib	Bir önlük
+A rattle	Bir çıngırak
+Knitting	Örgü
+Fluffy hair	Pofuduk saçlar
+A walking stick	Bir baston
+Nose and whiskers	Burun ve bıyıklar
+A small body	Küçük bir gövde
+A ball of wool	Bir yün yumağı
+Chubby cheeks	Tombul yanaklar
+A seed to eat	Yemek için bir çekirdek
+Little feet	Küçük ayaklar
+Tufts of fur	Tüy tutamları
+A crunchy carrot	Kıtır bir havuç
+Eye, nose and whiskers	Göz, burun ve bıyıklar
+A fluffy tail	Pofuduk bir kuyruk
+Feet and a perch	Ayaklar ve bir tünek
+The water	Su
+A goldfish	Bir japon balığı
+Round toes	Yuvarlak parmaklar
+Three curly rings	Üç kıvrık halka
+Paws and cheese	Patiler ve peynir
+Mask and eyes	Maske ve gözler
+A long thin body	Uzun ince bir gövde
+A floppy ear	Sarkık bir kulak
+A happy tail	Mutlu bir kuyruk
+Eye, nose and tongue	Göz, burun ve dil
+Sleepy eyes and smile	Uykulu gözler ve gülümseme
+A little hamster	Küçük bir hamster
+A pile of food	Bir yığın yemek
+Two happy pets	İki mutlu evcil hayvan
+A little beard	Küçük bir sakal
+Two butterflies	İki kelebek
+Holes in the lid	Kapakta delikler
+The beak	Gaga
+A frilly comb	Bir ibik
+Eye and wattle	Göz ve sakal
+Eggs	Yumurtalar
+Three fish	Üç balık
+A little castle	Küçük bir kale
+The dog	Köpek
+The cat	Kedi
+Dog face	Köpeğin yüzü
+Cat face	Kedinin yüzü
+Two bodies	İki gövde
+A long head	Uzun bir baş
+Eye and nose	Göz ve burun
+A big wide nose	Büyük geniş bir burun
+Big nostrils	Büyük burun delikleri
+Two teeth	İki diş
+A huge beak	Kocaman bir gaga
+Eye	Göz
+Beak stripes	Gaga çizgileri
+Two long arms	İki uzun kol
+Long claws	Uzun pençeler
+A big round eye	Büyük yuvarlak bir göz
+Hair on top	Tepede saçlar
+Long legs	Uzun bacaklar
+Two fluffy ears	İki pofuduk kulak
+Big round eyes	Büyük yuvarlak gözler
+A long stripy tail	Uzun çizgili bir kuyruk
+Two long horns	İki uzun boynuz
+Four thin legs	Dört ince bacak
+A stripe and tail	Bir çizgi ve kuyruk
+Two curved horns	İki kavisli boynuz
+Two giant wings	İki dev kanat
+A long twisty body	Uzun kıvrımlı bir gövde
+Eye and tongue	Göz ve dil
+The spare wheel	Yedek tekerlek
+Light and door	Far ve kapı
+Sun	Güneş
+A tiny elephant	Minicik bir fil
+A grass roof	Sazdan bir çatı
+Lines on the roof	Çatıda çizgiler
+Two palm trees	İki palmiye
+Five big petals	Beş büyük taç yaprak
+Lines on the petals	Taç yapraklarda çizgiler
+A big bushy tail	Büyük gür bir kuyruk
+Eye and ear	Göz ve kulak
+A long tongue	Uzun bir dil
+Little ants	Küçük karıncalar
+Tail lines	Kuyruk çizgileri
+Two big ears	İki büyük kulak
+Happy eyes	Mutlu gözler
+Legs and toes	Bacaklar ve parmaklar
+One huge eye	Kocaman tek bir göz
+A drippy body	Damlayan bir gövde
+Lots of eyes	Bir sürü göz
+Three heads	Üç baş
+Three necks	Üç boyun
+Six eyes	Altı göz
+Three smiles	Üç gülümseme
+The bed	Yatak
+Slippers	Terlikler
+Two little horns	İki küçük boynuz
+One tooth	Bir diş
+A nappy	Bir bebek bezi
+A square body	Kare bir gövde
+Bendy legs	Bükülen bacaklar
+A spring tail	Yaylı bir kuyruk
+Bolts	Cıvatalar
+The top half	Üst yarı
+One big eye	Büyük tek bir göz
+Panels	Paneller
+Two aerials	İki anten
+One big wheel	Büyük bir tekerlek
+A heart light	Kalpli bir ışık
+Feet and tail	Ayaklar ve kuyruk
+A wide chest	Geniş bir göğüs
+Round shoulders	Yuvarlak omuzlar
+Strong legs	Güçlü bacaklar
+A star light	Yıldızlı bir ışık
+Lines on the legs	Bacaklarda çizgiler
+A propeller	Bir pervane
+Arms with grabbers	Kıskaçlı kollar
+A screen	Bir ekran
+The palm	Avuç içi
+Four fingers	Dört parmak
+The thumb	Başparmak
+Round joints	Yuvarlak eklemler
+The wrist	Bilek
+A light in the middle	Ortada bir ışık
+A dome body	Kubbe gibi bir gövde
+Bandage lines	Sargı çizgileri
+More bandage lines	Daha çok sargı
+Two legs	İki bacak
+A loose end	Sarkan bir uç
+Zigzag hair	Zikzak saçlar
+Pointy hair	Sivri saçlar
+A smile with two teeth	İki dişli bir gülümseme
+A big collar	Büyük bir yaka
+Raindrops	Yağmur damlaları
+The tongue	Dil
+Biscuits	Bisküviler
+Two round eyes	İki yuvarlak göz
+A sad mouth	Üzgün bir ağız
+Sad eyebrows	Üzgün kaşlar
+A tear	Bir gözyaşı
+Two happy curves	İki mutlu kavis
+A big open mouth	Kocaman açık bir ağız
+Happy tears	Mutluluk gözyaşları
+A round mouth	Yuvarlak bir ağız
+High eyebrows	Kalkık kaşlar
+Angry eyebrows	Kızgın kaşlar
+A wobbly mouth	Titrek bir ağız
+One big eye, one small	Bir büyük, bir küçük göz
+Raised eyebrow	Kalkık bir kaş
+Closed eyes	Kapalı gözler
+A small round mouth	Küçük yuvarlak bir ağız
+One eye open	Bir göz açık
+One eye winking	Bir göz kırpıyor
+A side smile	Yandan bir gülümseme
+Heart eyes	Kalp gözler
+Sunglasses	Güneş gözlüğü
+Spiky hair	Dik dik saçlar
+A wide open mouth	Ardına kadar açık bir ağız
+Streams of tears	Sel gibi gözyaşları
+Eyes looking up	Yukarı bakan gözler
+A tiny smile	Minicik bir gülümseme
+Two hands	İki el
+A lolly	Bir lolipop
+A crooked mouth	Eğri bir ağız
+A hand on the chin	Çenede bir el
+A question mark	Bir soru işareti
+Tired eyes	Yorgun gözler
+A wavy mouth	Dalgalı bir ağız
+A plaster	Bir yara bandı
+Star eyes	Yıldız gözler
+Eye stars	Göz yıldızları
+An eye patch	Bir göz bandı
+A spotty headscarf	Puantiyeli bir bandana
+An earring	Bir küpe
+A zip mouth	Fermuarlı bir ağız
+Kissing lips	Öpen dudaklar
+Nose and mouth	Burun ve ağız
+Two round ears	İki yuvarlak kulak
+A round nose patch	Yuvarlak bir burun lekesi

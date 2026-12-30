@@ -1968,3 +1968,352 @@ A tall cone	Un con înalt
 Streamers	Serpentine
 A smaller heart	O inimă mai mică
 A wide round body	Un corp lat și rotund
+Firefighter	Pompier
+Doctor	Doctor
+Nurse	Asistentă medicală
+Chef	Bucătar
+Pirate	Pirat
+Knight	Cavaler
+King	Rege
+Queen	Regină
+Superhero	Supererou
+Police Officer	Polițist
+Builder	Constructor
+Farmer	Fermier
+Teacher	Învățătoare
+Painter	Pictor
+Pilot	Pilot
+Ballet Dancer	Balerină
+Singer	Cântăreață
+Clown	Clovn
+Postman	Poștaș
+Vet	Veterinară
+Scientist	Om de știință
+Baby	Bebeluș
+Grandma	Bunică
+Grandad	Bunic
+Puppy	Cățeluș
+Kitten	Pisicuță
+Hamster	Hamster
+Guinea Pig	Porcușor de Guineea
+Pet Rabbit	Iepuraș
+Budgie	Peruș
+Goldfish Bowl	Bol cu peștișor
+Tortoise	Țestoasă de uscat
+Gecko	Gecko
+Pet Snake	Șarpe de companie
+Pet Mouse	Șoricel
+Ferret	Dihor
+Stick Insect	Insectă-băț
+Playful Dog	Câine jucăuș
+Sleepy Cat	Pisică somnoroasă
+Hamster Wheel	Roată de hamster
+Tree Frog	Brotăcel
+Chinchilla	Cincilă
+Dinner Time	Ora mesei
+Pet Goat	Căpriță
+Butterfly House	Casa fluturilor
+Pet Hen	Găină
+Fish Tank	Acvariu
+Pets Together	Animăluțe împreună
+Tiger	Tigru
+Crocodile	Crocodil
+Hippo	Hipopotam
+Rhino	Rinocer
+Gorilla	Gorilă
+Toucan	Tucan
+Sloth	Leneș
+Chameleon	Cameleon
+Leopard	Leopard
+Meerkat	Suricată
+Warthog	Porc cu negi
+Ostrich	Struț
+Lemur	Lemur
+Gazelle	Gazelă
+Buffalo	Bivol
+Eagle	Vultur
+Jungle Snake	Șarpe din junglă
+Safari Jeep	Jeep de safari
+Savanna Tree	Copac din savană
+Jungle Hut	Colibă în junglă
+Jungle Flower	Floare din junglă
+Anteater	Furnicar
+Baby Elephant	Pui de elefant
+One-Eyed Monster	Monstru cu un ochi
+Fluffy Monster	Monstru pufos
+Slimy Monster	Monstru de slime
+Tall Monster	Monstru înalt
+Yeti	Yeti
+Many-Legged Monster	Monstru cu multe picioare
+Three-Headed Monster	Monstru cu trei capete
+Monster Under the Bed	Monstrul de sub pat
+Lake Monster	Monstrul din lac
+Baby Monster	Pui de monstru
+Dancing Robot	Robot dansator
+Robot Dog	Câine robot
+Round Robot	Robot rotund
+Robot Cat	Pisică robot
+Giant Robot	Robot uriaș
+Flying Robot	Robot zburător
+Robot Helper	Robot ajutor
+Robot Hand	Mână de robot
+Robot Bug	Gândac robot
+Friendly Mummy	Mumie prietenoasă
+Friendly Monster	Monstru prietenos
+Friendly Vampire	Vampir prietenos
+Cloud Monster	Monstru nor
+Hungry Monster	Monstru flămând
+Happy Face	Față veselă
+Sad Face	Față tristă
+Laughing Face	Față care râde
+Surprised Face	Față surprinsă
+Angry Face	Față supărată
+Silly Face	Față caraghioasă
+Sleepy Face	Față somnoroasă
+Winking Face	Față care face cu ochiul
+Loving Face	Față îndrăgostită
+Cool Face	Față cool
+Crying Face	Față care plânge
+Shy Face	Față timidă
+Scared Face	Față speriată
+Yummy Face	Față pofticioasă
+Thinking Face	Față gânditoare
+Poorly Face	Față bolnavă
+Starry Eyes	Ochi cu stele
+Clown Face	Față de clovn
+Pirate Face	Față de pirat
+Zipped Face	Gură cu fermoar
+Kissing Face	Față care trimite un pupic
+Cat Face	Față de pisică
+Bear Face	Față de urs
+Alien Face	Față de extraterestru
+Sleepy Moon Face	Față de lună adormită
+A big helmet	O cască mare
+A badge	O insignă
+The hose	Furtunul
+Short hair	Păr scurt
+A white coat	Un halat alb
+A stethoscope	Un stetoscop
+Pocket and pen	Un buzunar și un pix
+Pocket and heart	Un buzunar și o inimă
+A thermometer	Un termometru
+A tall puffy hat	O bonetă înaltă
+Moustache	Mustața
+Two rows of buttons	Două rânduri de nasturi
+A pirate hat	O pălărie de pirat
+Eye patch and smile	Peticul de ochi și zâmbetul
+Skull and bones	Craniu și oase
+A parrot friend	Un papagal prieten
+The helmet	Coiful
+A slot for the eyes	O fantă pentru ochi
+Holes to breathe	Găuri pentru respirat
+A feather	O pană
+A shield	Un scut
+A sword	O sabie
+A necklace	Un colier
+A mask	O mască
+Swooshy hair	Păr fluturând
+A flowing cape	O pelerină în vânt
+A flat hat	O șapcă plată
+A tie	O cravată
+A hard hat	O cască de șantier
+A hammer	Un ciocan
+Bricks	Cărămizi
+A straw hat	O pălărie de paie
+A pitchfork	O furcă
+Glasses	Ochelari
+A big book	O carte mare
+An apple	Un măr
+A beret	O beretă
+A paint palette	O paletă
+Blobs of paint	Pete de culoare
+A paintbrush	O pensulă
+A pilot hat	O șapcă de pilot
+Big curly hair	Păr mare și creț
+A microphone	Un microfon
+Music notes	Note muzicale
+Eyes and a huge smile	Ochi și un zâmbet uriaș
+A cap	O șapcă
+A post box	O cutie poștală
+Hair in a ponytail	Păr prins în coadă
+Wild hair	Păr ciufulit
+A flask	Un vas de laborator
+A curl of hair	O buclă
+Eyes and cheeks	Ochii și obrajii
+A dummy	O suzetă
+A bib	O bavețică
+A rattle	O zornăitoare
+Knitting	Tricotatul
+Fluffy hair	Păr pufos
+A walking stick	Un baston
+Nose and whiskers	Nasul și mustățile
+A small body	Un corp mic
+A ball of wool	Un ghem de lână
+Chubby cheeks	Obraji dolofani
+A seed to eat	O sămânță de ronțăit
+Little feet	Lăbuțe mici
+Tufts of fur	Smocuri de blană
+A crunchy carrot	Un morcov crocant
+Eye, nose and whiskers	Ochi, nas și mustăți
+A fluffy tail	O codiță pufoasă
+Feet and a perch	Picioarele și o stinghie
+The water	Apa
+A goldfish	Un peștișor auriu
+Round toes	Degete rotunde
+Three curly rings	Trei inele încolăcite
+Paws and cheese	Lăbuțele și brânză
+Mask and eyes	Masca și ochii
+A long thin body	Un corp lung și subțire
+A floppy ear	O ureche bleagă
+A happy tail	O coadă veselă
+Eye, nose and tongue	Ochi, nas și limbă
+Sleepy eyes and smile	Ochi somnoroși și zâmbet
+A little hamster	Un hamster mic
+A pile of food	O grămadă de mâncare
+Two happy pets	Două animăluțe vesele
+A little beard	O bărbiță
+Two butterflies	Doi fluturi
+Holes in the lid	Găuri în capac
+The beak	Ciocul
+A frilly comb	O creastă
+Eye and wattle	Ochiul și bărbița
+Eggs	Ouă
+Three fish	Trei pești
+A little castle	Un castel mic
+The dog	Câinele
+The cat	Pisica
+Dog face	Fața câinelui
+Cat face	Fața pisicii
+Two bodies	Două corpuri
+A long head	Un cap lung
+Eye and nose	Ochiul și nasul
+A big wide nose	Un nas mare și lat
+Big nostrils	Nări mari
+Two teeth	Doi dinți
+A huge beak	Un cioc uriaș
+Eye	Ochiul
+Beak stripes	Dungile ciocului
+Two long arms	Două brațe lungi
+Long claws	Gheare lungi
+A big round eye	Un ochi mare și rotund
+Hair on top	Păr în vârf
+Long legs	Picioare lungi
+Two fluffy ears	Două urechi pufoase
+Big round eyes	Ochi mari și rotunzi
+A long stripy tail	O coadă lungă în dungi
+Two long horns	Două coarne lungi
+Four thin legs	Patru picioare subțiri
+A stripe and tail	O dungă și coada
+Two curved horns	Două coarne curbate
+Two giant wings	Două aripi uriașe
+A long twisty body	Un corp lung și răsucit
+Eye and tongue	Ochiul și limba
+The spare wheel	Roata de rezervă
+Light and door	Farul și ușa
+Sun	Soare
+A tiny elephant	Un elefant micuț
+A grass roof	Un acoperiș de paie
+Lines on the roof	Linii pe acoperiș
+Two palm trees	Doi palmieri
+Five big petals	Cinci petale mari
+Lines on the petals	Linii pe petale
+A big bushy tail	O coadă mare și stufoasă
+Eye and ear	Ochiul și urechea
+A long tongue	O limbă lungă
+Little ants	Furnicuțe
+Tail lines	Liniile cozii
+Two big ears	Două urechi mari
+Happy eyes	Ochi veseli
+Legs and toes	Picioarele și degetele
+One huge eye	Un ochi uriaș
+A drippy body	Un corp care picură
+Lots of eyes	Mulți ochi
+Three heads	Trei capete
+Three necks	Trei gâturi
+Six eyes	Șase ochi
+Three smiles	Trei zâmbete
+The bed	Patul
+Slippers	Papuci
+Two little horns	Două cornițe
+One tooth	Un dinte
+A nappy	Un scutec
+A square body	Un corp pătrat
+Bendy legs	Picioare flexibile
+A spring tail	O coadă din arc
+Bolts	Șuruburi
+The top half	Jumătatea de sus
+One big eye	Un ochi mare
+Panels	Panouri
+Two aerials	Două antene
+One big wheel	O roată mare
+A heart light	O lumină inimă
+Feet and tail	Picioarele și coada
+A wide chest	Un piept lat
+Round shoulders	Umeri rotunzi
+Strong legs	Picioare puternice
+A star light	O lumină stea
+Lines on the legs	Linii pe picioare
+A propeller	O elice
+Arms with grabbers	Brațe cu clești
+A screen	Un ecran
+The palm	Palma
+Four fingers	Patru degete
+The thumb	Degetul mare
+Round joints	Încheieturi rotunde
+The wrist	Încheietura mâinii
+A light in the middle	O lumină la mijloc
+A dome body	Un corp ca o cupolă
+Bandage lines	Liniile bandajelor
+More bandage lines	Mai multe bandaje
+Two legs	Două picioare
+A loose end	Un capăt liber
+Zigzag hair	Păr în zigzag
+Pointy hair	Păr ascuțit
+A smile with two teeth	Un zâmbet cu doi dinți
+A big collar	Un guler mare
+Raindrops	Picături de ploaie
+The tongue	Limba
+Biscuits	Biscuiți
+Two round eyes	Doi ochi rotunzi
+A sad mouth	O gură tristă
+Sad eyebrows	Sprâncene triste
+A tear	O lacrimă
+Two happy curves	Două curbe vesele
+A big open mouth	O gură mare și deschisă
+Happy tears	Lacrimi de bucurie
+A round mouth	O gură rotundă
+High eyebrows	Sprâncene ridicate
+Angry eyebrows	Sprâncene supărate
+A wobbly mouth	O gură tremurândă
+One big eye, one small	Un ochi mare, unul mic
+Raised eyebrow	O sprânceană ridicată
+Closed eyes	Ochi închiși
+A small round mouth	O gură mică și rotundă
+One eye open	Un ochi deschis
+One eye winking	Un ochi care clipește
+A side smile	Un zâmbet într-o parte
+Heart eyes	Ochi inimioare
+Sunglasses	Ochelari de soare
+Spiky hair	Păr țepos
+A wide open mouth	O gură larg deschisă
+Streams of tears	Șiroaie de lacrimi
+Eyes looking up	Ochi care privesc în sus
+A tiny smile	Un zâmbet mic
+Two hands	Două mâini
+A lolly	O acadea
+A crooked mouth	O gură strâmbă
+A hand on the chin	O mână la bărbie
+A question mark	Un semn de întrebare
+Tired eyes	Ochi obosiți
+A wavy mouth	O gură ondulată
+A plaster	Un plasture
+Star eyes	Ochi steluțe
+Eye stars	Liniuțe la ochi
+An eye patch	Un petic pe ochi
+A spotty headscarf	O basma cu buline
+An earring	Un cercel
+A zip mouth	O gură cu fermoar
+Kissing lips	Buze de pupic
+Nose and mouth	Nasul și gura
+Two round ears	Două urechi rotunde
+A round nose patch	Un botic rotund

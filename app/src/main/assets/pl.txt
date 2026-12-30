@@ -1968,3 +1968,352 @@ A tall cone	Wysoki stożek
 Streamers	Serpentyny
 A smaller heart	Mniejsze serce
 A wide round body	Szeroki okrągły kształt
+Firefighter	Strażak
+Doctor	Lekarz
+Nurse	Pielęgniarka
+Chef	Kucharz
+Pirate	Pirat
+Knight	Rycerz
+King	Król
+Queen	Królowa
+Superhero	Superbohater
+Police Officer	Policjant
+Builder	Budowlaniec
+Farmer	Rolnik
+Teacher	Nauczycielka
+Painter	Malarz
+Pilot	Pilot
+Ballet Dancer	Baletnica
+Singer	Piosenkarka
+Clown	Klaun
+Postman	Listonosz
+Vet	Weterynarz
+Scientist	Naukowiec
+Baby	Dzidziuś
+Grandma	Babcia
+Grandad	Dziadek
+Puppy	Szczeniak
+Kitten	Kociak
+Hamster	Chomik
+Guinea Pig	Świnka morska
+Pet Rabbit	Domowy królik
+Budgie	Papużka falista
+Goldfish Bowl	Złota rybka w kuli
+Tortoise	Żółw lądowy
+Gecko	Gekon
+Pet Snake	Domowy wąż
+Pet Mouse	Domowa myszka
+Ferret	Fretka
+Stick Insect	Patyczak
+Playful Dog	Wesoły pies
+Sleepy Cat	Śpiący kot
+Hamster Wheel	Kołowrotek chomika
+Tree Frog	Rzekotka
+Chinchilla	Szynszyla
+Dinner Time	Pora karmienia
+Pet Goat	Koza
+Butterfly House	Domek motyli
+Pet Hen	Kura
+Fish Tank	Akwarium
+Pets Together	Zwierzaki razem
+Tiger	Tygrys
+Crocodile	Krokodyl
+Hippo	Hipopotam
+Rhino	Nosorożec
+Gorilla	Goryl
+Toucan	Tukan
+Sloth	Leniwiec
+Chameleon	Kameleon
+Leopard	Lampart
+Meerkat	Surykatka
+Warthog	Guziec
+Ostrich	Struś
+Lemur	Lemur
+Gazelle	Gazela
+Buffalo	Bawół
+Eagle	Orzeł
+Jungle Snake	Wąż z dżungli
+Safari Jeep	Jeep safari
+Savanna Tree	Drzewo na sawannie
+Jungle Hut	Chatka w dżungli
+Jungle Flower	Kwiat z dżungli
+Anteater	Mrówkojad
+Baby Elephant	Mały słoń
+One-Eyed Monster	Jednooki potwór
+Fluffy Monster	Puszysty potwór
+Slimy Monster	Potwór ze śluzu
+Tall Monster	Wysoki potwór
+Yeti	Yeti
+Many-Legged Monster	Potwór z wieloma nogami
+Three-Headed Monster	Trójgłowy potwór
+Monster Under the Bed	Potwór pod łóżkiem
+Lake Monster	Potwór z jeziora
+Baby Monster	Mały potworek
+Dancing Robot	Tańczący robot
+Robot Dog	Pies robot
+Round Robot	Okrągły robot
+Robot Cat	Kot robot
+Giant Robot	Wielki robot
+Flying Robot	Latający robot
+Robot Helper	Robot pomocnik
+Robot Hand	Ręka robota
+Robot Bug	Robot owad
+Friendly Mummy	Miła mumia
+Friendly Monster	Miły potwór
+Friendly Vampire	Miły wampir
+Cloud Monster	Chmurkowy potwór
+Hungry Monster	Głodny potwór
+Happy Face	Wesoła buzia
+Sad Face	Smutna buzia
+Laughing Face	Śmiejąca się buzia
+Surprised Face	Zdziwiona buzia
+Angry Face	Zła buzia
+Silly Face	Śmieszna buzia
+Sleepy Face	Śpiąca buzia
+Winking Face	Mrugająca buzia
+Loving Face	Zakochana buzia
+Cool Face	Fajna buzia
+Crying Face	Płacząca buzia
+Shy Face	Nieśmiała buzia
+Scared Face	Przestraszona buzia
+Yummy Face	Mniam, mniam
+Thinking Face	Zamyślona buzia
+Poorly Face	Chora buzia
+Starry Eyes	Gwiazdki w oczach
+Clown Face	Buzia klauna
+Pirate Face	Buzia pirata
+Zipped Face	Buzia na zamek
+Kissing Face	Buzia z całuskiem
+Cat Face	Buzia kota
+Bear Face	Buzia misia
+Alien Face	Buzia kosmity
+Sleepy Moon Face	Buzia śpiącego księżyca
+A big helmet	Duży hełm
+A badge	Odznaka
+The hose	Wąż strażacki
+Short hair	Krótkie włosy
+A white coat	Biały fartuch
+A stethoscope	Stetoskop
+Pocket and pen	Kieszeń i długopis
+Pocket and heart	Kieszeń i serce
+A thermometer	Termometr
+A tall puffy hat	Wysoka czapka kucharska
+Moustache	Wąsy
+Two rows of buttons	Dwa rzędy guzików
+A pirate hat	Kapelusz pirata
+Eye patch and smile	Opaska na oko i uśmiech
+Skull and bones	Czaszka i kości
+A parrot friend	Przyjaciółka papuga
+The helmet	Hełm
+A slot for the eyes	Szpara na oczy
+Holes to breathe	Dziurki do oddychania
+A feather	Pióro
+A shield	Tarcza
+A sword	Miecz
+A necklace	Naszyjnik
+A mask	Maska
+Swooshy hair	Zawiane włosy
+A flowing cape	Powiewająca peleryna
+A flat hat	Płaska czapka
+A tie	Krawat
+A hard hat	Kask budowlany
+A hammer	Młotek
+Bricks	Cegły
+A straw hat	Słomkowy kapelusz
+A pitchfork	Widły
+Glasses	Okulary
+A big book	Duża książka
+An apple	Jabłko
+A beret	Beret
+A paint palette	Paleta
+Blobs of paint	Plamy farby
+A paintbrush	Pędzel
+A pilot hat	Czapka pilota
+Big curly hair	Bujne loki
+A microphone	Mikrofon
+Music notes	Nutki
+Eyes and a huge smile	Oczy i ogromny uśmiech
+A cap	Czapka z daszkiem
+A post box	Skrzynka na listy
+Hair in a ponytail	Włosy w kucyk
+Wild hair	Rozczochrane włosy
+A flask	Kolba
+A curl of hair	Loczek
+Eyes and cheeks	Oczy i policzki
+A dummy	Smoczek
+A bib	Śliniak
+A rattle	Grzechotka
+Knitting	Robótka na drutach
+Fluffy hair	Puszyste włosy
+A walking stick	Laska
+Nose and whiskers	Nos i wąsy
+A small body	Małe ciało
+A ball of wool	Kłębek wełny
+Chubby cheeks	Pucołowate policzki
+A seed to eat	Ziarenko do jedzenia
+Little feet	Małe stopki
+Tufts of fur	Kępki futra
+A crunchy carrot	Chrupiąca marchewka
+Eye, nose and whiskers	Oko, nos i wąsy
+A fluffy tail	Puszysty ogonek
+Feet and a perch	Nóżki i żerdź
+The water	Woda
+A goldfish	Złota rybka
+Round toes	Okrągłe palce
+Three curly rings	Trzy zwoje
+Paws and cheese	Łapki i ser
+Mask and eyes	Maska i oczy
+A long thin body	Długie cienkie ciało
+A floppy ear	Klapnięte ucho
+A happy tail	Wesoły ogon
+Eye, nose and tongue	Oko, nos i język
+Sleepy eyes and smile	Śpiące oczy i uśmiech
+A little hamster	Mały chomik
+A pile of food	Górka karmy
+Two happy pets	Dwa wesołe zwierzaki
+A little beard	Mała bródka
+Two butterflies	Dwa motyle
+Holes in the lid	Dziurki w pokrywce
+The beak	Dziób
+A frilly comb	Grzebień
+Eye and wattle	Oko i korale
+Eggs	Jajka
+Three fish	Trzy ryby
+A little castle	Mały zamek
+The dog	Pies
+The cat	Kot
+Dog face	Pyszczek psa
+Cat face	Pyszczek kota
+Two bodies	Dwa tułowie
+A long head	Długa głowa
+Eye and nose	Oko i nos
+A big wide nose	Duży szeroki nos
+Big nostrils	Duże nozdrza
+Two teeth	Dwa zęby
+A huge beak	Ogromny dziób
+Eye	Oko
+Beak stripes	Paski na dziobie
+Two long arms	Dwie długie ręce
+Long claws	Długie pazury
+A big round eye	Duże okrągłe oko
+Hair on top	Włosy na górze
+Long legs	Długie nogi
+Two fluffy ears	Dwoje puszystych uszu
+Big round eyes	Duże okrągłe oczy
+A long stripy tail	Długi ogon w paski
+Two long horns	Dwa długie rogi
+Four thin legs	Cztery cienkie nogi
+A stripe and tail	Pasek i ogon
+Two curved horns	Dwa zakrzywione rogi
+Two giant wings	Dwa ogromne skrzydła
+A long twisty body	Długie kręte ciało
+Eye and tongue	Oko i język
+The spare wheel	Koło zapasowe
+Light and door	Światło i drzwi
+Sun	Słońce
+A tiny elephant	Malutki słoń
+A grass roof	Dach ze słomy
+Lines on the roof	Linie na dachu
+Two palm trees	Dwie palmy
+Five big petals	Pięć dużych płatków
+Lines on the petals	Linie na płatkach
+A big bushy tail	Duży puszysty ogon
+Eye and ear	Oko i ucho
+A long tongue	Długi język
+Little ants	Małe mrówki
+Tail lines	Linie na ogonie
+Two big ears	Dwoje dużych uszu
+Happy eyes	Wesołe oczy
+Legs and toes	Nogi i palce
+One huge eye	Jedno ogromne oko
+A drippy body	Kapiące ciało
+Lots of eyes	Dużo oczu
+Three heads	Trzy głowy
+Three necks	Trzy szyje
+Six eyes	Sześcioro oczu
+Three smiles	Trzy uśmiechy
+The bed	Łóżko
+Slippers	Kapcie
+Two little horns	Dwa małe rogi
+One tooth	Jeden ząb
+A nappy	Pielucha
+A square body	Kwadratowy tułów
+Bendy legs	Giętkie nogi
+A spring tail	Ogon ze sprężyny
+Bolts	Śruby
+The top half	Górna połowa
+One big eye	Jedno duże oko
+Panels	Panele
+Two aerials	Dwie anteny
+One big wheel	Jedno duże koło
+A heart light	Światełko w kształcie serca
+Feet and tail	Stopy i ogon
+A wide chest	Szeroka klatka piersiowa
+Round shoulders	Okrągłe ramiona
+Strong legs	Silne nogi
+A star light	Światełko w kształcie gwiazdy
+Lines on the legs	Linie na nogach
+A propeller	Śmigło
+Arms with grabbers	Ręce z chwytakami
+A screen	Ekran
+The palm	Dłoń
+Four fingers	Cztery palce
+The thumb	Kciuk
+Round joints	Okrągłe przeguby
+The wrist	Nadgarstek
+A light in the middle	Światełko w środku
+A dome body	Ciało jak kopuła
+Bandage lines	Linie bandaży
+More bandage lines	Więcej bandaży
+Two legs	Dwie nogi
+A loose end	Luźny koniec
+Zigzag hair	Włosy w zygzak
+Pointy hair	Spiczaste włosy
+A smile with two teeth	Uśmiech z dwoma zębami
+A big collar	Duży kołnierz
+Raindrops	Krople deszczu
+The tongue	Język
+Biscuits	Ciastka
+Two round eyes	Dwoje okrągłych oczu
+A sad mouth	Smutne usta
+Sad eyebrows	Smutne brwi
+A tear	Łza
+Two happy curves	Dwa wesołe łuki
+A big open mouth	Duża otwarta buzia
+Happy tears	Łzy radości
+A round mouth	Okrągłe usta
+High eyebrows	Uniesione brwi
+Angry eyebrows	Złe brwi
+A wobbly mouth	Drżące usta
+One big eye, one small	Jedno oko duże, drugie małe
+Raised eyebrow	Uniesiona brew
+Closed eyes	Zamknięte oczy
+A small round mouth	Małe okrągłe usta
+One eye open	Jedno oko otwarte
+One eye winking	Drugie oko mruga
+A side smile	Uśmiech z boku
+Heart eyes	Oczy jak serca
+Sunglasses	Okulary przeciwsłoneczne
+Spiky hair	Sterczące włosy
+A wide open mouth	Szeroko otwarta buzia
+Streams of tears	Strumienie łez
+Eyes looking up	Oczy patrzące w górę
+A tiny smile	Malutki uśmiech
+Two hands	Dwie dłonie
+A lolly	Lizak
+A crooked mouth	Krzywe usta
+A hand on the chin	Ręka na brodzie
+A question mark	Znak zapytania
+Tired eyes	Zmęczone oczy
+A wavy mouth	Faliste usta
+A plaster	Plaster
+Star eyes	Oczy jak gwiazdy
+Eye stars	Kreski przy oczach
+An eye patch	Opaska na oko
+A spotty headscarf	Chustka w kropki
+An earring	Kolczyk
+A zip mouth	Usta na zamek
+Kissing lips	Usta do całowania
+Nose and mouth	Nos i usta
+Two round ears	Dwoje okrągłych uszu
+A round nose patch	Okrągły pyszczek
